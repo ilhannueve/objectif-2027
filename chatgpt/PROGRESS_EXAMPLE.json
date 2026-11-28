@@ -1,0 +1,236 @@
+{
+  "type": "progress",
+  "schemaVersion": "1.0",
+  "exportedAt": "2026-12-08T20:00:00.000Z",
+  "settings": {
+    "theme": "systeme",
+    "fontScale": 1,
+    "mode": "normal",
+    "startDate": "2026-12-07",
+    "weeklyPlan": [
+      [
+        {
+          "subject": "economie",
+          "minutes": 60,
+          "label": "Économie"
+        },
+        {
+          "subject": "logique",
+          "minutes": 30,
+          "label": "TAGE MAGE"
+        }
+      ],
+      [
+        {
+          "subject": "droit",
+          "minutes": 60,
+          "label": "Droit public"
+        },
+        {
+          "subject": "anglais",
+          "minutes": 30,
+          "label": "Anglais"
+        }
+      ],
+      [
+        {
+          "subject": "finances",
+          "minutes": 60,
+          "label": "Finances publiques"
+        },
+        {
+          "subject": "logique",
+          "minutes": 30,
+          "label": "Logique et calcul"
+        }
+      ],
+      [
+        {
+          "subject": "collectivites",
+          "minutes": 60,
+          "label": "Collectivités territoriales"
+        },
+        {
+          "subject": "francais",
+          "minutes": 30,
+          "label": "Score IAE Message"
+        }
+      ],
+      [
+        {
+          "subject": "culture",
+          "minutes": 60,
+          "label": "Culture générale"
+        },
+        {
+          "subject": "anglais",
+          "minutes": 30,
+          "label": "Anglais"
+        }
+      ],
+      [
+        {
+          "subject": "methodo",
+          "minutes": 60,
+          "label": "Méthodologie"
+        },
+        {
+          "subject": "revision",
+          "minutes": 60,
+          "label": "Révisions et exercices"
+        }
+      ],
+      []
+    ],
+    "autoStartTimer": true,
+    "pauseReminderMin": 50,
+    "includeSaturday": true
+  },
+  "sessions": {
+    "s01-lun-eco": {
+      "sessionId": "s01-lun-eco",
+      "status": "terminee",
+      "lastPageIndex": 0,
+      "visitedPages": [
+        "intro",
+        "definitions"
+      ],
+      "startedAt": 1796666400000,
+      "completedAt": 1796670600000,
+      "completions": 1,
+      "prerequisiteOverride": false,
+      "difficulty": "Le déflateur reste flou.",
+      "contentVersion": 1
+    },
+    "s01-lun-tage": {
+      "sessionId": "s01-lun-tage",
+      "status": "en-cours",
+      "lastPageIndex": 3,
+      "visitedPages": [
+        "intro",
+        "fractions",
+        "pourcentages",
+        "evolutions"
+      ],
+      "startedAt": 1796670900000,
+      "completedAt": null,
+      "completions": 0,
+      "prerequisiteOverride": false
+    }
+  },
+  "notions": {
+    "eco.pib": {
+      "notionId": "eco.pib",
+      "level": 2,
+      "consulted": true,
+      "reviewStage": 0,
+      "nextReview": 1796752800000,
+      "lastReviewed": 1796670600000,
+      "history": [
+        {
+          "at": 1796670600000,
+          "level": 2,
+          "source": "seance"
+        }
+      ]
+    },
+    "eco.nominal-reel": {
+      "notionId": "eco.nominal-reel",
+      "level": 1,
+      "consulted": true,
+      "reviewStage": 0,
+      "nextReview": 1796752800000,
+      "lastReviewed": 1796670600000,
+      "history": [
+        {
+          "at": 1796670600000,
+          "level": 1,
+          "source": "seance"
+        }
+      ]
+    }
+  },
+  "timeEntries": [
+    {
+      "id": "t_ex1",
+      "start": 1796666400000,
+      "end": 1796668200000,
+      "seconds": 1800,
+      "sessionId": "s01-lun-eco",
+      "pageId": "intro",
+      "subject": "macroeconomie",
+      "manual": false
+    },
+    {
+      "id": "t_ex2",
+      "start": 1796668200000,
+      "end": 1796670600000,
+      "seconds": 2400,
+      "sessionId": "s01-lun-eco",
+      "pageId": "definitions",
+      "subject": "macroeconomie",
+      "manual": false
+    }
+  ],
+  "attempts": [
+    {
+      "id": "a_ex1",
+      "exerciseId": "eco-q1",
+      "sessionId": "s01-lun-eco",
+      "pageId": "qcm",
+      "subject": "macroeconomie",
+      "notions": [
+        "eco.pib"
+      ],
+      "type": "mcq",
+      "answer": [
+        1
+      ],
+      "correct": true,
+      "score": 1,
+      "at": 1796670000000,
+      "context": "seance"
+    },
+    {
+      "id": "a_ex2",
+      "exerciseId": "eco-open1",
+      "sessionId": "s01-lun-eco",
+      "pageId": "ouvertes",
+      "subject": "macroeconomie",
+      "notions": [
+        "eco.limites-pib"
+      ],
+      "type": "open",
+      "answer": "Le PIB ne mesure pas le bien-être car…",
+      "correct": null,
+      "score": null,
+      "at": 1796670300000,
+      "context": "seance"
+    }
+  ],
+  "errors": [
+    {
+      "id": "e_ex1",
+      "at": 1796670100000,
+      "exerciseId": "eco-num2",
+      "subject": "macroeconomie",
+      "notions": [
+        "eco.nominal-reel"
+      ],
+      "text": "J’ai soustrait l’inflation au lieu de diviser par l’indice.",
+      "resolved": false
+    }
+  ],
+  "applications": {
+    "inet-2027": {
+      "eventId": "inet-2027",
+      "status": "interesse"
+    }
+  },
+  "calendarOverrides": [],
+  "rewards": [],
+  "lastLocation": {
+    "sessionId": "s01-lun-tage",
+    "pageIndex": 3
+  }
+}
