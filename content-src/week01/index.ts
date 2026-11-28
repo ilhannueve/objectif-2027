@@ -7,6 +7,11 @@ import { s01MarAnglais } from './s01-mar-anglais';
 import { s01MerFp } from './s01-mer-fp';
 import { s01MerLogique } from './s01-mer-logique';
 import { s01JeuColl } from './s01-jeu-coll';
+import { s01JeuIae } from './s01-jeu-iae';
+import { s01VenCg } from './s01-ven-cg';
+import { s01VenAnglais } from './s01-ven-anglais';
+import { s01SamMetho } from './s01-sam-metho';
+import { s01SamRevision } from './s01-sam-revision';
 import { session, page, p, X, ul } from '../helpers';
 
 export function buildWeek01(): ContentPack {
@@ -19,7 +24,7 @@ export function buildWeek01(): ContentPack {
     createdAt: '2026-11-28',
     author: 'Claude (développement initial) — à vérifier et enrichir par ChatGPT',
     notes: 'Contenus provisoires rédigés à partir de connaissances académiques établies ; les références juridiques et statistiques sont à vérifier sur les sources officielles indiquées.',
-    sessions: [s01LunEco, s01LunTage, s01MarDroit, s01MarAnglais, s01MerFp, s01MerLogique, s01JeuColl],
+    sessions: [s01LunEco, s01LunTage, s01MarDroit, s01MarAnglais, s01MerFp, s01MerLogique, s01JeuColl, s01JeuIae, s01VenCg, s01VenAnglais, s01SamMetho, s01SamRevision],
   };
 }
 

@@ -4988,6 +4988,3166 @@
           ]
         }
       ]
+    },
+    {
+      "id": "s01-jeu-iae",
+      "week": 1,
+      "day": 4,
+      "order": 2,
+      "subject": "expression-francaise",
+      "title": "Score IAE Message — Compréhension et expression française",
+      "summary": "Méthode de lecture active d’un texte argumentatif, accords du participe passé, homophones grammaticaux et connecteurs logiques.",
+      "durationMin": 30,
+      "optional": false,
+      "track": "iae-message",
+      "prerequisites": [],
+      "notions": [
+        "fr.comprehension",
+        "fr.accords",
+        "fr.homophones",
+        "fr.connecteurs",
+        "fr.vocabulaire"
+      ],
+      "exams": [
+        "score-iae",
+        "tage-mage",
+        "inet",
+        "attache"
+      ],
+      "status": "provisoire",
+      "version": 1,
+      "sources": [
+        {
+          "label": "Site officiel du Score IAE-Message",
+          "url": "https://www.iae-message.fr/",
+          "kind": "officiel",
+          "verified": false
+        }
+      ],
+      "pages": [
+        {
+          "id": "intro",
+          "title": "Ce que teste l’épreuve de français",
+          "kind": "intro",
+          "durationMin": 2,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "D’après les sources de préparation consultées, le Score IAE Message comprend quatre épreuves en QCM, chacune notée sur 100 : culture générale, économique et managériale ; **compréhension et expression écrite en français** ; raisonnement logique et numérique ; anglais. L’épreuve de français mêle questions sur un texte et questions de langue (orthographe, grammaire, vocabulaire)."
+            },
+            {
+              "type": "callout",
+              "variant": "exam",
+              "text": "Format, durée et barème à confirmer sur le site officiel du Score IAE-Message avant l’inscription."
+            },
+            {
+              "type": "paragraph",
+              "text": "Ces compétences servent aussi au TAGE MAGE (compréhension, expression) et à toutes les épreuves écrites des concours : une copie truffée de fautes perd immédiatement en crédibilité."
+            }
+          ]
+        },
+        {
+          "id": "comprehension",
+          "title": "Méthode : la lecture active d’un texte argumentatif",
+          "kind": "lesson",
+          "durationMin": 7,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "**Lire le titre et la première phrase de chaque paragraphe** : ils donnent souvent la structure.",
+                "**Repérer les connecteurs** (pour autant, par ailleurs, donc) : ils signalent concession, ajout, conclusion.",
+                "**Distinguer la thèse de l’auteur** des opinions qu’il rapporte ou réfute.",
+                "**Revenir au texte** pour chaque question : la bonne réponse est justifiée par une phrase précise, pas par vos connaissances."
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "title": "Texte à lire attentivement",
+              "text": "**Le télétravail dans les administrations : une révolution silencieuse ?**\n\nLongtemps cantonné à quelques expérimentations, le télétravail s’est imposé dans les administrations à la faveur de la crise sanitaire. Ce basculement, d’abord subi, a révélé des gains que peu d’encadrants avaient anticipés : diminution des temps de trajet, meilleure concentration sur les tâches rédactionnelles, attractivité accrue auprès des jeunes diplômés.\n\nPour autant, il serait hâtif d’y voir une solution universelle. De nombreux métiers publics – accueil des usagers, entretien des espaces, soins – ne peuvent s’exercer à distance. Le risque est alors de creuser une fracture entre agents « télétravaillables » et agents de terrain, ces derniers pouvant percevoir le dispositif comme un privilège. Par ailleurs, l’éloignement fragilise les collectifs de travail : l’intégration des nouveaux arrivants et la transmission informelle des savoir-faire supposent une présence partagée.\n\nLe véritable enjeu n’est donc pas de choisir entre présence et distance, mais de repenser l’organisation du travail : définir ce qui gagne à être fait ensemble, outiller les managers, garantir l’équité entre les métiers. Le télétravail n’est pas une fin en soi ; il est un révélateur des forces et des fragilités du management public."
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fr-c1",
+                "notions": [
+                  "fr.comprehension"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "Quelle est la thèse principale de l’auteur ?",
+                "options": [
+                  "Le télétravail doit être généralisé à tous les agents publics",
+                  "Le télétravail est un privilège injuste qu’il faut supprimer",
+                  "Le télétravail invite à repenser l’organisation du travail plutôt qu’à opposer présence et distance",
+                  "La crise sanitaire a démontré l’inefficacité du travail à distance"
+                ],
+                "correct": [
+                  2
+                ],
+                "multiple": false,
+                "explanation": "Le dernier paragraphe (« Le véritable enjeu n’est donc pas… ») formule la thèse, introduite par le connecteur conclusif « donc »."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fr-c2",
+                "notions": [
+                  "fr.comprehension"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "Le connecteur « Pour autant » (début du 2e paragraphe) introduit :",
+                "options": [
+                  "Une conséquence",
+                  "Une concession / une nuance",
+                  "Un exemple",
+                  "Une addition"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Après les gains, l’auteur nuance : « il serait hâtif d’y voir une solution universelle »."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fr-c3",
+                "notions": [
+                  "fr.comprehension"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "Selon le texte, quel risque le télétravail fait-il peser sur les collectifs de travail ?",
+                "options": [
+                  "Une baisse des salaires",
+                  "Des difficultés d’intégration des nouveaux et de transmission des savoir-faire",
+                  "Une hausse de l’absentéisme",
+                  "Une perte de compétences numériques"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "« l’intégration des nouveaux arrivants et la transmission informelle des savoir-faire supposent une présence partagée »."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fr-c4",
+                "notions": [
+                  "fr.comprehension",
+                  "fr.vocabulaire"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "truefalse",
+                "statement": "Dans le texte, « hâtif » signifie « fait trop vite, prématuré ».",
+                "answer": true,
+                "explanation": "« Il serait hâtif d’y voir… » : il serait prématuré de conclure."
+              }
+            }
+          ]
+        },
+        {
+          "id": "accords",
+          "title": "Leçon : l’accord du participe passé",
+          "kind": "lesson",
+          "durationMin": 6,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "table",
+              "headers": [
+                "Cas",
+                "Règle",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Sans auxiliaire",
+                  "Accord avec le nom, comme un adjectif",
+                  "Les dossiers **reçus** hier"
+                ],
+                [
+                  "Avec être",
+                  "Accord avec le **sujet**",
+                  "Les candidates sont **arrivées**"
+                ],
+                [
+                  "Avec avoir",
+                  "Accord avec le **COD s’il est placé avant** le verbe ; sinon, pas d’accord",
+                  "J’ai **écrit** des notes / Les notes que j’ai **écrites**"
+                ],
+                [
+                  "Pronominal (cas général)",
+                  "Accord avec le COD placé avant (souvent le pronom réfléchi)",
+                  "Elle s’est **blessée** / Elle s’est **lavé** les mains"
+                ],
+                [
+                  "Pronominal sans COD",
+                  "Pas d’accord si le pronom est complément indirect",
+                  "Elles se sont **parlé** (parler **à** quelqu’un)"
+                ]
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "text": "Avec *avoir*, posez la question « quoi ? » **après** le verbe : « j’ai écrit quoi ? des notes » → COD après → pas d’accord. Dans « les notes que j’ai écrites », le COD « que » (= les notes) est avant → accord."
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "text": "« Les efforts qu’il a **fallu** » : *falloir* est impersonnel, le participe reste invariable. « Les deux heures que j’ai **marché** » : complément de durée, pas un COD → invariable."
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fr-a1",
+                "notions": [
+                  "fr.accords"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "Choisissez la phrase correcte :",
+                "options": [
+                  "Les mesures que le conseil a adopté sont ambitieuses.",
+                  "Les mesures que le conseil a adoptées sont ambitieuses.",
+                  "Les mesures que le conseil a adoptés sont ambitieuses.",
+                  "Les mesures que le conseil à adoptées sont ambitieuses."
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "COD « que » (= les mesures, féminin pluriel) placé avant l’auxiliaire *avoir* → **adoptées**."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fr-a2",
+                "notions": [
+                  "fr.accords"
+                ],
+                "difficulty": 3,
+                "points": 1,
+                "type": "mcq",
+                "question": "« Elles se sont ___ des messages toute la soirée. »",
+                "options": [
+                  "envoyées",
+                  "envoyé",
+                  "envoyés",
+                  "envoyer"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Le COD « des messages » est placé après ; « se » est complément indirect (envoyer à) → **envoyé**."
+              }
+            }
+          ]
+        },
+        {
+          "id": "homophones",
+          "title": "Homophones grammaticaux",
+          "kind": "definitions",
+          "durationMin": 4,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "table",
+              "headers": [
+                "Homophones",
+                "Astuce de substitution"
+              ],
+              "rows": [
+                [
+                  "a / à",
+                  "« avait » possible → **a** (verbe avoir)"
+                ],
+                [
+                  "ou / où",
+                  "« ou bien » possible → **ou** ; lieu ou temps → **où**"
+                ],
+                [
+                  "ces / ses / c’est / s’est",
+                  "« ceux-ci » → ces ; « les siens » → ses ; « cela est » → c’est ; verbe pronominal → s’est"
+                ],
+                [
+                  "quel(le) / qu’elle",
+                  "« qu’il » possible → **qu’elle**"
+                ],
+                [
+                  "leur / leurs",
+                  "Devant un verbe : **leur** invariable (= à eux) ; devant un nom pluriel : **leurs**"
+                ],
+                [
+                  "quand / quant / qu’en",
+                  "Temps → quand ; « quant à » → quant ; « que en » → qu’en"
+                ],
+                [
+                  "-é / -er",
+                  "Remplacer par « vendu » (→ -é) ou « vendre » (→ -er)"
+                ]
+              ]
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fr-h1",
+                "notions": [
+                  "fr.homophones"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "fill",
+                "instructions": "Complétez avec l’homophone correct",
+                "text": "Le directeur [[a]] demandé [[à]] ses équipes [[où]] en était le projet ; [[quant]] aux élus, il [[leur]] a transmis [[leurs]] dossiers.",
+                "explanation": "a (avait) ; à (préposition) ; où (lieu figuré) ; quant à ; leur (= à eux, devant un verbe) ; leurs (devant un nom pluriel)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "connecteurs",
+          "title": "Connecteurs logiques et précision du vocabulaire",
+          "kind": "explanation",
+          "durationMin": 4,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "table",
+              "headers": [
+                "Relation",
+                "Connecteurs"
+              ],
+              "rows": [
+                [
+                  "Addition",
+                  "de plus, en outre, par ailleurs"
+                ],
+                [
+                  "Opposition / concession",
+                  "mais, cependant, toutefois, pour autant, néanmoins, en revanche, certes… mais"
+                ],
+                [
+                  "Cause",
+                  "car, en effet, puisque, dans la mesure où"
+                ],
+                [
+                  "Conséquence",
+                  "donc, ainsi, c’est pourquoi, par conséquent"
+                ],
+                [
+                  "Illustration",
+                  "par exemple, notamment, ainsi"
+                ]
+              ]
+            },
+            {
+              "type": "definition",
+              "term": "Paronymes fréquents",
+              "text": "**Prolifique** (qui produit beaucoup) / **prolixe** (trop long, bavard) ; **éminent** (remarquable) / **imminent** (sur le point d’arriver) ; **conjecture** (hypothèse) / **conjoncture** (situation économique) ; **perpétrer** (commettre) / **perpétuer** (faire durer).",
+              "notion": "fr.vocabulaire"
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fr-v1",
+                "notions": [
+                  "fr.vocabulaire"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "mcq",
+                "question": "« La ___ économique s’est dégradée au troisième trimestre. »",
+                "options": [
+                  "conjecture",
+                  "conjoncture",
+                  "jointure",
+                  "conjonction"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "La **conjoncture** désigne la situation économique du moment."
+              }
+            }
+          ]
+        },
+        {
+          "id": "entrainement",
+          "title": "Entraînement",
+          "kind": "quiz",
+          "durationMin": 4,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fr-e1",
+                "notions": [
+                  "fr.connecteurs"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "« Le projet est coûteux ; ___, il répond à un besoin réel des habitants. »",
+                "options": [
+                  "donc",
+                  "en effet",
+                  "néanmoins",
+                  "par exemple"
+                ],
+                "correct": [
+                  2
+                ],
+                "multiple": false,
+                "explanation": "Relation d’opposition / concession → **néanmoins**."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fr-e2",
+                "notions": [
+                  "fr.accords"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "« Les réunions se sont ___ dans une bonne ambiance. »",
+                "options": [
+                  "déroulé",
+                  "déroulés",
+                  "déroulées",
+                  "dérouler"
+                ],
+                "correct": [
+                  2
+                ],
+                "multiple": false,
+                "explanation": "Verbe essentiellement pronominal → accord avec le sujet « les réunions » : **déroulées**."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fr-e3",
+                "notions": [
+                  "fr.homophones"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "mcq",
+                "question": "« ___ projets ont été retenus ; ___ une bonne nouvelle. »",
+                "options": [
+                  "Ses / s’est",
+                  "Ces / c’est",
+                  "Ces / s’est",
+                  "Ses / ces"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "« Ces projets-ci » → ces ; « cela est » → c’est."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fr-e4",
+                "notions": [
+                  "fr.vocabulaire"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "Un discours « prolixe » est :",
+                "options": [
+                  "très productif",
+                  "trop long et diffus",
+                  "précis et concis",
+                  "enthousiaste"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Prolixe : qui s’exprime trop longuement. Ne pas confondre avec prolifique."
+              }
+            }
+          ]
+        },
+        {
+          "id": "synthese",
+          "title": "Synthèse et échange avec ChatGPT",
+          "kind": "synthesis",
+          "durationMin": 3,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Compréhension : structure, connecteurs, thèse vs opinions rapportées, justification par le texte.",
+                "Participe passé : être → sujet ; avoir → COD placé avant ; pronominaux : COD placé avant.",
+                "Homophones : méthode de substitution (avait, ou bien, cela est, à eux…).",
+                "Connecteurs et paronymes : précision du sens."
+              ]
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fr-fc1",
+                "notions": [
+                  "fr.accords"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "« Les lettres que j’ai (écrire) » ?",
+                "back": "écrites — COD « que » placé avant avoir."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fr-fc2",
+                "notions": [
+                  "fr.vocabulaire"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Conjecture ou conjoncture ?",
+                "back": "Conjecture = hypothèse ; conjoncture = situation économique du moment."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fr-open1",
+                "notions": [
+                  "fr.comprehension"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "Résumez le texte sur le télétravail en 60 mots environ, sans reprendre ses phrases.",
+                "modelAnswer": "Exemple : « Généralisé par la crise sanitaire, le travail à distance a apporté aux administrations des gains de temps, de concentration et d’attractivité. Il ne convient pourtant pas à tous les métiers, risque d’opposer agents de bureau et de terrain et affaiblit les collectifs. L’enjeu consiste donc à réorganiser le travail et à outiller les managers en garantissant l’équité. »",
+                "expectedMinutes": 5
+              }
+            },
+            {
+              "type": "chatgpt",
+              "prompt": "« Donne-moi un texte argumentatif de 300 mots sur un sujet de société avec 6 questions de compréhension type Score IAE Message, puis 10 questions de langue (accords, homophones, vocabulaire). Ne donne les corrigés qu’après mes réponses. »"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s01-ven-cg",
+      "week": 1,
+      "day": 5,
+      "order": 1,
+      "subject": "culture-generale",
+      "title": "Démocratie, citoyenneté et État de droit",
+      "summary": "Trois notions au cœur des sujets de culture générale : leurs origines, leurs tensions et leurs transformations contemporaines.",
+      "durationMin": 60,
+      "optional": false,
+      "prerequisites": [],
+      "notions": [
+        "cg.democratie",
+        "cg.citoyennete",
+        "cg.etat-de-droit",
+        "cg.separation-pouvoirs",
+        "cg.crise-democratie"
+      ],
+      "exams": [
+        "inet",
+        "insp",
+        "dh",
+        "d3s",
+        "it",
+        "iass",
+        "ta-caa",
+        "crc",
+        "assemblees",
+        "dsp",
+        "dpip",
+        "score-iae",
+        "ast",
+        "entretien"
+      ],
+      "status": "provisoire",
+      "version": 1,
+      "sources": [
+        {
+          "label": "Déclaration des droits de l’homme et du citoyen de 1789 (Légifrance / Conseil constitutionnel)",
+          "url": "https://www.conseil-constitutionnel.fr/",
+          "kind": "officiel",
+          "verified": false
+        },
+        {
+          "label": "Constitution du 4 octobre 1958, art. 1er à 4",
+          "url": "https://www.legifrance.gouv.fr/",
+          "kind": "officiel",
+          "verified": false
+        },
+        {
+          "label": "Vie publique — dossiers « Démocratie » et « Citoyenneté »",
+          "url": "https://www.vie-publique.fr/",
+          "kind": "institutionnel",
+          "verified": false
+        }
+      ],
+      "pages": [
+        {
+          "id": "intro",
+          "title": "Des mots que tout le monde emploie… et que peu définissent",
+          "kind": "intro",
+          "durationMin": 3,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "« Démocratie », « citoyenneté », « État de droit » : ces mots saturent le débat public. Leur sens est pourtant disputé. Une démocratie peut-elle restreindre les libertés au nom de la sécurité ? Un citoyen se réduit-il à un électeur ? L’État de droit protège-t-il le peuple ou limite-t-il sa volonté ?"
+            },
+            {
+              "type": "paragraph",
+              "text": "Objectifs : définir précisément les trois notions ; connaître leurs origines et les auteurs de référence ; comprendre leurs tensions ; disposer d’arguments et d’exemples pour une dissertation ou un oral."
+            },
+            {
+              "type": "callout",
+              "variant": "exam",
+              "text": "Ces notions fournissent des sujets fréquents d’épreuve de culture générale ou de « questions contemporaines » (INET, INSP, EHESP, concours pénitentiaires) et des questions d’oral sur les valeurs du service public."
+            },
+            {
+              "type": "callout",
+              "variant": "pro",
+              "text": "Le cadre de la fonction publique sert l’intérêt général sous l’autorité d’élus démocratiquement désignés, dans le respect du droit : ces notions sont le socle de sa déontologie (neutralité, laïcité, probité)."
+            }
+          ]
+        },
+        {
+          "id": "definitions",
+          "title": "Définitions",
+          "kind": "definitions",
+          "durationMin": 7,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "definition",
+              "term": "Démocratie",
+              "text": "Du grec *dêmos* (peuple) et *kratos* (pouvoir) : régime politique dans lequel la souveraineté appartient au peuple. L’article 2 de la Constitution de 1958 en reprend la formule : « gouvernement du peuple, par le peuple et pour le peuple », inspirée du discours d’Abraham Lincoln à Gettysburg (1863).",
+              "notion": "cg.democratie"
+            },
+            {
+              "type": "definition",
+              "term": "Démocratie directe / représentative / semi-directe",
+              "text": "**Directe** : le peuple décide lui-même (assemblée des citoyens). **Représentative** : il élit des représentants qui décident en son nom. **Semi-directe** : la représentation est complétée par des instruments de décision directe (référendum, initiative populaire).",
+              "notion": "cg.democratie"
+            },
+            {
+              "type": "definition",
+              "term": "Citoyenneté",
+              "text": "Statut juridique et politique qui confère à une personne des **droits** (vote, éligibilité, libertés) et des **devoirs** (respect des lois, contribution aux charges publiques) au sein d’une communauté politique. Elle est aussi une **pratique** : participation à la vie publique.",
+              "notion": "cg.citoyennete"
+            },
+            {
+              "type": "definition",
+              "term": "État de droit",
+              "text": "Système dans lequel les pouvoirs publics sont eux-mêmes soumis au droit : hiérarchie des normes, égalité devant la loi, garantie des droits fondamentaux et contrôle par des juges indépendants. Notion d’origine allemande (*Rechtsstaat*), diffusée en France par Carré de Malberg.",
+              "notion": "cg.etat-de-droit"
+            },
+            {
+              "type": "definition",
+              "term": "Séparation des pouvoirs",
+              "text": "Principe selon lequel les fonctions législative, exécutive et juridictionnelle sont confiées à des organes distincts qui se limitent mutuellement. L’article 16 de la DDHC dispose : « Toute société dans laquelle la garantie des droits n’est pas assurée, ni la séparation des pouvoirs déterminée, n’a point de Constitution. »",
+              "notion": "cg.separation-pouvoirs"
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "text": "Démocratie et État de droit ne se confondent pas : une majorité élue peut porter atteinte aux droits (« démocratie illibérale ») ; à l’inverse, un régime peut respecter certaines règles sans être démocratique. La démocratie **libérale** combine les deux."
+            }
+          ]
+        },
+        {
+          "id": "democratie",
+          "title": "Leçon : la démocratie, d’Athènes à nos jours",
+          "kind": "lesson",
+          "durationMin": 9,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "La démocratie athénienne"
+            },
+            {
+              "type": "paragraph",
+              "text": "À Athènes (Ve-IVe siècles av. J.-C.), après les réformes de Clisthène (fin du VIe siècle av. J.-C.), les citoyens se réunissent en assemblée (*ecclésia*) pour voter les lois, et de nombreuses magistratures sont attribuées par **tirage au sort**. Mais la citoyenneté exclut les femmes, les esclaves et les étrangers résidents (métèques) : seule une minorité de la population participe."
+            },
+            {
+              "type": "heading",
+              "text": "La démocratie représentative moderne"
+            },
+            {
+              "type": "paragraph",
+              "text": "Les révolutions américaine et française fondent la légitimité du pouvoir sur la souveraineté de la nation ou du peuple, mais confient la décision à des **représentants élus**. Sieyès défend la représentation comme une division du travail politique ; Rousseau, au contraire, estimait que la souveraineté ne peut être représentée."
+            },
+            {
+              "type": "timeline",
+              "title": "L’élargissement progressif du suffrage",
+              "events": [
+                {
+                  "date": "1789",
+                  "label": "DDHC",
+                  "text": "Art. 3 : la souveraineté réside essentiellement dans la Nation ; art. 6 : la loi est l’expression de la volonté générale."
+                },
+                {
+                  "date": "1848",
+                  "label": "Suffrage universel masculin",
+                  "text": "Instauré sous la IIe République."
+                },
+                {
+                  "date": "1944-1945",
+                  "label": "Droit de vote des femmes",
+                  "text": "Ordonnance du 21 avril 1944 ; premier vote en 1945."
+                },
+                {
+                  "date": "1958",
+                  "label": "Ve République",
+                  "text": "Référendum et élection ; en 1962, élection du Président au suffrage universel direct."
+                },
+                {
+                  "date": "1974",
+                  "label": "Majorité électorale à 18 ans"
+                },
+                {
+                  "date": "1992",
+                  "label": "Citoyenneté européenne",
+                  "text": "Traité de Maastricht : droit de vote des ressortissants de l’UE aux élections municipales et européennes."
+                }
+              ]
+            },
+            {
+              "type": "mindmap",
+              "center": "Les piliers de la démocratie libérale",
+              "branches": [
+                {
+                  "label": "Souveraineté du peuple",
+                  "children": [
+                    "Élections libres et régulières",
+                    "Référendum"
+                  ]
+                },
+                {
+                  "label": "Pluralisme",
+                  "children": [
+                    "Partis, syndicats, associations",
+                    "Liberté de la presse"
+                  ]
+                },
+                {
+                  "label": "Droits fondamentaux",
+                  "children": [
+                    "Libertés d’expression, de réunion, de conscience",
+                    "Protection des minorités"
+                  ]
+                },
+                {
+                  "label": "Limitation du pouvoir",
+                  "children": [
+                    "Séparation des pouvoirs",
+                    "Juges indépendants",
+                    "Alternance"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "citoyennete",
+          "title": "Leçon : la citoyenneté, statut et pratique",
+          "kind": "lesson",
+          "durationMin": 7,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "En France, la citoyenneté politique est liée à la **nationalité** : seuls les Français majeurs jouissant de leurs droits civiques votent aux élections nationales. Les citoyens de l’Union européenne résidant en France votent aux municipales et aux européennes."
+            },
+            {
+              "type": "author",
+              "name": "T. H. Marshall",
+              "dates": "1893-1981",
+              "work": "Citizenship and Social Class (1950)",
+              "idea": "Distingue trois dimensions de la citoyenneté apparues successivement en Angleterre : **civile** (libertés individuelles, XVIIIe siècle), **politique** (droit de vote, XIXe siècle) et **sociale** (droit à un minimum de bien-être et de sécurité, XXe siècle, avec l’État-providence).",
+              "subjects": [
+                "culture",
+                "societe"
+              ]
+            },
+            {
+              "type": "author",
+              "name": "Dominique Schnapper",
+              "dates": "née en 1934",
+              "work": "La Communauté des citoyens (1994)",
+              "idea": "Analyse la nation démocratique comme une « communauté des citoyens » fondée sur un principe politique transcendant les appartenances particulières (origines, religions).",
+              "subjects": [
+                "culture",
+                "societe"
+              ]
+            },
+            {
+              "type": "table",
+              "headers": [
+                "Droits du citoyen",
+                "Devoirs du citoyen"
+              ],
+              "rows": [
+                [
+                  "Voter, être élu",
+                  "Respecter la loi"
+                ],
+                [
+                  "Libertés d’expression, de réunion, d’association",
+                  "Contribuer aux charges publiques (impôt)"
+                ],
+                [
+                  "Égalité devant la loi et les services publics",
+                  "Participer à la défense (journée défense et citoyenneté)"
+                ],
+                [
+                  "Droits sociaux (Préambule de 1946)",
+                  "Siéger comme juré d’assises si l’on est tiré au sort"
+                ]
+              ]
+            },
+            {
+              "type": "example",
+              "text": "Formes de citoyenneté active au-delà du vote : engagement associatif, service civique, budgets participatifs municipaux, conseils citoyens, pétitions, participation à une consultation publique."
+            }
+          ]
+        },
+        {
+          "id": "etat-droit",
+          "title": "Mécanismes : l’État de droit et ses garanties",
+          "kind": "mechanisms",
+          "durationMin": 7,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "L’État de droit repose sur quatre mécanismes qui se renforcent : une **hiérarchie des normes** (Kelsen) ; l’**égalité** de tous, gouvernants compris, devant la loi ; la **garantie des droits fondamentaux** ; un **contrôle juridictionnel** indépendant (Conseil constitutionnel, juges administratif et judiciaire, Cour européenne des droits de l’homme)."
+            },
+            {
+              "type": "author",
+              "name": "Montesquieu",
+              "dates": "1689-1755",
+              "work": "De l’esprit des lois (1748)",
+              "idea": "« Pour qu’on ne puisse abuser du pouvoir, il faut que, par la disposition des choses, le pouvoir arrête le pouvoir. »",
+              "subjects": [
+                "culture",
+                "droit"
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "text": "L’article 2 du traité sur l’Union européenne range l’**État de droit** parmi les valeurs communes de l’Union, aux côtés de la dignité humaine, de la liberté, de la démocratie, de l’égalité et des droits de l’homme. Des procédures existent pour sanctionner un État membre qui s’en écarterait (à approfondir : procédure de l’article 7 TUE, mécanisme de conditionnalité budgétaire adopté en 2020)."
+            },
+            {
+              "type": "argument",
+              "thesis": "L’État de droit limite-t-il la démocratie ?",
+              "arguments": [
+                "Oui en apparence : le juge peut censurer une loi votée par les représentants du peuple ; critique du « gouvernement des juges ».",
+                "Non sur le fond : il protège les droits sans lesquels le vote n’a pas de sens (liberté d’expression, pluralisme) et les minorités contre la « tyrannie de la majorité » (Tocqueville).",
+                "Le dernier mot reste au constituant : le peuple ou ses représentants peuvent réviser la Constitution (le juge constitutionnel s’efface alors, selon la doctrine de l’« aiguilleur »)."
+              ],
+              "examples": [
+                "Censure de lois par le Conseil constitutionnel",
+                "Révisions constitutionnelles faisant suite à des décisions de censure"
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "text": "La métaphore de l’**aiguilleur** est généralement attribuée au doyen Louis Favoreu (attribution à vérifier) : le Conseil constitutionnel n’interdit pas une réforme, il indique la voie (loi ordinaire ou révision constitutionnelle) pour l’adopter."
+            }
+          ]
+        },
+        {
+          "id": "auteurs",
+          "title": "Auteurs et références",
+          "kind": "authors",
+          "durationMin": 7,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "author",
+              "name": "Jean-Jacques Rousseau",
+              "dates": "1712-1778",
+              "work": "Du contrat social (1762)",
+              "idea": "La souveraineté appartient au peuple, elle est inaliénable et ne peut être représentée ; la loi est l’expression de la **volonté générale**, qui vise l’intérêt commun et non la somme des intérêts particuliers.",
+              "subjects": [
+                "culture"
+              ]
+            },
+            {
+              "type": "author",
+              "name": "Emmanuel-Joseph Sieyès",
+              "dates": "1748-1836",
+              "work": "Qu’est-ce que le tiers état ? (1789)",
+              "idea": "Théoricien de la souveraineté **nationale** et de la représentation : la nation, être collectif, ne peut s’exprimer que par ses représentants.",
+              "subjects": [
+                "culture",
+                "droit"
+              ]
+            },
+            {
+              "type": "author",
+              "name": "Benjamin Constant",
+              "dates": "1767-1830",
+              "work": "De la liberté des Anciens comparée à celle des Modernes (1819)",
+              "idea": "Oppose la « liberté des Anciens » (participation collective au pouvoir) à la « liberté des Modernes » (jouissance paisible de l’indépendance privée) et met en garde contre l’apathie politique qui menace la seconde.",
+              "subjects": [
+                "culture"
+              ]
+            },
+            {
+              "type": "author",
+              "name": "Alexis de Tocqueville",
+              "dates": "1805-1859",
+              "work": "De la démocratie en Amérique (1835 et 1840)",
+              "idea": "La démocratie est d’abord un état social, l’**égalité des conditions** ; elle comporte des risques : la tyrannie de la majorité et un « despotisme doux » où des individus repliés sur leur vie privée abandonnent la chose publique à un pouvoir tutélaire.",
+              "subjects": [
+                "culture"
+              ]
+            },
+            {
+              "type": "author",
+              "name": "Pierre Rosanvallon",
+              "dates": "né en 1948",
+              "work": "La Contre-démocratie. La politique à l’âge de la défiance (2006)",
+              "idea": "Décrit la « contre-démocratie » : à côté du vote, les citoyens exercent des pouvoirs de surveillance, d’empêchement et de jugement (médias, mobilisations, recours aux juges).",
+              "subjects": [
+                "culture"
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "text": "Citez les auteurs par leur idée, avec le titre et la date de l’œuvre. Évitez les citations approximatives : une paraphrase exacte vaut mieux qu’une citation déformée."
+            }
+          ]
+        },
+        {
+          "id": "approfondissement",
+          "title": "Approfondissement : une démocratie en crise ?",
+          "kind": "deepening",
+          "durationMin": 6,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "De nombreux indicateurs signalent une **défiance** envers les institutions représentatives : abstention élevée à certaines élections, faible confiance dans les partis, mouvements sociaux hors des corps intermédiaires. Plusieurs réponses ont été expérimentées en France : le **Grand débat national** (2019), la **Convention citoyenne pour le climat** (2019-2020), composée de 150 citoyens tirés au sort, ou encore les budgets participatifs locaux."
+            },
+            {
+              "type": "table",
+              "headers": [
+                "Lecture",
+                "Diagnostic",
+                "Pistes"
+              ],
+              "rows": [
+                [
+                  "Crise de la représentation",
+                  "Distance entre élus et citoyens",
+                  "Démocratie participative, tirage au sort, référendum"
+                ],
+                [
+                  "Crise de l’efficacité",
+                  "Sentiment que le politique ne peut plus rien (mondialisation)",
+                  "Échelons pertinents : local, européen"
+                ],
+                [
+                  "Crise de l’information",
+                  "Fragmentation de l’espace public, désinformation",
+                  "Éducation aux médias, régulation des plateformes"
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Mais on peut aussi y voir une **transformation** plutôt qu’un déclin : les citoyens sont plus diplômés, plus exigeants, et s’engagent autrement (associations, causes ponctuelles, pétitions). C’est la thèse d’une « démocratie continue » ou d’une citoyenneté critique."
+            },
+            {
+              "type": "callout",
+              "variant": "exam",
+              "text": "Dans une copie, la « crise de la démocratie » doit être nuancée : distinguez le régime (solide) de la confiance envers ses acteurs (fragile), et appuyez-vous sur des données sourcées (enquêtes du CEVIPOF, par exemple, à vérifier)."
+            }
+          ]
+        },
+        {
+          "id": "exercices",
+          "title": "Exercices d’application",
+          "kind": "exercises",
+          "durationMin": 5,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "cg-match1",
+                "notions": [
+                  "cg.democratie",
+                  "cg.citoyennete"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "match",
+                "pairs": [
+                  {
+                    "left": "Rousseau",
+                    "right": "Volonté générale, souveraineté non représentable"
+                  },
+                  {
+                    "left": "Sieyès",
+                    "right": "Souveraineté nationale et représentation"
+                  },
+                  {
+                    "left": "Constant",
+                    "right": "Liberté des Anciens et des Modernes"
+                  },
+                  {
+                    "left": "Tocqueville",
+                    "right": "Égalité des conditions, tyrannie de la majorité"
+                  },
+                  {
+                    "left": "Marshall",
+                    "right": "Citoyenneté civile, politique et sociale"
+                  }
+                ],
+                "explanation": "Associer chaque auteur à une idée-force est la base de la banque d’auteurs."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "cg-ord1",
+                "notions": [
+                  "cg.democratie"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "order",
+                "instructions": "Classez dans l’ordre chronologique.",
+                "items": [
+                  "Déclaration des droits de l’homme et du citoyen",
+                  "Suffrage universel masculin",
+                  "Droit de vote des femmes",
+                  "Majorité électorale à 18 ans",
+                  "Citoyenneté européenne (Maastricht)"
+                ],
+                "explanation": "1789 → 1848 → 1944 → 1974 → 1992."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "cg-fill1",
+                "notions": [
+                  "cg.separation-pouvoirs"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "fill",
+                "instructions": "Complétez",
+                "text": "Selon l’article [[16]] de la DDHC, toute société dans laquelle la garantie des [[droits]] n’est pas assurée, ni la [[séparation des pouvoirs|separation des pouvoirs]] déterminée, n’a point de Constitution.",
+                "explanation": "Article 16 de la Déclaration de 1789."
+              }
+            }
+          ]
+        },
+        {
+          "id": "qcm",
+          "title": "QCM de vérification",
+          "kind": "quiz",
+          "durationMin": 4,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "cg-q1",
+                "notions": [
+                  "cg.democratie"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "La formule « gouvernement du peuple, par le peuple et pour le peuple » figure :",
+                "options": [
+                  "Dans la DDHC de 1789",
+                  "À l’article 2 de la Constitution de 1958",
+                  "Dans le Préambule de 1946",
+                  "Dans le traité sur l’Union européenne"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Article 2 de la Constitution, qui reprend la formule de Lincoln (1863)."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "cg-q2",
+                "notions": [
+                  "cg.etat-de-droit"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "Lequel de ces éléments n’est PAS une condition de l’État de droit ?",
+                "options": [
+                  "Hiérarchie des normes",
+                  "Juges indépendants",
+                  "Élection du chef de l’État au suffrage direct",
+                  "Égalité devant la loi"
+                ],
+                "correct": [
+                  2
+                ],
+                "multiple": false,
+                "explanation": "Le mode de désignation du chef de l’État relève de l’organisation démocratique, pas de la définition de l’État de droit (le Royaume-Uni ou l’Allemagne n’élisent pas leur chef d’État au suffrage direct)."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "cg-q3",
+                "notions": [
+                  "cg.citoyennete"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "mcq",
+                "question": "Un citoyen européen résidant en France peut voter :",
+                "options": [
+                  "À toutes les élections",
+                  "Aux élections municipales et européennes",
+                  "Uniquement aux élections européennes",
+                  "À l’élection présidentielle"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Droit issu du traité de Maastricht (1992)."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "cg-q4",
+                "notions": [
+                  "cg.crise-democratie"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "mcq",
+                "question": "La Convention citoyenne pour le climat était composée :",
+                "options": [
+                  "De parlementaires",
+                  "De 150 citoyens tirés au sort",
+                  "De représentants d’ONG",
+                  "D’experts nommés par le Gouvernement"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Un exemple d’usage contemporain du tirage au sort, hérité de l’Athènes antique."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "cg-tf1",
+                "notions": [
+                  "cg.democratie"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "truefalse",
+                "statement": "À Athènes, au Ve siècle av. J.-C., tous les habitants adultes participaient à l’assemblée.",
+                "answer": false,
+                "explanation": "Les femmes, les esclaves et les métèques étaient exclus."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ouvertes",
+          "title": "Dissertation : construire une problématique et un plan",
+          "kind": "open",
+          "durationMin": 3,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "cg-open1",
+                "notions": [
+                  "cg.democratie",
+                  "cg.etat-de-droit"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "open",
+                "kind": "dissertation",
+                "prompt": "Sujet : « Peut-on être trop démocrate ? » Proposez une problématique et un plan détaillé en deux ou trois parties (titres et sous-parties, avec un exemple ou un auteur par sous-partie).",
+                "guidance": "Le sujet joue sur l’excès : une démocratie qui pousserait sa logique (souveraineté de la majorité, participation permanente) jusqu’à menacer ses propres conditions (droits, compétence, stabilité) ?",
+                "modelAnswer": "Problématique possible : la logique démocratique, poussée à l’extrême, peut-elle se retourner contre la démocratie elle-même ? I. La démocratie ne connaît pas d’excès dans son principe (souveraineté du peuple, Rousseau ; élargissement continu du suffrage). II. Mais une démocratie réduite à la loi de la majorité menace la liberté (tyrannie de la majorité chez Tocqueville ; démocraties illibérales ; démagogie). III. D’où la nécessité d’une démocratie libérale et délibérative : État de droit, séparation des pouvoirs (Montesquieu), contre-pouvoirs (Rosanvallon), participation éclairée (conventions citoyennes).",
+                "expectedMinutes": 12
+              }
+            }
+          ]
+        },
+        {
+          "id": "synthese",
+          "title": "Synthèse et échange avec ChatGPT",
+          "kind": "synthesis",
+          "durationMin": 2,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Démocratie : souveraineté du peuple ; directe, représentative, semi-directe ; libérale = démocratie + État de droit.",
+                "Citoyenneté : statut (droits/devoirs) et pratique ; Marshall : civile, politique, sociale.",
+                "État de droit : hiérarchie des normes, égalité, droits fondamentaux, juges indépendants ; art. 16 DDHC.",
+                "Auteurs : Rousseau, Sieyès, Constant, Tocqueville, Montesquieu, Rosanvallon.",
+                "Crise ou transformation de la démocratie : défiance, participation, tirage au sort."
+              ]
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "cg-fc1",
+                "notions": [
+                  "cg.separation-pouvoirs"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Que dit l’article 16 de la DDHC ?",
+                "back": "Sans garantie des droits ni séparation des pouvoirs, une société n’a point de Constitution."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "cg-fc2",
+                "notions": [
+                  "cg.crise-democratie"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Les trois pouvoirs de la « contre-démocratie » (Rosanvallon) ?",
+                "back": "Surveillance, empêchement, jugement."
+              }
+            },
+            {
+              "type": "chatgpt",
+              "prompt": "« Corrige mon plan de dissertation “Peut-on être trop démocrate ?” comme un correcteur de l’INET : note indicative sur 20, points forts, faiblesses, et propose une meilleure problématique. Puis suggère 3 exemples d’actualité récents et vérifiables. »"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s01-ven-anglais",
+      "week": 1,
+      "day": 5,
+      "order": 2,
+      "subject": "anglais",
+      "title": "Anglais — Compréhension écrite et exercices de type TOEIC",
+      "summary": "La structure du TOEIC Listening & Reading et des stratégies pour les parties 5, 6 et 7, avec des documents professionnels authentiques par leur forme.",
+      "durationMin": 30,
+      "optional": false,
+      "track": "toeic",
+      "prerequisites": [
+        "s01-mar-anglais"
+      ],
+      "notions": [
+        "en.toeic-part5",
+        "en.toeic-part6",
+        "en.toeic-part7",
+        "en.vocab-pro",
+        "en.toeic-listening"
+      ],
+      "exams": [
+        "toeic",
+        "score-iae"
+      ],
+      "status": "provisoire",
+      "version": 1,
+      "sources": [
+        {
+          "label": "ETS Global — TOEIC Listening and Reading",
+          "url": "https://www.etsglobal.org/",
+          "kind": "officiel",
+          "verified": false
+        }
+      ],
+      "pages": [
+        {
+          "id": "intro",
+          "title": "Le TOEIC : un test de stratégie autant que de niveau",
+          "kind": "intro",
+          "durationMin": 2,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Le TOEIC Listening & Reading est très demandé pour les admissions en école de commerce, en master et par les employeurs. Il valorise la **compréhension rapide** de documents professionnels : e-mails, annonces, articles, formulaires. La gestion du temps est déterminante en partie Reading."
+            },
+            {
+              "type": "callout",
+              "variant": "exam",
+              "text": "Format de référence : 200 questions en 2 heures (100 Listening en 45 minutes environ, 100 Reading en 75 minutes), score de 10 à 990. Vérifiez sur le site d’ETS Global avant votre inscription."
+            }
+          ]
+        },
+        {
+          "id": "structure",
+          "title": "Leçon : la structure du test",
+          "kind": "lesson",
+          "durationMin": 5,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "table",
+              "caption": "Les 7 parties",
+              "headers": [
+                "Section",
+                "Partie",
+                "Tâche"
+              ],
+              "rows": [
+                [
+                  "Listening",
+                  "1 — Photographs",
+                  "Choisir la phrase qui décrit le mieux une photo"
+                ],
+                [
+                  "Listening",
+                  "2 — Question-Response",
+                  "Choisir la meilleure réponse à une question entendue"
+                ],
+                [
+                  "Listening",
+                  "3 — Conversations",
+                  "Répondre à des questions sur des dialogues"
+                ],
+                [
+                  "Listening",
+                  "4 — Talks",
+                  "Répondre à des questions sur des exposés, annonces"
+                ],
+                [
+                  "Reading",
+                  "5 — Incomplete Sentences",
+                  "Compléter une phrase (grammaire, vocabulaire)"
+                ],
+                [
+                  "Reading",
+                  "6 — Text Completion",
+                  "Compléter un texte (mots, phrases)"
+                ],
+                [
+                  "Reading",
+                  "7 — Reading Comprehension",
+                  "Questions sur un ou plusieurs documents"
+                ]
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "text": "Gestion du temps conseillée en Reading : environ 10 minutes pour la partie 5, 8 minutes pour la partie 6, et le reste pour la partie 7, qui est la plus longue. Ne restez jamais bloqué sur une question : il n’y a pas de pénalité à répondre au hasard au TOEIC."
+            },
+            {
+              "type": "definition",
+              "term": "Skimming / scanning",
+              "text": "**Skimming** : lecture rapide pour saisir l’idée générale. **Scanning** : recherche ciblée d’une information précise (date, nom, chiffre). En partie 7, lisez d’abord les questions, puis scannez le document.",
+              "notion": "en.toeic-part7"
+            }
+          ]
+        },
+        {
+          "id": "part5",
+          "title": "Stratégies pour la partie 5",
+          "kind": "explanation",
+          "durationMin": 5,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "**Regardez d’abord les choix** : s’ils sont de la même famille (*decide, decision, decisive, decisively*), c’est une question de **nature de mot** ; s’ils sont des temps différents, une question de **conjugaison** ; s’ils ont des sens différents, une question de **vocabulaire**.",
+                "Nature de mot : un **nom** après un article ou un adjectif possessif ; un **adjectif** devant un nom ; un **adverbe** devant un verbe ou un adjectif.",
+                "Prépositions fréquentes : *in charge of, responsible for, interested in, according to, due to, in addition to*."
+              ]
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "en5-1",
+                "notions": [
+                  "en.toeic-part5"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "mcq",
+                "question": "\"The new policy will be implemented ___ in all departments.\"",
+                "options": [
+                  "gradual",
+                  "gradually",
+                  "graduality",
+                  "graduate"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Un **adverbe** modifie le verbe « will be implemented » → gradually."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "en5-2",
+                "notions": [
+                  "en.toeic-part5"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "mcq",
+                "question": "\"Ms Garcia is responsible ___ the coordination of the regional programme.\"",
+                "options": [
+                  "of",
+                  "to",
+                  "for",
+                  "with"
+                ],
+                "correct": [
+                  2
+                ],
+                "multiple": false,
+                "explanation": "Collocation : **responsible for**."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "en5-3",
+                "notions": [
+                  "en.toeic-part5"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "\"Our ___ to the conference was approved by the director.\"",
+                "options": [
+                  "attend",
+                  "attendance",
+                  "attendant",
+                  "attended"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Après le possessif « Our », il faut un **nom** : attendance."
+              }
+            }
+          ]
+        },
+        {
+          "id": "part6",
+          "title": "Partie 6 : texte à compléter",
+          "kind": "exercises",
+          "durationMin": 6,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "En partie 6, lisez le texte en entier : la bonne réponse dépend souvent du **contexte** (temps des autres verbes, connecteur logique, cohérence de la phrase insérée)."
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "en6-1",
+                "notions": [
+                  "en.toeic-part6",
+                  "en.vocab-pro"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "fill",
+                "instructions": "Complétez la lettre (un mot par trou)",
+                "text": "Dear Mr Patel, Thank you for your [[application]] for the position of financial assistant. We are pleased to [[invite]] you to an interview on Thursday at 10 a.m. Please bring a copy of your diploma [[and]] two references. If this time is not convenient, do not [[hesitate]] to contact us.",
+                "explanation": "application (candidature) ; invite you to an interview ; and (addition) ; do not hesitate to contact us (formule figée)."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "en6-2",
+                "notions": [
+                  "en.toeic-part6"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "Quelle phrase complète le mieux la lettre après « If this time is not convenient, do not hesitate to contact us. » ?",
+                "options": [
+                  "We look forward to meeting you.",
+                  "We regret to inform you that the position has been filled.",
+                  "Please send your application by Friday.",
+                  "The interview took place last week."
+                ],
+                "correct": [
+                  0
+                ],
+                "multiple": false,
+                "explanation": "Formule de clôture cohérente avec une convocation : **We look forward to meeting you**. Les autres phrases contredisent le contexte."
+              }
+            }
+          ]
+        },
+        {
+          "id": "part7",
+          "title": "Partie 7 : compréhension de documents",
+          "kind": "exercises",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "callout",
+              "variant": "info",
+              "title": "Document 1 — E-mail",
+              "text": "**From:** Claire Morel, HR Department\n**To:** All staff\n**Subject:** New training programme\n\nDear colleagues,\n\nI am pleased to announce that our organisation will launch a new training programme on project management next month. The programme consists of four half-day sessions, held on Tuesday mornings in Conference Room B. Participation is free of charge, but places are limited to 20 people per group.\n\nPriority will be given to staff members who are currently managing a project or who will take on such responsibilities within the next six months. If you wish to register, please complete the online form by March 15. Applications received after this date will be placed on a waiting list.\n\nFor further information, please contact me directly at extension 4512.\n\nBest regards,\nClaire Morel"
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "en7-1",
+                "notions": [
+                  "en.toeic-part7"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "mcq",
+                "question": "What is the main purpose of the e-mail?",
+                "options": [
+                  "To announce a new training programme",
+                  "To recruit a project manager",
+                  "To change the location of a meeting",
+                  "To introduce a new HR director"
+                ],
+                "correct": [
+                  0
+                ],
+                "multiple": false,
+                "explanation": "« I am pleased to announce that our organisation will launch a new training programme… »"
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "en7-2",
+                "notions": [
+                  "en.toeic-part7"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "Who will be given priority?",
+                "options": [
+                  "New employees",
+                  "Staff members managing or about to manage a project",
+                  "Members of the HR department",
+                  "The first 20 people who register"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "« Priority will be given to staff members who are currently managing a project or who will take on such responsibilities… »"
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "en7-3",
+                "notions": [
+                  "en.toeic-part7"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "What will happen to applications received after March 15?",
+                "options": [
+                  "They will be rejected",
+                  "They will be placed on a waiting list",
+                  "They will be accepted for the next session",
+                  "They will be sent back"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "« Applications received after this date will be placed on a waiting list. » Attention au piège « rejected »."
+              }
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "title": "Document 2 — Avis",
+              "text": "**NOTICE TO RESIDENTS — Road works on Victoria Avenue**\n\nThe city council wishes to inform residents that resurfacing works will take place on Victoria Avenue from Monday 6 to Friday 17. During this period, the avenue will be closed to traffic between 8 a.m. and 6 p.m. Access for emergency vehicles and local residents will be maintained at all times.\n\nBus line 12 will be diverted via Park Street, and two temporary stops will be installed. Residents who need assistance are invited to call the city helpline. We apologise for any inconvenience and thank you for your understanding."
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "en7-4",
+                "notions": [
+                  "en.toeic-part7"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "According to the notice, what is true about the road works?",
+                "options": [
+                  "The avenue will be closed day and night",
+                  "Emergency vehicles will not be able to access the avenue",
+                  "Bus line 12 will follow a different route",
+                  "The works will last one week"
+                ],
+                "correct": [
+                  2
+                ],
+                "multiple": false,
+                "explanation": "« Bus line 12 will be diverted via Park Street ». La fermeture est de 8 h à 18 h, l’accès des secours est maintenu, et les travaux durent deux semaines."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "en7-5",
+                "notions": [
+                  "en.toeic-part7",
+                  "en.vocab-pro"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "The word \"diverted\" in the notice is closest in meaning to:",
+                "options": [
+                  "cancelled",
+                  "redirected",
+                  "delayed",
+                  "entertained"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "*To divert* a bus = le dévier, le **rediriger**. Piège : *to divert* peut aussi signifier « divertir », sens sans rapport ici."
+              }
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "text": "En partie 7, la bonne réponse **reformule** le texte avec d’autres mots ; une option qui reprend mot pour mot un passage est souvent un piège."
+            }
+          ]
+        },
+        {
+          "id": "synthese",
+          "title": "Synthèse et échange avec ChatGPT",
+          "kind": "synthesis",
+          "durationMin": 4,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "TOEIC L&R : 200 questions, 2 h, 7 parties, score 10-990 ; pas de pénalité pour une mauvaise réponse.",
+                "Partie 5 : identifier le type de question en regardant les choix (nature de mot, temps, vocabulaire).",
+                "Partie 6 : lire tout le texte, contexte et cohérence.",
+                "Partie 7 : lire les questions d’abord, scanner, se méfier des reprises mot à mot."
+              ]
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ent-fc1",
+                "notions": [
+                  "en.toeic-part5"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Quel mot après un possessif (our, their…) ?",
+                "back": "Un nom (ou un adjectif + nom)."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ent-fc2",
+                "notions": [
+                  "en.toeic-part7"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Skimming vs scanning ?",
+                "back": "Skimming : idée générale ; scanning : information précise."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ent-fc3",
+                "notions": [
+                  "en.toeic-listening"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Parties du Listening ?",
+                "back": "1 Photographs, 2 Question-Response, 3 Conversations, 4 Talks."
+              }
+            },
+            {
+              "type": "chatgpt",
+              "prompt": "« Crée un mini-test TOEIC Reading : 10 questions de partie 5, un texte de partie 6 avec 4 trous et 2 documents de partie 7 avec 5 questions. Corrige ensuite en expliquant chaque piège. » Pour le Listening, demandez des scripts à lire à voix haute ou utilisez les ressources audio officielles d’ETS."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s01-sam-metho",
+      "week": 1,
+      "day": 6,
+      "order": 1,
+      "subject": "methodologie",
+      "title": "Méthodologie — Problématique, argumentation et construction d’un plan",
+      "summary": "Analyser un sujet, formuler une problématique, bâtir un plan cohérent, rédiger des paragraphes argumentés, une introduction et une conclusion.",
+      "durationMin": 60,
+      "optional": true,
+      "prerequisites": [],
+      "notions": [
+        "meth.problematique",
+        "meth.plan",
+        "meth.argumentation",
+        "meth.introduction"
+      ],
+      "exams": [
+        "inet",
+        "insp",
+        "dh",
+        "d3s",
+        "it",
+        "iass",
+        "ta-caa",
+        "crc",
+        "assemblees",
+        "dsp",
+        "dpip",
+        "attache",
+        "ira",
+        "ast"
+      ],
+      "status": "provisoire",
+      "version": 1,
+      "sources": [
+        {
+          "label": "Rapports de jury des concours (INET, INSP…) — à consulter sur les sites officiels",
+          "url": "https://inet.cnfpt.fr/",
+          "kind": "officiel",
+          "verified": false
+        }
+      ],
+      "pages": [
+        {
+          "id": "intro",
+          "title": "Pourquoi la méthode fait la différence",
+          "kind": "intro",
+          "durationMin": 3,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Les rapports de jury des concours administratifs reviennent sans cesse sur les mêmes défauts : sujet mal compris, absence de problématique, plans catalogues, exemples absents ou inexacts. À connaissances égales, **la méthode départage les candidats**."
+            },
+            {
+              "type": "paragraph",
+              "text": "Objectifs : analyser un sujet en profondeur ; formuler une problématique ; choisir un type de plan adapté ; rédiger des paragraphes argumentés ; construire introduction et conclusion."
+            },
+            {
+              "type": "callout",
+              "variant": "exam",
+              "text": "Ces techniques servent à la dissertation (culture générale, droit, économie), mais aussi à la note de synthèse, à la note opérationnelle, aux oraux (exposé structuré) et aux entretiens de motivation."
+            },
+            {
+              "type": "callout",
+              "variant": "pro",
+              "text": "Une note à un élu ou à une direction générale obéit à la même logique : un problème clairement posé, deux ou trois axes, des propositions argumentées."
+            }
+          ]
+        },
+        {
+          "id": "definitions",
+          "title": "Définitions",
+          "kind": "definitions",
+          "durationMin": 6,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "definition",
+              "term": "Sujet",
+              "text": "Énoncé à traiter : une notion (« L’État »), une question (« Faut-il réduire la dépense publique ? »), une citation à discuter ou une confrontation de notions (« Liberté et sécurité »)."
+            },
+            {
+              "type": "definition",
+              "term": "Problématique",
+              "text": "Question centrale, précise et discutable, qui naît de la **tension** contenue dans le sujet et qui guide toute la réflexion. Ce n’est pas une simple reformulation du sujet.",
+              "notion": "meth.problematique"
+            },
+            {
+              "type": "definition",
+              "term": "Plan",
+              "text": "Organisation de la réponse à la problématique en parties (deux ou trois) et sous-parties, qui progressent logiquement.",
+              "notion": "meth.plan"
+            },
+            {
+              "type": "definition",
+              "term": "Argument",
+              "text": "Idée qui justifie une affirmation. Un paragraphe argumentatif complet comporte une **idée**, une **explication** et une **illustration** (exemple précis, auteur, chiffre, texte).",
+              "notion": "meth.argumentation"
+            },
+            {
+              "type": "definition",
+              "term": "Enjeu",
+              "text": "Ce qui dépend de la réponse : pourquoi la question importe (politiquement, socialement, juridiquement, pour l’action publique)."
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "text": "Hors-sujet et plan catalogue sont les deux défauts les plus sanctionnés. Le premier vient d’une mauvaise analyse des termes ; le second d’une absence de problématique."
+            }
+          ]
+        },
+        {
+          "id": "analyse",
+          "title": "Leçon : analyser le sujet",
+          "kind": "lesson",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                "**Recopier le sujet** et souligner chaque mot, y compris les petits mots (« et », « ou », « faut-il », « encore »).",
+                "**Définir chaque terme** : sens courant, sens juridique ou économique, étymologie si utile, synonymes et contraires.",
+                "**Délimiter** le sujet dans l’espace (France, Europe, monde) et dans le temps (contemporain ou perspective historique), en justifiant ces choix.",
+                "**Repérer la tension** : paradoxe, opposition, présupposé à interroger.",
+                "**Lister les enjeux** et mobiliser connaissances, auteurs, exemples (brouillon libre, 10-15 minutes)."
+              ]
+            },
+            {
+              "type": "example",
+              "title": "Le poids d’un petit mot",
+              "text": "« L’État est-il encore souverain ? » — « État » (personne morale, territoire, population, puissance publique) ; « souverain » (pouvoir suprême, interne et externe) ; « **encore** » suppose qu’il l’a été pleinement et qu’il ne l’est peut-être plus : mondialisation, intégration européenne, décentralisation, puissance des acteurs privés."
+            },
+            {
+              "type": "table",
+              "headers": [
+                "Formulation",
+                "Ce qu’elle appelle"
+              ],
+              "rows": [
+                [
+                  "« Faut-il… ? »",
+                  "Une réflexion sur l’opportunité, la nécessité et les conditions"
+                ],
+                [
+                  "« A et B »",
+                  "L’étude du rapport : complémentarité, opposition, tension"
+                ],
+                [
+                  "« Peut-on… ? »",
+                  "Une distinction entre possibilité (de fait) et légitimité (de droit)"
+                ],
+                [
+                  "Citation",
+                  "Expliquer la thèse de l’auteur, puis la discuter"
+                ]
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "text": "Ne commencez jamais à rédiger avant d’avoir une problématique et un plan détaillé. Pour une épreuve de 4 à 5 heures, consacrer 1 h 15 à 1 h 30 au brouillon est une pratique couramment recommandée."
+            }
+          ]
+        },
+        {
+          "id": "problematique",
+          "title": "Explications : formuler une problématique",
+          "kind": "explanation",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Une bonne problématique transforme le sujet en **question de réflexion**. Elle doit être : unique (une question principale, éventuellement précisée par une ou deux sous-questions), claire, et appeler une réponse nuancée."
+            },
+            {
+              "type": "flow",
+              "title": "De la tension à la problématique",
+              "steps": [
+                {
+                  "label": "Sujet",
+                  "text": "« Décentralisation et égalité »"
+                },
+                {
+                  "label": "Tension",
+                  "text": "La décentralisation adapte l’action aux territoires… mais peut accroître les disparités"
+                },
+                {
+                  "label": "Problématique",
+                  "text": "Comment concilier la liberté des collectivités avec l’égalité des citoyens devant le service public ?"
+                }
+              ]
+            },
+            {
+              "type": "table",
+              "headers": [
+                "Problématique faible",
+                "Pourquoi",
+                "Problématique améliorée"
+              ],
+              "rows": [
+                [
+                  "Qu’est-ce que la décentralisation ?",
+                  "Simple question de cours",
+                  "La décentralisation est-elle une menace ou une condition de l’égalité entre territoires ?"
+                ],
+                [
+                  "La démocratie est-elle en crise ?",
+                  "Reprend le sujet mot pour mot",
+                  "La défiance envers les institutions traduit-elle un rejet de la démocratie ou une exigence démocratique accrue ?"
+                ],
+                [
+                  "Quels sont les avantages et inconvénients du télétravail ?",
+                  "Appelle un catalogue",
+                  "Le télétravail transforme-t-il seulement le lieu du travail ou l’organisation même de l’action publique ?"
+                ]
+              ]
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "me-q1",
+                "notions": [
+                  "meth.problematique"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "Sujet : « Faut-il avoir peur de la dette publique ? » Quelle est la meilleure problématique ?",
+                "options": [
+                  "Qu’est-ce que la dette publique ?",
+                  "Quels sont les chiffres de la dette ?",
+                  "À quelles conditions la dette publique, instrument légitime de financement, devient-elle une menace pour la souveraineté et la justice entre générations ?",
+                  "La dette est-elle grande ?"
+                ],
+                "correct": [
+                  2
+                ],
+                "multiple": false,
+                "explanation": "Elle reprend la tension (instrument utile / menace), précise les enjeux (souveraineté, équité intergénérationnelle) et appelle une réponse nuancée (« à quelles conditions »)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "plans",
+          "title": "Schémas : les types de plans",
+          "kind": "diagram",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "table",
+              "headers": [
+                "Type",
+                "Structure",
+                "Quand l’utiliser",
+                "Risque"
+              ],
+              "rows": [
+                [
+                  "Dialectique",
+                  "Thèse / antithèse (/ dépassement)",
+                  "Sujet-question appelant un débat (« Faut-il… ? »)",
+                  "Partie II qui contredit la I sans dépassement ; conclusion « tiède »"
+                ],
+                [
+                  "Thématique",
+                  "Plusieurs aspects d’une même question",
+                  "Sujet-notion (« L’État-providence »)",
+                  "Catalogue sans fil directeur"
+                ],
+                [
+                  "Analytique",
+                  "Constat / causes / conséquences ou solutions",
+                  "Note, cas pratique, sujet de politique publique",
+                  "Copie descriptive"
+                ],
+                [
+                  "Comparatif",
+                  "Ressemblances / différences",
+                  "Sujet « A et B »",
+                  "Juxtaposition sans analyse du rapport"
+                ]
+              ]
+            },
+            {
+              "type": "mindmap",
+              "center": "Plan type d’une dissertation administrative",
+              "branches": [
+                {
+                  "label": "Introduction",
+                  "children": [
+                    "Accroche",
+                    "Définitions et délimitation",
+                    "Problématique",
+                    "Annonce du plan"
+                  ]
+                },
+                {
+                  "label": "Partie I",
+                  "children": [
+                    "Titre-idée",
+                    "I.A : argument + exemple",
+                    "I.B : argument + exemple",
+                    "Transition"
+                  ]
+                },
+                {
+                  "label": "Partie II",
+                  "children": [
+                    "Titre-idée",
+                    "II.A : argument + exemple",
+                    "II.B : argument + exemple"
+                  ]
+                },
+                {
+                  "label": "Conclusion",
+                  "children": [
+                    "Réponse à la problématique",
+                    "Ouverture pertinente"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "text": "En droit public et dans les concours administratifs, le plan en **deux parties et deux sous-parties** est une tradition forte. En culture générale, deux ou trois parties sont admises : l’essentiel est la progression du raisonnement."
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "text": "Des titres **rédigés** (une phrase qui affirme une idée) valent mieux que des titres-thèmes : « Une décentralisation qui renforce l’efficacité de l’action publique » plutôt que « Les avantages »."
+            }
+          ]
+        },
+        {
+          "id": "argumentation",
+          "title": "Mécanismes : rédiger un paragraphe argumenté",
+          "kind": "mechanisms",
+          "durationMin": 7,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Chaque sous-partie se compose d’un ou deux paragraphes construits selon le schéma **I-E-I** : **Idée** (une phrase claire), **Explication** (le mécanisme, le pourquoi), **Illustration** (un exemple précis et vérifiable), suivie d’une phrase de liaison."
+            },
+            {
+              "type": "example",
+              "title": "Un paragraphe complet",
+              "text": "**Idée** : La décentralisation rapproche la décision des citoyens. **Explication** : les élus locaux connaissent mieux les besoins de leur territoire et répondent de leurs choix devant les électeurs, ce qui favorise des politiques adaptées. **Illustration** : la gestion des collèges par les départements depuis les lois de décentralisation des années 1980 a permis une rénovation importante du bâti scolaire (chiffres à vérifier dans les rapports de l’Inspection générale ou de la Cour des comptes). **Liaison** : cette proximité a toutefois un revers…"
+            },
+            {
+              "type": "table",
+              "headers": [
+                "Type d’illustration",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Texte juridique",
+                  "Article 72 de la Constitution"
+                ],
+                [
+                  "Jurisprudence",
+                  "CE, Ass., 1989, Nicolo"
+                ],
+                [
+                  "Auteur",
+                  "Tocqueville, De la démocratie en Amérique"
+                ],
+                [
+                  "Donnée chiffrée sourcée",
+                  "Ratio de dette publique selon l’INSEE"
+                ],
+                [
+                  "Fait d’actualité",
+                  "Une réforme récente, datée et exacte"
+                ],
+                [
+                  "Comparaison internationale",
+                  "Le fédéralisme allemand"
+                ]
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "text": "Un exemple non vérifié ou approximatif nuit davantage qu’une absence d’exemple. Préférez trois exemples sûrs à dix exemples flous."
+            }
+          ]
+        },
+        {
+          "id": "intro-conclusion",
+          "title": "Approfondissement : introduction et conclusion",
+          "kind": "deepening",
+          "durationMin": 7,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "L’introduction (environ 15 à 20 lignes)"
+            },
+            {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                "**Accroche** : fait d’actualité, citation exacte, événement historique, en lien direct avec le sujet.",
+                "**Définitions** des termes et délimitation du sujet.",
+                "**Contexte et enjeux** : pourquoi la question se pose aujourd’hui.",
+                "**Problématique**.",
+                "**Annonce du plan** : claire et sobre (« Si…, (I), … (II) »)."
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "La conclusion (environ 10 lignes)"
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "**Bilan** : la réponse argumentée à la problématique (pas un résumé mécanique).",
+                "**Ouverture** : une perspective liée (enjeu futur, question voisine), sans nouvelle question artificielle."
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "method",
+              "title": "Conseil de gestion du temps",
+              "text": "Rédigez l’introduction **au brouillon en entier** (c’est la vitrine de la copie) et la conclusion **avant** le développement si vous craignez de manquer de temps : une copie sans conclusion est lourdement pénalisée."
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "me-ord1",
+                "notions": [
+                  "meth.introduction"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "order",
+                "instructions": "Remettez dans l’ordre les étapes de l’introduction.",
+                "items": [
+                  "Accroche",
+                  "Définition des termes du sujet",
+                  "Contexte et enjeux",
+                  "Problématique",
+                  "Annonce du plan"
+                ],
+                "explanation": "Accroche → définitions → contexte/enjeux → problématique → annonce du plan."
+              }
+            }
+          ]
+        },
+        {
+          "id": "exercices",
+          "title": "Exercices : à vous de construire",
+          "kind": "exercises",
+          "durationMin": 6,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "me-q2",
+                "notions": [
+                  "meth.plan"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "Pour le sujet « Le service public est-il toujours d’actualité ? », quel plan est le plus pertinent ?",
+                "options": [
+                  "I. Définition du service public ; II. Histoire du service public",
+                  "I. Un modèle fragilisé par les mutations économiques et européennes ; II. Une notion qui se renouvelle et reste au cœur du pacte républicain",
+                  "I. Les avantages ; II. Les inconvénients ; III. Les solutions",
+                  "I. Le service public en France ; II. Le service public en Allemagne"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Le plan B répond à la question (« toujours d’actualité ? ») par une progression dialectique avec des titres rédigés. A est descriptif, C est un catalogue, D hors problématique."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "me-open1",
+                "notions": [
+                  "meth.problematique",
+                  "meth.plan"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "open",
+                "kind": "dissertation",
+                "prompt": "Sujet : « L’État doit-il tout prévoir ? » Rédigez : 1) l’analyse des termes (3-4 lignes) ; 2) la problématique ; 3) un plan détaillé en deux parties et deux sous-parties, avec un exemple par sous-partie.",
+                "guidance": "« tout » est le mot-clé : interroge la limite de l’action publique (État-providence, planification, gestion des risques) face à la liberté individuelle, l’incertitude et l’efficacité.",
+                "modelAnswer": "Problématique possible : jusqu’où l’État peut-il et doit-il anticiper les risques sans étouffer la liberté et la responsabilité des acteurs ? I. L’anticipation est au cœur de la légitimité de l’État (A. protection : État-providence, principe de précaution inscrit dans la Charte de l’environnement ; B. planification et stratégie : planification de l’après-guerre, plans nationaux de gestion de crise). II. Mais « tout prévoir » est impossible et peu souhaitable (A. limites de la connaissance et de l’efficacité : crises imprévues, critique de la planification par Hayek ; B. risque pour la liberté et l’initiative : Tocqueville et le « despotisme doux », nécessité de responsabiliser collectivités et citoyens).",
+                "expectedMinutes": 15
+              }
+            }
+          ]
+        },
+        {
+          "id": "qcm",
+          "title": "QCM",
+          "kind": "quiz",
+          "durationMin": 3,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "me-q3",
+                "notions": [
+                  "meth.argumentation"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "mcq",
+                "question": "Un paragraphe argumentatif complet comporte :",
+                "options": [
+                  "Une citation et une conclusion",
+                  "Une idée, une explication et une illustration",
+                  "Trois exemples",
+                  "Une définition et une question"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Schéma I-E-I : idée, explication, illustration."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "me-tf1",
+                "notions": [
+                  "meth.problematique"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "truefalse",
+                "statement": "Reformuler le sujet sous forme de question suffit à constituer une problématique.",
+                "answer": false,
+                "explanation": "La problématique doit faire apparaître la tension et les enjeux du sujet."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "me-tf2",
+                "notions": [
+                  "meth.plan"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "truefalse",
+                "statement": "Un plan thématique convient particulièrement à un sujet-notion.",
+                "answer": true,
+                "explanation": "Ex. : « L’État-providence » peut être traité selon plusieurs dimensions, à condition d’un fil directeur."
+              }
+            }
+          ]
+        },
+        {
+          "id": "synthese",
+          "title": "Synthèse et échange avec ChatGPT",
+          "kind": "synthesis",
+          "durationMin": 4,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Analyse : chaque mot compte ; définir, délimiter, repérer la tension, lister les enjeux.",
+                "Problématique : une question précise, discutable, issue de la tension du sujet.",
+                "Plans : dialectique, thématique, analytique, comparatif ; titres rédigés.",
+                "Paragraphe : idée, explication, illustration (I-E-I).",
+                "Introduction : accroche, définitions, enjeux, problématique, annonce ; conclusion : réponse + ouverture."
+              ]
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "me-fc1",
+                "notions": [
+                  "meth.introduction"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Les 5 étapes de l’introduction ?",
+                "back": "Accroche, définitions, contexte/enjeux, problématique, annonce du plan."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "me-fc2",
+                "notions": [
+                  "meth.argumentation"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "I-E-I ?",
+                "back": "Idée, Explication, Illustration."
+              }
+            },
+            {
+              "type": "chatgpt",
+              "prompt": "« Voici mon analyse, ma problématique et mon plan pour “L’État doit-il tout prévoir ?”. Évalue-les comme un correcteur de concours : pertinence de la problématique, équilibre et progression du plan, qualité des exemples. Puis propose-moi un nouveau sujet du même niveau. »"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s01-sam-revision",
+      "week": 1,
+      "day": 6,
+      "order": 2,
+      "subject": "revision",
+      "title": "Révision cumulative de la semaine 1",
+      "summary": "Récapitulatif visuel, cartes de mémorisation, examen blanc chronométré multi-matières et cas pratique transversal.",
+      "durationMin": 60,
+      "optional": true,
+      "prerequisites": [],
+      "notions": [
+        "eco.pib",
+        "eco.nominal-reel",
+        "maths.pourcentages",
+        "dc.hierarchie-normes",
+        "dc.controle-constitutionnalite",
+        "en.past-tenses",
+        "fp.deficit",
+        "fp.dette",
+        "log.suites-mixtes",
+        "ct.competences",
+        "fr.accords",
+        "cg.etat-de-droit",
+        "meth.problematique"
+      ],
+      "exams": [
+        "inet",
+        "insp",
+        "tage-mage",
+        "score-iae",
+        "toeic"
+      ],
+      "status": "provisoire",
+      "version": 1,
+      "sources": [],
+      "pages": [
+        {
+          "id": "intro",
+          "title": "Pourquoi réviser maintenant ?",
+          "kind": "intro",
+          "durationMin": 2,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Sans réactivation, une grande partie de ce que l’on vient d’apprendre s’oublie en quelques jours. Se tester (plutôt que relire) est l’une des méthodes de mémorisation les plus efficaces. Cette séance mélange volontairement les matières : c’est plus difficile, mais c’est ce qui ancre durablement les connaissances."
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "text": "Faites cette séance sans rouvrir les cours. Notez simplement les questions hésitantes : elles alimenteront votre carnet d’erreurs et vos révisions espacées."
+            }
+          ]
+        },
+        {
+          "id": "recap",
+          "title": "Carte récapitulative de la semaine",
+          "kind": "diagram",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "mindmap",
+              "center": "Semaine 1",
+              "branches": [
+                {
+                  "label": "Économie",
+                  "children": [
+                    "PIB = Σ VA + impôts nets sur les produits",
+                    "Réel = nominal / déflateur",
+                    "Solow, Romer, Schumpeter",
+                    "Limites du PIB, IDH"
+                  ]
+                },
+                {
+                  "label": "Droit public",
+                  "children": [
+                    "État : territoire, population, souveraineté",
+                    "Pyramide de Kelsen",
+                    "DC, QPC, conventionnalité",
+                    "Nicolo 1989, Sarran 1998"
+                  ]
+                },
+                {
+                  "label": "Finances publiques",
+                  "children": [
+                    "APUC, APUL, ASSO",
+                    "Solde primaire, structurel",
+                    "Δd ≈ (i − g)/(1 + g) × d − sp",
+                    "LOLF, 3 % / 60 %"
+                  ]
+                },
+                {
+                  "label": "Collectivités",
+                  "children": [
+                    "Art. 72 et 72-2",
+                    "1982, 2003, 2015, 2022",
+                    "Écoles / collèges / lycées",
+                    "EPCI : spécialité, exclusivité"
+                  ]
+                },
+                {
+                  "label": "Culture générale",
+                  "children": [
+                    "Démocratie libérale",
+                    "Citoyenneté (Marshall)",
+                    "État de droit, art. 16 DDHC",
+                    "Contre-démocratie"
+                  ]
+                },
+                {
+                  "label": "Examens privés",
+                  "children": [
+                    "Coefficients multiplicateurs",
+                    "Suites : écarts, rapports",
+                    "Participe passé",
+                    "Present perfect vs prétérit",
+                    "TOEIC : 7 parties"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "method",
+              "text": "Reproduisez cette carte de mémoire sur une feuille blanche avant de la regarder : l’effort de rappel est ce qui consolide la mémoire."
+            }
+          ]
+        },
+        {
+          "id": "cartes",
+          "title": "Cartes de mémorisation",
+          "kind": "exercises",
+          "durationMin": 10,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "rv-fc1",
+                "notions": [
+                  "eco.pib"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Que mesure le PIB et selon quel critère ?",
+                "back": "La richesse créée pendant une période par les unités productrices résidentes (critère de résidence)."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "rv-fc2",
+                "notions": [
+                  "eco.nominal-reel"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Croissance nominale 4 %, inflation 1 % : croissance réelle ?",
+                "back": "1,04 / 1,01 − 1 ≈ 2,97 %."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "rv-fc3",
+                "notions": [
+                  "dc.hierarchie-normes"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Où se situent les principes généraux du droit ?",
+                "back": "En dessous de la loi, au-dessus des règlements (valeur infra-législative et supra-décrétale)."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "rv-fc4",
+                "notions": [
+                  "dc.controle-constitutionnalite"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Qui filtre les QPC ?",
+                "back": "Le Conseil d’État et la Cour de cassation."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "rv-fc5",
+                "notions": [
+                  "fp.dette"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Déficit et dette : flux ou stock ?",
+                "back": "Déficit = flux annuel ; dette = stock."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "rv-fc6",
+                "notions": [
+                  "ct.competences"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Chef de file des solidarités ?",
+                "back": "Le département."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "rv-fc7",
+                "notions": [
+                  "cg.etat-de-droit"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Quatre garanties de l’État de droit ?",
+                "back": "Hiérarchie des normes, égalité devant la loi, droits fondamentaux, juges indépendants."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "rv-fc8",
+                "notions": [
+                  "maths.pourcentages"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Hausse de 20 % puis baisse de 20 % ?",
+                "back": "1,2 × 0,8 = 0,96 : baisse de 4 %."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "rv-fc9",
+                "notions": [
+                  "en.past-tenses"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "« I ___ (work) here since 2022 » ?",
+                "back": "I have worked here since 2022."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "rv-fc10",
+                "notions": [
+                  "fr.accords"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "« Les décisions qu’ils ont (prendre) » ?",
+                "back": "prises (COD « qu’ » placé avant)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "examen",
+          "title": "Examen blanc chronométré multi-matières",
+          "kind": "exam",
+          "durationMin": 20,
+          "timedExam": true,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "15 questions en 20 minutes. Les corrections apparaissent à la remise de la copie."
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "rv-q1",
+                "notions": [
+                  "eco.pib"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "mcq",
+                "question": "Le PIB par l’approche de la demande est égal à :",
+                "options": [
+                  "C + FBCF + ΔS + X − M",
+                  "Salaires + EBE",
+                  "Σ VA − impôts",
+                  "C + I + M − X"
+                ],
+                "correct": [
+                  0
+                ],
+                "multiple": false,
+                "explanation": "Consommation + investissement + variation des stocks + exportations − importations."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "rv-q2",
+                "notions": [
+                  "eco.nominal-reel"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "Le déflateur passe de 100 à 104 et le PIB nominal de 1 000 à 1 092. La croissance réelle est de :",
+                "options": [
+                  "9,2 %",
+                  "5 %",
+                  "5,2 %",
+                  "4 %"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "1,092 / 1,04 = 1,05 → **5 %**."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "rv-q3",
+                "notions": [
+                  "eco.theories-croissance"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "mcq",
+                "question": "La « destruction créatrice » est un concept de :",
+                "options": [
+                  "Keynes",
+                  "Solow",
+                  "Schumpeter",
+                  "Smith"
+                ],
+                "correct": [
+                  2
+                ],
+                "multiple": false,
+                "explanation": "Joseph Schumpeter, Capitalisme, socialisme et démocratie (1942)."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "rv-q4",
+                "notions": [
+                  "dc.traites"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "Par l’arrêt Nicolo (1989), le Conseil d’État :",
+                "options": [
+                  "Refuse de contrôler les lois",
+                  "Accepte de faire prévaloir un traité sur une loi postérieure",
+                  "Crée la QPC",
+                  "Affirme la primauté du droit de l’UE sur la Constitution"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Contrôle de conventionnalité par le juge administratif."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "rv-q5",
+                "notions": [
+                  "dc.loi-reglement"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "mcq",
+                "question": "Le domaine de la loi est défini par l’article :",
+                "options": [
+                  "16",
+                  "34",
+                  "37",
+                  "55"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Article 34 ; l’article 37 vise le domaine réglementaire."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "rv-q6",
+                "notions": [
+                  "fp.deficit"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "Déficit public de 150, charge d’intérêts de 60. Le solde primaire est de :",
+                "options": [
+                  "−210",
+                  "−90",
+                  "+90",
+                  "−60"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "−150 + 60 = **−90**."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "rv-q7",
+                "notions": [
+                  "fp.dette"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "Si le taux d’intérêt apparent est inférieur à la croissance nominale et que le solde primaire est nul, le ratio de dette :",
+                "options": [
+                  "Augmente",
+                  "Diminue",
+                  "Reste stable",
+                  "Double"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "g > i : la croissance érode le ratio de dette."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "rv-q8",
+                "notions": [
+                  "ct.libre-administration"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "mcq",
+                "question": "Le principe de libre administration des collectivités figure :",
+                "options": [
+                  "À l’article 72 de la Constitution",
+                  "Dans la LOLF",
+                  "Dans le traité de Maastricht",
+                  "Dans la DDHC"
+                ],
+                "correct": [
+                  0
+                ],
+                "multiple": false,
+                "explanation": "Article 72, alinéa 3."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "rv-q9",
+                "notions": [
+                  "ct.intercommunalite"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "Les EPCI sont régis par les principes de :",
+                "options": [
+                  "Libre administration et clause générale de compétence",
+                  "Spécialité et exclusivité",
+                  "Universalité et annualité",
+                  "Subsidiarité et tutelle"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Ils n’exercent que les compétences transférées, que les communes ne peuvent plus exercer."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "rv-q10",
+                "notions": [
+                  "cg.citoyennete"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "Selon T. H. Marshall, la citoyenneté sociale apparaît principalement au :",
+                "options": [
+                  "XVIIIe siècle",
+                  "XIXe siècle",
+                  "XXe siècle",
+                  "XXIe siècle"
+                ],
+                "correct": [
+                  2
+                ],
+                "multiple": false,
+                "explanation": "Civile (XVIIIe), politique (XIXe), sociale (XXe)."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "rv-q11",
+                "notions": [
+                  "maths.pourcentages"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "mcq",
+                "question": "Un prix TTC de 96 € inclut une TVA de 20 %. Le prix HT est :",
+                "options": [
+                  "76,80 €",
+                  "80 €",
+                  "77 €",
+                  "115,20 €"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "96 / 1,2 = **80 €**."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "rv-q12",
+                "notions": [
+                  "log.suites-mixtes"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "1, 2, 6, 24, 120, ?",
+                "options": [
+                  "240",
+                  "600",
+                  "720",
+                  "144"
+                ],
+                "correct": [
+                  2
+                ],
+                "multiple": false,
+                "explanation": "On multiplie successivement par 2, 3, 4, 5, puis 6 : 120 × 6 = **720** (factorielles)."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "rv-q13",
+                "notions": [
+                  "fr.accords"
+                ],
+                "difficulty": 3,
+                "points": 1,
+                "type": "mcq",
+                "question": "Phrase correcte :",
+                "options": [
+                  "Ils se sont succédés à la tribune.",
+                  "Ils se sont succédé à la tribune.",
+                  "Ils se sont succédée à la tribune.",
+                  "Ils ce sont succédé à la tribune."
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "*Succéder à* : « se » est complément indirect → participe invariable."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "rv-q14",
+                "notions": [
+                  "en.past-tenses"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "mcq",
+                "question": "\"The agency ___ its annual report last Monday.\"",
+                "options": [
+                  "has published",
+                  "published",
+                  "publishes",
+                  "has been publishing"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "« last Monday » → prétérit."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "rv-q15",
+                "notions": [
+                  "meth.problematique"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "mcq",
+                "question": "Une problématique doit avant tout :",
+                "options": [
+                  "Résumer le cours",
+                  "Reprendre le sujet mot pour mot",
+                  "Exprimer la tension du sujet sous forme de question discutable",
+                  "Annoncer la conclusion"
+                ],
+                "correct": [
+                  2
+                ],
+                "multiple": false,
+                "explanation": "C’est la question directrice qui naît de la tension du sujet."
+              }
+            }
+          ]
+        },
+        {
+          "id": "cas",
+          "title": "Cas pratique transversal",
+          "kind": "open",
+          "durationMin": 12,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "rv-open1",
+                "notions": [
+                  "fp.deficit",
+                  "ct.competences",
+                  "eco.croissance"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "open",
+                "kind": "note-operationnelle",
+                "prompt": "Vous êtes directeur·rice des finances d’une communauté d’agglomération d’Occitanie. La croissance ralentit et les recettes fiscales liées à l’activité (notamment la fiscalité économique) sont moins dynamiques que prévu. Le président vous demande une **note opérationnelle** (20-25 lignes) : 1) expliquer le lien entre conjoncture économique et budget de l’agglomération ; 2) rappeler les compétences principales de l’agglomération ; 3) proposer trois pistes d’action pour préserver l’investissement.",
+                "guidance": "Structure : en-tête (destinataire, objet), introduction courte (contexte, enjeu), I. Diagnostic, II. Propositions hiérarchisées et chiffrables, conclusion opérationnelle. Restez factuel : n’inventez pas de chiffres.",
+                "modelAnswer": "Éléments attendus : lien PIB-recettes (assiettes fiscales sensibles à l’activité ; contrairement à l’État, une collectivité ne peut emprunter que pour investir — règle d’or, à approfondir en finances locales) ; compétences de la communauté d’agglomération (développement économique, aménagement de l’espace, mobilité, habitat, politique de la ville, collecte et traitement des déchets, eau et assainissement selon le CGCT — à vérifier) ; pistes : hiérarchiser le plan pluriannuel d’investissement, mobiliser les cofinancements (Région, État, fonds européens), maîtriser les dépenses de fonctionnement pour préserver l’épargne brute, mutualiser des services avec les communes membres. Ton : neutre, synthétique, orienté décision.",
+                "expectedMinutes": 12
+              }
+            }
+          ]
+        },
+        {
+          "id": "bilan",
+          "title": "Bilan de la semaine et échange avec ChatGPT",
+          "kind": "synthesis",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Prenez cinq minutes pour faire le point, sans vous juger : l’objectif est d’ajuster la semaine suivante."
+            },
+            {
+              "type": "table",
+              "headers": [
+                "Question",
+                "Votre réponse (à noter dans la case ci-dessous)"
+              ],
+              "rows": [
+                [
+                  "Quelle notion me semble la plus solide ?",
+                  "…"
+                ],
+                [
+                  "Quelle notion reste floue ?",
+                  "…"
+                ],
+                [
+                  "Combien de temps ai-je réellement travaillé ? Était-ce réaliste ?",
+                  "…"
+                ],
+                [
+                  "Quel moment de la journée me convient le mieux ?",
+                  "…"
+                ],
+                [
+                  "Qu’est-ce que je veux changer la semaine prochaine ?",
+                  "…"
+                ]
+              ]
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "rv-open2",
+                "notions": [
+                  "meth.problematique"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "Mon bilan de la semaine 1 (forces, difficultés, organisation, souhaits pour la semaine 2).",
+                "expectedMinutes": 5
+              }
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Exportez ensuite votre séance avec « Faire analyser ma séance » et votre bilan hebdomadaire (onglet ChatGPT).",
+                "Demandez à votre professeur la semaine 2 au format JSON, adaptée à vos résultats."
+              ]
+            },
+            {
+              "type": "chatgpt",
+              "prompt": "« Voici mon bilan de la semaine 1 et l’export de mes résultats. Analyse mes points forts et mes fragilités, puis génère la semaine 2 au format JSON conforme à CONTENT_SCHEMA.json, en respectant PEDAGOGICAL_FORMAT.md et le planning de l’application. »"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
