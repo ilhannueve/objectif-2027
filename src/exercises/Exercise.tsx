@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useState } from 'react';
 import type { Exercise } from '../core/schema';
 import { grade, parseFill, seededShuffle, type GradeResult } from '../core/grading';
 import { useStore } from '../state/store';
@@ -32,10 +32,11 @@ const OPEN_LABEL: Record<string, string> = {
 export function ExerciseCard({ exercise, index }: { exercise: Exercise; index?: number }) {
   const host = useExerciseHost();
   const { progress, recordAttempt, update } = useStore();
-  const previous = useMemo(() => {
+  // Dernière tentative connue à l'ouverture (pour réafficher la correction à la reprise)
+  const [previous] = useState(() => {
     const list = progress.attempts.filter((a) => a.exerciseId === exercise.id && a.context === host.context);
     return list[list.length - 1];
-  }, [progress.attempts, exercise.id, host.context]);
+  });
 
   const [answer, setAnswer] = useState<unknown>(previous?.answer ?? initialAnswer(exercise));
   const [result, setResult] = useState<GradeResult | null>(previous ? { correct: previous.correct, score: previous.score, details: grade(exercise, previous.answer).details } : null);

@@ -128,6 +128,11 @@ function UpdateBanner() {
     offlineReady: [offlineReady, setOfflineReady],
     updateServiceWorker,
   } = useRegisterSW();
+  useEffect(() => {
+    if (!offlineReady) return;
+    const h = setTimeout(() => setOfflineReady(false), 4000);
+    return () => clearTimeout(h);
+  }, [offlineReady, setOfflineReady]);
   if (!needRefresh && !offlineReady) return null;
   return (
     <div className="fixed left-1/2 top-[max(env(safe-area-inset-top),0.75rem)] z-[70] flex -translate-x-1/2 items-center gap-3 rounded-2xl bg-ink px-4 py-3 text-sm text-white shadow-xl dark:bg-white dark:text-ink">

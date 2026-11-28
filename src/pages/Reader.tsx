@@ -101,6 +101,12 @@ function ReaderInner({ session }: { session: Session }) {
   const topRef = useRef<HTMLDivElement>(null);
   const timerMine = timer.sessionId === session.id && timer.status !== 'arrete';
 
+  // Navigation directe vers une page (?p=) alors que la séance est déjà ouverte
+  const pParam = params.get('p');
+  useEffect(() => {
+    if (pParam !== null) setIdx(Math.min(Math.max(0, Number(pParam) || 0), session.pages.length - 1));
+  }, [pParam, session.pages.length]);
+
   // Démarrage / changement de page du chronomètre
   useEffect(() => {
     if (timer.sessionId === session.id && timer.status !== 'arrete') timerPage(page.id);

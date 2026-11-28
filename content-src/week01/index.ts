@@ -3,6 +3,10 @@ import { CONTENT_SCHEMA_VERSION } from '../../src/core/schema';
 import { s01LunEco } from './s01-lun-eco';
 import { s01LunTage } from './s01-lun-tage';
 import { s01MarDroit } from './s01-mar-droit';
+import { s01MarAnglais } from './s01-mar-anglais';
+import { s01MerFp } from './s01-mer-fp';
+import { s01MerLogique } from './s01-mer-logique';
+import { s01JeuColl } from './s01-jeu-coll';
 import { session, page, p, X, ul } from '../helpers';
 
 export function buildWeek01(): ContentPack {
@@ -15,7 +19,7 @@ export function buildWeek01(): ContentPack {
     createdAt: '2026-11-28',
     author: 'Claude (développement initial) — à vérifier et enrichir par ChatGPT',
     notes: 'Contenus provisoires rédigés à partir de connaissances académiques établies ; les références juridiques et statistiques sont à vérifier sur les sources officielles indiquées.',
-    sessions: [s01LunEco, s01LunTage, s01MarDroit],
+    sessions: [s01LunEco, s01LunTage, s01MarDroit, s01MarAnglais, s01MerFp, s01MerLogique, s01JeuColl],
   };
 }
 

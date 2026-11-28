@@ -2246,6 +2246,2748 @@
           ]
         }
       ]
+    },
+    {
+      "id": "s01-mar-anglais",
+      "week": 1,
+      "day": 2,
+      "order": 2,
+      "subject": "anglais",
+      "title": "Anglais — Grammaire fondamentale et vocabulaire professionnel",
+      "summary": "Les temps du présent et du passé, les erreurs les plus pénalisantes au TOEIC et au Score IAE Message, et un premier lexique professionnel.",
+      "durationMin": 30,
+      "optional": false,
+      "track": "toeic",
+      "prerequisites": [],
+      "notions": [
+        "en.present-tenses",
+        "en.past-tenses",
+        "en.vocab-pro",
+        "en.faux-amis",
+        "en.toeic-part5"
+      ],
+      "exams": [
+        "toeic",
+        "score-iae",
+        "insp",
+        "ast"
+      ],
+      "status": "provisoire",
+      "version": 1,
+      "sources": [
+        {
+          "label": "ETS Global — présentation du TOEIC Listening and Reading",
+          "url": "https://www.etsglobal.org/",
+          "kind": "officiel",
+          "verified": false
+        }
+      ],
+      "pages": [
+        {
+          "id": "intro",
+          "title": "Why grammar still matters",
+          "kind": "intro",
+          "durationMin": 2,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Au TOEIC, la **partie 5** (phrases incomplètes) teste surtout la grammaire et le vocabulaire ; au Score IAE Message, une grande partie de l’épreuve d’anglais porte sur la maîtrise écrite (grammaire, conjugaison, vocabulaire). Les erreurs de temps sont les plus fréquentes chez les francophones, parce que le français utilise le passé composé là où l’anglais distingue deux temps."
+            },
+            {
+              "type": "callout",
+              "variant": "exam",
+              "text": "TOEIC Listening & Reading : 200 questions en 2 heures, 7 parties, score de 10 à 990. Vérifiez les modalités sur le site d’ETS Global."
+            },
+            {
+              "type": "callout",
+              "variant": "pro",
+              "text": "En alternance comme en concours (épreuve de langue de l’INSP, entretiens d’écoles), savoir rédiger un e-mail professionnel correct est une compétence directement valorisée."
+            }
+          ]
+        },
+        {
+          "id": "present",
+          "title": "Leçon : présent simple ou présent continu ?",
+          "kind": "lesson",
+          "durationMin": 6,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "table",
+              "headers": [
+                "Temps",
+                "Forme",
+                "Emplois",
+                "Marqueurs"
+              ],
+              "rows": [
+                [
+                  "Present simple",
+                  "I work / she works / does he work?",
+                  "Habitudes, vérités générales, horaires, états",
+                  "usually, always, every day, often"
+                ],
+                [
+                  "Present continuous",
+                  "I am working / is she working?",
+                  "Action en cours, situation temporaire, futur programmé",
+                  "now, at the moment, currently, this week"
+                ]
+              ]
+            },
+            {
+              "type": "definition",
+              "term": "Verbes d’état (stative verbs)",
+              "text": "Verbes qui expriment un état et non une action : *know, believe, understand, want, need, belong, own, seem*. Ils ne s’emploient normalement pas à la forme continue : **I know** the answer (et non *I am knowing*).",
+              "notion": "en.present-tenses"
+            },
+            {
+              "type": "example",
+              "text": "The finance department **closes** the accounts every quarter (habitude). This week, the team **is preparing** the budget (situation temporaire). Our director **is meeting** the mayor tomorrow (futur programmé)."
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "text": "N’oubliez pas le **-s** de la 3e personne du singulier au présent simple : *The manager approves*, *the city council meets*. C’est la faute la plus sanctionnée dans les productions écrites."
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "en-q1",
+                "notions": [
+                  "en.present-tenses"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "Choose the correct option: \"Ms Laurent ___ the training department at the moment, while the director is on leave.\"",
+                "options": [
+                  "manages",
+                  "is managing",
+                  "manage",
+                  "has manage"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Situation **temporaire** (« at the moment, while the director is on leave ») → present continuous."
+              }
+            }
+          ]
+        },
+        {
+          "id": "passe",
+          "title": "Leçon : prétérit ou present perfect ?",
+          "kind": "lesson",
+          "durationMin": 7,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Le français « j’ai travaillé » se traduit tantôt par *I worked* (prétérit), tantôt par *I have worked* (present perfect). Le critère est le **lien avec le présent**."
+            },
+            {
+              "type": "table",
+              "headers": [
+                "Temps",
+                "Forme",
+                "Emploi",
+                "Marqueurs"
+              ],
+              "rows": [
+                [
+                  "Simple past (prétérit)",
+                  "I worked / I went / did you go?",
+                  "Action terminée, située dans un passé **daté** et coupé du présent",
+                  "yesterday, last year, in 2019, two weeks ago, when…"
+                ],
+                [
+                  "Present perfect",
+                  "I have worked / she has gone",
+                  "Bilan présent d’une action passée ; action commencée dans le passé et qui dure",
+                  "since, for, already, yet, ever, never, just, so far"
+                ]
+              ]
+            },
+            {
+              "type": "example",
+              "text": "We **launched** the project **in 2023** (date précise → prétérit). We **have launched** three projects **so far** (bilan → present perfect). She **has worked** here **since** 2021 / **for** five years (action qui dure jusqu’à maintenant)."
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "text": "**Since** + point de départ (since January, since 2020) ; **for** + durée (for three months). Avec un marqueur daté (*yesterday, ago, last*), le present perfect est **toujours** fautif."
+            },
+            {
+              "type": "definition",
+              "term": "Verbes irréguliers essentiels",
+              "text": "go – went – gone ; take – took – taken ; write – wrote – written ; meet – met – met ; send – sent – sent ; choose – chose – chosen ; lead – led – led ; rise – rose – risen.",
+              "notion": "en.past-tenses"
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "en-q2",
+                "notions": [
+                  "en.past-tenses"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "\"The regional council ___ the new transport plan two weeks ago.\"",
+                "options": [
+                  "has adopted",
+                  "adopted",
+                  "adopts",
+                  "has been adopting"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "« two weeks ago » situe l’action dans un passé daté → **prétérit** (adopted)."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "en-q3",
+                "notions": [
+                  "en.past-tenses"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "\"Since the beginning of the year, the agency ___ more than 200 applications.\"",
+                "options": [
+                  "received",
+                  "receives",
+                  "has received",
+                  "was receiving"
+                ],
+                "correct": [
+                  2
+                ],
+                "multiple": false,
+                "explanation": "« Since the beginning of the year » : période qui dure jusqu’à maintenant → **present perfect**."
+              }
+            }
+          ]
+        },
+        {
+          "id": "vocabulaire",
+          "title": "Vocabulaire professionnel et faux amis",
+          "kind": "definitions",
+          "durationMin": 6,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "table",
+              "caption": "Lexique de base",
+              "headers": [
+                "Anglais",
+                "Français",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "budget / to budget for",
+                  "budget / prévoir au budget",
+                  "We need to budget for new equipment."
+                ],
+                [
+                  "revenue",
+                  "recettes, chiffre d’affaires",
+                  "Tax revenue increased last year."
+                ],
+                [
+                  "expenditure / spending",
+                  "dépenses",
+                  "Public expenditure on health"
+                ],
+                [
+                  "deadline",
+                  "date limite",
+                  "The deadline for applications is Friday."
+                ],
+                [
+                  "to submit",
+                  "soumettre, remettre",
+                  "Please submit your report by noon."
+                ],
+                [
+                  "stakeholder",
+                  "partie prenante",
+                  "All stakeholders were consulted."
+                ],
+                [
+                  "local authority",
+                  "collectivité territoriale",
+                  "Local authorities manage schools in many countries."
+                ],
+                [
+                  "to implement",
+                  "mettre en œuvre",
+                  "to implement a policy"
+                ],
+                [
+                  "shortlisted",
+                  "présélectionné",
+                  "You have been shortlisted for an interview."
+                ],
+                [
+                  "apprenticeship / work-study",
+                  "alternance, apprentissage",
+                  "a work-study master’s degree"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "caption": "Faux amis fréquents",
+              "headers": [
+                "Faux ami",
+                "Sens réel",
+                "Pour dire…"
+              ],
+              "rows": [
+                [
+                  "actually",
+                  "en fait, réellement",
+                  "« actuellement » : currently"
+                ],
+                [
+                  "eventually",
+                  "finalement",
+                  "« éventuellement » : possibly"
+                ],
+                [
+                  "to assist",
+                  "aider",
+                  "« assister à » : to attend"
+                ],
+                [
+                  "library",
+                  "bibliothèque",
+                  "« librairie » : bookshop"
+                ],
+                [
+                  "sensible",
+                  "raisonnable",
+                  "« sensible » : sensitive"
+                ],
+                [
+                  "to resume",
+                  "reprendre",
+                  "« résumer » : to summarise"
+                ]
+              ]
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "en-match1",
+                "notions": [
+                  "en.faux-amis",
+                  "en.vocab-pro"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "match",
+                "pairs": [
+                  {
+                    "left": "currently",
+                    "right": "actuellement"
+                  },
+                  {
+                    "left": "eventually",
+                    "right": "finalement"
+                  },
+                  {
+                    "left": "to attend",
+                    "right": "assister à"
+                  },
+                  {
+                    "left": "deadline",
+                    "right": "date limite"
+                  },
+                  {
+                    "left": "stakeholder",
+                    "right": "partie prenante"
+                  }
+                ],
+                "explanation": "Les faux amis *actually / eventually / assist* sont des classiques des tests."
+              }
+            }
+          ]
+        },
+        {
+          "id": "entrainement",
+          "title": "Entraînement type TOEIC partie 5",
+          "kind": "quiz",
+          "durationMin": 5,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "en-t1",
+                "notions": [
+                  "en.toeic-part5",
+                  "en.present-tenses"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "mcq",
+                "question": "\"The committee usually ___ on the first Monday of each month.\"",
+                "options": [
+                  "meet",
+                  "meets",
+                  "is meeting",
+                  "has met"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Habitude (« usually ») + 3e personne → **meets**."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "en-t2",
+                "notions": [
+                  "en.toeic-part5",
+                  "en.past-tenses"
+                ],
+                "difficulty": 3,
+                "points": 1,
+                "type": "mcq",
+                "question": "\"Mr Dubois ___ for the city of Toulouse for ten years before he joined the Region.\"",
+                "options": [
+                  "has worked",
+                  "works",
+                  "had worked",
+                  "is working"
+                ],
+                "correct": [
+                  2
+                ],
+                "multiple": false,
+                "explanation": "Antériorité dans le passé (avant « he joined ») → **past perfect** : had worked. Un temps à approfondir avec votre professeur."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "en-t3",
+                "notions": [
+                  "en.toeic-part5",
+                  "en.vocab-pro"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "mcq",
+                "question": "\"All candidates must ___ their applications before 5 p.m. on Friday.\"",
+                "options": [
+                  "submit",
+                  "resume",
+                  "assist",
+                  "attend"
+                ],
+                "correct": [
+                  0
+                ],
+                "multiple": false,
+                "explanation": "**To submit an application** : déposer une candidature."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "en-t4",
+                "notions": [
+                  "en.toeic-part5"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "\"The new software has been installed, but the staff ___ trained yet.\"",
+                "options": [
+                  "didn’t",
+                  "haven’t been",
+                  "weren’t",
+                  "aren’t"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "« yet » appelle le present perfect ; voix passive : **haven’t been** trained."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "en-fill1",
+                "notions": [
+                  "en.past-tenses"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "fill",
+                "instructions": "Conjuguez les verbes (live, go)",
+                "text": "I [[have lived|’ve lived]] in Montpellier since 2022. Last summer I [[went]] (go) to London for an internship.",
+                "explanation": "Since 2022 → present perfect ; last summer → prétérit irrégulier (go – went – gone)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "synthese",
+          "title": "Synthèse et échange avec ChatGPT",
+          "kind": "synthesis",
+          "durationMin": 4,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Present simple : habitudes, vérités générales ; present continuous : action en cours, temporaire.",
+                "Verbes d’état (know, want, need…) : pas de forme continue.",
+                "Passé daté → prétérit ; bilan, since/for, yet/already → present perfect.",
+                "Faux amis : actually (en fait), eventually (finalement), attend (assister à)."
+              ]
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "en-fc1",
+                "notions": [
+                  "en.past-tenses"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "since ou for : « … three years » ?",
+                "back": "for three years (durée) ; since 2023 (point de départ)."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "en-fc2",
+                "notions": [
+                  "en.faux-amis"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Comment dit-on « actuellement » ?",
+                "back": "currently / at present (et non actually)."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "en-open1",
+                "notions": [
+                  "en.vocab-pro",
+                  "en.past-tenses"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "Write a short professional e-mail (80-100 words) to an HR manager to apply for a work-study position in a local authority. Use at least one present perfect and one simple past.",
+                "guidance": "Structure : greeting (Dear Ms/Mr…), purpose, experience (present perfect + past), availability, closing (Kind regards).",
+                "modelAnswer": "Exemple de structure : « Dear Ms Martin, I am writing to apply for the work-study position in your finance department. I have studied economics and management for three years, and last year I completed an internship in a town hall, where I helped prepare the budget. I would be available from September. Please find my CV attached. Kind regards, … » Faites corriger votre texte par ChatGPT.",
+                "expectedMinutes": 6
+              }
+            },
+            {
+              "type": "chatgpt",
+              "prompt": "« Corrige mon e-mail en anglais : souligne chaque erreur, explique la règle en français, puis propose une version améliorée de niveau B2-C1. Ensuite donne-moi 10 phrases à trous de type TOEIC partie 5 sur les temps. »"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s01-mer-fp",
+      "week": 1,
+      "day": 3,
+      "order": 1,
+      "subject": "finances-publiques",
+      "title": "Recettes, dépenses, déficit et dette publique",
+      "summary": "Le périmètre des administrations publiques, la structure des recettes et des dépenses, les différentes notions de solde et la dynamique de la dette.",
+      "durationMin": 60,
+      "optional": false,
+      "prerequisites": [],
+      "notions": [
+        "fp.apu",
+        "fp.recettes",
+        "fp.depenses",
+        "fp.deficit",
+        "fp.dette",
+        "fp.regles-ue",
+        "fp.lolf",
+        "fp.principes"
+      ],
+      "exams": [
+        "inet",
+        "insp",
+        "crc",
+        "assemblees",
+        "dh",
+        "d3s",
+        "attache",
+        "ira"
+      ],
+      "status": "provisoire",
+      "version": 1,
+      "sources": [
+        {
+          "label": "INSEE — Comptes de la Nation et comptes des administrations publiques",
+          "url": "https://www.insee.fr/",
+          "kind": "officiel",
+          "verified": false
+        },
+        {
+          "label": "Cour des comptes — rapports sur la situation et les perspectives des finances publiques",
+          "url": "https://www.ccomptes.fr/",
+          "kind": "officiel",
+          "verified": false
+        },
+        {
+          "label": "Loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances (LOLF)",
+          "url": "https://www.legifrance.gouv.fr/",
+          "kind": "officiel",
+          "verified": false
+        },
+        {
+          "label": "Vie publique — fiches « Finances publiques »",
+          "url": "https://www.vie-publique.fr/fiches",
+          "kind": "institutionnel",
+          "verified": false
+        }
+      ],
+      "pages": [
+        {
+          "id": "intro",
+          "title": "Pourquoi les finances publiques sont au cœur des concours",
+          "kind": "intro",
+          "durationMin": 3,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Déficit, dette, « dérapage » des dépenses, notation de la France : les finances publiques sont devenues un sujet politique majeur. Pour un futur cadre dirigeant, elles ne sont pas une matière technique isolée : chaque politique publique (santé, transition écologique, sécurité) se traduit par des **dépenses** à financer par des **recettes**."
+            },
+            {
+              "type": "paragraph",
+              "text": "Objectifs : identifier les administrations publiques ; décrire la structure des recettes et des dépenses ; distinguer solde effectif, primaire et structurel ; comprendre la dynamique de la dette ; situer le cadre juridique (LOLF, règles européennes)."
+            },
+            {
+              "type": "callout",
+              "variant": "exam",
+              "text": "Matière centrale à l’INET (finances publiques et finances locales), à l’INSP, aux concours de magistrat financier (CRC) et d’administrateur des assemblées. Les jurys attendent une maîtrise des définitions et des ordres de grandeur récents, cités avec leur source."
+            },
+            {
+              "type": "callout",
+              "variant": "pro",
+              "text": "Un directeur financier de collectivité, de centre hospitalier ou d’administration centrale prépare le budget, suit son exécution et doit expliquer aux élus ou à la direction les marges de manœuvre réelles."
+            }
+          ]
+        },
+        {
+          "id": "definitions",
+          "title": "Définitions : qui sont les administrations publiques ?",
+          "kind": "definitions",
+          "durationMin": 7,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "definition",
+              "term": "Administrations publiques (APU)",
+              "text": "Secteur de la comptabilité nationale qui regroupe les unités dont l’activité principale est de produire des services non marchands ou de redistribuer les revenus, financées majoritairement par des prélèvements obligatoires.",
+              "notion": "fp.apu"
+            },
+            {
+              "type": "mindmap",
+              "center": "Les administrations publiques",
+              "branches": [
+                {
+                  "label": "APUC — administrations publiques centrales",
+                  "children": [
+                    "L’État",
+                    "Les organismes divers d’administration centrale (ODAC) : universités, opérateurs (France Travail, CNRS…)"
+                  ]
+                },
+                {
+                  "label": "APUL — administrations publiques locales",
+                  "children": [
+                    "Collectivités territoriales",
+                    "Groupements (EPCI, syndicats)",
+                    "Organismes divers d’administration locale"
+                  ]
+                },
+                {
+                  "label": "ASSO — administrations de sécurité sociale",
+                  "children": [
+                    "Régimes obligatoires de sécurité sociale",
+                    "Assurance chômage, retraites complémentaires",
+                    "Hôpitaux publics"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "definition",
+              "term": "Prélèvements obligatoires (PO)",
+              "text": "Impôts et cotisations sociales effectives perçus par les administrations publiques et les institutions européennes, sans contrepartie directe et individuelle. Le **taux de prélèvements obligatoires** les rapporte au PIB.",
+              "notion": "fp.recettes"
+            },
+            {
+              "type": "definition",
+              "term": "Dépense publique",
+              "text": "Ensemble des dépenses des APU : fonctionnement (rémunérations, achats), prestations sociales, subventions, investissement, charges d’intérêts.",
+              "notion": "fp.depenses"
+            },
+            {
+              "type": "definition",
+              "term": "Solde public",
+              "text": "Différence entre les recettes et les dépenses des APU. Négatif, c’est un **déficit** ; positif, un **excédent**. On l’exprime en milliards d’euros et en points de PIB.",
+              "notion": "fp.deficit"
+            },
+            {
+              "type": "definition",
+              "term": "Dette publique « au sens de Maastricht »",
+              "text": "Dette **brute** (on ne déduit pas les actifs), **consolidée** (on neutralise les dettes entre administrations publiques) et évaluée en **valeur nominale**, de l’ensemble des APU.",
+              "notion": "fp.dette"
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "text": "**Déficit ≠ dette.** Le déficit est un **flux** annuel (comme le découvert d’une année) ; la dette est un **stock** (l’ensemble des emprunts non encore remboursés), alimenté par les déficits successifs."
+            }
+          ]
+        },
+        {
+          "id": "recettes",
+          "title": "Leçon : les recettes publiques",
+          "kind": "lesson",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Les recettes des APU proviennent principalement des **prélèvements obligatoires**, complétés par des recettes non fiscales (revenus du domaine, dividendes, ventes de biens et services)."
+            },
+            {
+              "type": "table",
+              "caption": "Les principaux prélèvements",
+              "headers": [
+                "Prélèvement",
+                "Bénéficiaire principal",
+                "Caractéristique"
+              ],
+              "rows": [
+                [
+                  "TVA",
+                  "État (et une fraction affectée aux collectivités et à la sécurité sociale)",
+                  "Impôt indirect sur la consommation, première recette fiscale de l’État"
+                ],
+                [
+                  "Impôt sur le revenu",
+                  "État",
+                  "Impôt direct, progressif (barème par tranches)"
+                ],
+                [
+                  "Impôt sur les sociétés",
+                  "État",
+                  "Impôt sur les bénéfices des entreprises, très sensible à la conjoncture"
+                ],
+                [
+                  "CSG",
+                  "Sécurité sociale",
+                  "Créée en 1991, assise sur presque tous les revenus"
+                ],
+                [
+                  "Cotisations sociales",
+                  "Sécurité sociale",
+                  "Assises sur les salaires (parts salariale et patronale)"
+                ],
+                [
+                  "Impôts locaux (taxes foncières, CFE…)",
+                  "Collectivités",
+                  "Pouvoir de taux encadré par la loi"
+                ]
+              ]
+            },
+            {
+              "type": "definition",
+              "term": "Impôt direct / indirect",
+              "text": "L’impôt **direct** est supporté par le contribuable qui le verse (impôt sur le revenu). L’impôt **indirect** est versé par une entreprise mais répercuté sur le consommateur final (TVA, accises)."
+            },
+            {
+              "type": "definition",
+              "term": "Progressivité",
+              "text": "Un impôt est **progressif** lorsque son taux moyen augmente avec la base (l’impôt sur le revenu), **proportionnel** si le taux est constant (CSG), **dégressif** si la charge pèse relativement plus sur les bas revenus (les impôts sur la consommation le sont en proportion du revenu, car les ménages modestes consomment une plus grande part de leurs revenus)."
+            },
+            {
+              "type": "keyfigure",
+              "label": "Taux de prélèvements obligatoires en France",
+              "value": "environ 43 % du PIB",
+              "year": "2024",
+              "source": "INSEE, comptes des administrations publiques — vérifier le dernier chiffre annuel",
+              "verified": false
+            },
+            {
+              "type": "author",
+              "name": "Arthur Laffer",
+              "dates": "né en 1940",
+              "idea": "Popularise l’idée (courbe de Laffer) selon laquelle, au-delà d’un certain taux, une hausse des impôts réduit les recettes en décourageant l’activité ou en favorisant l’évasion : « trop d’impôt tue l’impôt ». Le niveau de ce taux est très discuté empiriquement.",
+              "subjects": [
+                "economie",
+                "finances"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "depenses",
+          "title": "Leçon : les dépenses publiques",
+          "kind": "lesson",
+          "durationMin": 7,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "La dépense publique française est l’une des plus élevées de l’OCDE en proportion du PIB. Sa première composante est la **protection sociale** (retraites, santé, famille, chômage), avant les services publics généraux, l’éducation, la défense et la charge de la dette."
+            },
+            {
+              "type": "keyfigure",
+              "label": "Dépense publique totale en France",
+              "value": "environ 57 % du PIB",
+              "year": "2024",
+              "source": "INSEE — vérifier le dernier chiffre annuel publié",
+              "verified": false
+            },
+            {
+              "type": "table",
+              "headers": [
+                "Nature économique",
+                "Contenu",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Fonctionnement",
+                  "Rémunérations des agents, achats courants",
+                  "Salaires des enseignants"
+                ],
+                [
+                  "Intervention / prestations",
+                  "Transferts vers les ménages et les entreprises",
+                  "Pensions de retraite, aides au logement"
+                ],
+                [
+                  "Investissement",
+                  "Dépenses qui accroissent le patrimoine public",
+                  "Construction d’un lycée par la région"
+                ],
+                [
+                  "Charge de la dette",
+                  "Intérêts payés sur la dette",
+                  "Intérêts des obligations assimilables du Trésor (OAT)"
+                ]
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "text": "Les collectivités territoriales portent une part majoritaire de l’**investissement public** (routes, écoles, équipements, transports), alors que leur poids dans la dépense publique totale est plus limité. Vérifiez la proportion exacte dans le rapport annuel de l’Observatoire des finances et de la gestion publique locales (OFGL)."
+            },
+            {
+              "type": "argument",
+              "thesis": "Faut-il réduire la dépense publique ?",
+              "arguments": [
+                "Pour : poids élevé dans le PIB, niveau de dette, charge d’intérêts croissante qui évince d’autres dépenses, exigences européennes.",
+                "Contre : la dépense finance des services et des transferts qui réduisent les inégalités ; son niveau reflète des choix collectifs (retraites publiques, santé) ; une baisse brutale peut freiner la croissance (effet multiplicateur).",
+                "Dépassement : améliorer la qualité de la dépense (évaluation, revues de dépenses), cibler l’investissement d’avenir."
+              ],
+              "examples": []
+            }
+          ]
+        },
+        {
+          "id": "soldes",
+          "title": "Mécanismes : lire les différents soldes",
+          "kind": "mechanisms",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "formula",
+              "expr": "Solde primaire = solde public + charge d’intérêts",
+              "explanation": "Le solde primaire mesure ce que serait le solde hors paiement des intérêts : il indique si l’État finance ses dépenses courantes sans s’endetter davantage."
+            },
+            {
+              "type": "definition",
+              "term": "Solde conjoncturel / structurel",
+              "text": "Une partie du déficit résulte de la conjoncture : en récession, les recettes baissent et certaines dépenses (chômage) augmentent mécaniquement — ce sont les **stabilisateurs automatiques**. Le **solde structurel** corrige le solde effectif de ces effets du cycle (et des mesures ponctuelles) : il reflète la politique budgétaire « de fond ».",
+              "notion": "fp.deficit"
+            },
+            {
+              "type": "formula",
+              "expr": "Solde effectif = solde structurel + solde conjoncturel (+ mesures ponctuelles)",
+              "explanation": "Le solde conjoncturel dépend de l’**écart de production** (output gap) : écart entre le PIB effectif et le PIB potentiel, qui ne s’observe pas et doit être estimé. D’où des débats sur le niveau réel du déficit structurel."
+            },
+            {
+              "type": "example",
+              "text": "Recettes 1 500, dépenses 1 600, dont 50 d’intérêts. Solde public = −100 (déficit). Solde primaire = −100 + 50 = **−50** : même sans intérêts, il resterait un déficit."
+            },
+            {
+              "type": "flow",
+              "title": "Les stabilisateurs automatiques",
+              "steps": [
+                {
+                  "label": "Récession",
+                  "text": "Le PIB recule"
+                },
+                {
+                  "label": "Recettes ↓",
+                  "text": "IS, TVA, cotisations baissent"
+                },
+                {
+                  "label": "Dépenses ↑",
+                  "text": "Indemnisation du chômage"
+                },
+                {
+                  "label": "Déficit ↑",
+                  "text": "Soutien automatique à la demande"
+                }
+              ]
+            },
+            {
+              "type": "author",
+              "name": "John Maynard Keynes",
+              "dates": "1883-1946",
+              "work": "Théorie générale de l’emploi, de l’intérêt et de la monnaie (1936)",
+              "idea": "Justifie un déficit public en période de sous-emploi : la dépense publique soutient la demande effective et, par l’**effet multiplicateur**, augmente le revenu national plus que proportionnellement.",
+              "subjects": [
+                "economie",
+                "finances"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dette",
+          "title": "Mécanismes : la dynamique de la dette",
+          "kind": "mechanisms",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Le ratio de dette (dette / PIB) évolue sous l’effet de deux forces : le **solde primaire** et l’écart entre le **taux d’intérêt apparent** de la dette (i) et le **taux de croissance nominal** du PIB (g)."
+            },
+            {
+              "type": "formula",
+              "expr": "Δd ≈ (i − g) / (1 + g) × d − sp",
+              "explanation": "d : ratio de dette de l’année précédente ; sp : solde primaire en points de PIB (positif si excédent). Si i > g, la dette s’alourdit d’elle-même : c’est l’**effet « boule de neige »**. Si g > i, la croissance érode le ratio de dette."
+            },
+            {
+              "type": "example",
+              "title": "Effet boule de neige",
+              "text": "Dette = 100 % du PIB, i = 3 %, g = 1 %, solde primaire nul. Δd ≈ (0,03 − 0,01)/1,01 × 100 ≈ **+2 points** par an : la dette augmente même sans déficit primaire. Il faudrait un excédent primaire d’environ 2 points de PIB pour stabiliser le ratio."
+            },
+            {
+              "type": "definition",
+              "term": "Solde stabilisant",
+              "text": "Solde primaire qui maintient constant le ratio de dette : sp* = (i − g)/(1 + g) × d.",
+              "notion": "fp.dette"
+            },
+            {
+              "type": "keyfigure",
+              "label": "Déficit public de la France",
+              "value": "5,8 % du PIB",
+              "year": "2024",
+              "source": "INSEE (comptes nationaux) — chiffre à vérifier et à actualiser avec la dernière publication",
+              "verified": false
+            },
+            {
+              "type": "keyfigure",
+              "label": "Dette publique de la France (au sens de Maastricht)",
+              "value": "environ 113 % du PIB, soit plus de 3 300 Md€",
+              "year": "fin 2024",
+              "source": "INSEE — chiffre à vérifier et à actualiser avec la dernière publication",
+              "verified": false
+            },
+            {
+              "type": "chart",
+              "chart": "line",
+              "title": "Simulation : ratio de dette selon l’écart i − g (solde primaire nul, dette initiale 100 %)",
+              "labels": [
+                "An 0",
+                "An 2",
+                "An 4",
+                "An 6",
+                "An 8",
+                "An 10"
+              ],
+              "series": [
+                {
+                  "name": "i − g = +2 points",
+                  "data": [
+                    100,
+                    104,
+                    108.1,
+                    112.4,
+                    116.8,
+                    121.4
+                  ]
+                },
+                {
+                  "name": "i − g = 0",
+                  "data": [
+                    100,
+                    100,
+                    100,
+                    100,
+                    100,
+                    100
+                  ]
+                },
+                {
+                  "name": "i − g = −2 points",
+                  "data": [
+                    100,
+                    96.1,
+                    92.4,
+                    88.8,
+                    85.3,
+                    82
+                  ]
+                }
+              ],
+              "unit": "% du PIB",
+              "note": "Simulation pédagogique calculée avec la formule ci-dessus (g ≈ 2 %) ; ce ne sont pas des données réelles."
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "text": "Les chiffres réels de déficit et de dette sont révisés et publiés chaque année (fin mars par l’INSEE pour l’année précédente). Avant un concours, vérifiez toujours le dernier chiffre officiel : une donnée périmée ou fausse fait mauvaise impression."
+            }
+          ]
+        },
+        {
+          "id": "cadre",
+          "title": "Approfondissement : le cadre juridique",
+          "kind": "deepening",
+          "durationMin": 6,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Le budget de l’État : la LOLF"
+            },
+            {
+              "type": "paragraph",
+              "text": "La **loi organique relative aux lois de finances (LOLF) du 1er août 2001**, réformée par la loi organique du 28 décembre 2021, organise le budget de l’État par **missions** (grandes politiques), **programmes** (unités de spécialité des crédits, confiés à un responsable) et **actions**. Elle a introduit une logique de **performance** (objectifs et indicateurs)."
+            },
+            {
+              "type": "definition",
+              "term": "Autorisations d’engagement (AE) / crédits de paiement (CP)",
+              "text": "Les AE fixent la limite des dépenses pouvant être juridiquement engagées (par exemple la signature d’un marché pluriannuel) ; les CP fixent la limite des dépenses pouvant être payées dans l’année.",
+              "notion": "fp.lolf"
+            },
+            {
+              "type": "definition",
+              "term": "Principes budgétaires",
+              "text": "**Annualité** (budget voté pour un an), **unité** (un document unique), **universalité** (pas de compensation entre recettes et dépenses, pas d’affectation de recettes à des dépenses, sauf exceptions), **spécialité** (crédits votés pour un objet précis), **sincérité** (présentation fidèle des recettes et des charges).",
+              "notion": "fp.principes"
+            },
+            {
+              "type": "paragraph",
+              "text": "Les types de lois de finances : loi de finances **initiale** (LFI), lois de finances **rectificatives** en cours d’année, loi relative aux **résultats de la gestion** et portant approbation des comptes (anciennement « loi de règlement »). La sécurité sociale relève des **lois de financement de la sécurité sociale** (LFSS), créées par la révision constitutionnelle de 1996."
+            },
+            {
+              "type": "heading",
+              "text": "Les règles européennes"
+            },
+            {
+              "type": "paragraph",
+              "text": "Le traité de Maastricht (1992) a fixé les valeurs de référence de **3 % du PIB** pour le déficit et **60 % du PIB** pour la dette, précisées par le **Pacte de stabilité et de croissance** (1997). Le cadre a été réformé en 2024 : chaque État présente un plan budgétaire et structurel de moyen terme fondé sur une trajectoire de **dépenses nettes**. En France, le **Haut Conseil des finances publiques** (créé par la loi organique du 17 décembre 2012) rend un avis sur les prévisions macroéconomiques du Gouvernement."
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "text": "Vérifiez sur le site de la Commission européenne et sur Légifrance les détails de la réforme de 2024 et la situation actuelle de la France au regard de la procédure de déficit excessif : ce sont des points d’actualité très probables à l’écrit comme à l’oral."
+            }
+          ]
+        },
+        {
+          "id": "exercices",
+          "title": "Exercices d’application",
+          "kind": "exercises",
+          "durationMin": 5,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fp-num1",
+                "notions": [
+                  "fp.deficit"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "numeric",
+                "question": "Recettes publiques : 1 520 Md€ ; dépenses : 1 690 Md€, dont 55 Md€ de charges d’intérêts. Quel est le solde primaire (en Md€, avec son signe) ?",
+                "answer": -115,
+                "tolerance": 0,
+                "unit": "Md€",
+                "explanation": "Solde public = 1 520 − 1 690 = −170. Solde primaire = −170 + 55 = **−115 Md€**."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fp-num2",
+                "notions": [
+                  "fp.deficit"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "numeric",
+                "question": "Déficit de 168 Md€ pour un PIB de 2 900 Md€. Quel est le déficit en % du PIB (arrondi au dixième) ?",
+                "answer": 5.8,
+                "tolerance": 0.05,
+                "unit": "%",
+                "explanation": "168 / 2 900 ≈ 0,0579 → **5,8 %** du PIB."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fp-num3",
+                "notions": [
+                  "fp.dette"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "numeric",
+                "question": "Dette = 110 % du PIB, taux d’intérêt apparent = croissance nominale = 2,5 %, déficit primaire de 3 points de PIB. De combien de points le ratio de dette augmente-t-il (approximativement) ?",
+                "answer": 3,
+                "tolerance": 0.1,
+                "unit": "points",
+                "explanation": "i − g = 0 : pas d’effet boule de neige. Δd ≈ 0 − (−3) = **+3 points**."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fp-num4",
+                "notions": [
+                  "fp.dette"
+                ],
+                "difficulty": 3,
+                "points": 1,
+                "type": "numeric",
+                "question": "Dette = 100 % du PIB, i = 4 %, g = 2 %. Quel excédent primaire (en points de PIB, arrondi au dixième) stabilise la dette ?",
+                "answer": 2,
+                "tolerance": 0.1,
+                "unit": "points",
+                "explanation": "sp* = (0,04 − 0,02)/1,02 × 100 ≈ **1,96 ≈ 2,0 points** de PIB."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fp-match1",
+                "notions": [
+                  "fp.apu"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "match",
+                "pairs": [
+                  {
+                    "left": "L’État",
+                    "right": "APUC"
+                  },
+                  {
+                    "left": "Une université",
+                    "right": "APUC (ODAC)"
+                  },
+                  {
+                    "left": "Une communauté d’agglomération",
+                    "right": "APUL"
+                  },
+                  {
+                    "left": "Un centre hospitalier public",
+                    "right": "ASSO"
+                  }
+                ],
+                "explanation": "Les hôpitaux publics sont classés parmi les administrations de sécurité sociale (ASSO) en comptabilité nationale ; les universités sont des ODAC."
+              }
+            }
+          ]
+        },
+        {
+          "id": "qcm",
+          "title": "QCM de vérification",
+          "kind": "quiz",
+          "durationMin": 4,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fp-q1",
+                "notions": [
+                  "fp.dette"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "La dette publique au sens de Maastricht est :",
+                "options": [
+                  "Nette, consolidée, en valeur de marché",
+                  "Brute, consolidée, en valeur nominale",
+                  "Brute, non consolidée, en valeur de marché",
+                  "La dette de l’État uniquement"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Brute, consolidée, valeur nominale, pour l’ensemble des administrations publiques."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fp-q2",
+                "notions": [
+                  "fp.deficit"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "Le solde structurel :",
+                "options": [
+                  "Inclut les effets de la conjoncture",
+                  "Est corrigé des effets du cycle économique et des mesures ponctuelles",
+                  "Exclut les dépenses d’investissement",
+                  "Est toujours positif"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Il neutralise la composante conjoncturelle, estimée à partir de l’écart de production."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fp-q3",
+                "notions": [
+                  "fp.lolf"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "Dans la LOLF, l’unité de spécialité des crédits est :",
+                "options": [
+                  "La mission",
+                  "Le programme",
+                  "L’action",
+                  "Le ministère"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Le Parlement vote les crédits par mission, mais leur spécialité s’apprécie au niveau du **programme**, confié à un responsable de programme."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fp-q4",
+                "notions": [
+                  "fp.recettes"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "Quels prélèvements bénéficient principalement à la sécurité sociale ? (plusieurs réponses)",
+                "options": [
+                  "La CSG",
+                  "Les cotisations sociales",
+                  "L’impôt sur les sociétés",
+                  "L’impôt sur le revenu"
+                ],
+                "correct": [
+                  0,
+                  1
+                ],
+                "multiple": true,
+                "explanation": "CSG et cotisations financent la sécurité sociale ; IS et IR sont des recettes de l’État."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fp-tf1",
+                "notions": [
+                  "fp.dette"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "truefalse",
+                "statement": "Un État peut voir son ratio de dette baisser tout en étant en déficit.",
+                "answer": true,
+                "explanation": "Oui, si la croissance nominale est suffisamment supérieure au taux d’intérêt, ou si le déficit est inférieur au déficit stabilisant."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fp-tf2",
+                "notions": [
+                  "fp.regles-ue"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "truefalse",
+                "statement": "Les valeurs de référence européennes sont de 3 % du PIB pour la dette et 60 % pour le déficit.",
+                "answer": false,
+                "explanation": "C’est l’inverse : **3 % pour le déficit**, **60 % pour la dette**."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ouvertes",
+          "title": "Question ouverte",
+          "kind": "open",
+          "durationMin": 2,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fp-open1",
+                "notions": [
+                  "fp.dette",
+                  "fp.deficit"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "open",
+                "kind": "note-operationnelle",
+                "prompt": "Note opérationnelle (10-15 lignes) : le président d’un conseil départemental vous demande pourquoi « le pays emprunte alors que les impôts sont parmi les plus élevés d’Europe ». Rédigez une réponse pédagogique et nuancée.",
+                "guidance": "Distinguez niveau des prélèvements et niveau des dépenses ; expliquez déficit (flux) et dette (stock) ; mentionnez le rôle de la conjoncture et des intérêts ; restez neutre politiquement.",
+                "modelAnswer": "Pistes : le déficit résulte d’un niveau de dépenses supérieur aux recettes, même élevées ; la protection sociale représente la plus grande part de la dépense ; une partie du déficit est conjoncturelle (crises de 2008-2009, 2020) ; la charge d’intérêts augmente avec la remontée des taux ; enjeux : effet boule de neige si i > g, contraintes européennes ; leviers : qualité de la dépense, croissance, recettes.",
+                "expectedMinutes": 8
+              }
+            }
+          ]
+        },
+        {
+          "id": "synthese",
+          "title": "Synthèse et échange avec ChatGPT",
+          "kind": "synthesis",
+          "durationMin": 2,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "APU = APUC (État + ODAC) + APUL + ASSO.",
+                "Recettes : surtout prélèvements obligatoires (impôts + cotisations) ; TVA = première recette fiscale de l’État.",
+                "Déficit = flux ; dette = stock ; dette Maastricht = brute, consolidée, nominale.",
+                "Solde primaire = solde + intérêts ; solde structurel = corrigé du cycle.",
+                "Δd ≈ (i − g)/(1 + g) × d − sp : effet boule de neige si i > g.",
+                "LOLF : missions / programmes / actions, AE/CP ; règles UE : 3 % / 60 %, réforme de 2024."
+              ]
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fp-fc1",
+                "notions": [
+                  "fp.deficit"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Solde primaire = ?",
+                "back": "Solde public + charge d’intérêts de la dette."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fp-fc2",
+                "notions": [
+                  "fp.dette"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Quand y a-t-il effet boule de neige ?",
+                "back": "Quand le taux d’intérêt apparent de la dette dépasse le taux de croissance nominal du PIB (i > g)."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fp-fc3",
+                "notions": [
+                  "fp.lolf"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "AE et CP ?",
+                "back": "AE : plafond des engagements juridiques ; CP : plafond des paiements de l’année."
+              }
+            },
+            {
+              "type": "chatgpt",
+              "prompt": "« Donne-moi les derniers chiffres officiels du déficit, de la dette, du taux de prélèvements obligatoires et de la dépense publique de la France, avec les liens INSEE et Cour des comptes à vérifier. Puis pose-moi un cas pratique de dynamique de la dette. »"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s01-mer-logique",
+      "week": 1,
+      "day": 3,
+      "order": 2,
+      "subject": "logique",
+      "title": "Logique — Suites numériques et raisonnement",
+      "summary": "Repérer rapidement la loi d’une suite (arithmétique, géométrique, différences, alternée, composée) et raisonner par déduction.",
+      "durationMin": 30,
+      "optional": false,
+      "track": "tage-mage",
+      "prerequisites": [],
+      "notions": [
+        "log.suites-arith",
+        "log.suites-geo",
+        "log.suites-mixtes",
+        "log.raisonnement"
+      ],
+      "exams": [
+        "tage-mage",
+        "score-iae"
+      ],
+      "status": "provisoire",
+      "version": 1,
+      "sources": [
+        {
+          "label": "Site officiel du TAGE MAGE",
+          "url": "https://www.tagemage.fr/",
+          "kind": "officiel",
+          "verified": false
+        }
+      ],
+      "pages": [
+        {
+          "id": "intro",
+          "title": "Une méthode plutôt que de l’intuition",
+          "kind": "intro",
+          "durationMin": 2,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Les suites logiques figurent au sous-test Logique du TAGE MAGE et dans l’épreuve de raisonnement du Score IAE Message. Elles semblent relever du « don », mais une **méthode systématique** permet de trouver la loi dans la grande majorité des cas en moins d’une minute."
+            },
+            {
+              "type": "callout",
+              "variant": "exam",
+              "text": "Ordre de test conseillé : 1) écarts (différences) ; 2) rapports ; 3) différences des différences ; 4) deux suites alternées ; 5) carrés, cubes, nombres premiers ; 6) combinaisons des termes précédents."
+            }
+          ]
+        },
+        {
+          "id": "arith",
+          "title": "Leçon : suites arithmétiques",
+          "kind": "lesson",
+          "durationMin": 5,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "definition",
+              "term": "Suite arithmétique",
+              "text": "Suite où l’on passe d’un terme au suivant en **ajoutant** toujours le même nombre r, appelé raison : u(n+1) = u(n) + r.",
+              "notion": "log.suites-arith"
+            },
+            {
+              "type": "formula",
+              "expr": "u(n) = u(0) + n × r",
+              "explanation": "Somme de termes consécutifs : nombre de termes × (premier + dernier) / 2."
+            },
+            {
+              "type": "example",
+              "text": "3, 7, 11, 15, … : raison 4. Le terme suivant est 19 ; le 10e terme (en partant de u(1) = 3) vaut 3 + 9 × 4 = **39**."
+            },
+            {
+              "type": "example",
+              "title": "Somme rapide",
+              "text": "Somme 1 + 2 + … + 100 = 100 × (1 + 100) / 2 = **5 050** (méthode attribuée à Gauss enfant)."
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "lg-num1",
+                "notions": [
+                  "log.suites-arith"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "numeric",
+                "question": "Complétez : 52, 45, 38, 31, ?",
+                "answer": 24,
+                "tolerance": 0,
+                "explanation": "Raison −7 : 31 − 7 = **24**."
+              }
+            }
+          ]
+        },
+        {
+          "id": "geo",
+          "title": "Leçon : suites géométriques",
+          "kind": "lesson",
+          "durationMin": 5,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "definition",
+              "term": "Suite géométrique",
+              "text": "Suite où l’on passe d’un terme au suivant en **multipliant** toujours par le même nombre q, appelé raison : u(n+1) = u(n) × q.",
+              "notion": "log.suites-geo"
+            },
+            {
+              "type": "formula",
+              "expr": "u(n) = u(0) × qⁿ",
+              "explanation": "Une évolution de +t % par an est une suite géométrique de raison 1 + t/100 : c’est le lien avec les intérêts composés et la croissance du PIB."
+            },
+            {
+              "type": "example",
+              "text": "2, 6, 18, 54, … : raison 3 → terme suivant **162**. 800, 400, 200, … : raison 1/2 → **100**."
+            },
+            {
+              "type": "table",
+              "headers": [
+                "Puissances utiles",
+                ""
+              ],
+              "rows": [
+                [
+                  "2¹⁰",
+                  "1 024"
+                ],
+                [
+                  "3⁵",
+                  "243"
+                ],
+                [
+                  "5⁴",
+                  "625"
+                ],
+                [
+                  "1,1²",
+                  "1,21"
+                ],
+                [
+                  "1,05²",
+                  "1,1025"
+                ]
+              ]
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "lg-num2",
+                "notions": [
+                  "log.suites-geo"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "numeric",
+                "question": "Complétez : 5, 15, 45, 135, ?",
+                "answer": 405,
+                "tolerance": 0,
+                "explanation": "Raison 3 : 135 × 3 = **405**."
+              }
+            }
+          ]
+        },
+        {
+          "id": "mixtes",
+          "title": "Explications : suites composées et pièges",
+          "kind": "explanation",
+          "durationMin": 6,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "definition",
+              "term": "Différences secondes",
+              "text": "Quand les écarts ne sont pas constants, on calcule les écarts des écarts. Exemple : 2, 5, 10, 17, 26 → écarts 3, 5, 7, 9 (eux-mêmes en suite arithmétique de raison 2) → terme suivant 26 + 11 = **37** (ce sont les carrés plus 1).",
+              "notion": "log.suites-mixtes"
+            },
+            {
+              "type": "definition",
+              "term": "Suites alternées (entrelacées)",
+              "text": "Deux suites distinctes occupent les rangs pairs et impairs. Exemple : 1, 20, 3, 17, 5, 14, ? → impairs 1, 3, 5 (+2) ; pairs 20, 17, 14 (−3) → terme suivant **7**.",
+              "notion": "log.suites-mixtes"
+            },
+            {
+              "type": "definition",
+              "term": "Opérations alternées",
+              "text": "Exemple : 4, 8, 6, 12, 10, 20, ? → alternance « ×2 » puis « −2 » → 20 − 2 = **18**.",
+              "notion": "log.suites-mixtes"
+            },
+            {
+              "type": "definition",
+              "term": "Suites de type Fibonacci",
+              "text": "Chaque terme est la somme des deux précédents : 1, 1, 2, 3, 5, 8, 13, 21, …",
+              "notion": "log.suites-mixtes"
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Carrés : 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144",
+                "Cubes : 1, 8, 27, 64, 125, 216",
+                "Nombres premiers : 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37"
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "text": "Une suite peut admettre plusieurs lois compatibles avec les premiers termes. Au test, choisissez la loi la plus **simple** qui explique **tous** les termes donnés, et vérifiez-la sur chacun d’eux."
+            }
+          ]
+        },
+        {
+          "id": "raisonnement",
+          "title": "Raisonnement déductif",
+          "kind": "mechanisms",
+          "durationMin": 4,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "definition",
+              "term": "Déduction",
+              "text": "Raisonnement qui tire une conclusion **nécessaire** de prémisses admises. Si les prémisses sont vraies et le raisonnement valide, la conclusion est vraie.",
+              "notion": "log.raisonnement"
+            },
+            {
+              "type": "example",
+              "text": "« Tous les agents du service A sont formés au logiciel. Paul n’est pas formé au logiciel. » Conclusion valide : **Paul n’est pas un agent du service A** (contraposée). En revanche, « Marie est formée, donc elle est du service A » est un sophisme (affirmation du conséquent)."
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "text": "La **contraposée** de « si A alors B » est « si non-B alors non-A » : elle est toujours équivalente. La **réciproque** (« si B alors A ») ne l’est pas."
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "lg-q1",
+                "notions": [
+                  "log.raisonnement"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "« Si un dossier est complet, il est instruit sous 15 jours. » Le dossier de Léa n’a pas été instruit sous 15 jours. On peut conclure que :",
+                "options": [
+                  "Le dossier de Léa était complet",
+                  "Le dossier de Léa n’était pas complet",
+                  "On ne peut rien conclure",
+                  "Tous les dossiers incomplets sont instruits en plus de 15 jours"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Contraposée : non instruit sous 15 jours ⇒ non complet."
+              }
+            }
+          ]
+        },
+        {
+          "id": "entrainement",
+          "title": "Entraînement chronométré",
+          "kind": "exam",
+          "durationMin": 5,
+          "timedExam": true,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "6 suites en 5 minutes. Notez la loi trouvée au brouillon pour chaque suite."
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "lg-e1",
+                "notions": [
+                  "log.suites-mixtes"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "3, 4, 7, 11, 18, 29, ?",
+                "options": [
+                  "40",
+                  "45",
+                  "47",
+                  "50"
+                ],
+                "correct": [
+                  2
+                ],
+                "multiple": false,
+                "explanation": "Chaque terme = somme des deux précédents : 18 + 29 = **47**."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "lg-e2",
+                "notions": [
+                  "log.suites-mixtes"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "mcq",
+                "question": "1, 4, 9, 16, 25, ?",
+                "options": [
+                  "30",
+                  "34",
+                  "36",
+                  "49"
+                ],
+                "correct": [
+                  2
+                ],
+                "multiple": false,
+                "explanation": "Carrés : 6² = **36**."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "lg-e3",
+                "notions": [
+                  "log.suites-mixtes"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "2, 3, 5, 9, 17, ?",
+                "options": [
+                  "25",
+                  "31",
+                  "33",
+                  "34"
+                ],
+                "correct": [
+                  2
+                ],
+                "multiple": false,
+                "explanation": "Écarts 1, 2, 4, 8 → écart suivant 16 : 17 + 16 = **33** (ou u(n+1) = 2u(n) − 1)."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "lg-e4",
+                "notions": [
+                  "log.suites-mixtes"
+                ],
+                "difficulty": 3,
+                "points": 1,
+                "type": "mcq",
+                "question": "10, 30, 12, 36, 14, ?",
+                "options": [
+                  "16",
+                  "28",
+                  "42",
+                  "48"
+                ],
+                "correct": [
+                  2
+                ],
+                "multiple": false,
+                "explanation": "Chaque terme de rang pair est le triple du terme qui le précède (10 → 30, 12 → 36, 14 → **42**), et les termes de rang impair augmentent de 2 (10, 12, 14)."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "lg-e5",
+                "notions": [
+                  "log.suites-geo"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "mcq",
+                "question": "243, 81, 27, 9, ?",
+                "options": [
+                  "1",
+                  "3",
+                  "4,5",
+                  "6"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Raison 1/3 : 9 / 3 = **3**."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "lg-e6",
+                "notions": [
+                  "log.suites-mixtes"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "mcq",
+                "question": "2, 3, 5, 7, 11, 13, ?",
+                "options": [
+                  "15",
+                  "16",
+                  "17",
+                  "19"
+                ],
+                "correct": [
+                  2
+                ],
+                "multiple": false,
+                "explanation": "Nombres premiers : le suivant est **17**."
+              }
+            }
+          ]
+        },
+        {
+          "id": "synthese",
+          "title": "Synthèse et échange avec ChatGPT",
+          "kind": "synthesis",
+          "durationMin": 3,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Méthode : écarts → rapports → différences secondes → alternance → carrés/cubes/premiers → combinaisons.",
+                "Arithmétique : + r ; géométrique : × q ; somme arithmétique = n × (premier + dernier) / 2.",
+                "Choisir la loi la plus simple qui explique tous les termes.",
+                "Contraposée valide ; réciproque non valide."
+              ]
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "lg-fc1",
+                "notions": [
+                  "log.suites-mixtes"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Que faire si les écarts ne sont pas constants ?",
+                "back": "Calculer les écarts des écarts, puis tester rapports et suites entrelacées."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "lg-fc2",
+                "notions": [
+                  "log.raisonnement"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Contraposée de « si A alors B » ?",
+                "back": "« Si non-B alors non-A »."
+              }
+            },
+            {
+              "type": "chatgpt",
+              "prompt": "« Génère 12 suites logiques de difficulté croissante (format TAGE MAGE, 5 propositions), sans les solutions. Après mes réponses, explique pour chacune la loi et le réflexe qui permettait de la trouver vite. »"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s01-jeu-coll",
+      "week": 1,
+      "day": 4,
+      "order": 1,
+      "subject": "collectivites-territoriales",
+      "title": "Communes, départements, régions et intercommunalités",
+      "summary": "Les principes constitutionnels de la décentralisation, ses grandes étapes, l’organisation et les compétences de chaque niveau, et le contrôle de légalité.",
+      "durationMin": 60,
+      "optional": false,
+      "prerequisites": [
+        "s01-mar-droit"
+      ],
+      "notions": [
+        "ct.libre-administration",
+        "ct.decentralisation",
+        "ct.commune",
+        "ct.departement",
+        "ct.region",
+        "ct.intercommunalite",
+        "ct.competences",
+        "ct.controle-legalite",
+        "ct.statuts-particuliers",
+        "ct.occitanie"
+      ],
+      "exams": [
+        "inet",
+        "attache",
+        "insp",
+        "crc",
+        "ta-caa"
+      ],
+      "status": "provisoire",
+      "version": 1,
+      "sources": [
+        {
+          "label": "Constitution du 4 octobre 1958, art. 72 à 72-4",
+          "url": "https://www.legifrance.gouv.fr/",
+          "kind": "officiel",
+          "verified": false
+        },
+        {
+          "label": "Code général des collectivités territoriales (CGCT)",
+          "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070633",
+          "kind": "officiel",
+          "verified": false
+        },
+        {
+          "label": "DGCL — Les collectivités locales en chiffres",
+          "url": "https://www.collectivites-locales.gouv.fr/",
+          "kind": "officiel",
+          "verified": false
+        },
+        {
+          "label": "Vie publique — fiches « Collectivités territoriales »",
+          "url": "https://www.vie-publique.fr/fiches",
+          "kind": "institutionnel",
+          "verified": false
+        }
+      ],
+      "pages": [
+        {
+          "id": "intro",
+          "title": "Le cœur du métier d’administrateur territorial",
+          "kind": "intro",
+          "durationMin": 3,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "L’administrateur territorial dirige les services d’une région, d’un département, d’une grande commune ou d’une intercommunalité. Il doit savoir **qui fait quoi**, **avec quels moyens** et **sous quel contrôle**. C’est la matière la plus spécifique du concours de l’INET."
+            },
+            {
+              "type": "paragraph",
+              "text": "Objectifs : connaître les principes constitutionnels ; retracer les grandes étapes de la décentralisation ; décrire l’organisation et les compétences de chaque niveau ; comprendre l’intercommunalité et le contrôle de légalité."
+            },
+            {
+              "type": "callout",
+              "variant": "exam",
+              "text": "Attendus : précision juridique (articles 72 et suivants, CGCT), maîtrise des réformes (lois de 1982, 2003-2004, 2014-2015, 2022) et capacité à discuter le « millefeuille territorial »."
+            },
+            {
+              "type": "callout",
+              "variant": "pro",
+              "text": "Sur un projet de transport ou de lycée, savoir quel niveau est compétent, qui est « chef de file » et quels financements croisés sont possibles est indispensable pour monter le dossier."
+            }
+          ]
+        },
+        {
+          "id": "principes",
+          "title": "Définitions et principes constitutionnels",
+          "kind": "definitions",
+          "durationMin": 7,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "definition",
+              "term": "Collectivité territoriale",
+              "text": "Personne morale de droit public, distincte de l’État, administrée par un **conseil élu**, dotée de compétences et de ressources propres sur une portion du territoire. L’article 72 de la Constitution énumère : « les communes, les départements, les régions, les collectivités à statut particulier et les collectivités d’outre-mer régies par l’article 74 ».",
+              "notion": "ct.libre-administration"
+            },
+            {
+              "type": "definition",
+              "term": "Libre administration",
+              "text": "Principe constitutionnel (art. 72, al. 3) selon lequel les collectivités « s’administrent librement par des conseils élus » et disposent d’un pouvoir réglementaire pour l’exercice de leurs compétences, **dans les conditions prévues par la loi**. Ce n’est pas une souveraineté : la France reste un État unitaire.",
+              "notion": "ct.libre-administration"
+            },
+            {
+              "type": "definition",
+              "term": "Subsidiarité",
+              "text": "Les collectivités « ont vocation à prendre les décisions pour l’ensemble des compétences qui peuvent le mieux être mises en œuvre à leur échelon » (art. 72, al. 2, depuis 2003).",
+              "notion": "ct.libre-administration"
+            },
+            {
+              "type": "definition",
+              "term": "Interdiction de la tutelle",
+              "text": "Aucune collectivité ne peut exercer une tutelle sur une autre (art. 72, al. 5). La loi peut toutefois désigner une collectivité **chef de file** pour organiser l’action commune de plusieurs collectivités.",
+              "notion": "ct.libre-administration"
+            },
+            {
+              "type": "definition",
+              "term": "Autonomie financière",
+              "text": "Les collectivités bénéficient de ressources dont elles peuvent disposer librement ; leurs recettes fiscales et autres ressources propres doivent représenter une **part déterminante** de leurs ressources ; tout transfert de compétences s’accompagne de l’attribution de ressources équivalentes (art. 72-2).",
+              "notion": "ct.libre-administration"
+            },
+            {
+              "type": "paragraph",
+              "text": "Le représentant de l’État (le **préfet**) « a la charge des intérêts nationaux, du contrôle administratif et du respect des lois » (art. 72, dernier alinéa)."
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "text": "Retenez l’article 72 en 6 idées : liste des collectivités ; subsidiarité ; libre administration et pouvoir réglementaire ; expérimentation ; pas de tutelle mais chef de file ; préfet garant des lois."
+            }
+          ]
+        },
+        {
+          "id": "histoire",
+          "title": "Leçon : les grandes étapes de la décentralisation",
+          "kind": "lesson",
+          "durationMin": 7,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "timeline",
+              "title": "Chronologie",
+              "events": [
+                {
+                  "date": "1831-1884",
+                  "label": "Élection des conseils et loi municipale de 1884",
+                  "text": "Les lois de 1871 (département) et du 5 avril 1884 (commune) fondent l’administration locale moderne."
+                },
+                {
+                  "date": "2 mars 1982",
+                  "label": "Loi « Defferre » — Acte I",
+                  "text": "Suppression de la tutelle a priori, remplacée par un contrôle de légalité a posteriori ; l’exécutif départemental passe du préfet au président du conseil général ; la région devient une collectivité territoriale (premières élections au suffrage universel en 1986)."
+                },
+                {
+                  "date": "1983",
+                  "label": "Lois de répartition des compétences",
+                  "text": "Transferts par « blocs de compétences »."
+                },
+                {
+                  "date": "1992-1999",
+                  "label": "Essor de l’intercommunalité",
+                  "text": "Loi ATR (1992), loi Chevènement (1999) : communautés de communes, d’agglomération, urbaines."
+                },
+                {
+                  "date": "28 mars 2003",
+                  "label": "Révision constitutionnelle — Acte II",
+                  "text": "« Son organisation est décentralisée » (art. 1er), subsidiarité, expérimentation, référendum local, autonomie financière."
+                },
+                {
+                  "date": "13 août 2004",
+                  "label": "Loi « libertés et responsabilités locales »",
+                  "text": "Nouveaux transferts (routes nationales, personnels techniques des collèges et lycées…)."
+                },
+                {
+                  "date": "2014-2015",
+                  "label": "Acte III : MAPTAM, régions, NOTRe",
+                  "text": "Métropoles (2014) ; 13 régions métropolitaines au 1er janvier 2016 (loi du 16 janvier 2015) ; loi NOTRe du 7 août 2015 (suppression de la clause générale de compétence des départements et régions, renforcement des intercommunalités)."
+                },
+                {
+                  "date": "21 février 2022",
+                  "label": "Loi « 3DS »",
+                  "text": "Différenciation, décentralisation, déconcentration et simplification."
+                }
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "text": "Dates et intitulés exacts sont à vérifier sur Légifrance avant de les citer, notamment pour les lois de 1983 et de 2010 (réforme des collectivités territoriales), non détaillées ici."
+            }
+          ]
+        },
+        {
+          "id": "commune",
+          "title": "La commune : collectivité de proximité",
+          "kind": "lesson",
+          "durationMin": 7,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "La commune est la cellule de base de la démocratie locale. La France en compte **près de 35 000**, un nombre exceptionnellement élevé en Europe, dont une majorité de moins de 1 000 habitants."
+            },
+            {
+              "type": "keyfigure",
+              "label": "Nombre de communes en France",
+              "value": "près de 35 000",
+              "year": "2025",
+              "source": "DGCL / INSEE — chiffre au 1er janvier, à vérifier",
+              "verified": false
+            },
+            {
+              "type": "table",
+              "headers": [
+                "Organe",
+                "Désignation",
+                "Rôle"
+              ],
+              "rows": [
+                [
+                  "Conseil municipal",
+                  "Élu au suffrage universel direct pour 6 ans",
+                  "Règle par ses délibérations les affaires de la commune (budget, PLU, création de services)"
+                ],
+                [
+                  "Maire et adjoints",
+                  "Élus par le conseil municipal",
+                  "Exécutif : prépare et exécute les délibérations, dirige les services, détient des pouvoirs propres (police municipale)"
+                ]
+              ]
+            },
+            {
+              "type": "definition",
+              "term": "Le maire, double casquette",
+              "text": "Agent de la commune (exécutif local) et **agent de l’État** dans la commune : officier d’état civil, officier de police judiciaire, organisation des élections, publication des lois et règlements.",
+              "notion": "ct.commune"
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Clause générale de compétence **conservée** : la commune peut agir pour tout intérêt public local.",
+                "Écoles maternelles et élémentaires (bâtiments, personnels non enseignants, restauration).",
+                "Urbanisme (PLU, permis de construire), souvent exercé au niveau intercommunal (PLUi).",
+                "Action sociale de proximité (centre communal d’action sociale), état civil, voirie communale, culture, sport.",
+                "Police administrative générale du maire : bon ordre, sûreté, sécurité et salubrité publiques."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "departement",
+          "title": "Le département : chef de file des solidarités",
+          "kind": "lesson",
+          "durationMin": 6,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Créé en 1790, le département est à la fois une collectivité territoriale et une circonscription de l’État. Il en existe **101** (dont 5 en outre-mer), avec des situations particulières (Paris, Lyon, Corse, Martinique, Guyane, Alsace…)."
+            },
+            {
+              "type": "table",
+              "headers": [
+                "Organe",
+                "Désignation",
+                "Rôle"
+              ],
+              "rows": [
+                [
+                  "Conseil départemental",
+                  "Élus par canton, en **binômes femme-homme**, pour 6 ans (depuis 2015)",
+                  "Délibère sur les affaires du département"
+                ],
+                [
+                  "Président du conseil départemental",
+                  "Élu par le conseil",
+                  "Exécutif, chef des services départementaux"
+                ]
+              ]
+            },
+            {
+              "type": "mindmap",
+              "center": "Compétences du département",
+              "branches": [
+                {
+                  "label": "Solidarités (chef de file)",
+                  "children": [
+                    "RSA",
+                    "Allocation personnalisée d’autonomie (APA)",
+                    "Prestation de compensation du handicap (PCH)",
+                    "Aide sociale à l’enfance (ASE)",
+                    "Protection maternelle et infantile (PMI)"
+                  ]
+                },
+                {
+                  "label": "Éducation",
+                  "children": [
+                    "Collèges (construction, entretien, restauration)"
+                  ]
+                },
+                {
+                  "label": "Territoire",
+                  "children": [
+                    "Routes départementales",
+                    "Solidarité territoriale avec les communes rurales"
+                  ]
+                },
+                {
+                  "label": "Sécurité",
+                  "children": [
+                    "Services départementaux d’incendie et de secours (SDIS), avec les communes et EPCI"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "text": "Les dépenses sociales (en particulier les allocations individuelles de solidarité : RSA, APA, PCH) représentent la plus grande part du budget départemental, ce qui rend les départements très sensibles à la conjoncture et à la démographie."
+            }
+          ]
+        },
+        {
+          "id": "region",
+          "title": "La région : stratège du développement",
+          "kind": "lesson",
+          "durationMin": 6,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Devenue collectivité territoriale en 1982, la région a vu sa carte redessinée au 1er janvier 2016 : **13 régions métropolitaines** (dont la Corse, collectivité à statut particulier) et des régions et collectivités uniques d’outre-mer."
+            },
+            {
+              "type": "mindmap",
+              "center": "Compétences de la région",
+              "branches": [
+                {
+                  "label": "Économie",
+                  "children": [
+                    "Schéma régional de développement économique, d’innovation et d’internationalisation (SRDEII)",
+                    "Aides aux entreprises"
+                  ]
+                },
+                {
+                  "label": "Aménagement",
+                  "children": [
+                    "SRADDET (schéma régional d’aménagement, de développement durable et d’égalité des territoires)",
+                    "Gestion des fonds européens (autorité de gestion du FEDER notamment)"
+                  ]
+                },
+                {
+                  "label": "Transports",
+                  "children": [
+                    "Trains régionaux (TER)",
+                    "Transports interurbains et scolaires hors agglomérations (depuis la loi NOTRe)"
+                  ]
+                },
+                {
+                  "label": "Éducation et formation",
+                  "children": [
+                    "Lycées",
+                    "Formation professionnelle, orientation"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "title": "Votre région",
+              "text": "La **région Occitanie** (issue de la fusion de Languedoc-Roussillon et Midi-Pyrénées) compte **13 départements** : Ariège, Aude, Aveyron, Gard, Haute-Garonne, Gers, Hérault, Lot, Lozère, Hautes-Pyrénées, Pyrénées-Orientales, Tarn et Tarn-et-Garonne. Son chef-lieu est **Toulouse**. Deux métropoles y sont implantées : **Toulouse Métropole** et **Montpellier Méditerranée Métropole**."
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "text": "Pour vos candidatures en alternance, le site de la Région, du conseil départemental de votre lieu de vie et des deux métropoles publient leurs offres d’emploi et d’apprentissage."
+            }
+          ]
+        },
+        {
+          "id": "interco",
+          "title": "L’intercommunalité",
+          "kind": "lesson",
+          "durationMin": 6,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "definition",
+              "term": "Établissement public de coopération intercommunale (EPCI)",
+              "text": "Établissement public regroupant des communes pour exercer ensemble certaines compétences. Ce n’est pas une collectivité territoriale : il est régi par les principes de **spécialité** (il n’exerce que les compétences transférées) et d’**exclusivité** (les communes ne les exercent plus).",
+              "notion": "ct.intercommunalite"
+            },
+            {
+              "type": "table",
+              "caption": "EPCI à fiscalité propre (seuils de principe du CGCT, à vérifier)",
+              "headers": [
+                "Catégorie",
+                "Seuil de principe",
+                "Remarque"
+              ],
+              "rows": [
+                [
+                  "Communauté de communes",
+                  "15 000 habitants (exceptions)",
+                  "Espace rural et périurbain"
+                ],
+                [
+                  "Communauté d’agglomération",
+                  "50 000 habitants autour d’une commune de plus de 15 000",
+                  ""
+                ],
+                [
+                  "Communauté urbaine",
+                  "250 000 habitants",
+                  ""
+                ],
+                [
+                  "Métropole",
+                  "400 000 habitants (avec conditions)",
+                  "Compétences les plus intégrées"
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Les EPCI **à fiscalité propre** lèvent l’impôt et couvrent désormais tout le territoire (environ **1 250** au niveau national, chiffre à vérifier sur le site de la DGCL). Les EPCI **sans fiscalité propre** (syndicats intercommunaux, syndicats mixtes) gèrent un service précis (eau, déchets, transports scolaires)."
+            },
+            {
+              "type": "paragraph",
+              "text": "Depuis 2014, les conseillers communautaires des communes de 1 000 habitants et plus sont élus au suffrage universel direct par **fléchage** sur les listes municipales."
+            },
+            {
+              "type": "definition",
+              "term": "Collectivités à statut particulier",
+              "text": "Exemples : la **Ville de Paris** (commune et département fusionnés en 2019), la **Métropole de Lyon** (collectivité territoriale depuis 2015, et non EPCI), la **Collectivité de Corse**, la **Collectivité européenne d’Alsace** (2021), Martinique et Guyane (collectivités uniques).",
+              "notion": "ct.statuts-particuliers"
+            },
+            {
+              "type": "author",
+              "name": "Alexis de Tocqueville",
+              "dates": "1805-1859",
+              "work": "De la démocratie en Amérique (1835-1840)",
+              "idea": "Voit dans les institutions communales l’école de la liberté : elles apprennent aux citoyens à faire usage de la liberté et à s’intéresser à la chose publique.",
+              "subjects": [
+                "collectivites",
+                "culture"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "controle",
+          "title": "Approfondissement : compétences et contrôle de légalité",
+          "kind": "deepening",
+          "durationMin": 5,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Qui fait quoi ? Une répartition complexe"
+            },
+            {
+              "type": "table",
+              "caption": "Repères simplifiés",
+              "headers": [
+                "Domaine",
+                "Commune / EPCI",
+                "Département",
+                "Région"
+              ],
+              "rows": [
+                [
+                  "Enseignement",
+                  "Écoles",
+                  "Collèges",
+                  "Lycées"
+                ],
+                [
+                  "Social",
+                  "CCAS, action sociale facultative",
+                  "Chef de file (RSA, APA, ASE)",
+                  "—"
+                ],
+                [
+                  "Transports",
+                  "Mobilité urbaine (AOM)",
+                  "Routes départementales",
+                  "TER, interurbain, scolaire"
+                ],
+                [
+                  "Économie",
+                  "Immobilier d’entreprise (EPCI)",
+                  "Limité depuis NOTRe",
+                  "Chef de file (SRDEII)"
+                ],
+                [
+                  "Urbanisme / aménagement",
+                  "PLU / PLUi",
+                  "—",
+                  "SRADDET"
+                ]
+              ]
+            },
+            {
+              "type": "flow",
+              "title": "Le contrôle de légalité (depuis 1982)",
+              "steps": [
+                {
+                  "label": "Délibération ou arrêté",
+                  "text": "Adopté par la collectivité"
+                },
+                {
+                  "label": "Publication + transmission au préfet",
+                  "text": "Pour les actes soumis à transmission : condition du caractère exécutoire"
+                },
+                {
+                  "label": "Examen par la préfecture",
+                  "text": "Lettre d’observations éventuelle (recours gracieux)"
+                },
+                {
+                  "label": "Déféré préfectoral",
+                  "text": "Saisine du tribunal administratif dans les deux mois ; demande de suspension possible"
+                }
+              ]
+            },
+            {
+              "type": "argument",
+              "thesis": "Le « millefeuille territorial » doit-il être simplifié ?",
+              "arguments": [
+                "Pour : enchevêtrement des compétences, financements croisés, coût et lisibilité pour le citoyen.",
+                "Contre : chaque niveau répond à une échelle pertinente (proximité, solidarité, stratégie) ; les fusions n’ont pas toujours produit les économies attendues.",
+                "Pistes : clarification par blocs, chef de filat, différenciation territoriale (loi 3DS), mutualisations."
+              ],
+              "examples": []
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "text": "Le contrôle de légalité n’est pas une tutelle : le préfet ne peut pas annuler lui-même un acte, il doit saisir le juge administratif."
+            }
+          ]
+        },
+        {
+          "id": "exercices",
+          "title": "Exercices d’application",
+          "kind": "exercises",
+          "durationMin": 5,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ct-match1",
+                "notions": [
+                  "ct.competences"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "match",
+                "pairs": [
+                  {
+                    "left": "Lycées",
+                    "right": "Région"
+                  },
+                  {
+                    "left": "Collèges",
+                    "right": "Département"
+                  },
+                  {
+                    "left": "Écoles élémentaires",
+                    "right": "Commune"
+                  },
+                  {
+                    "left": "Revenu de solidarité active (RSA)",
+                    "right": "Département"
+                  },
+                  {
+                    "left": "Trains régionaux (TER)",
+                    "right": "Région"
+                  }
+                ],
+                "explanation": "Retenez le triptyque écoles / collèges / lycées = commune / département / région."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ct-ord1",
+                "notions": [
+                  "ct.decentralisation"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "order",
+                "instructions": "Classez ces réformes dans l’ordre chronologique.",
+                "items": [
+                  "Loi Defferre (droits et libertés des communes, départements et régions)",
+                  "Révision constitutionnelle sur l’organisation décentralisée de la République",
+                  "Loi MAPTAM (métropoles)",
+                  "Loi NOTRe",
+                  "Loi 3DS"
+                ],
+                "explanation": "1982 → 2003 → 2014 → 2015 → 2022."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ct-fill1",
+                "notions": [
+                  "ct.libre-administration",
+                  "ct.departement"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "fill",
+                "instructions": "Complétez",
+                "text": "Selon l’article [[72]] de la Constitution, les collectivités s’administrent librement par des [[conseils élus]]. Depuis 2015, les conseillers départementaux sont élus en [[binôme|binômes]] dans chaque canton.",
+                "explanation": "Article 72 ; « conseils élus » ; scrutin binominal paritaire."
+              }
+            }
+          ]
+        },
+        {
+          "id": "qcm",
+          "title": "QCM de vérification",
+          "kind": "quiz",
+          "durationMin": 4,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ct-q1",
+                "notions": [
+                  "ct.intercommunalite"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "Une communauté d’agglomération est :",
+                "options": [
+                  "Une collectivité territoriale",
+                  "Un établissement public de coopération intercommunale à fiscalité propre",
+                  "Un service déconcentré de l’État",
+                  "Un syndicat mixte sans fiscalité propre"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Les EPCI ne sont pas des collectivités territoriales ; ils sont régis par le principe de spécialité."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ct-q2",
+                "notions": [
+                  "ct.controle-legalite"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "En cas d’acte illégal d’une commune, le préfet :",
+                "options": [
+                  "L’annule par arrêté",
+                  "Peut le déférer au tribunal administratif",
+                  "Demande au Conseil constitutionnel de statuer",
+                  "Suspend le conseil municipal"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Depuis 1982, le contrôle est juridictionnel : seul le juge peut annuler."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ct-q3",
+                "notions": [
+                  "ct.decentralisation"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "La loi NOTRe de 2015 a notamment :",
+                "options": [
+                  "Créé les régions",
+                  "Supprimé la clause générale de compétence des départements et des régions",
+                  "Supprimé les départements",
+                  "Créé la QPC"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "La clause générale de compétence est conservée par les communes seulement."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ct-q4",
+                "notions": [
+                  "ct.statuts-particuliers"
+                ],
+                "difficulty": 3,
+                "points": 1,
+                "type": "mcq",
+                "question": "Lesquelles sont des collectivités à statut particulier ? (plusieurs réponses)",
+                "options": [
+                  "La Métropole de Lyon",
+                  "La Collectivité de Corse",
+                  "Toulouse Métropole",
+                  "La Ville de Paris"
+                ],
+                "correct": [
+                  0,
+                  1,
+                  3
+                ],
+                "multiple": true,
+                "explanation": "Toulouse Métropole est un EPCI (métropole de droit commun), contrairement à la Métropole de Lyon."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ct-tf1",
+                "notions": [
+                  "ct.libre-administration"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "truefalse",
+                "statement": "Le principe de libre administration permet aux régions d’adopter des lois dans leurs domaines de compétence.",
+                "answer": false,
+                "explanation": "Les collectivités disposent d’un pouvoir réglementaire, pas d’un pouvoir législatif : la France est un État unitaire."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ct-tf2",
+                "notions": [
+                  "ct.occitanie"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "truefalse",
+                "statement": "La région Occitanie compte 13 départements.",
+                "answer": true,
+                "explanation": "Ariège, Aude, Aveyron, Gard, Haute-Garonne, Gers, Hérault, Lot, Lozère, Hautes-Pyrénées, Pyrénées-Orientales, Tarn, Tarn-et-Garonne."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ouvertes",
+          "title": "Question ouverte",
+          "kind": "open",
+          "durationMin": 2,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ct-open1",
+                "notions": [
+                  "ct.competences",
+                  "ct.libre-administration"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "open",
+                "kind": "dissertation",
+                "prompt": "Sujet de dissertation (rédigez seulement l’introduction, 15-20 lignes) : « Décentraliser, est-ce affaiblir l’État ? »",
+                "guidance": "Accroche, définition des termes (décentralisation, État), contexte (de 1982 à 3DS), problématique, annonce d’un plan en deux parties.",
+                "modelAnswer": "Exemple de problématique : la décentralisation, qui transfère des compétences à des collectivités élues, réduit-elle la capacité de l’État à garantir l’unité et l’égalité, ou contribue-t-elle au contraire à le recentrer sur ses missions stratégiques ? Plan possible : I. Une redistribution réelle du pouvoir qui limite l’action de l’État (transferts, libre administration, autonomie financière) ; II. Un État unitaire qui demeure le garant de la cohérence (loi, contrôle de légalité, maîtrise des ressources, péréquation, préfet).",
+                "expectedMinutes": 10
+              }
+            }
+          ]
+        },
+        {
+          "id": "synthese",
+          "title": "Synthèse et échange avec ChatGPT",
+          "kind": "synthesis",
+          "durationMin": 2,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Art. 72 : liste, subsidiarité, libre administration, pas de tutelle / chef de file, préfet ; art. 72-2 : autonomie financière.",
+                "Actes : 1982 (Defferre), 2003-2004, 2014-2015 (MAPTAM, régions, NOTRe), 2022 (3DS).",
+                "Commune : clause générale de compétence ; département : solidarités ; région : économie, transports, lycées.",
+                "EPCI : spécialité et exclusivité ; Métropole de Lyon = collectivité à statut particulier.",
+                "Contrôle de légalité a posteriori : déféré préfectoral au juge administratif."
+              ]
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ct-fc1",
+                "notions": [
+                  "ct.departement"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Trois prestations sociales gérées par le département ?",
+                "back": "RSA, APA, PCH (et l’aide sociale à l’enfance)."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ct-fc2",
+                "notions": [
+                  "ct.decentralisation"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Quelle loi a supprimé la tutelle a priori ?",
+                "back": "La loi du 2 mars 1982 relative aux droits et libertés des communes, des départements et des régions."
+              }
+            },
+            {
+              "type": "chatgpt",
+              "prompt": "« Je prépare l’INET. Donne-moi un cas pratique : une communauté d’agglomération d’Occitanie veut créer un réseau de bus express vers la métropole. Qui est compétent, quels partenaires, quels financements ? Corrige ensuite ma réponse. »"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
