@@ -166,7 +166,7 @@ function BlockView({ block: b, color, exIndex }: { block: Block; color: string; 
               <div
                 key={i}
                 className="rounded-lg px-3 py-2 text-center text-white"
-                style={{ width: `${40 + (60 * i) / Math.max(1, b.levels.length - 1)}%`, background: color, opacity: 1 - i * (0.45 / b.levels.length) }}
+                style={{ width: `${40 + (60 * i) / Math.max(1, b.levels.length - 1)}%`, background: color, filter: `brightness(${1 - i * (0.25 / b.levels.length)})` }}
               >
                 <div className="text-sm font-bold">{l.label}</div>
                 {l.text && <div className="text-xs opacity-90">{inline(l.text)}</div>}

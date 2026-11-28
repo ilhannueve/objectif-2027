@@ -86,7 +86,7 @@ export function grade(ex: Exercise, answer: unknown): GradeResult {
     case 'numeric': {
       const v = typeof answer === 'number' ? answer : parseNumber(String(answer ?? ''));
       if (v === null) return { correct: false, score: 0 };
-      const tol = Math.max(ex.tolerance, 1e-9);
+      const tol = ex.tolerance + 1e-9;
       const ok = Math.abs(v - ex.answer) <= tol;
       return { correct: ok, score: ok ? 1 : 0 };
     }

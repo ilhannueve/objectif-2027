@@ -8,3 +8,4 @@ coverage
 backups/
 *.backup.json
 objectif2027-sauvegarde-*.json
+*.tsbuildinfo
