@@ -1,0 +1,3103 @@
+{
+  "type": "curriculum",
+  "schemaVersion": "1.0",
+  "version": 1,
+  "updatedAt": "2026-11-28",
+  "exams": [
+    {
+      "id": "inet",
+      "name": "Administrateur territorial (INET)",
+      "sector": "public",
+      "priority": 1,
+      "officialUrl": "https://inet.cnfpt.fr/",
+      "programStatus": "a-verifier",
+      "notes": "Priorité absolue. Programme et épreuves à confronter à l’arrêté en vigueur (Légifrance) et aux rapports de jury."
+    },
+    {
+      "id": "insp",
+      "name": "Administrateur de l’État (INSP)",
+      "sector": "public",
+      "priority": 2,
+      "officialUrl": "https://insp.gouv.fr/",
+      "programStatus": "a-verifier"
+    },
+    {
+      "id": "dh",
+      "name": "Directeur d’hôpital (EHESP)",
+      "sector": "public",
+      "priority": 2,
+      "officialUrl": "https://www.ehesp.fr/",
+      "programStatus": "a-verifier"
+    },
+    {
+      "id": "d3s",
+      "name": "Directeur d’établissement sanitaire, social et médico-social (D3S)",
+      "sector": "public",
+      "priority": 3,
+      "officialUrl": "https://www.ehesp.fr/",
+      "programStatus": "a-verifier"
+    },
+    {
+      "id": "it",
+      "name": "Inspecteur du travail",
+      "sector": "public",
+      "priority": 3,
+      "officialUrl": "https://travail-emploi.gouv.fr/",
+      "programStatus": "a-verifier"
+    },
+    {
+      "id": "iass",
+      "name": "Inspecteur de l’action sanitaire et sociale",
+      "sector": "public",
+      "priority": 3,
+      "officialUrl": "https://www.ehesp.fr/",
+      "programStatus": "a-verifier"
+    },
+    {
+      "id": "ta-caa",
+      "name": "Magistrat administratif (TA-CAA)",
+      "sector": "public",
+      "priority": 3,
+      "officialUrl": "https://www.conseil-etat.fr/",
+      "programStatus": "a-verifier"
+    },
+    {
+      "id": "crc",
+      "name": "Magistrat financier (chambres régionales des comptes)",
+      "sector": "public",
+      "priority": 3,
+      "officialUrl": "https://www.ccomptes.fr/",
+      "programStatus": "a-verifier"
+    },
+    {
+      "id": "assemblees",
+      "name": "Administrateur du Sénat / de l’Assemblée nationale",
+      "sector": "public",
+      "priority": 3,
+      "officialUrl": "https://www.senat.fr/",
+      "programStatus": "a-verifier"
+    },
+    {
+      "id": "dsp",
+      "name": "Directeur des services pénitentiaires",
+      "sector": "public",
+      "priority": 3,
+      "officialUrl": "https://www.enap.justice.fr/",
+      "programStatus": "a-verifier"
+    },
+    {
+      "id": "dpip",
+      "name": "Directeur pénitentiaire d’insertion et de probation",
+      "sector": "public",
+      "priority": 3,
+      "officialUrl": "https://www.enap.justice.fr/",
+      "programStatus": "a-verifier"
+    },
+    {
+      "id": "attache",
+      "name": "Attaché territorial (autre concours A)",
+      "sector": "public",
+      "priority": 4,
+      "officialUrl": "https://www.cnfpt.fr/",
+      "programStatus": "a-verifier"
+    },
+    {
+      "id": "ira",
+      "name": "Attaché d’administration de l’État (IRA)",
+      "sector": "public",
+      "priority": 4,
+      "officialUrl": "https://www.fonction-publique.gouv.fr/",
+      "programStatus": "a-verifier"
+    },
+    {
+      "id": "tage-mage",
+      "name": "TAGE MAGE",
+      "sector": "prive",
+      "priority": 2,
+      "officialUrl": "https://www.tagemage.fr/",
+      "programStatus": "a-verifier",
+      "notes": "6 sous-tests de 15 questions (calcul, conditions minimales, compréhension, expression, raisonnement, logique), score sur 600 selon les sources consultées en novembre 2026 ; barème des réponses fausses à vérifier."
+    },
+    {
+      "id": "score-iae",
+      "name": "Score IAE Message",
+      "sector": "prive",
+      "priority": 2,
+      "officialUrl": "https://www.iae-message.fr/",
+      "programStatus": "a-verifier",
+      "notes": "4 épreuves QCM notées chacune sur 100 (culture générale économique et managériale ; compréhension et expression écrite en français ; raisonnement logique et numérique ; anglais), d’après des sources de préparation — à confirmer sur le site officiel."
+    },
+    {
+      "id": "toeic",
+      "name": "TOEIC Listening & Reading",
+      "sector": "prive",
+      "priority": 2,
+      "officialUrl": "https://www.etsglobal.org/",
+      "programStatus": "a-verifier",
+      "notes": "200 questions, 2 h, 7 parties, score de 10 à 990."
+    },
+    {
+      "id": "ast",
+      "name": "Admissions parallèles en école de commerce",
+      "sector": "prive",
+      "priority": 3,
+      "programStatus": "a-verifier",
+      "notes": "Concours Passerelle, Tremplin, admissions sur titre (TBS Education, Montpellier Business School en Occitanie)."
+    },
+    {
+      "id": "master",
+      "name": "Masters universitaires (Mon Master)",
+      "sector": "prive",
+      "priority": 3,
+      "officialUrl": "https://www.monmaster.gouv.fr/",
+      "programStatus": "a-verifier"
+    },
+    {
+      "id": "iae",
+      "name": "IAE (Toulouse, Montpellier…)",
+      "sector": "prive",
+      "priority": 3,
+      "programStatus": "a-verifier"
+    },
+    {
+      "id": "entretien",
+      "name": "Entretiens de motivation",
+      "sector": "prive",
+      "priority": 3,
+      "programStatus": "a-verifier"
+    },
+    {
+      "id": "dossier",
+      "name": "Dossiers de candidature",
+      "sector": "prive",
+      "priority": 3,
+      "programStatus": "a-verifier"
+    }
+  ],
+  "subjects": [
+    {
+      "id": "microeconomie",
+      "name": "Microéconomie",
+      "color": "#5189D5",
+      "group": "economie",
+      "chapters": [
+        {
+          "id": "micro.marche",
+          "name": "Marché et prix",
+          "notions": [
+            {
+              "id": "micro.offre-demande",
+              "name": "Offre, demande et équilibre",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "crc",
+                "assemblees",
+                "score-iae",
+                "ast",
+                "master",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "micro.elasticite",
+              "name": "Élasticités",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "crc",
+                "assemblees",
+                "score-iae",
+                "ast",
+                "master",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "micro.surplus",
+              "name": "Surplus et efficacité",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "crc",
+                "assemblees",
+                "score-iae",
+                "ast",
+                "master",
+                "attache",
+                "ira"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "micro.defaillances",
+          "name": "Défaillances de marché",
+          "notions": [
+            {
+              "id": "micro.externalites",
+              "name": "Externalités",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "crc",
+                "assemblees",
+                "score-iae",
+                "ast",
+                "master",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "micro.biens-publics",
+              "name": "Biens publics et biens communs",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "crc",
+                "assemblees",
+                "score-iae",
+                "ast",
+                "master",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "micro.asymetrie",
+              "name": "Asymétries d’information",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "crc",
+                "assemblees",
+                "score-iae",
+                "ast",
+                "master",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "micro.concurrence-imparfaite",
+              "name": "Monopole et concurrence imparfaite",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "crc",
+                "assemblees",
+                "score-iae",
+                "ast",
+                "master",
+                "attache",
+                "ira"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "macroeconomie",
+      "name": "Macroéconomie",
+      "color": "#5189D5",
+      "group": "economie",
+      "chapters": [
+        {
+          "id": "macro.agregats",
+          "name": "Production et agrégats",
+          "notions": [
+            {
+              "id": "eco.pib",
+              "name": "PIB et ses trois approches",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "crc",
+                "assemblees",
+                "score-iae",
+                "ast",
+                "master",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "eco.va",
+              "name": "Valeur ajoutée",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "crc",
+                "assemblees",
+                "score-iae",
+                "ast",
+                "master",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "eco.nominal-reel",
+              "name": "PIB nominal, PIB réel et déflateur",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "crc",
+                "assemblees",
+                "score-iae",
+                "ast",
+                "master",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "eco.pib-habitant-ppa",
+              "name": "PIB par habitant et parités de pouvoir d’achat",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "crc",
+                "assemblees",
+                "score-iae",
+                "ast",
+                "master",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "eco.limites-pib",
+              "name": "Limites du PIB et indicateurs alternatifs",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "crc",
+                "assemblees",
+                "score-iae",
+                "ast",
+                "master",
+                "attache",
+                "ira",
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira",
+                "score-iae",
+                "ast",
+                "entretien"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "macro.croissance",
+          "name": "Croissance économique",
+          "notions": [
+            {
+              "id": "eco.croissance",
+              "name": "Croissance économique et taux de croissance",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "crc",
+                "assemblees",
+                "score-iae",
+                "ast",
+                "master",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "eco.facteurs-croissance",
+              "name": "Facteurs de production et productivité globale des facteurs",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "crc",
+                "assemblees",
+                "score-iae",
+                "ast",
+                "master",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "eco.theories-croissance",
+              "name": "Théories de la croissance (Solow, croissance endogène)",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "crc",
+                "assemblees",
+                "score-iae",
+                "ast",
+                "master",
+                "attache",
+                "ira"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "macro.politiques",
+          "name": "Politiques macroéconomiques",
+          "notions": [
+            {
+              "id": "macro.inflation",
+              "name": "Inflation et politique monétaire",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "crc",
+                "assemblees",
+                "score-iae",
+                "ast",
+                "master",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "macro.chomage",
+              "name": "Chômage",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "crc",
+                "assemblees",
+                "score-iae",
+                "ast",
+                "master",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "macro.politique-budgetaire",
+              "name": "Politique budgétaire et multiplicateur",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "crc",
+                "assemblees",
+                "score-iae",
+                "ast",
+                "master",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "macro.bce",
+              "name": "BCE et zone euro",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "crc",
+                "assemblees",
+                "score-iae",
+                "ast",
+                "master",
+                "attache",
+                "ira"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "theories-economiques",
+      "name": "Théories économiques",
+      "color": "#5189D5",
+      "group": "economie",
+      "chapters": [
+        {
+          "id": "theo.courants",
+          "name": "Grands courants",
+          "notions": [
+            {
+              "id": "theo.classiques",
+              "name": "Économistes classiques",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "crc",
+                "assemblees",
+                "score-iae",
+                "ast",
+                "master",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "theo.keynes",
+              "name": "Keynes et le keynésianisme",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "crc",
+                "assemblees",
+                "score-iae",
+                "ast",
+                "master",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "theo.neoclassiques",
+              "name": "Néoclassiques et monétaristes",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "crc",
+                "assemblees",
+                "score-iae",
+                "ast",
+                "master",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "theo.schumpeter",
+              "name": "Schumpeter et l’innovation",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "crc",
+                "assemblees",
+                "score-iae",
+                "ast",
+                "master",
+                "attache",
+                "ira"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "droit-constitutionnel",
+      "name": "Droit constitutionnel",
+      "color": "#9673CE",
+      "group": "droit",
+      "chapters": [
+        {
+          "id": "dc.etat",
+          "name": "L’État",
+          "notions": [
+            {
+              "id": "dc.etat",
+              "name": "L’État : éléments constitutifs et souveraineté",
+              "exams": [
+                "inet",
+                "insp",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "it",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "dc.formes-etat",
+              "name": "État unitaire, fédéral, décentralisé",
+              "exams": [
+                "inet",
+                "insp",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "it",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dc.constitution",
+          "name": "La Constitution",
+          "notions": [
+            {
+              "id": "dc.constitution",
+              "name": "Notion de Constitution",
+              "exams": [
+                "inet",
+                "insp",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "it",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "dc.hierarchie-normes",
+              "name": "Hiérarchie des normes",
+              "exams": [
+                "inet",
+                "insp",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "it",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "dc.bloc-constitutionnalite",
+              "name": "Bloc de constitutionnalité",
+              "exams": [
+                "inet",
+                "insp",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "it",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "dc.controle-constitutionnalite",
+              "name": "Contrôle de constitutionnalité (DC, QPC)",
+              "exams": [
+                "inet",
+                "insp",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "it",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "dc.traites",
+              "name": "Traités, droit de l’UE et contrôle de conventionnalité",
+              "exams": [
+                "inet",
+                "insp",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "it",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "dc.loi-reglement",
+              "name": "Domaine de la loi et du règlement (art. 34 et 37)",
+              "exams": [
+                "inet",
+                "insp",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "it",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dc.ve",
+          "name": "Institutions de la Ve République",
+          "notions": [
+            {
+              "id": "dc.president",
+              "name": "Président de la République",
+              "exams": [
+                "inet",
+                "insp",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "it",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "dc.gouvernement",
+              "name": "Gouvernement et responsabilité",
+              "exams": [
+                "inet",
+                "insp",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "it",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "dc.parlement",
+              "name": "Parlement et procédure législative",
+              "exams": [
+                "inet",
+                "insp",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "it",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "droit-administratif",
+      "name": "Droit administratif",
+      "color": "#9673CE",
+      "group": "droit",
+      "chapters": [
+        {
+          "id": "da.sources",
+          "name": "Sources et légalité",
+          "notions": [
+            {
+              "id": "da.legalite",
+              "name": "Principe de légalité",
+              "exams": [
+                "inet",
+                "insp",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "it",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "da.acte",
+              "name": "Acte administratif unilatéral",
+              "exams": [
+                "inet",
+                "insp",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "it",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "da.contrats",
+              "name": "Contrats administratifs et commande publique",
+              "exams": [
+                "inet",
+                "insp",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "it",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "da.action",
+          "name": "Action administrative",
+          "notions": [
+            {
+              "id": "da.service-public",
+              "name": "Service public et ses lois",
+              "exams": [
+                "inet",
+                "insp",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "it",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "da.police",
+              "name": "Police administrative",
+              "exams": [
+                "inet",
+                "insp",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "it",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "da.responsabilite",
+              "name": "Responsabilité administrative",
+              "exams": [
+                "inet",
+                "insp",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "it",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "da.juge",
+              "name": "Juge administratif et recours",
+              "exams": [
+                "inet",
+                "insp",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "it",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "institutions-administratives",
+      "name": "Institutions administratives",
+      "color": "#9673CE",
+      "group": "droit",
+      "chapters": [
+        {
+          "id": "ia.organisation",
+          "name": "Organisation administrative",
+          "notions": [
+            {
+              "id": "ia.centralisation",
+              "name": "Centralisation, déconcentration, décentralisation",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "ia.prefet",
+              "name": "Le préfet et l’administration territoriale de l’État",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "ia.autorites-independantes",
+              "name": "Autorités administratives indépendantes",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "collectivites-territoriales",
+      "name": "Collectivités territoriales",
+      "color": "#4CAAA8",
+      "group": "collectivites",
+      "chapters": [
+        {
+          "id": "ct.principes",
+          "name": "Principes et histoire",
+          "notions": [
+            {
+              "id": "ct.libre-administration",
+              "name": "Libre administration et principes constitutionnels",
+              "exams": [
+                "inet",
+                "attache",
+                "insp",
+                "crc",
+                "ta-caa"
+              ]
+            },
+            {
+              "id": "ct.decentralisation",
+              "name": "Les étapes de la décentralisation",
+              "exams": [
+                "inet",
+                "attache",
+                "insp",
+                "crc",
+                "ta-caa"
+              ]
+            },
+            {
+              "id": "ct.controle-legalite",
+              "name": "Contrôle de légalité",
+              "exams": [
+                "inet",
+                "attache",
+                "insp",
+                "crc",
+                "ta-caa"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ct.niveaux",
+          "name": "Niveaux de collectivités",
+          "notions": [
+            {
+              "id": "ct.commune",
+              "name": "La commune",
+              "exams": [
+                "inet",
+                "attache",
+                "insp",
+                "crc",
+                "ta-caa"
+              ]
+            },
+            {
+              "id": "ct.departement",
+              "name": "Le département",
+              "exams": [
+                "inet",
+                "attache",
+                "insp",
+                "crc",
+                "ta-caa"
+              ]
+            },
+            {
+              "id": "ct.region",
+              "name": "La région",
+              "exams": [
+                "inet",
+                "attache",
+                "insp",
+                "crc",
+                "ta-caa"
+              ]
+            },
+            {
+              "id": "ct.intercommunalite",
+              "name": "L’intercommunalité (EPCI)",
+              "exams": [
+                "inet",
+                "attache",
+                "insp",
+                "crc",
+                "ta-caa"
+              ]
+            },
+            {
+              "id": "ct.statuts-particuliers",
+              "name": "Collectivités à statut particulier et outre-mer",
+              "exams": [
+                "inet",
+                "attache",
+                "insp",
+                "crc",
+                "ta-caa"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ct.competences",
+          "name": "Compétences",
+          "notions": [
+            {
+              "id": "ct.competences",
+              "name": "Répartition des compétences",
+              "exams": [
+                "inet",
+                "attache",
+                "insp",
+                "crc",
+                "ta-caa"
+              ]
+            },
+            {
+              "id": "ct.occitanie",
+              "name": "La région Occitanie et ses territoires",
+              "exams": [
+                "inet",
+                "attache"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finances-publiques",
+      "name": "Finances publiques",
+      "color": "#D77878",
+      "group": "finances",
+      "chapters": [
+        {
+          "id": "fp.agregats",
+          "name": "Agrégats",
+          "notions": [
+            {
+              "id": "fp.apu",
+              "name": "Périmètre des administrations publiques",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "fp.recettes",
+              "name": "Recettes publiques et prélèvements obligatoires",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "fp.depenses",
+              "name": "Dépenses publiques",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "fp.deficit",
+              "name": "Solde public : effectif, primaire, structurel",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "fp.dette",
+              "name": "Dette publique et sa dynamique",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fp.cadre",
+          "name": "Cadre juridique",
+          "notions": [
+            {
+              "id": "fp.lolf",
+              "name": "LOLF et budget de l’État",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "fp.regles-ue",
+              "name": "Règles budgétaires européennes",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "fp.principes",
+              "name": "Principes budgétaires",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "fp.lfss",
+              "name": "Lois de financement de la sécurité sociale",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finances-locales",
+      "name": "Finances locales",
+      "color": "#D77878",
+      "group": "finances",
+      "chapters": [
+        {
+          "id": "fl.budget",
+          "name": "Budget local",
+          "notions": [
+            {
+              "id": "fl.budget-local",
+              "name": "Budget local : sections et équilibre",
+              "exams": [
+                "inet",
+                "attache",
+                "insp",
+                "crc",
+                "ta-caa"
+              ]
+            },
+            {
+              "id": "fl.fiscalite",
+              "name": "Fiscalité locale",
+              "exams": [
+                "inet",
+                "attache",
+                "insp",
+                "crc",
+                "ta-caa"
+              ]
+            },
+            {
+              "id": "fl.dotations",
+              "name": "Dotations et péréquation",
+              "exams": [
+                "inet",
+                "attache",
+                "insp",
+                "crc",
+                "ta-caa"
+              ]
+            },
+            {
+              "id": "fl.emprunt",
+              "name": "Emprunt et règle d’or locale",
+              "exams": [
+                "inet",
+                "attache",
+                "insp",
+                "crc",
+                "ta-caa"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture-generale",
+      "name": "Culture générale",
+      "color": "#C49B4C",
+      "group": "culture",
+      "chapters": [
+        {
+          "id": "cg.politique",
+          "name": "Démocratie et État",
+          "notions": [
+            {
+              "id": "cg.democratie",
+              "name": "Démocratie : origines et formes",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira",
+                "score-iae",
+                "ast",
+                "entretien"
+              ]
+            },
+            {
+              "id": "cg.citoyennete",
+              "name": "Citoyenneté",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira",
+                "score-iae",
+                "ast",
+                "entretien"
+              ]
+            },
+            {
+              "id": "cg.etat-de-droit",
+              "name": "État de droit",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira",
+                "score-iae",
+                "ast",
+                "entretien"
+              ]
+            },
+            {
+              "id": "cg.separation-pouvoirs",
+              "name": "Séparation des pouvoirs",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira",
+                "score-iae",
+                "ast",
+                "entretien"
+              ]
+            },
+            {
+              "id": "cg.crise-democratie",
+              "name": "Défiance et renouvellement démocratique",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira",
+                "score-iae",
+                "ast",
+                "entretien"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cg.societe",
+          "name": "Grands enjeux",
+          "notions": [
+            {
+              "id": "cg.laicite",
+              "name": "Laïcité",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira",
+                "score-iae",
+                "ast",
+                "entretien"
+              ]
+            },
+            {
+              "id": "cg.ecologie",
+              "name": "Transition écologique",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira",
+                "score-iae",
+                "ast",
+                "entretien"
+              ]
+            },
+            {
+              "id": "cg.numerique",
+              "name": "Numérique et société",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira",
+                "score-iae",
+                "ast",
+                "entretien"
+              ]
+            },
+            {
+              "id": "cg.travail",
+              "name": "Travail et emploi",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira",
+                "score-iae",
+                "ast",
+                "entretien"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "histoire-contemporaine",
+      "name": "Histoire contemporaine",
+      "color": "#C49B4C",
+      "group": "culture",
+      "chapters": [
+        {
+          "id": "hc.france",
+          "name": "France depuis 1789",
+          "notions": [
+            {
+              "id": "hc.republiques",
+              "name": "Les Républiques françaises",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira",
+                "score-iae",
+                "ast",
+                "entretien"
+              ]
+            },
+            {
+              "id": "hc.etat-providence",
+              "name": "Naissance de l’État-providence",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira",
+                "score-iae",
+                "ast",
+                "entretien"
+              ]
+            },
+            {
+              "id": "hc.construction-europeenne",
+              "name": "Construction européenne",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira",
+                "score-iae",
+                "ast",
+                "entretien"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sociologie",
+      "name": "Sociologie",
+      "color": "#7F9A55",
+      "group": "societe",
+      "chapters": [
+        {
+          "id": "soc.base",
+          "name": "Fondamentaux",
+          "notions": [
+            {
+              "id": "soc.classiques",
+              "name": "Durkheim, Weber, Bourdieu",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira",
+                "score-iae",
+                "ast",
+                "entretien"
+              ]
+            },
+            {
+              "id": "soc.inegalites",
+              "name": "Inégalités et mobilité sociale",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira",
+                "score-iae",
+                "ast",
+                "entretien"
+              ]
+            },
+            {
+              "id": "soc.lien-social",
+              "name": "Lien social et intégration",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira",
+                "score-iae",
+                "ast",
+                "entretien"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politiques-publiques",
+      "name": "Politiques publiques",
+      "color": "#4CAAA8",
+      "group": "collectivites",
+      "chapters": [
+        {
+          "id": "pp.cycle",
+          "name": "Analyse des politiques",
+          "notions": [
+            {
+              "id": "pp.cycle",
+              "name": "Cycle d’une politique publique",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "pp.evaluation",
+              "name": "Évaluation des politiques publiques",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "pp.logement",
+              "name": "Logement et urbanisme",
+              "exams": [
+                "inet",
+                "attache",
+                "insp",
+                "crc",
+                "ta-caa"
+              ]
+            },
+            {
+              "id": "pp.education",
+              "name": "Éducation et formation",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "management-public",
+      "name": "Management public",
+      "color": "#8395AC",
+      "group": "methodo",
+      "chapters": [
+        {
+          "id": "mp.base",
+          "name": "Management des organisations publiques",
+          "notions": [
+            {
+              "id": "mp.npm",
+              "name": "Nouveau management public",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "mp.rh",
+              "name": "Gestion des ressources humaines publiques",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "mp.projet",
+              "name": "Conduite de projet et du changement",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "mp.performance",
+              "name": "Pilotage de la performance",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "union-europeenne",
+      "name": "Union européenne",
+      "color": "#9673CE",
+      "group": "droit",
+      "chapters": [
+        {
+          "id": "ue.institutions",
+          "name": "Institutions et politiques",
+          "notions": [
+            {
+              "id": "ue.institutions",
+              "name": "Institutions de l’UE",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "ue.droit",
+              "name": "Primauté et effet direct",
+              "exams": [
+                "inet",
+                "insp",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "it",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "ue.politiques",
+              "name": "Grandes politiques européennes",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "relations-internationales",
+      "name": "Relations internationales",
+      "color": "#C49B4C",
+      "group": "culture",
+      "chapters": [
+        {
+          "id": "ri.base",
+          "name": "Monde contemporain",
+          "notions": [
+            {
+              "id": "ri.multilateralisme",
+              "name": "Multilatéralisme et ONU",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira",
+                "score-iae",
+                "ast",
+                "entretien"
+              ]
+            },
+            {
+              "id": "ri.geopolitique",
+              "name": "Grands enjeux géopolitiques",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira",
+                "score-iae",
+                "ast",
+                "entretien"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "droit-du-travail",
+      "name": "Droit du travail",
+      "color": "#7F9A55",
+      "group": "societe",
+      "chapters": [
+        {
+          "id": "dt.base",
+          "name": "Relations de travail",
+          "notions": [
+            {
+              "id": "dt.contrat",
+              "name": "Contrat de travail",
+              "exams": [
+                "it",
+                "dpip",
+                "d3s"
+              ]
+            },
+            {
+              "id": "dt.dialogue-social",
+              "name": "Dialogue social et négociation collective",
+              "exams": [
+                "it",
+                "inet",
+                "dh"
+              ]
+            },
+            {
+              "id": "dt.sante-securite",
+              "name": "Santé et sécurité au travail",
+              "exams": [
+                "it",
+                "dh",
+                "d3s"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sante-protection-sociale",
+      "name": "Santé et protection sociale",
+      "color": "#7F9A55",
+      "group": "societe",
+      "chapters": [
+        {
+          "id": "sps.base",
+          "name": "Système de santé et protection sociale",
+          "notions": [
+            {
+              "id": "sps.securite-sociale",
+              "name": "Organisation de la sécurité sociale",
+              "exams": [
+                "dh",
+                "d3s",
+                "iass",
+                "inet",
+                "insp"
+              ]
+            },
+            {
+              "id": "sps.hopital",
+              "name": "Organisation hospitalière",
+              "exams": [
+                "dh",
+                "d3s"
+              ]
+            },
+            {
+              "id": "sps.action-sociale",
+              "name": "Action sociale et médico-sociale",
+              "exams": [
+                "d3s",
+                "iass",
+                "inet"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "justice-penitentiaire",
+      "name": "Justice et administration pénitentiaire",
+      "color": "#7F9A55",
+      "group": "societe",
+      "chapters": [
+        {
+          "id": "jp.base",
+          "name": "Justice et peine",
+          "notions": [
+            {
+              "id": "jp.organisation",
+              "name": "Organisation de la justice",
+              "exams": [
+                "dsp",
+                "dpip",
+                "ta-caa"
+              ]
+            },
+            {
+              "id": "jp.peine",
+              "name": "Sens et exécution de la peine",
+              "exams": [
+                "dsp",
+                "dpip"
+              ]
+            },
+            {
+              "id": "jp.probation",
+              "name": "Insertion et probation",
+              "exams": [
+                "dpip",
+                "dsp"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance-entreprise",
+      "name": "Finance d’entreprise",
+      "color": "#5C9BB8",
+      "group": "gestion",
+      "chapters": [
+        {
+          "id": "fe.base",
+          "name": "Analyse financière",
+          "notions": [
+            {
+              "id": "fe.bilan",
+              "name": "Bilan et compte de résultat",
+              "exams": [
+                "ast",
+                "master",
+                "iae",
+                "score-iae"
+              ]
+            },
+            {
+              "id": "fe.rentabilite",
+              "name": "Rentabilité et effet de levier",
+              "exams": [
+                "ast",
+                "master",
+                "iae"
+              ]
+            },
+            {
+              "id": "fe.investissement",
+              "name": "Choix d’investissement (VAN)",
+              "exams": [
+                "ast",
+                "master",
+                "iae"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "comptabilite-gestion",
+      "name": "Comptabilité et gestion",
+      "color": "#5C9BB8",
+      "group": "gestion",
+      "chapters": [
+        {
+          "id": "cpt.base",
+          "name": "Comptabilité",
+          "notions": [
+            {
+              "id": "cpt.partie-double",
+              "name": "Partie double et écritures",
+              "exams": [
+                "ast",
+                "master",
+                "iae"
+              ]
+            },
+            {
+              "id": "cpt.couts",
+              "name": "Calcul des coûts",
+              "exams": [
+                "ast",
+                "master",
+                "iae",
+                "dh"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mathematiques",
+      "name": "Mathématiques",
+      "color": "#E6A14E",
+      "group": "logique",
+      "chapters": [
+        {
+          "id": "maths.calcul",
+          "name": "Calcul",
+          "notions": [
+            {
+              "id": "maths.fractions",
+              "name": "Fractions",
+              "exams": [
+                "tage-mage",
+                "score-iae",
+                "ast",
+                "master",
+                "iae"
+              ]
+            },
+            {
+              "id": "maths.pourcentages",
+              "name": "Pourcentages et coefficients multiplicateurs",
+              "exams": [
+                "tage-mage",
+                "score-iae",
+                "ast",
+                "master",
+                "iae",
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "iass",
+                "assemblees",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "maths.proportions",
+              "name": "Proportionnalité et règle de trois",
+              "exams": [
+                "tage-mage",
+                "score-iae",
+                "ast",
+                "master",
+                "iae"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "maths.problemes",
+          "name": "Problèmes",
+          "notions": [
+            {
+              "id": "maths.equations",
+              "name": "Équations et systèmes",
+              "exams": [
+                "tage-mage",
+                "score-iae",
+                "ast",
+                "master",
+                "iae"
+              ]
+            },
+            {
+              "id": "maths.vitesses",
+              "name": "Vitesses, débits, mélanges",
+              "exams": [
+                "tage-mage",
+                "score-iae",
+                "ast",
+                "master",
+                "iae"
+              ]
+            },
+            {
+              "id": "maths.probabilites",
+              "name": "Dénombrement et probabilités",
+              "exams": [
+                "tage-mage",
+                "score-iae",
+                "ast",
+                "master",
+                "iae"
+              ]
+            },
+            {
+              "id": "maths.conditions-minimales",
+              "name": "Conditions minimales",
+              "exams": [
+                "tage-mage"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calcul-mental",
+      "name": "Calcul mental",
+      "color": "#E6A14E",
+      "group": "logique",
+      "chapters": [
+        {
+          "id": "cm.base",
+          "name": "Automatismes",
+          "notions": [
+            {
+              "id": "cm.automatismes",
+              "name": "Tables, carrés, fractions usuelles",
+              "exams": [
+                "tage-mage",
+                "score-iae",
+                "ast",
+                "master",
+                "iae"
+              ]
+            },
+            {
+              "id": "cm.estimation",
+              "name": "Ordres de grandeur et estimation",
+              "exams": [
+                "tage-mage",
+                "score-iae",
+                "ast",
+                "master",
+                "iae"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "logique",
+      "name": "Logique",
+      "color": "#E6A14E",
+      "group": "logique",
+      "chapters": [
+        {
+          "id": "log.suites",
+          "name": "Suites",
+          "notions": [
+            {
+              "id": "log.suites-arith",
+              "name": "Suites arithmétiques",
+              "exams": [
+                "tage-mage",
+                "score-iae",
+                "ast",
+                "master",
+                "iae"
+              ]
+            },
+            {
+              "id": "log.suites-geo",
+              "name": "Suites géométriques",
+              "exams": [
+                "tage-mage",
+                "score-iae",
+                "ast",
+                "master",
+                "iae"
+              ]
+            },
+            {
+              "id": "log.suites-mixtes",
+              "name": "Suites composées, alternées, différences",
+              "exams": [
+                "tage-mage",
+                "score-iae",
+                "ast",
+                "master",
+                "iae"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "log.raisonnement",
+          "name": "Raisonnement",
+          "notions": [
+            {
+              "id": "log.raisonnement",
+              "name": "Raisonnement déductif",
+              "exams": [
+                "tage-mage",
+                "score-iae",
+                "ast",
+                "master",
+                "iae"
+              ]
+            },
+            {
+              "id": "log.argumentation",
+              "name": "Raisonnement et argumentation (TAGE MAGE)",
+              "exams": [
+                "tage-mage"
+              ]
+            },
+            {
+              "id": "log.visuelle",
+              "name": "Logique visuelle et dominos",
+              "exams": [
+                "tage-mage"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "expression-francaise",
+      "name": "Expression française",
+      "color": "#C27BA0",
+      "group": "francais",
+      "chapters": [
+        {
+          "id": "fr.langue",
+          "name": "Langue",
+          "notions": [
+            {
+              "id": "fr.accords",
+              "name": "Accords du participe passé",
+              "exams": [
+                "score-iae",
+                "tage-mage",
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "fr.homophones",
+              "name": "Homophones grammaticaux",
+              "exams": [
+                "score-iae",
+                "tage-mage"
+              ]
+            },
+            {
+              "id": "fr.vocabulaire",
+              "name": "Vocabulaire et sens des mots",
+              "exams": [
+                "score-iae",
+                "tage-mage"
+              ]
+            },
+            {
+              "id": "fr.connecteurs",
+              "name": "Connecteurs logiques",
+              "exams": [
+                "score-iae",
+                "tage-mage",
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fr.textes",
+          "name": "Textes",
+          "notions": [
+            {
+              "id": "fr.comprehension",
+              "name": "Compréhension de texte",
+              "exams": [
+                "score-iae",
+                "tage-mage",
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "fr.resume",
+              "name": "Résumé et synthèse",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anglais",
+      "name": "Anglais",
+      "color": "#50A88A",
+      "group": "anglais",
+      "chapters": [
+        {
+          "id": "en.grammaire",
+          "name": "Grammaire",
+          "notions": [
+            {
+              "id": "en.present-tenses",
+              "name": "Présent simple et présent continu",
+              "exams": [
+                "toeic",
+                "score-iae",
+                "insp"
+              ]
+            },
+            {
+              "id": "en.past-tenses",
+              "name": "Prétérit et present perfect",
+              "exams": [
+                "toeic",
+                "score-iae",
+                "insp"
+              ]
+            },
+            {
+              "id": "en.prepositions",
+              "name": "Prépositions et collocations",
+              "exams": [
+                "toeic",
+                "score-iae"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "en.vocab",
+          "name": "Vocabulaire",
+          "notions": [
+            {
+              "id": "en.vocab-pro",
+              "name": "Vocabulaire professionnel",
+              "exams": [
+                "toeic",
+                "score-iae",
+                "insp",
+                "ast"
+              ]
+            },
+            {
+              "id": "en.faux-amis",
+              "name": "Faux amis",
+              "exams": [
+                "toeic",
+                "score-iae"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "en.toeic",
+          "name": "Épreuves TOEIC",
+          "notions": [
+            {
+              "id": "en.toeic-listening",
+              "name": "TOEIC Listening (parties 1-4)",
+              "exams": [
+                "toeic"
+              ]
+            },
+            {
+              "id": "en.toeic-part5",
+              "name": "TOEIC partie 5 : phrases incomplètes",
+              "exams": [
+                "toeic"
+              ]
+            },
+            {
+              "id": "en.toeic-part6",
+              "name": "TOEIC partie 6 : textes à compléter",
+              "exams": [
+                "toeic"
+              ]
+            },
+            {
+              "id": "en.toeic-part7",
+              "name": "TOEIC partie 7 : compréhension écrite",
+              "exams": [
+                "toeic",
+                "score-iae"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "methodologie",
+      "name": "Méthodologie des concours",
+      "color": "#8395AC",
+      "group": "methodo",
+      "chapters": [
+        {
+          "id": "meth.dissertation",
+          "name": "Dissertation",
+          "notions": [
+            {
+              "id": "meth.problematique",
+              "name": "Construire une problématique",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "meth.plan",
+              "name": "Construire un plan",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "meth.introduction",
+              "name": "Rédiger introduction et conclusion",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "meth.argumentation",
+              "name": "Argumenter : idée, explication, exemple",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira",
+                "ast"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "meth.notes",
+          "name": "Notes",
+          "notions": [
+            {
+              "id": "meth.note-synthese",
+              "name": "Note de synthèse",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "meth.note-operationnelle",
+              "name": "Note opérationnelle / cas pratique",
+              "exams": [
+                "inet",
+                "attache",
+                "dh",
+                "d3s",
+                "iass"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oraux",
+      "name": "Préparation des oraux",
+      "color": "#8395AC",
+      "group": "methodo",
+      "chapters": [
+        {
+          "id": "oral.base",
+          "name": "Oraux",
+          "notions": [
+            {
+              "id": "oral.presentation",
+              "name": "Présentation de parcours",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira",
+                "entretien",
+                "ast",
+                "master",
+                "iae",
+                "dossier"
+              ]
+            },
+            {
+              "id": "oral.motivation",
+              "name": "Motivation et projet professionnel",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira",
+                "entretien",
+                "ast",
+                "master",
+                "iae",
+                "dossier"
+              ]
+            },
+            {
+              "id": "oral.mise-situation",
+              "name": "Mises en situation",
+              "exams": [
+                "inet",
+                "insp",
+                "dh",
+                "d3s",
+                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira",
+                "entretien",
+                "ast",
+                "master",
+                "iae",
+                "dossier"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "revision",
+      "name": "Révisions",
+      "color": "#8E7CC3",
+      "group": "revision",
+      "chapters": []
+    }
+  ],
+  "tracks": [
+    {
+      "id": "tage-mage",
+      "name": "Parcours TAGE MAGE",
+      "exam": "tage-mage",
+      "categories": [
+        {
+          "id": "tm-calcul",
+          "name": "Calcul",
+          "subject": "mathematiques",
+          "notions": [
+            "maths.fractions",
+            "maths.pourcentages",
+            "maths.proportions",
+            "maths.equations",
+            "maths.vitesses",
+            "maths.probabilites",
+            "cm.automatismes"
+          ]
+        },
+        {
+          "id": "tm-cm",
+          "name": "Conditions minimales",
+          "subject": "mathematiques",
+          "notions": [
+            "maths.conditions-minimales"
+          ]
+        },
+        {
+          "id": "tm-comprehension",
+          "name": "Compréhension de textes",
+          "subject": "expression-francaise",
+          "notions": [
+            "fr.comprehension"
+          ]
+        },
+        {
+          "id": "tm-expression",
+          "name": "Expression",
+          "subject": "expression-francaise",
+          "notions": [
+            "fr.accords",
+            "fr.homophones",
+            "fr.vocabulaire",
+            "fr.connecteurs"
+          ]
+        },
+        {
+          "id": "tm-raisonnement",
+          "name": "Raisonnement et argumentation",
+          "subject": "logique",
+          "notions": [
+            "log.argumentation",
+            "log.raisonnement"
+          ]
+        },
+        {
+          "id": "tm-logique",
+          "name": "Logique",
+          "subject": "logique",
+          "notions": [
+            "log.suites-arith",
+            "log.suites-geo",
+            "log.suites-mixtes",
+            "log.visuelle"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iae-message",
+      "name": "Parcours Score IAE Message",
+      "exam": "score-iae",
+      "categories": [
+        {
+          "id": "iae-cg",
+          "name": "Culture générale, économique et managériale",
+          "subject": "culture-generale",
+          "notions": [
+            "eco.pib",
+            "eco.croissance",
+            "cg.democratie",
+            "macro.bce",
+            "fe.bilan"
+          ]
+        },
+        {
+          "id": "iae-francais",
+          "name": "Compréhension et expression écrite en français",
+          "subject": "expression-francaise",
+          "notions": [
+            "fr.comprehension",
+            "fr.accords",
+            "fr.homophones",
+            "fr.vocabulaire",
+            "fr.connecteurs"
+          ]
+        },
+        {
+          "id": "iae-raisonnement",
+          "name": "Raisonnement logique et numérique",
+          "subject": "logique",
+          "notions": [
+            "log.suites-arith",
+            "log.suites-geo",
+            "log.raisonnement",
+            "maths.pourcentages",
+            "maths.proportions"
+          ]
+        },
+        {
+          "id": "iae-anglais",
+          "name": "Anglais",
+          "subject": "anglais",
+          "notions": [
+            "en.present-tenses",
+            "en.past-tenses",
+            "en.prepositions",
+            "en.vocab-pro",
+            "en.toeic-part7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toeic",
+      "name": "Parcours TOEIC",
+      "exam": "toeic",
+      "categories": [
+        {
+          "id": "toeic-l",
+          "name": "Listening (photos, questions-réponses, conversations, exposés)",
+          "subject": "anglais",
+          "notions": [
+            "en.toeic-listening"
+          ]
+        },
+        {
+          "id": "toeic-5",
+          "name": "Partie 5 — phrases incomplètes",
+          "subject": "anglais",
+          "notions": [
+            "en.toeic-part5",
+            "en.present-tenses",
+            "en.past-tenses",
+            "en.prepositions"
+          ]
+        },
+        {
+          "id": "toeic-6",
+          "name": "Partie 6 — textes à compléter",
+          "subject": "anglais",
+          "notions": [
+            "en.toeic-part6"
+          ]
+        },
+        {
+          "id": "toeic-7",
+          "name": "Partie 7 — compréhension écrite",
+          "subject": "anglais",
+          "notions": [
+            "en.toeic-part7",
+            "en.vocab-pro"
+          ]
+        }
+      ]
+    }
+  ]
+}

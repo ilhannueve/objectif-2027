@@ -1,0 +1,613 @@
+{
+  "$ref": "#/definitions/Progress",
+  "definitions": {
+    "Progress": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "const": "progress"
+        },
+        "schemaVersion": {
+          "type": "string"
+        },
+        "exportedAt": {
+          "type": "string"
+        },
+        "settings": {
+          "type": "object",
+          "properties": {
+            "theme": {
+              "type": "string",
+              "enum": [
+                "clair",
+                "sombre",
+                "systeme"
+              ],
+              "default": "systeme"
+            },
+            "fontScale": {
+              "type": "number",
+              "minimum": 0.8,
+              "maximum": 1.6,
+              "default": 1
+            },
+            "mode": {
+              "type": "string",
+              "enum": [
+                "minimum",
+                "normal",
+                "intensif"
+              ],
+              "default": "normal"
+            },
+            "startDate": {
+              "type": "string",
+              "description": "Date ISO (AAAA-MM-JJ) du début de la préparation"
+            },
+            "weeklyPlan": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "subject": {
+                      "type": "string"
+                    },
+                    "minutes": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "label": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "subject",
+                    "minutes"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "minItems": 7,
+              "maxItems": 7,
+              "description": "Index 0 = lundi"
+            },
+            "autoStartTimer": {
+              "type": "boolean",
+              "default": true
+            },
+            "pauseReminderMin": {
+              "type": "number",
+              "minimum": 0,
+              "default": 50
+            },
+            "includeSaturday": {
+              "type": "boolean",
+              "default": true
+            }
+          },
+          "required": [
+            "startDate",
+            "weeklyPlan"
+          ],
+          "additionalProperties": false
+        },
+        "sessions": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "sessionId": {
+                "type": "string"
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "non-commencee",
+                  "en-cours",
+                  "terminee"
+                ]
+              },
+              "lastPageIndex": {
+                "type": "integer",
+                "minimum": 0,
+                "default": 0
+              },
+              "visitedPages": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "default": []
+              },
+              "startedAt": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "default": null
+              },
+              "completedAt": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "default": null
+              },
+              "completions": {
+                "type": "integer",
+                "minimum": 0,
+                "default": 0
+              },
+              "prerequisiteOverride": {
+                "type": "boolean",
+                "default": false
+              },
+              "difficulty": {
+                "type": "string",
+                "description": "Difficulté exprimée par l’utilisateur"
+              },
+              "contentVersion": {
+                "type": "integer"
+              }
+            },
+            "required": [
+              "sessionId",
+              "status"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "notions": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "notionId": {
+                "type": "string"
+              },
+              "level": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 3,
+                "description": "0 non étudié, 1 compris avec assistance, 2 expliqué sans assistance, 3 maîtrisé et applicable"
+              },
+              "consulted": {
+                "type": "boolean",
+                "default": false
+              },
+              "reviewStage": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 5,
+                "default": 0,
+                "description": "Index dans [J+1, J+3, J+7, J+15, J+30]"
+              },
+              "nextReview": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "default": null
+              },
+              "lastReviewed": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "default": null
+              },
+              "history": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "at": {
+                      "type": "number"
+                    },
+                    "level": {
+                      "type": "number"
+                    },
+                    "source": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "at",
+                    "level",
+                    "source"
+                  ],
+                  "additionalProperties": false
+                },
+                "default": []
+              }
+            },
+            "required": [
+              "notionId",
+              "level"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "timeEntries": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "start": {
+                "type": "number",
+                "description": "Horodatage ms"
+              },
+              "end": {
+                "type": "number"
+              },
+              "seconds": {
+                "type": "number",
+                "minimum": 0
+              },
+              "sessionId": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "pageId": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "subject": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "manual": {
+                "type": "boolean",
+                "default": false
+              },
+              "note": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "start",
+              "end",
+              "seconds",
+              "sessionId",
+              "pageId",
+              "subject"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "attempts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "exerciseId": {
+                "type": "string"
+              },
+              "sessionId": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "pageId": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "subject": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "notions": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "default": []
+              },
+              "type": {
+                "type": "string"
+              },
+              "answer": {},
+              "correct": {
+                "type": [
+                  "boolean",
+                  "null"
+                ],
+                "description": "null pour les réponses ouvertes (non évaluées automatiquement)"
+              },
+              "score": {
+                "anyOf": [
+                  {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "at": {
+                "type": "number"
+              },
+              "context": {
+                "type": "string",
+                "enum": [
+                  "seance",
+                  "revision",
+                  "examen"
+                ],
+                "default": "seance"
+              }
+            },
+            "required": [
+              "id",
+              "exerciseId",
+              "sessionId",
+              "pageId",
+              "subject",
+              "type",
+              "correct",
+              "score",
+              "at"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "errors": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "at": {
+                "type": "number"
+              },
+              "exerciseId": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "subject": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "notions": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "default": []
+              },
+              "text": {
+                "type": "string"
+              },
+              "resolved": {
+                "type": "boolean",
+                "default": false
+              }
+            },
+            "required": [
+              "id",
+              "at",
+              "exerciseId",
+              "subject",
+              "text"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "applications": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "eventId": {
+                "type": "string"
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "a-etudier",
+                  "interesse",
+                  "inscrit",
+                  "dossier-envoye",
+                  "admissible",
+                  "admis",
+                  "abandonne"
+                ]
+              },
+              "note": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "eventId",
+              "status"
+            ],
+            "additionalProperties": false
+          },
+          "default": {}
+        },
+        "calendarOverrides": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[a-z0-9][a-z0-9._-]*$"
+              },
+              "exam": {
+                "type": "string"
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "sector": {
+                "type": "string",
+                "enum": [
+                  "public",
+                  "prive"
+                ]
+              },
+              "priority": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 5,
+                "default": 3
+              },
+              "registrationOpen": {
+                "type": "string"
+              },
+              "registrationClose": {
+                "type": "string"
+              },
+              "examDates": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "label": {
+                      "type": "string"
+                    },
+                    "date": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "label",
+                    "date"
+                  ],
+                  "additionalProperties": false
+                },
+                "default": []
+              },
+              "dateStatus": {
+                "type": "string",
+                "enum": [
+                  "confirmee",
+                  "estimation",
+                  "inconnue"
+                ]
+              },
+              "conditions": {
+                "type": "string"
+              },
+              "location": {
+                "type": "string"
+              },
+              "officialUrl": {
+                "type": "string",
+                "format": "uri"
+              },
+              "lastVerified": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "default": null
+              },
+              "notes": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "exam",
+              "name",
+              "sector",
+              "dateStatus"
+            ],
+            "additionalProperties": false
+          },
+          "default": []
+        },
+        "rewards": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "at": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "id",
+              "at"
+            ],
+            "additionalProperties": false
+          },
+          "default": []
+        },
+        "lastLocation": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "sessionId": {
+                  "type": "string"
+                },
+                "pageIndex": {
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "sessionId",
+                "pageIndex"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "type",
+        "schemaVersion",
+        "settings",
+        "sessions",
+        "notions",
+        "timeEntries",
+        "attempts",
+        "errors"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Objectif 2027 — export de progression"
+}

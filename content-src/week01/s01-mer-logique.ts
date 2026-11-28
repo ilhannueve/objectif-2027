@@ -1,0 +1,70 @@
+import { session, page, p, ul, def, tip, warn, exam, ex, formula, table, gpt, X } from '../helpers';
+
+export const s01MerLogique = session({
+  id: 's01-mer-logique',
+  week: 1,
+  day: 3,
+  order: 2,
+  subject: 'logique',
+  track: 'tage-mage',
+  title: 'Logique — Suites numériques et raisonnement',
+  summary: 'Repérer rapidement la loi d’une suite (arithmétique, géométrique, différences, alternée, composée) et raisonner par déduction.',
+  durationMin: 30,
+  notions: ['log.suites-arith', 'log.suites-geo', 'log.suites-mixtes', 'log.raisonnement'],
+  exams: ['tage-mage', 'score-iae'],
+  sources: [{ label: 'Site officiel du TAGE MAGE', url: 'https://www.tagemage.fr/', kind: 'officiel', verified: false }],
+  pages: [
+    page('intro', 'Une méthode plutôt que de l’intuition', 'intro', 2, [
+      p(`Les suites logiques figurent au sous-test Logique du TAGE MAGE et dans l’épreuve de raisonnement du Score IAE Message. Elles semblent relever du « don », mais une **méthode systématique** permet de trouver la loi dans la grande majorité des cas en moins d’une minute.`),
+      exam(`Ordre de test conseillé : 1) écarts (différences) ; 2) rapports ; 3) différences des différences ; 4) deux suites alternées ; 5) carrés, cubes, nombres premiers ; 6) combinaisons des termes précédents.`),
+    ]),
+    page('arith', 'Leçon : suites arithmétiques', 'lesson', 5, [
+      def('Suite arithmétique', `Suite où l’on passe d’un terme au suivant en **ajoutant** toujours le même nombre r, appelé raison : u(n+1) = u(n) + r.`, 'log.suites-arith'),
+      formula('u(n) = u(0) + n × r', `Somme de termes consécutifs : nombre de termes × (premier + dernier) / 2.`),
+      ex(`3, 7, 11, 15, … : raison 4. Le terme suivant est 19 ; le 10e terme (en partant de u(1) = 3) vaut 3 + 9 × 4 = **39**.`),
+      ex(`Somme 1 + 2 + … + 100 = 100 × (1 + 100) / 2 = **5 050** (méthode attribuée à Gauss enfant).`, 'Somme rapide'),
+      X.num('lg-num1', ['log.suites-arith'], `Complétez : 52, 45, 38, 31, ?`, 24, `Raison −7 : 31 − 7 = **24**.`, { difficulty: 1 }),
+    ]),
+    page('geo', 'Leçon : suites géométriques', 'lesson', 5, [
+      def('Suite géométrique', `Suite où l’on passe d’un terme au suivant en **multipliant** toujours par le même nombre q, appelé raison : u(n+1) = u(n) × q.`, 'log.suites-geo'),
+      formula('u(n) = u(0) × qⁿ', `Une évolution de +t % par an est une suite géométrique de raison 1 + t/100 : c’est le lien avec les intérêts composés et la croissance du PIB.`),
+      ex(`2, 6, 18, 54, … : raison 3 → terme suivant **162**. 800, 400, 200, … : raison 1/2 → **100**.`),
+      table(['Puissances utiles', ''], [['2¹⁰', '1 024'], ['3⁵', '243'], ['5⁴', '625'], ['1,1²', '1,21'], ['1,05²', '1,1025']]),
+      X.num('lg-num2', ['log.suites-geo'], `Complétez : 5, 15, 45, 135, ?`, 405, `Raison 3 : 135 × 3 = **405**.`, { difficulty: 1 }),
+    ]),
+    page('mixtes', 'Explications : suites composées et pièges', 'explanation', 6, [
+      def('Différences secondes', `Quand les écarts ne sont pas constants, on calcule les écarts des écarts. Exemple : 2, 5, 10, 17, 26 → écarts 3, 5, 7, 9 (eux-mêmes en suite arithmétique de raison 2) → terme suivant 26 + 11 = **37** (ce sont les carrés plus 1).`, 'log.suites-mixtes'),
+      def('Suites alternées (entrelacées)', `Deux suites distinctes occupent les rangs pairs et impairs. Exemple : 1, 20, 3, 17, 5, 14, ? → impairs 1, 3, 5 (+2) ; pairs 20, 17, 14 (−3) → terme suivant **7**.`, 'log.suites-mixtes'),
+      def('Opérations alternées', `Exemple : 4, 8, 6, 12, 10, 20, ? → alternance « ×2 » puis « −2 » → 20 − 2 = **18**.`, 'log.suites-mixtes'),
+      def('Suites de type Fibonacci', `Chaque terme est la somme des deux précédents : 1, 1, 2, 3, 5, 8, 13, 21, …`, 'log.suites-mixtes'),
+      ul('Carrés : 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144', 'Cubes : 1, 8, 27, 64, 125, 216', 'Nombres premiers : 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37'),
+      warn(`Une suite peut admettre plusieurs lois compatibles avec les premiers termes. Au test, choisissez la loi la plus **simple** qui explique **tous** les termes donnés, et vérifiez-la sur chacun d’eux.`),
+    ]),
+    page('raisonnement', 'Raisonnement déductif', 'mechanisms', 4, [
+      def('Déduction', `Raisonnement qui tire une conclusion **nécessaire** de prémisses admises. Si les prémisses sont vraies et le raisonnement valide, la conclusion est vraie.`, 'log.raisonnement'),
+      ex(`« Tous les agents du service A sont formés au logiciel. Paul n’est pas formé au logiciel. » Conclusion valide : **Paul n’est pas un agent du service A** (contraposée). En revanche, « Marie est formée, donc elle est du service A » est un sophisme (affirmation du conséquent).`),
+      tip(`La **contraposée** de « si A alors B » est « si non-B alors non-A » : elle est toujours équivalente. La **réciproque** (« si B alors A ») ne l’est pas.`),
+      X.mcq('lg-q1', ['log.raisonnement'], `« Si un dossier est complet, il est instruit sous 15 jours. » Le dossier de Léa n’a pas été instruit sous 15 jours. On peut conclure que :`, ['Le dossier de Léa était complet', 'Le dossier de Léa n’était pas complet', 'On ne peut rien conclure', 'Tous les dossiers incomplets sont instruits en plus de 15 jours'], 1, `Contraposée : non instruit sous 15 jours ⇒ non complet.`),
+    ]),
+    page('entrainement', 'Entraînement chronométré', 'exam', 5, [
+      p(`6 suites en 5 minutes. Notez la loi trouvée au brouillon pour chaque suite.`),
+      X.mcq('lg-e1', ['log.suites-mixtes'], `3, 4, 7, 11, 18, 29, ?`, ['40', '45', '47', '50'], 2, `Chaque terme = somme des deux précédents : 18 + 29 = **47**.`),
+      X.mcq('lg-e2', ['log.suites-mixtes'], `1, 4, 9, 16, 25, ?`, ['30', '34', '36', '49'], 2, `Carrés : 6² = **36**.`, 1),
+      X.mcq('lg-e3', ['log.suites-mixtes'], `2, 3, 5, 9, 17, ?`, ['25', '31', '33', '34'], 2, `Écarts 1, 2, 4, 8 → écart suivant 16 : 17 + 16 = **33** (ou u(n+1) = 2u(n) − 1).`),
+      X.mcq('lg-e4', ['log.suites-mixtes'], `10, 30, 12, 36, 14, ?`, ['16', '28', '42', '48'], 2, `Chaque terme de rang pair est le triple du terme qui le précède (10 → 30, 12 → 36, 14 → **42**), et les termes de rang impair augmentent de 2 (10, 12, 14).`, 3),
+      X.mcq('lg-e5', ['log.suites-geo'], `243, 81, 27, 9, ?`, ['1', '3', '4,5', '6'], 1, `Raison 1/3 : 9 / 3 = **3**.`, 1),
+      X.mcq('lg-e6', ['log.suites-mixtes'], `2, 3, 5, 7, 11, 13, ?`, ['15', '16', '17', '19'], 2, `Nombres premiers : le suivant est **17**.`, 1),
+    ], true),
+    page('synthese', 'Synthèse et échange avec ChatGPT', 'synthesis', 3, [
+      ul(
+        'Méthode : écarts → rapports → différences secondes → alternance → carrés/cubes/premiers → combinaisons.',
+        'Arithmétique : + r ; géométrique : × q ; somme arithmétique = n × (premier + dernier) / 2.',
+        'Choisir la loi la plus simple qui explique tous les termes.',
+        'Contraposée valide ; réciproque non valide.',
+      ),
+      X.card('lg-fc1', ['log.suites-mixtes'], 'Que faire si les écarts ne sont pas constants ?', 'Calculer les écarts des écarts, puis tester rapports et suites entrelacées.'),
+      X.card('lg-fc2', ['log.raisonnement'], 'Contraposée de « si A alors B » ?', '« Si non-B alors non-A ».'),
+      gpt(`« Génère 12 suites logiques de difficulté croissante (format TAGE MAGE, 5 propositions), sans les solutions. Après mes réponses, explique pour chacune la loi et le réflexe qui permettait de la trouver vite. »`),
+    ]),
+  ],
+});

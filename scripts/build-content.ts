@@ -1,0 +1,63 @@
+/**
+ * Compile les contenus TypeScript (content-src/) en fichiers JSON pour l'application et pour ChatGPT,
+ * et génère les schémas JSON à partir des schémas zod (src/core/schema.ts).
+ * Usage : npm run content
+ */
+import { writeFileSync, mkdirSync } from 'node:fs';
+import { zodToJsonSchema } from 'zod-to-json-schema';
+import { ContentPackSchema, CurriculumSchema, CalendarPackSchema, ProgressSchema, formatZodError, CONTENT_SCHEMA_VERSION } from '../src/core/schema';
+import { checkPackIntegrity } from '../src/core/merge';
+import { buildWeek01, buildExample } from '../content-src/week01';
+import { curriculum } from '../content-src/curriculum';
+import { calendar } from '../content-src/calendar';
+import { progressExample } from '../content-src/progress-example';
+
+const OUT = new URL('../chatgpt/', import.meta.url);
+mkdirSync(OUT, { recursive: true });
+const write = (name: string, data: unknown) => writeFileSync(new URL(name, OUT), JSON.stringify(data, null, 2) + '\n');
+
+function check<T>(label: string, schema: { safeParse: (d: unknown) => { success: boolean; error?: any; data?: T } }, data: unknown): T {
+  const r = schema.safeParse(data);
+  if (!r.success) {
+    console.error(`✗ ${label} invalide :\n${formatZodError(r.error, 30)}`);
+    process.exit(1);
+  }
+  return r.data as T;
+}
+
+const week = check('WEEK_01', ContentPackSchema, buildWeek01());
+const issues = checkPackIntegrity(week as any);
+if (issues.length) {
+  console.error('✗ WEEK_01 incohérent :\n' + issues.join('\n'));
+  process.exit(1);
+}
+const cur = check('CURRICULUM', CurriculumSchema, curriculum);
+const known = new Set((cur as any).subjects.flatMap((s: any) => s.chapters.flatMap((c: any) => c.notions.map((n: any) => n.id))));
+const subjects = new Set((cur as any).subjects.map((s: any) => s.id));
+const unknown: string[] = [];
+for (const s of (week as any).sessions) {
+  if (!subjects.has(s.subject)) unknown.push(`matière inconnue ${s.subject} (${s.id})`);
+  for (const n of s.notions) if (!known.has(n)) unknown.push(`notion inconnue ${n} (${s.id})`);
+  for (const p of s.pages) for (const b of p.blocks) if (b.type === 'exercise') for (const n of b.exercise.notions) if (!known.has(n)) unknown.push(`notion inconnue ${n} (${b.exercise.id})`);
+}
+if (unknown.length) {
+  console.error('✗ Références au référentiel invalides :\n' + [...new Set(unknown)].join('\n'));
+  process.exit(1);
+}
+check('CALENDAR', CalendarPackSchema, calendar);
+const example = check('CONTENT_EXAMPLE', ContentPackSchema, buildExample());
+check('PROGRESS_EXAMPLE', ProgressSchema, progressExample);
+
+write('WEEK_01.json', week);
+write('CURRICULUM.json', cur);
+write('CALENDAR.json', calendar);
+write('CONTENT_EXAMPLE.json', example);
+write('PROGRESS_EXAMPLE.json', progressExample);
+write('CONTENT_SCHEMA.json', { ...zodToJsonSchema(ContentPackSchema, { name: 'ContentPack', $refStrategy: 'none' }), title: `Objectif 2027 — pack de cours (schemaVersion ${CONTENT_SCHEMA_VERSION})` });
+write('PROGRESS_SCHEMA.json', { ...zodToJsonSchema(ProgressSchema, { name: 'Progress', $refStrategy: 'none' }), title: 'Objectif 2027 — export de progression' });
+
+const s = (week as any).sessions;
+const pages = s.reduce((a: number, x: any) => a + x.pages.length, 0);
+const exos = s.reduce((a: number, x: any) => a + x.pages.reduce((b: number, p: any) => b + p.blocks.filter((bl: any) => bl.type === 'exercise').length, 0), 0);
+console.log(`✓ WEEK_01 : ${s.length} séances, ${pages} pages, ${exos} exercices, ${s.reduce((a: number, x: any) => a + x.durationMin, 0)} min`);
+console.log(`✓ CURRICULUM : ${known.size} notions · CALENDAR : ${calendar.events.length} entrées · schémas générés`);

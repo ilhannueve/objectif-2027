@@ -1,0 +1,125 @@
+{
+  "type": "content",
+  "schemaVersion": "1.0",
+  "packId": "exemple-s02",
+  "title": "Exemple — une séance de 20 minutes",
+  "version": 1,
+  "createdAt": "2026-11-28",
+  "author": "ChatGPT",
+  "sessions": [
+    {
+      "id": "s02-lun-exemple",
+      "week": 2,
+      "day": 1,
+      "order": 1,
+      "subject": "macroeconomie",
+      "title": "Exemple : l’inflation en 20 minutes",
+      "durationMin": 20,
+      "optional": false,
+      "prerequisites": [
+        "s01-lun-eco"
+      ],
+      "notions": [
+        "macro.inflation"
+      ],
+      "exams": [
+        "inet"
+      ],
+      "status": "provisoire",
+      "version": 1,
+      "sources": [
+        {
+          "label": "INSEE — Définition de l’inflation",
+          "url": "https://www.insee.fr/fr/metadonnees/definition/c1473",
+          "kind": "officiel",
+          "verified": false
+        }
+      ],
+      "pages": [
+        {
+          "id": "intro",
+          "title": "Introduction",
+          "kind": "intro",
+          "durationMin": 3,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Pourquoi l’inflation intéresse-t-elle les concours ? …"
+            }
+          ]
+        },
+        {
+          "id": "lecon",
+          "title": "Leçon",
+          "kind": "lesson",
+          "durationMin": 10,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Définition, mesure (IPC), causes…"
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Inflation par la demande",
+                "Inflation par les coûts"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "qcm",
+          "title": "QCM",
+          "kind": "quiz",
+          "durationMin": 5,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ex-q1",
+                "notions": [
+                  "macro.inflation"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "L’IPC est publié par :",
+                "options": [
+                  "La BCE",
+                  "L’INSEE",
+                  "Le Trésor",
+                  "La Cour des comptes"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "L’indice des prix à la consommation est calculé et publié par l’INSEE."
+              }
+            }
+          ]
+        },
+        {
+          "id": "synthese",
+          "title": "Synthèse",
+          "kind": "synthesis",
+          "durationMin": 2,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Inflation = hausse générale et durable des prix."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
