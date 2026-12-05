@@ -426,6 +426,7 @@ export const UniExamSchema = z.object({
   goalId: z.string(),
   note: z.string().optional(),
   checklist: z.record(z.boolean()).default({}),
+  chapters: z.array(z.string()).default([]).describe('Chapitres du cours à réviser, dans l’ordre'),
 });
 
 export const AvailabilitySchema = z.object({

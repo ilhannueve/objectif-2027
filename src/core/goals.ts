@@ -10,23 +10,48 @@ export const PARTIELS_END = '2026-12-17';
 export const CONCOURS_RESTART = '2026-12-18';
 export const BDF_DATE = '2027-03-20';
 
+/** Heure « HH:MM », « 14h », « 14h30 » → minutes depuis minuit (null si absente ou illisible). */
+export function parseHHMM(s: string | null | undefined): number | null {
+  if (!s) return null;
+  const m = s.trim().match(/^(\d{1,2})\s*[:hH]\s*(\d{2})?$/);
+  if (!m) return null;
+  const h = Number(m[1]), mm = Number(m[2] || 0);
+  return h < 24 && mm < 60 ? h * 60 + mm : null;
+}
+
+/**
+ * Volume de révision recommandé pour une épreuve (minutes) :
+ * écrit : 1 h de base + 1 h 15 par heure d'épreuve (2 h par défaut si la durée est inconnue) ; oral : 1 h 30.
+ * C'est une recommandation de départ, modifiable matière par matière.
+ */
+export function recommendedMinutes(u: Pick<UniExam, 'kind' | 'start' | 'end'>): number {
+  if (u.kind === 'oral') return 90;
+  const s = parseHHMM(u.start), e = parseHHMM(u.end);
+  const durH = s !== null && e !== null && e > s ? (e - s) / 60 : 2;
+  return Math.round((60 + 75 * durH) / 15) * 15;
+}
+
+const OLD_PARTIEL_HOURS: Record<string, number> = { 'partiel-fp': 3, 'partiel-oral1': 2, 'partiel-ppse': 4.5, 'partiel-gp': 4.5, 'partiel-sfp': 3, 'partiel-eco': 5, 'partiel-gpac': 3.5, 'partiel-ns': 4, 'partiel-cn': 2, 'partiel-cmcag': 3, 'partiel-oral2': 2 };
+
 const P = (id: string, name: string, hours: number, deadline: string, priority = 1): Goal => ({
   id, name, track: 'partiels', hours, startDate: PARTIELS_START, deadline, priority, active: true, inCapacity: true, color: '#DB2777',
 });
 
+const REC = (goalId: string) => recommendedMinutes(defaultUniExams().find((u) => u.goalId === goalId)!) / 60;
+
 export function defaultGoals(): Goal[] {
   return [
-    P('partiel-fp', 'Partiel — Finances publiques', 3, '2026-12-09'),
-    P('partiel-oral1', 'Partiel — Exposé-discussion oral (9 déc.)', 2, '2026-12-09'),
-    P('partiel-ppse', 'Partiel — Problèmes politiques, sociaux et environnementaux', 4.5, '2026-12-10'),
-    P('partiel-gp', 'Partiel — Gestion publique', 4.5, '2026-12-11'),
-    P('partiel-sfp', 'Partiel — Statut de la fonction publique', 3, '2026-12-11'),
-    P('partiel-eco', 'Partiel — Économie', 5, '2026-12-14'),
-    P('partiel-gpac', 'Partiel — Grands problèmes administratifs contemporains', 3.5, '2026-12-15'),
-    P('partiel-ns', 'Partiel — Note de synthèse', 4, '2026-12-16'),
-    P('partiel-cn', 'Partiel — Culture numérique', 2, '2026-12-16'),
-    P('partiel-cmcag', 'Partiel — Conférences de méthodes en culture administrative générale', 3, '2026-12-17'),
-    P('partiel-oral2', 'Partiel — Exposé-discussion oral (17 déc.)', 2, '2026-12-17'),
+    P('partiel-fp', 'Partiel — Finances publiques', REC('partiel-fp'), '2026-12-09'),
+    P('partiel-oral1', 'Partiel — Exposé-discussion oral (9 déc.)', REC('partiel-oral1'), '2026-12-09'),
+    P('partiel-ppse', 'Partiel — Problèmes politiques, sociaux et environnementaux', REC('partiel-ppse'), '2026-12-10'),
+    P('partiel-gp', 'Partiel — Gestion publique', REC('partiel-gp'), '2026-12-11'),
+    P('partiel-sfp', 'Partiel — Statut de la fonction publique', REC('partiel-sfp'), '2026-12-11'),
+    P('partiel-eco', 'Partiel — Économie', REC('partiel-eco'), '2026-12-14'),
+    P('partiel-gpac', 'Partiel — Grands problèmes administratifs contemporains', REC('partiel-gpac'), '2026-12-15'),
+    P('partiel-ns', 'Partiel — Note de synthèse', REC('partiel-ns'), '2026-12-16'),
+    P('partiel-cn', 'Partiel — Culture numérique', REC('partiel-cn'), '2026-12-16'),
+    P('partiel-cmcag', 'Partiel — Conférences de méthodes en culture administrative générale', REC('partiel-cmcag'), '2026-12-17'),
+    P('partiel-oral2', 'Partiel — Exposé-discussion oral (17 déc.)', REC('partiel-oral2'), '2026-12-17'),
     { id: 'bdf-aptitude', name: 'Banque de France — Tests d’aptitude', track: 'bdf', hours: 18, startDate: CONCOURS_RESTART, deadline: BDF_DATE, priority: 1, active: true, inCapacity: true, color: '#1F5FA8' },
     { id: 'bdf-dossier', name: 'Banque de France — Étude de dossier', track: 'bdf', hours: 48, startDate: CONCOURS_RESTART, deadline: BDF_DATE, priority: 1, active: true, inCapacity: true, color: '#1F5FA8' },
     { id: 'bdf-anglais', name: 'Banque de France — Anglais', track: 'bdf', hours: 24, startDate: CONCOURS_RESTART, deadline: BDF_DATE, priority: 1, active: true, inCapacity: true, color: '#1F5FA8' },
@@ -38,7 +63,7 @@ export function defaultGoals(): Goal[] {
   ];
 }
 
-const U = (id: string, subject: string, date: string, start: string | null, end: string | null, goalId: string, kind: 'ecrit' | 'oral' = 'ecrit'): UniExam => ({ id, subject, date, start, end, kind, goalId, checklist: {} });
+const U = (id: string, subject: string, date: string, start: string | null, end: string | null, goalId: string, kind: 'ecrit' | 'oral' = 'ecrit'): UniExam => ({ id, subject, date, start, end, kind, goalId, checklist: {}, chapters: [] });
 
 export function defaultUniExams(): UniExam[] {
   return [
@@ -69,7 +94,7 @@ export const REVISION_STEPS: [string, string][] = [
 
 /* ---------------- Migration ---------------- */
 
-export const DATA_VERSION = 2;
+export const DATA_VERSION = 3;
 
 /** Migre une progression ancienne : ajoute les nouveautés sans rien supprimer. */
 export function migrateProgress(p: Progress): { progress: Progress; changed: boolean; notes: string[] } {
@@ -91,6 +116,15 @@ export function migrateProgress(p: Progress): { progress: Progress; changed: boo
     next.settings.includeSaturday = false;
     notes.push('Objectif quotidien porté de 1 h 30 à 2 h, 5 jours par semaine.');
   }
+  // v3 : volume de révision calculé matière par matière (au lieu d'une répartition générale)
+  let recalculated = 0;
+  next.goals = next.goals.map((g) => {
+    const u = next.uniExams.find((x) => x.goalId === g.id);
+    if (!u || g.track !== 'partiels' || OLD_PARTIEL_HOURS[g.id] !== g.hours) return g;
+    recalculated++;
+    return { ...g, hours: recommendedMinutes(u) / 60 };
+  });
+  if (recalculated) notes.push('Partiels : volume de révision recalculé matière par matière selon la durée et le type de chaque épreuve.');
   next.dataVersion = DATA_VERSION;
   return { progress: next, changed: true, notes };
 }

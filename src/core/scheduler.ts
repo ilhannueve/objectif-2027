@@ -6,9 +6,11 @@
  * - recalcul permanent à partir du temps réellement effectué : l'avance rapproche
  *   les séances suivantes, le retard les reporte, rien n'est jamais supprimé.
  */
-import type { Availability, Goal, PlanSnapshot, Progress, Session } from './schema';
-import { addDays, dayKey, parseDayKey, startOfDay, weekdayIndex } from './dates';
+import type { Goal, PlanSnapshot, Progress, Session } from './schema';
+import { addDays, dayKey, parseDayKey, startOfDay } from './dates';
 import { workedMinutesByGoal, goalOfEntry } from './goals';
+import { capacityOf } from './capacity';
+import { planPartiels } from './partiels';
 
 export interface PlanItem { goal: string; minutes: number }
 export interface PlanDay { date: string; capacity: number; items: PlanItem[]; perso: PlanItem[]; exams: string[] }
@@ -29,11 +31,7 @@ export interface PlanResult {
   overload: { goal: string; deficitMin: number; deadline: string }[];
 }
 
-export function capacityOf(av: Availability, date: string): number {
-  const ex = av.exceptions.find((e) => e.date === date);
-  if (ex) return ex.minutes;
-  return av.weekly[weekdayIndex(parseDayKey(date))] ?? 0;
-}
+export { capacityOf };
 
 const SLOT = 30;
 const MIN_SLOT = 15;
@@ -54,8 +52,18 @@ export function buildPlan(p: Progress, sessions: Session[], now: number, horizon
   }
 
   const active = p.goals.filter((g) => g.active);
+  // Partiels : répartition calculée par le planificateur dédié (dates et heures des épreuves)
+  const pp = planPartiels(p, sessions, now);
+  const managed = new Set(pp.subjects.map((s) => s.exam.goalId));
+  const ppByDate = new Map<string, { goal: string; minutes: number }[]>();
+  for (const d of pp.days) {
+    const agg = new Map<string, number>();
+    for (const s of d.sessions) agg.set(s.goalId, (agg.get(s.goalId) || 0) + s.minutes);
+    ppByDate.set(d.date, [...agg.entries()].map(([goal, minutes]) => ({ goal, minutes })));
+  }
+  const ppSubject = new Map(pp.subjects.map((s) => [s.exam.goalId, s]));
   const remaining = new Map<string, number>();
-  for (const g of active) remaining.set(g.id, Math.max(0, g.hours * 60 - (worked[g.id] || 0)));
+  for (const g of active) remaining.set(g.id, managed.has(g.id) ? 0 : Math.max(0, g.hours * 60 - (worked[g.id] || 0)));
   const planned = new Map<string, number>();
 
   // Dates et capacités de l'horizon
@@ -90,6 +98,14 @@ export function buildPlan(p: Progress, sessions: Session[], now: number, horizon
     let cap = caps[i];
     const day: PlanDay = { date, capacity: Math.round(caps[i]), items: [], perso: [], exams: examsByDate.get(date) || [] };
     const today: Record<string, number> = {};
+    for (const it of ppByDate.get(date) || []) {
+      const m = Math.min(it.minutes, cap);
+      if (m <= 0) continue;
+      today[it.goal] = (today[it.goal] || 0) + m;
+      planned.set(it.goal, (planned.get(it.goal) || 0) + m);
+      lastPlanned.set(it.goal, i);
+      cap -= m;
+    }
     const allowedToday = (g: Goal) =>
       g.inCapacity && (remaining.get(g.id) || 0) > 0.5 && date >= g.startDate && (date < g.deadline || (date === g.deadline && afternoonExamGoals.has(g.id) && (today[g.id] || 0) < 60));
     const give = (g: Goal, want: number) => {
@@ -109,7 +125,7 @@ export function buildPlan(p: Progress, sessions: Session[], now: number, horizon
     const deadlines = [...new Set(active.filter((g) => g.inCapacity && (remaining.get(g.id) || 0) > 0.5).map((g) => g.deadline))].sort();
     for (const d of deadlines) {
       if (cap < 5) break;
-      const group = active.filter((g) => g.inCapacity && g.deadline <= d);
+      const group = active.filter((g) => g.inCapacity && g.deadline <= d && !managed.has(g.id));
       const demand = group.reduce((a, g) => a + (remaining.get(g.id) || 0), 0);
       const later = capBetween(i + 1, d);
       let must = demand - later;
@@ -162,10 +178,11 @@ export function buildPlan(p: Progress, sessions: Session[], now: number, horizon
     const workedMin = worked[g.id] || 0;
     const rem = Math.max(0, targetMin - workedMin);
     const pl = planned.get(g.id) || 0;
-    const deficit = g.inCapacity && g.active && g.deadline > today ? Math.max(0, Math.round(rem - pl)) : 0;
+    const ps = ppSubject.get(g.id);
+    const deficit = ps ? ps.shortageMin : g.inCapacity && g.active && g.deadline > today ? Math.max(0, Math.round(rem - pl)) : 0;
     let state: GoalStatus['state'] = 'en-cours';
     if (rem <= 0.5) state = 'termine';
-    else if (g.deadline <= today) state = 'echeance-passee';
+    else if (ps ? ps.status === 'termine' : g.deadline <= today) state = 'echeance-passee';
     else if (g.startDate > today) state = 'a-venir';
     if (deficit >= 15) overload.push({ goal: g.id, deficitMin: deficit, deadline: g.deadline });
     return { goal: g, targetMin, workedMin, remainingMin: rem, plannedMin: pl, deficitMin: deficit, state, progress: targetMin ? workedMin / targetMin : 0 };

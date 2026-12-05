@@ -230,7 +230,7 @@
       "id": "partiel-fp",
       "name": "Partiel — Finances publiques",
       "track": "partiels",
-      "hours": 3,
+      "hours": 2.25,
       "startDate": "2026-12-05",
       "deadline": "2026-12-09",
       "priority": 1,
@@ -242,7 +242,7 @@
       "id": "partiel-oral1",
       "name": "Partiel — Exposé-discussion oral (9 déc.)",
       "track": "partiels",
-      "hours": 2,
+      "hours": 1.5,
       "startDate": "2026-12-05",
       "deadline": "2026-12-09",
       "priority": 1,
@@ -254,7 +254,7 @@
       "id": "partiel-ppse",
       "name": "Partiel — Problèmes politiques, sociaux et environnementaux",
       "track": "partiels",
-      "hours": 4.5,
+      "hours": 4.75,
       "startDate": "2026-12-05",
       "deadline": "2026-12-10",
       "priority": 1,
@@ -266,7 +266,7 @@
       "id": "partiel-gp",
       "name": "Partiel — Gestion publique",
       "track": "partiels",
-      "hours": 4.5,
+      "hours": 4.75,
       "startDate": "2026-12-05",
       "deadline": "2026-12-11",
       "priority": 1,
@@ -278,7 +278,7 @@
       "id": "partiel-sfp",
       "name": "Partiel — Statut de la fonction publique",
       "track": "partiels",
-      "hours": 3,
+      "hours": 3.5,
       "startDate": "2026-12-05",
       "deadline": "2026-12-11",
       "priority": 1,
@@ -290,7 +290,7 @@
       "id": "partiel-eco",
       "name": "Partiel — Économie",
       "track": "partiels",
-      "hours": 5,
+      "hours": 4.75,
       "startDate": "2026-12-05",
       "deadline": "2026-12-14",
       "priority": 1,
@@ -314,7 +314,7 @@
       "id": "partiel-ns",
       "name": "Partiel — Note de synthèse",
       "track": "partiels",
-      "hours": 4,
+      "hours": 4.75,
       "startDate": "2026-12-05",
       "deadline": "2026-12-16",
       "priority": 1,
@@ -326,7 +326,7 @@
       "id": "partiel-cn",
       "name": "Partiel — Culture numérique",
       "track": "partiels",
-      "hours": 2,
+      "hours": 2.25,
       "startDate": "2026-12-05",
       "deadline": "2026-12-16",
       "priority": 1,
@@ -338,7 +338,7 @@
       "id": "partiel-cmcag",
       "name": "Partiel — Conférences de méthodes en culture administrative générale",
       "track": "partiels",
-      "hours": 3,
+      "hours": 3.5,
       "startDate": "2026-12-05",
       "deadline": "2026-12-17",
       "priority": 1,
@@ -350,7 +350,7 @@
       "id": "partiel-oral2",
       "name": "Partiel — Exposé-discussion oral (17 déc.)",
       "track": "partiels",
-      "hours": 2,
+      "hours": 1.5,
       "startDate": "2026-12-05",
       "deadline": "2026-12-17",
       "priority": 1,
@@ -466,7 +466,8 @@
       "end": "16:00",
       "kind": "ecrit",
       "goalId": "partiel-fp",
-      "checklist": {}
+      "checklist": {},
+      "chapters": []
     },
     {
       "id": "ue-oral1",
@@ -476,7 +477,8 @@
       "end": null,
       "kind": "oral",
       "goalId": "partiel-oral1",
-      "checklist": {}
+      "checklist": {},
+      "chapters": []
     },
     {
       "id": "ue-ppse",
@@ -486,7 +488,8 @@
       "end": "17:00",
       "kind": "ecrit",
       "goalId": "partiel-ppse",
-      "checklist": {}
+      "checklist": {},
+      "chapters": []
     },
     {
       "id": "ue-gp",
@@ -496,7 +499,8 @@
       "end": "12:00",
       "kind": "ecrit",
       "goalId": "partiel-gp",
-      "checklist": {}
+      "checklist": {},
+      "chapters": []
     },
     {
       "id": "ue-sfp",
@@ -506,7 +510,8 @@
       "end": "16:00",
       "kind": "ecrit",
       "goalId": "partiel-sfp",
-      "checklist": {}
+      "checklist": {},
+      "chapters": []
     },
     {
       "id": "ue-eco",
@@ -516,7 +521,8 @@
       "end": "12:00",
       "kind": "ecrit",
       "goalId": "partiel-eco",
-      "checklist": {}
+      "checklist": {},
+      "chapters": []
     },
     {
       "id": "ue-gpac",
@@ -526,7 +532,8 @@
       "end": "16:00",
       "kind": "ecrit",
       "goalId": "partiel-gpac",
-      "checklist": {}
+      "checklist": {},
+      "chapters": []
     },
     {
       "id": "ue-ns",
@@ -536,7 +543,8 @@
       "end": "12:00",
       "kind": "ecrit",
       "goalId": "partiel-ns",
-      "checklist": {}
+      "checklist": {},
+      "chapters": []
     },
     {
       "id": "ue-cn",
@@ -546,7 +554,8 @@
       "end": "15:00",
       "kind": "ecrit",
       "goalId": "partiel-cn",
-      "checklist": {}
+      "checklist": {},
+      "chapters": []
     },
     {
       "id": "ue-cmcag",
@@ -556,7 +565,8 @@
       "end": "16:00",
       "kind": "ecrit",
       "goalId": "partiel-cmcag",
-      "checklist": {}
+      "checklist": {},
+      "chapters": []
     },
     {
       "id": "ue-oral2",
@@ -566,7 +576,8 @@
       "end": null,
       "kind": "oral",
       "goalId": "partiel-oral2",
-      "checklist": {}
+      "checklist": {},
+      "chapters": []
     }
   ],
   "availability": {

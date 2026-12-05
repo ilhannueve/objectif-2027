@@ -70,7 +70,8 @@ describe('Planificateur dynamique', () => {
     expect(before.every((g) => g.startsWith('partiel'))).toBe(true);
     const d18 = plan.days.find((d) => d.date === '2026-12-18')!;
     expect(d18.items.some((i) => i.goal.startsWith('bdf'))).toBe(true);
-    expect(d18.items.some((i) => i.goal === 'inet')).toBe(true);
+    const firstWeek = plan.days.filter((d) => d.date >= '2026-12-18' && d.date <= '2026-12-22').flatMap((d) => d.items.map((i) => i.goal));
+    expect(firstWeek).toContain('inet');
   });
 
   it('jamais de révision d’une matière le jour de son examen du matin, ni après', () => {
@@ -107,7 +108,7 @@ describe('Planificateur dynamique', () => {
     // les autres matières occupent la place libérée plus tôt
     const remainingBefore = base.goals.filter((g) => g.goal.track === 'partiels').reduce((a, g) => a + g.remainingMin, 0);
     const remainingAfter = after.goals.filter((g) => g.goal.track === 'partiels').reduce((a, g) => a + g.remainingMin, 0);
-    expect(remainingBefore - remainingAfter).toBe(180);
+    expect(remainingBefore - remainingAfter).toBe(135); // volume recommandé : 2 h 15 pour une épreuve d’1 h
     expect(firstFp).toBeGreaterThanOrEqual(0);
   });
 

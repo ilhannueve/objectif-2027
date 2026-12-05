@@ -774,6 +774,14 @@
                   "type": "boolean"
                 },
                 "default": {}
+              },
+              "chapters": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "default": [],
+                "description": "Chapitres du cours à réviser, dans l’ordre"
               }
             },
             "required": [

@@ -53,18 +53,25 @@ const ok = (c, m) => { if (!c) throw new Error('ÉCHEC : ' + m); console.log('�
   await p.screenshot({ path: path.join(OUT, 'e2e-v2-dashboard.png') });
 
   // 3. Planning : charge irréaliste et proposition
-  await p.goto(BASE + '#/planning');
-  await p.waitForSelector('text=Charge irréaliste');
-  ok(true, 'Charge irréaliste des partiels signalée');
-  await p.click('text=Appliquer ces disponibilités');
+  await p.goto(BASE + '#/partiels');
+  await p.waitForSelector('text=Il manque');
+  ok(true, 'Manque d’heures des partiels affiché');
+  await p.locator('button:has-text("Appliquer cette option")').last().click();
   await p.waitForTimeout(500);
-  ok((await p.locator('text=Charge irréaliste').count()) === 0, 'Proposition appliquée : planning faisable');
+  ok((await p.locator('text=Il manque').count()) === 0, 'Réorganisation acceptée : volume entièrement planifié');
+  await p.goto(BASE + '#/planning');
+  await p.waitForSelector('text=Planning dynamique');
   await p.click('text=🕘 Historique');
   ok((await p.locator('text=Sans objectif').count()) + (await p.locator('text=INET').count()) > 0, 'Historique des séances affiché');
 
   // 4. Partiels : réviser maintenant (chronomètre imputé) et fiche de révision
   await p.goto(BASE + '#/partiels');
-  await p.waitForSelector('text=Épreuves à venir');
+  await p.waitForSelector('text=Matières, dans l’ordre des examens');
+  ok((await p.locator('text=Prochaine séance').count()) > 0 && (await p.locator('text=Planning jour par jour').count()) === 1, 'Planning des partiels : matières ordonnées, prochaines séances, jour par jour');
+  await p.locator('button:has-text("Chapitres et séances")').first().click();
+  await p.locator('textarea[placeholder^="Ex. :"]').first().fill('Ch. 1 Budget de l’État\nCh. 2 Dette');
+  await p.waitForTimeout(300);
+  ok((await p.locator('text=Ch. 1 Budget de l’État').count()) > 0, 'Chapitres du cours répartis dans les séances');
   await p.locator('button:has-text("Révision du cours")').first().click();
   ok((await p.locator('button:has-text("✓ Révision du cours")').count()) === 1, 'Fiche de révision cochée');
   await p.goto(BASE + '#/partiels');
