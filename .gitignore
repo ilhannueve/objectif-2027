@@ -9,3 +9,8 @@ backups/
 *.backup.json
 objectif2027-sauvegarde-*.json
 *.tsbuildinfo
+
+# Fichiers produits par le test navigateur
+backup-*.json
+e2e-*.png
+test.pdf
