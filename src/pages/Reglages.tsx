@@ -5,9 +5,14 @@ import { Button, Card, SectionTitle, Segmented } from '../components/ui';
 import type { Settings } from '../core/schema';
 import { emptyProgress } from '../core/defaults';
 import { requestPersistence } from '../core/storage';
+import { listAutoBackups, readAutoBackup, autoBackup, type AutoBackup } from '../core/backup';
+import { shareOrDownload } from '../core/io';
+import { formatDateFr } from '../core/dates';
 
 export function Reglages() {
-  const { progress, setSettings, update, setPacks } = useStore();
+  const { progress, setSettings, update, setPacks, packs, userLibrary } = useStore();
+  const [backups, setBackups] = useState<AutoBackup[]>([]);
+  useEffect(() => { listAutoBackups().then(setBackups); }, []);
   const s = progress.settings;
   const [persisted, setPersisted] = useState<boolean | null>(null);
   const [usage, setUsage] = useState<string>('');
@@ -65,11 +70,23 @@ export function Reglages() {
       </Card>
 
       <Card>
+        <SectionTitle>Sauvegardes automatiques</SectionTitle>
+        <p className="muted -mt-2 mb-3 text-sm">Créées sur l’iPad avant chaque mise à jour des données, import ou restauration (les 8 dernières sont conservées).</p>
+        {backups.length ? backups.map((b) => (
+          <div key={b.id} className="flex items-center justify-between gap-3 border-b border-slate-100 py-2 text-sm last:border-0 dark:border-white/5">
+            <span>{formatDateFr(b.at, { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' })} · {b.reason}</span>
+            <button className="text-xs font-semibold text-eco" onClick={async () => { const j = await readAutoBackup(b.id); if (j) await shareOrDownload(`objectif2027-autosauvegarde-${b.at}.json`, j); }}>Télécharger</button>
+          </div>
+        )) : <div className="muted text-sm">Aucune pour l’instant.</div>}
+        <Button variant="soft" className="mt-3" onClick={async () => { await autoBackup('Sauvegarde manuelle', { progress, packs, library: userLibrary }); setBackups(await listAutoBackups()); }}>Créer une sauvegarde locale maintenant</Button>
+      </Card>
+
+      <Card>
         <SectionTitle>Réinitialisation</SectionTitle>
         <p className="muted mb-2 text-sm">Efface toute la progression de cet appareil (les cours intégrés restent). Exportez une sauvegarde avant. Tapez EFFACER pour confirmer.</p>
         <div className="flex flex-wrap gap-2">
           <input className="input !w-40" value={confirm} onChange={(e) => setConfirm(e.target.value)} placeholder="EFFACER" />
-          <Button variant="danger" disabled={confirm !== 'EFFACER'} onClick={async () => { update(() => emptyProgress()); await setPacks([]); setConfirm(''); }}>Tout effacer</Button>
+          <Button variant="danger" disabled={confirm !== 'EFFACER'} onClick={async () => { await autoBackup('Avant réinitialisation', { progress, packs, library: userLibrary }); update(() => emptyProgress()); await setPacks([]); setConfirm(''); window.location.reload(); }}>Tout effacer</Button>
         </div>
       </Card>
 

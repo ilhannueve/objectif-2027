@@ -1,0 +1,180 @@
+import { session, page, p, ul, ol, def, tip, warn, exam, pro, method, formula, table, flow, mindmap, chart, author, gpt, X } from '../helpers';
+
+export const bdfDossier = session({
+  id: 'bdf-ed-01',
+  week: 2,
+  day: 1,
+  order: 1,
+  subject: 'etude-dossier',
+  goal: 'bdf-dossier',
+  title: 'Étude de dossier (1) : lire, sélectionner et chiffrer',
+  summary: 'Première séance de la progression : comprendre la commande, lire vite, sélectionner les documents, maîtriser les calculs d’évolution et lire graphiques et tableaux.',
+  durationMin: 60,
+  notions: ['ed.epreuve', 'ed.lecture', 'ed.tableaux', 'ed.graphiques', 'ed.statistiques', 'ed.comparaison'],
+  exams: ['bdf', 'inet'],
+  sources: [
+    { label: 'Recrutement de la Banque de France — descriptif officiel des épreuves (à consulter)', url: 'https://www.recrutement.banque-france.fr/', kind: 'officiel', verified: false },
+    { label: 'INSEE — définitions (indice, taux de croissance annuel moyen)', url: 'https://www.insee.fr/fr/accueil', kind: 'officiel', verified: false },
+  ],
+  pages: [
+    page('intro', 'Une épreuve de cadre', 'intro', 3, [
+      p(`L’étude de dossier évalue la capacité à **traiter rapidement une information abondante** (textes, tableaux, graphiques, parfois en anglais), à en extraire l’essentiel et à produire une **réponse structurée et argumentée** pour un décideur. C’est le cœur du métier de cadre dans une banque centrale.`),
+      warn(`Les modalités exactes (durée, nature de la production, place de l’anglais, barème) doivent être vérifiées dans l’avis de concours officiel. D’après une source de préparation, des documents peuvent être rédigés en anglais. Cette progression prépare aux compétences communes à toutes les études de dossier.`, 'Modalités à vérifier'),
+      pro(`À la Banque de France comme en collectivité, on vous demandera des notes d’analyse à partir de statistiques et de rapports : savoir chiffrer juste et synthétiser vite est un atout professionnel durable.`),
+    ]),
+    page('lecture', 'Leçon : lire un dossier en temps limité', 'lesson', 10, [
+      flow([
+        { label: '1. Commande', text: 'Destinataire, question, format, longueur' },
+        { label: '2. Survol', text: 'Sommaire, types de documents, dates, sources' },
+        { label: '3. Tri', text: 'Documents essentiels / secondaires / hors sujet' },
+        { label: '4. Lecture active', text: 'Idées, chiffres clés, contradictions' },
+        { label: '5. Classement', text: 'Tableau de dépouillement par thèmes' },
+      ], 'Méthode de lecture'),
+      ul(
+        '**Lire la commande deux fois** et reformuler la question en une phrase.',
+        'Repérer pour chaque document : **auteur, date, nature** (rapport officiel, article de presse, tribune d’opinion, statistique). Un document d’opinion se cite comme tel.',
+        'Pour un document en anglais : lire titre, chapeau et premières phrases de paragraphes ; noter les idées en français directement.',
+        'Ne pas tout lire avec la même attention : un document central se lit intégralement, un document secondaire se survole.',
+      ),
+      method(`Repérez les contradictions entre documents (deux chiffres différents pour une même grandeur, deux analyses opposées) : les signaler montre votre esprit critique, à condition d’expliquer l’origine possible de l’écart (dates, champ, définition).`),
+    ]),
+    page('chiffres', 'Explications : les calculs indispensables', 'explanation', 14, [
+      formula('Taux d’évolution = (V_arrivée − V_départ) / V_départ', `En pourcentage. Exemple : de 250 à 275 → +10 %.`),
+      formula('Écart en points = taux₂ − taux₁', `Si un taux de chômage passe de 7,3 % à 7,8 %, il augmente de 0,5 point (et de 6,8 % en valeur relative).`),
+      formula('Indice base 100 = (V_t / V_base) × 100', `Un indice de 112 signifie +12 % depuis l’année de base. Entre deux indices, l’évolution se calcule comme un taux : de 112 à 120 → +7,1 % (et non +8 %).`),
+      formula('TCAM = (V_arrivée / V_départ)^(1/n) − 1', `Taux de croissance annuel moyen sur n années. Exemple : de 100 à 121 en 2 ans → (1,21)^(1/2) − 1 = 10 % par an.`),
+      formula('Part = sous-ensemble / ensemble × 100', `Attention à l’effet de structure : une part peut baisser alors que la valeur augmente.`),
+      def('Moyenne pondérée', `Moyenne où chaque valeur compte selon son poids. La moyenne de deux taux d’inflation nationaux n’est pas l’inflation de la zone : il faut pondérer par le poids de chaque pays.`, 'ed.statistiques'),
+      warn(`**Corrélation n’est pas causalité.** Deux grandeurs qui évoluent ensemble peuvent dépendre d’un troisième facteur. Écrivez « va de pair avec » plutôt que « provoque », sauf si le dossier démontre le lien.`),
+      tip(`Arrondissez de façon cohérente (une décimale suffit le plus souvent) et indiquez toujours l’unité et la source : « +2,1 % sur un an (doc. 3) ».`),
+    ]),
+    page('graphiques', 'Schémas : lire un graphique et un tableau', 'diagram', 8, [
+      chart({
+        chart: 'line',
+        title: 'Exemple : deux séries sur des axes différents (données fictives)',
+        labels: ['T1', 'T2', 'T3', 'T4', 'T5', 'T6'],
+        series: [
+          { name: 'Taux de crédit (%)', data: [1.2, 1.6, 2.4, 3.1, 3.8, 4.0] },
+          { name: 'Crédits nouveaux (indice 100 en T1)', data: [100, 98, 90, 78, 70, 68].map((x) => x / 25) },
+        ],
+        note: 'Données entièrement fictives. La seconde série est divisée par 25 pour tenir sur le même axe : vérifiez toujours les unités et les échelles avant de comparer.',
+      }),
+      ol(
+        'Titre, source, date, champ géographique.',
+        'Unités et échelles (pourcentages, milliards, indice ; axe qui ne commence pas à zéro ?).',
+        'Tendance générale, puis ruptures et points extrêmes.',
+        'Chiffrer : variation entre deux dates clés.',
+        'Interpréter avec prudence et relier aux autres documents.',
+      ),
+      table(['Région', 'Année 1', 'Année 2'], [['Nord', '200', '230'], ['Sud', '400', '420'], ['Total', '600', '650']], 'Tableau fictif pour les exercices'),
+    ]),
+    page('exercices', 'Exercices chiffrés', 'exercises', 12, [
+      X.num('ed-n1', ['ed.statistiques'], `D’après le tableau fictif, quelle est l’évolution du total entre l’année 1 et l’année 2 (en %, à 0,1 près) ?`, 8.3, `(650 − 600) / 600 = 8,3 %.`, { unit: '%', tolerance: 0.05 }),
+      X.num('ed-n2', ['ed.statistiques'], `Quelle est la part du Nord dans le total en année 2 (en %, à 0,1 près) ?`, 35.4, `230 / 650 = 35,4 % (contre 33,3 % en année 1).`, { unit: '%', tolerance: 0.05 }),
+      X.num('ed-n3', ['ed.statistiques'], `Un indice passe de 125 à 135. Évolution en % (à 0,1 près) ?`, 8, `(135 − 125)/125 = 8,0 %. Ce n’est pas 10 % : on ne soustrait pas des indices.`, { unit: '%', tolerance: 0.05 }),
+      X.num('ed-n4', ['ed.statistiques'], `Une grandeur passe de 200 à 242 en 2 ans. TCAM en % (à 0,1 près) ?`, 10, `(242/200)^(1/2) − 1 = 1,1 − 1 = 10 %.`, { unit: '%', tolerance: 0.05, difficulty: 3 }),
+      X.mcq('ed-q1', ['ed.statistiques'], `Le taux de chômage passe de 7,5 % à 8,1 %. Quelle formulation est exacte ?`, ['Le chômage augmente de 0,6 %', 'Le taux de chômage augmente de 0,6 point', 'Le taux de chômage augmente de 6 %', 'Le chômage baisse'], 1, `Écart entre deux taux = points de pourcentage (et +8 % en valeur relative).`),
+      X.mcq('ed-q2', ['ed.comparaison'], `Deux documents donnent des taux de croissance différents pour la même année. Que faire ?`, ['Choisir le plus favorable', 'Ignorer les deux', 'Signaler l’écart et chercher son origine (date de publication, définition, champ)', 'Faire la moyenne'], 2, `Les écarts viennent souvent d’estimations révisées ou de définitions différentes : les expliquer montre votre rigueur.`),
+    ]),
+    page('synthese', 'Synthèse et suite de la progression', 'synthesis', 13, [
+      ul(
+        'Commande → survol → tri → lecture active → tableau de dépouillement.',
+        'Taux d’évolution, points, indices, TCAM, parts : calculs à automatiser.',
+        'Graphique : titre, source, unités, échelle, tendance, chiffrage, interprétation prudente.',
+        'Corrélation ≠ causalité ; signaler les contradictions entre documents.',
+      ),
+      X.card('ed-c1', ['ed.statistiques'], 'Formule du TCAM ?', '(V_arrivée / V_départ)^(1/n) − 1'),
+      X.card('ed-c2', ['ed.graphiques'], 'Cinq réflexes devant un graphique ?', 'Titre et source ; unités et échelles ; tendance ; chiffrage de dates clés ; interprétation prudente reliée au dossier.'),
+      exam(`Progression prévue (48 h) : 1) méthode et chiffres (cette séance) ; 2) plan et rédaction d’une réponse structurée ; 3) documents en anglais ; 4) exercices partiels de 1 h ; 5) examens blancs complets en conditions réelles. Demandez à ChatGPT des dossiers d’entraînement datés et sourcés, puis rédigez dans « Rédactions ».`),
+      gpt(`« Prépare-moi un dossier d’entraînement de 6 documents (dont 2 en anglais et 2 tableaux statistiques réels avec leurs sources) sur l’inflation en zone euro, et une commande de type note à un directeur. Ne me donne pas le corrigé avant que je t’envoie ma copie. »`),
+    ]),
+  ],
+});
+
+export const bdfEco = session({
+  id: 'bdf-eco-01',
+  week: 2,
+  day: 2,
+  order: 1,
+  subject: 'culture-financiere',
+  goal: 'bdf-eco',
+  title: 'Monnaie, banque centrale et politique monétaire',
+  summary: 'Les fonctions et la création de la monnaie, le rôle de la BCE et de la Banque de France, les instruments et la transmission de la politique monétaire.',
+  durationMin: 60,
+  notions: ['cf.monnaie', 'cf.banque-centrale', 'cf.bce', 'cf.politique-monetaire', 'cf.inflation', 'cf.taux', 'cf.banques'],
+  exams: ['bdf', 'inet'],
+  sources: [
+    { label: 'Banque centrale européenne — politique monétaire', url: 'https://www.ecb.europa.eu/', kind: 'officiel', verified: false },
+    { label: 'Banque de France — missions', url: 'https://www.banque-france.fr/', kind: 'officiel', verified: false },
+    { label: 'Traité sur le fonctionnement de l’UE, art. 127 et 130', kind: 'officiel', verified: false },
+  ],
+  pages: [
+    page('intro', 'Pourquoi c’est central', 'intro', 3, [
+      p(`La politique monétaire influence le coût du crédit, l’inflation, l’activité, la valeur de l’euro et le coût de la dette publique. Pour un futur cadre de la Banque de France, c’est le cœur du métier ; pour un administrateur territorial, c’est ce qui détermine le coût des emprunts de sa collectivité.`),
+      exam(`Questions classiques : la création monétaire, l’indépendance des banques centrales, la transmission de la politique monétaire, la réponse de la BCE à l’inflation de 2021-2023 (voir le dossier d’actualité correspondant).`),
+    ]),
+    page('monnaie', 'Définitions : la monnaie', 'definitions', 9, [
+      def('Monnaie', `Actif accepté par tous en règlement des échanges. Trois fonctions, depuis Aristote : **unité de compte**, **intermédiaire des échanges**, **réserve de valeur**.`, 'cf.monnaie'),
+      table(['Forme', 'Définition', 'Émetteur'], [
+        ['Monnaie fiduciaire', 'Billets et pièces', 'Banque centrale (billets), État (pièces)'],
+        ['Monnaie scripturale', 'Dépôts à vue sur des comptes bancaires', 'Banques commerciales'],
+        ['Monnaie centrale', 'Billets + réserves des banques auprès de la banque centrale', 'Banque centrale'],
+      ]),
+      def('Agrégats monétaires', `**M1** : billets, pièces et dépôts à vue ; **M2** : M1 + dépôts à court terme (livrets, dépôts à terme courts) ; **M3** : M2 + instruments négociables à court terme. Définitions de l’Eurosystème.`, 'cf.monnaie'),
+      def('Création monétaire', `Ce sont principalement les **banques commerciales** qui créent la monnaie, en accordant des crédits : « les crédits font les dépôts ». Le remboursement d’un crédit détruit la monnaie correspondante. La banque centrale encadre ce processus car les banques ont besoin de monnaie centrale (retraits de billets, paiements interbancaires, réserves obligatoires).`, 'cf.monnaie'),
+    ]),
+    page('bce', 'Leçon : la BCE et l’Eurosystème', 'lesson', 10, [
+      mindmap('Banque centrale européenne', [
+        { label: 'Mandat', children: ['Stabilité des prix (art. 127 TFUE)', 'Cible : 2 % à moyen terme, symétrique (depuis 2021)', 'Soutien aux politiques économiques de l’UE, sans préjudice de la stabilité des prix'] },
+        { label: 'Indépendance', children: ['Art. 130 TFUE', 'Interdiction du financement monétaire des États (art. 123 TFUE)'] },
+        { label: 'Gouvernance', children: ['Directoire (6 membres)', 'Conseil des gouverneurs : directoire + gouverneurs des banques centrales de la zone euro'] },
+        { label: 'Eurosystème', children: ['BCE + banques centrales nationales de la zone euro', 'Banque de France : mise en œuvre en France'] },
+        { label: 'Supervision', children: ['Mécanisme de surveillance unique (depuis 2014) : grandes banques', 'En France, ACPR adossée à la Banque de France'] },
+      ]),
+      p(`La **Banque de France** participe aux décisions (son gouverneur siège au Conseil des gouverneurs) et à leur mise en œuvre ; elle exerce aussi des missions de **stabilité financière** et de **services à l’économie** (par exemple le secrétariat des commissions de surendettement, la gestion de fichiers d’incidents, la cotation des entreprises). Vérifiez la liste à jour sur son site.`),
+    ]),
+    page('instruments', 'Mécanismes : instruments et transmission', 'mechanisms', 12, [
+      table(['Instrument', 'Fonctionnement'], [
+        ['Taux directeurs', 'Taux de la facilité de dépôt, des opérations principales de refinancement, de la facilité de prêt marginal'],
+        ['Opérations d’open market', 'Prêts aux banques contre garanties (refinancement)'],
+        ['Réserves obligatoires', 'Dépôts minimaux des banques auprès de la banque centrale'],
+        ['Achats d’actifs (assouplissement quantitatif)', 'Achats de titres (APP depuis 2015, PEPP en 2020) pour peser sur les taux longs'],
+        ['Indications prospectives (forward guidance)', 'Communication sur l’orientation future des taux'],
+      ], 'Les instruments de l’Eurosystème'),
+      flow([
+        { label: 'Taux directeurs ↑', text: 'Décision du Conseil des gouverneurs' },
+        { label: 'Taux interbancaires ↑', text: 'Coût de la monnaie centrale' },
+        { label: 'Taux des crédits ↑', text: 'Ménages, entreprises, États' },
+        { label: 'Demande ↓', text: 'Investissement, consommation à crédit, immobilier' },
+        { label: 'Inflation ↓', text: 'Avec des délais longs et variables' },
+      ], 'Canal du taux d’intérêt (hausse des taux)'),
+      ul('**Canal du crédit** : les banques prêtent moins et plus cher.', '**Canal des prix d’actifs** : baisse de la valeur des actions et de l’immobilier, effet de richesse négatif.', '**Canal du change** : appréciation de l’euro, importations moins chères.', '**Canal des anticipations** : la crédibilité de la banque centrale ancre les anticipations d’inflation.'),
+      author('Milton Friedman', `Monétariste : « l’inflation est toujours et partout un phénomène monétaire » ; plaide pour une règle de croissance de la masse monétaire et critique le réglage fin.`, { dates: '1912-2006', subjects: ['economie', 'bdf'] }),
+      author('Finn Kydland et Edward Prescott', `Montrent l’**incohérence temporelle** des politiques discrétionnaires (1977) : un gouvernement est tenté de créer de l’inflation à court terme ; d’où l’intérêt de règles et d’une banque centrale indépendante et crédible.`, { subjects: ['economie', 'bdf'] }),
+      author('John B. Taylor', `Propose en 1993 une **règle** décrivant le taux directeur en fonction de l’écart d’inflation à la cible et de l’écart de production.`, { subjects: ['economie', 'bdf'] }),
+    ]),
+    page('exercices', 'Exercices', 'exercises', 13, [
+      X.mcq('bce-q1', ['cf.monnaie'], `Qui crée l’essentiel de la monnaie en circulation ?`, ['La banque centrale', 'L’État', 'Les banques commerciales, en accordant des crédits', 'Les ménages en épargnant'], 2, `La monnaie scripturale, créée par les crédits bancaires, représente l’essentiel de la masse monétaire.`),
+      X.mcq('bce-q2', ['cf.bce'], `Le mandat principal de la BCE est :`, ['Le plein emploi', 'La stabilité des prix', 'Un euro fort', 'La croissance'], 1, `Art. 127 TFUE.`, 1),
+      X.mcq('bce-q3', ['cf.taux'], `Une baisse des taux directeurs tend à :`, ['Renchérir le crédit', 'Apprécier l’euro', 'Stimuler le crédit et la demande', 'Réduire la masse monétaire'], 2, `Inverse du mécanisme de hausse : crédit moins cher, soutien à l’activité.`),
+      X.order('bce-o1', ['cf.politique-monetaire'], `Remettez dans l’ordre la transmission d’une hausse des taux directeurs.`, ['Hausse des taux directeurs', 'Hausse des taux interbancaires', 'Hausse des taux des crédits', 'Baisse de la demande', 'Ralentissement de l’inflation'], `Canal du taux d’intérêt, avec des délais longs et variables.`),
+      X.match('bce-m1', ['cf.monnaie', 'cf.banque-centrale'], [['Unité de compte', 'Mesurer la valeur des biens'], ['Intermédiaire des échanges', 'Régler les achats'], ['Réserve de valeur', 'Transférer du pouvoir d’achat dans le temps'], ['Monnaie centrale', 'Billets et réserves des banques à la banque centrale']], `Les trois fonctions de la monnaie (Aristote) et la monnaie centrale.`),
+      X.tf('bce-tf1', ['cf.bce'], `Les traités européens interdisent à la BCE de financer directement les déficits publics des États.`, true, `Art. 123 TFUE : interdiction du financement monétaire.`, 2),
+      X.open('bce-o2', ['cf.banque-centrale', 'cf.politique-monetaire'], `Question de réflexion (15-20 lignes) : « L’indépendance des banques centrales est-elle démocratique ? »`, { kind: 'question', modelAnswer: `Arguments pour l’indépendance : crédibilité, lutte contre l’incohérence temporelle (Kydland-Prescott), ancrage des anticipations ; mandat fixé par les traités (donc démocratiquement) ; obligation de rendre compte (auditions au Parlement européen). Critiques : décisions aux effets redistributifs majeurs prises par des non-élus ; extension du rôle des banques centrales depuis 2008 (achats d’actifs, climat). Conclusion : une indépendance légitime si le mandat est clair et la redevabilité réelle.`, minutes: 12 }),
+    ]),
+    page('synthese', 'Synthèse et échange avec ChatGPT', 'synthesis', 13, [
+      ul(
+        'Monnaie : trois fonctions ; création par les crédits bancaires ; agrégats M1, M2, M3.',
+        'BCE : stabilité des prix (art. 127), indépendance (art. 130), cible de 2 % symétrique.',
+        'Instruments : taux directeurs, refinancement, réserves, achats d’actifs, forward guidance.',
+        'Transmission : taux, crédit, prix d’actifs, change, anticipations.',
+        'Auteurs : Friedman, Kydland-Prescott, Taylor.',
+      ),
+      X.card('bce-c1', ['cf.bce'], 'Article du TFUE sur l’indépendance de la BCE ?', 'Article 130.'),
+      X.card('bce-c2', ['cf.politique-monetaire'], 'APP et PEPP ?', 'Programmes d’achats d’actifs de l’Eurosystème : APP (à partir de 2015), PEPP (programme d’urgence face à la pandémie, 2020).'),
+      gpt(`« Donne-moi les décisions de politique monétaire de la BCE des douze derniers mois avec les liens vers les communiqués officiels, puis interroge-moi sur leurs justifications. »`),
+      tip(`Prolongez avec le dossier d’actualité « La politique monétaire de la zone euro face au retour de l’inflation ».`),
+    ]),
+  ],
+});
+

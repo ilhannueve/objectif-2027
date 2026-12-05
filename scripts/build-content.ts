@@ -8,6 +8,7 @@ import { zodToJsonSchema } from 'zod-to-json-schema';
 import { ContentPackSchema, CurriculumSchema, CalendarPackSchema, ProgressSchema, formatZodError, CONTENT_SCHEMA_VERSION } from '../src/core/schema';
 import { checkPackIntegrity } from '../src/core/merge';
 import { buildWeek01, buildExample } from '../content-src/week01';
+import { buildSocle } from '../content-src/socle';
 import { curriculum } from '../content-src/curriculum';
 import { calendar } from '../content-src/calendar';
 import { progressExample } from '../content-src/progress-example';
@@ -28,7 +29,8 @@ function check<T>(label: string, schema: { safeParse: (d: unknown) => { success:
 }
 
 const week = check('WEEK_01', ContentPackSchema, buildWeek01());
-const issues = checkPackIntegrity(week as any);
+const socle = check('SOCLE_2027', ContentPackSchema, buildSocle());
+const issues = [...checkPackIntegrity(week as any), ...checkPackIntegrity(socle as any)];
 if (issues.length) {
   console.error('✗ WEEK_01 incohérent :\n' + issues.join('\n'));
   process.exit(1);
@@ -37,7 +39,10 @@ const cur = check('CURRICULUM', CurriculumSchema, curriculum);
 const known = new Set((cur as any).subjects.flatMap((s: any) => s.chapters.flatMap((c: any) => c.notions.map((n: any) => n.id))));
 const subjects = new Set((cur as any).subjects.map((s: any) => s.id));
 const unknown: string[] = [];
-for (const s of (week as any).sessions) {
+const allIds = [...(week as any).sessions, ...(socle as any).sessions].flatMap((s: any) => s.pages.flatMap((p: any) => p.blocks.filter((b: any) => b.type === 'exercise').map((b: any) => b.exercise.id)));
+const dup = allIds.filter((x: string, i: number) => allIds.indexOf(x) !== i);
+if (dup.length) { console.error('✗ Identifiants d’exercices en double : ' + dup.join(', ')); process.exit(1); }
+for (const s of [...(week as any).sessions, ...(socle as any).sessions]) {
   if (!subjects.has(s.subject)) unknown.push(`matière inconnue ${s.subject} (${s.id})`);
   for (const n of s.notions) if (!known.has(n)) unknown.push(`notion inconnue ${n} (${s.id})`);
   for (const p of s.pages) for (const b of p.blocks) if (b.type === 'exercise') for (const n of b.exercise.notions) if (!known.has(n)) unknown.push(`notion inconnue ${n} (${b.exercise.id})`);
@@ -52,6 +57,7 @@ check('PROGRESS_EXAMPLE', ProgressSchema, progressExample);
 const lib = check('LIBRARY_BASE', LibraryPackSchema, libraryBase);
 
 write('WEEK_01.json', week);
+write('SOCLE_2027.json', socle);
 write('CURRICULUM.json', cur);
 write('CALENDAR.json', calendar);
 write('CONTENT_EXAMPLE.json', example);
@@ -65,4 +71,5 @@ const s = (week as any).sessions;
 const pages = s.reduce((a: number, x: any) => a + x.pages.length, 0);
 const exos = s.reduce((a: number, x: any) => a + x.pages.reduce((b: number, p: any) => b + p.blocks.filter((bl: any) => bl.type === 'exercise').length, 0), 0);
 console.log(`✓ WEEK_01 : ${s.length} séances, ${pages} pages, ${exos} exercices, ${s.reduce((a: number, x: any) => a + x.durationMin, 0)} min`);
+console.log(`✓ SOCLE_2027 : ${(socle as any).sessions.length} séances`);
 console.log(`✓ CURRICULUM : ${known.size} notions · CALENDAR : ${calendar.events.length} entrées · schémas générés`);

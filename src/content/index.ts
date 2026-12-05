@@ -1,12 +1,13 @@
 /** Contenus intégrés : référentiel, première semaine, calendrier. */
 import week01 from '../../chatgpt/WEEK_01.json';
+import socle from '../../chatgpt/SOCLE_2027.json';
 import curriculumJson from '../../chatgpt/CURRICULUM.json';
 import calendarJson from '../../chatgpt/CALENDAR.json';
 import libraryJson from '../../chatgpt/LIBRARY_BASE.json';
 import { ContentPackSchema, CurriculumSchema, CalendarPackSchema, LibraryPackSchema, type LibraryItems, type ContentPack, type Curriculum, type CalendarEvent } from '../core/schema';
 import { registerSubject } from '../core/subjects';
 
-export const BUILTIN_PACKS: ContentPack[] = [ContentPackSchema.parse(week01)];
+export const BUILTIN_PACKS: ContentPack[] = [ContentPackSchema.parse(week01), ContentPackSchema.parse(socle)];
 export const CURRICULUM: Curriculum = CurriculumSchema.parse(curriculumJson);
 export const BUILTIN_CALENDAR: CalendarEvent[] = CalendarPackSchema.parse(calendarJson).events;
 const libPack = LibraryPackSchema.parse(libraryJson);

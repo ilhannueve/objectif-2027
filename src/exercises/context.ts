@@ -8,6 +8,8 @@ export interface ExerciseHost {
   /** examen blanc : les corrections sont masquées jusqu'à la remise */
   deferred: boolean;
   revealed: boolean;
+  /** ignorer les tentatives précédentes (nouvelle session d'entraînement) */
+  fresh?: boolean;
 }
 
 export const ExerciseHostCtx = createContext<ExerciseHost>({ context: 'seance', deferred: false, revealed: true });

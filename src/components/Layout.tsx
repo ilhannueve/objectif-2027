@@ -2,19 +2,29 @@ import React, { useEffect, useState } from 'react';
 import { NavLink, useLocation } from 'react-router-dom';
 import { useStore } from '../state/store';
 import { cx } from './ui';
-import { TimerPill } from './TimerPill';
+import { TimerPill, FreeTimerButton } from './TimerPill';
 import { useRegisterSW } from 'virtual:pwa-register/react';
 
-const NAV = [
-  { to: '/', label: 'Accueil', icon: '🏠', main: true },
-  { to: '/parcours', label: 'Parcours', icon: '📖', main: true },
-  { to: '/revisions', label: 'Révisions', icon: '🔁', main: true },
-  { to: '/progression', label: 'Progression', icon: '📊', main: true },
-  { to: '/planning', label: 'Planning', icon: '🗓️' },
+const NAV: { to: string; label: string; icon: string; main?: boolean; section?: string }[] = [
+  { to: '/', label: 'Accueil', icon: '🏠', main: true, section: 'Pilotage' },
+  { to: '/partiels', label: 'Partiels', icon: '🎓' },
+  { to: '/planning', label: 'Planning', icon: '🗓️', main: true },
+  { to: '/prepa/inet', label: 'INET', icon: '🏛️', section: 'Préparations' },
+  { to: '/prepa/bdf', label: 'Banque de France', icon: '🏦' },
+  { to: '/matieres', label: 'Matières', icon: '📖', main: true },
+  { to: '/entrainement', label: 'Entraînement', icon: '✅', main: true, section: 'S’entraîner' },
+  { to: '/aptitude', label: 'Tests d’aptitude', icon: '🧠' },
+  { to: '/redactions', label: 'Rédactions', icon: '✍️' },
+  { to: '/dossiers', label: 'Dossiers d’actualité', icon: '🗞️' },
+  { to: '/revisions', label: 'Révisions espacées', icon: '🔁' },
+  { to: '/progression', label: 'Progression', icon: '📊', section: 'Suivi' },
   { to: '/chronos', label: 'Chronos', icon: '⏱️' },
+  { to: '/calendrier', label: 'Calendrier', icon: '📅' },
+  { to: '/ressources', label: 'Ressources', icon: '🔗', section: 'Contenus' },
+  { to: '/bibliotheque', label: 'Bibliothèque', icon: '📚' },
   { to: '/carnet', label: 'Carnets', icon: '📒' },
-  { to: '/calendrier', label: 'Concours', icon: '🎯' },
-  { to: '/professeur', label: 'ChatGPT', icon: '🎓', main: true },
+  { to: '/parcours', label: 'Toutes les séances', icon: '🧾' },
+  { to: '/professeur', label: 'ChatGPT', icon: '🎓' },
   { to: '/reglages', label: 'Réglages', icon: '⚙️' },
 ];
 
@@ -52,19 +62,23 @@ export function Layout({ children }: { children: React.ReactNode }) {
             <div className="text-[11px] text-ink-soft dark:text-slate-400">Cahier interactif</div>
           </div>
         </div>
-        <nav className="flex flex-1 flex-col gap-0.5">
+        <nav className="flex flex-1 flex-col gap-0.5 overflow-y-auto">
           {NAV.map((n) => (
+            <div key={n.to}>
+            {n.section && <div className="mb-1 mt-3 px-3 text-[10px] font-bold uppercase tracking-wider text-ink-soft first:mt-0 dark:text-slate-500">{n.section}</div>}
             <NavLink
               key={n.to}
               to={n.to}
               end={n.to === '/'}
-              className={({ isActive }) => cx('flex min-h-[44px] items-center gap-3 rounded-xl px-3 text-[15px] font-medium transition', isActive ? 'bg-eco/12 font-semibold text-[#3d6fb5] dark:bg-eco/20 dark:text-[#9cc0f0]' : 'text-ink-soft hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-white/5')}
+              className={({ isActive }) => cx('flex min-h-[38px] items-center gap-3 rounded-xl px-3 text-[14px] font-medium transition', isActive ? 'bg-eco/12 font-semibold text-[#3d6fb5] dark:bg-eco/20 dark:text-[#9cc0f0]' : 'text-ink-soft hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-white/5')}
             >
-              <span className="text-lg" aria-hidden>{n.icon}</span>
+              <span className="text-base" aria-hidden>{n.icon}</span>
               {n.label}
             </NavLink>
+            </div>
           ))}
         </nav>
+        <FreeTimerButton />
         <TimerPill />
       </aside>
 
@@ -93,9 +107,9 @@ export function Layout({ children }: { children: React.ReactNode }) {
           </nav>
           {more && (
             <div className="fixed inset-0 z-30 bg-black/20 lg:hidden" onClick={() => setMore(false)}>
-              <div className="absolute bottom-[calc(env(safe-area-inset-bottom)+4.4rem)] right-3 grid w-64 gap-1 rounded-2xl bg-white p-2 shadow-2xl animate-pop dark:bg-[#1f2330]" onClick={(e) => e.stopPropagation()}>
+              <div className="absolute bottom-[calc(env(safe-area-inset-bottom)+4.4rem)] right-3 grid max-h-[70vh] w-72 grid-cols-2 gap-1 overflow-y-auto rounded-2xl bg-white p-2 shadow-2xl animate-pop dark:bg-[#1f2330]" onClick={(e) => e.stopPropagation()}>
                 {NAV.filter((n) => !n.main).map((n) => (
-                  <NavLink key={n.to} to={n.to} className="flex min-h-[48px] items-center gap-3 rounded-xl px-3 font-medium hover:bg-slate-100 dark:hover:bg-white/5">
+                  <NavLink key={n.to} to={n.to} className="flex min-h-[46px] items-center gap-2 rounded-xl px-2 text-sm font-medium hover:bg-slate-100 dark:hover:bg-white/5">
                     <span className="text-lg">{n.icon}</span>
                     {n.label}
                   </NavLink>

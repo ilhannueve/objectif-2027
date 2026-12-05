@@ -34,6 +34,7 @@ export function ExerciseCard({ exercise, index }: { exercise: Exercise; index?: 
   const { progress, recordAttempt, update } = useStore();
   // Dernière tentative connue à l'ouverture (pour réafficher la correction à la reprise)
   const [previous] = useState(() => {
+    if (host.fresh) return undefined;
     const list = progress.attempts.filter((a) => a.exerciseId === exercise.id && a.context === host.context);
     return list[list.length - 1];
   });
@@ -80,7 +81,14 @@ export function ExerciseCard({ exercise, index }: { exercise: Exercise; index?: 
           {index !== undefined && <span>Exercice {index}</span>}
           <span aria-label={`Difficulté ${exercise.difficulty} sur 3`}>{'●'.repeat(exercise.difficulty)}{'○'.repeat(3 - exercise.difficulty)}</span>
         </div>
-        {previous && !host.deferred && <span className="text-xs text-ink-soft dark:text-slate-400">Déjà tenté</span>}
+        <span className="flex items-center gap-2 text-xs text-ink-soft dark:text-slate-400">
+          {previous && !host.deferred && !submitted && <span>Déjà tenté</span>}
+          {showCorrection && result?.score !== null && result?.score !== undefined ? (
+            <span className={cx('rounded-md px-2 py-0.5 font-bold', result.correct ? 'bg-emerald-100 text-emerald-800 dark:bg-emerald-500/20 dark:text-emerald-200' : 'bg-rose-100 text-rose-800 dark:bg-rose-500/20 dark:text-rose-200')}>
+              {(Math.round(result.score * exercise.points * 100) / 100).toLocaleString('fr-FR')} / {exercise.points} pt
+            </span>
+          ) : exercise.type !== 'open' && exercise.type !== 'flashcard' ? <span>{exercise.points} pt</span> : null}
+        </span>
       </div>
 
       <Body exercise={exercise} answer={answer} setAnswer={setAnswer} submitted={submitted} showCorrection={showCorrection} result={result} submit={submit} />
