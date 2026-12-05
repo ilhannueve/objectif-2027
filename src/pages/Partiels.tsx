@@ -60,7 +60,7 @@ export function Partiels() {
       </header>
 
       <div className="grid grid-cols-2 gap-3 lg:grid-cols-5">
-        <Stat label="Temps disponible" value={minutesLabel(plan.totals.availableMin)} sub="selon vos disponibilités réelles" />
+        <Stat label="Temps disponible" value={minutesLabel(plan.totals.availableMin)} sub={`dont ${minutesLabel(plan.totals.normalAvailableMin)} d’objectif normal (2 h/jour en semaine)${plan.totals.extraPlannedMin ? ` · ${minutesLabel(plan.totals.extraPlannedMin)} supplémentaires planifiées` : ''}`} />
         <Stat label="Volume nécessaire" value={minutesLabel(plan.totals.targetMin)} sub={`recommandé : ${minutesLabel(plan.totals.recommendedMin)}`} />
         <Stat label="Déjà réalisé" value={minutesLabel(plan.totals.workedMin)} color="#16a34a" />
         <Stat label="Planifié" value={minutesLabel(plan.totals.plannedMin)} />
@@ -242,7 +242,7 @@ export function Partiels() {
             <Card key={d.date} className={cx('!p-4', d.date === today && 'ring-2 ring-eco/40')}>
               <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
                 <div className="font-bold capitalize">{d.date === today ? 'Aujourd’hui — ' : ''}{formatDateFr(d.date, { weekday: 'long', day: 'numeric', month: 'long' })}</div>
-                <div className="muted text-xs">{d.capacity ? `disponible : ${minutesLabel(d.capacity)}${d.freeMin ? ` · libre : ${minutesLabel(d.freeMin)}` : ''}` : d.isWeekend ? 'week-end non travaillé' : 'pas de disponibilité'}</div>
+                <div className="muted text-xs">{d.capacity ? `disponible : ${minutesLabel(d.capacity)} · objectif normal : ${minutesLabel(d.normalMin)}${d.extraMin ? ` · supplémentaire : ${minutesLabel(d.extraMin)}` : ''}${d.freeMin ? ` · libre : ${minutesLabel(d.freeMin)}` : ''}` : d.isWeekend ? 'week-end non travaillé' : 'pas de disponibilité'}</div>
               </div>
               {d.exams.map((e) => <div key={e.exam.id} className={cx('mb-1 text-sm font-semibold', e.done ? 'text-ink-soft line-through' : 'text-[#DB2777]')}>🎓 Épreuve : {e.exam.subject} — {e.label}</div>)}
               {d.sessions.length ? (
@@ -254,7 +254,8 @@ export function Partiels() {
                         <span className="font-semibold">{x.subject}</span> · {KIND_ICON[x.kind]} {x.activity}
                         <span className="muted block text-xs">Chapitre : {x.chapter} · {x.moment}</span>
                       </span>
-                      {x.overtime && <Badge color="#E6A14E">heures supplémentaires</Badge>}
+                      {x.extraKind === 'heures-sup' && <Badge color="#E6A14E">{x.extraMin < x.minutes ? `dont ${minutesLabel(x.extraMin)} en ` : ''}heures supplémentaires</Badge>}
+                      {x.extraKind === 'week-end' && <Badge color="#8E7CC3">journée supplémentaire (week-end)</Badge>}
                       {d.date === today && <button className="rounded-lg bg-emerald-600 px-2.5 py-1 text-xs font-semibold text-white" onClick={() => start(x)}>▶ Commencer</button>}
                     </div>
                   ))}

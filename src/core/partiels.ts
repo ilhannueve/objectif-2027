@@ -34,6 +34,9 @@ export interface PartielSession {
   minutes: number;
   moment: string;
   overtime: boolean;
+  /** minutes de la séance au-delà de l'objectif normal du jour (2 h en semaine, 0 le week-end) */
+  extraMin: number;
+  extraKind: 'heures-sup' | 'week-end' | null;
   chapter: string;
   activity: string;
   kind: ActivityKind;
@@ -62,6 +65,10 @@ export interface PartielDay {
   date: string;
   capacity: number; // minutes disponibles (aujourd'hui : déjà travaillé déduit)
   isWeekend: boolean;
+  /** objectif normal du jour : 2 h les jours habituellement travaillés, 0 sinon */
+  normalMin: number;
+  /** minutes planifiées au-delà de l'objectif normal (heures supplémentaires ou journée de week-end activée) */
+  extraMin: number;
   exams: { exam: UniExam; label: string; done: boolean }[];
   sessions: PartielSession[];
   freeMin: number;
@@ -72,7 +79,7 @@ export interface PartielPlan {
   days: PartielDay[];
   firstDay: string;
   lastExamDay: string | null;
-  totals: { recommendedMin: number; targetMin: number; workedMin: number; remainingMin: number; plannedMin: number; shortageMin: number; availableMin: number };
+  totals: { recommendedMin: number; targetMin: number; workedMin: number; remainingMin: number; plannedMin: number; shortageMin: number; availableMin: number; normalAvailableMin: number; extraPlannedMin: number };
 }
 
 const at = (dateKey: string, minutes: number) => {
@@ -277,7 +284,7 @@ export function planPartiels(p: Progress, sessions: Session[], now: number): Par
   const dayData = days.map(() => ({ sessions: [] as PartielSession[], used: 0, afterLeft: 0, perSubject: new Map<string, number>() }));
   const pushOn = (i: number, u: UniExam, minutes: number, moment: string) => {
     const dd = dayData[i];
-    const s: PartielSession = { date: days[i].date, goalId: u.goalId, examId: u.id, subject: u.subject, minutes, moment, overtime: dd.used + minutes > NORMAL_DAY, chapter: '', activity: '', kind: 'cours' };
+    const s: PartielSession = { date: days[i].date, goalId: u.goalId, examId: u.id, subject: u.subject, minutes, moment, overtime: false, extraMin: 0, extraKind: null, chapter: '', activity: '', kind: 'cours' };
     dd.used += minutes;
     dd.sessions.push(s);
     placed.push(s);
@@ -323,15 +330,23 @@ export function planPartiels(p: Progress, sessions: Session[], now: number): Par
   // les séances d'une journée sont présentées dans l'ordre : révisions finales, puis après les épreuves
   const outDays: PartielDay[] = days.map((d, i) => {
     const wd = parseDayKey(d.date).getDay();
+    // Objectif normal : disponibilité habituelle du jour, plafonnée à 2 h (0 le week-end par défaut)
+    const habitual = p.availability.weekly[(wd + 6) % 7] ?? 0;
+    const normalMin = Math.min(NORMAL_DAY, habitual);
     let cum = 0;
     for (const s of dayData[i].sessions) {
+      const before = cum;
       cum += s.minutes;
-      s.overtime = cum > NORMAL_DAY;
+      s.extraMin = Math.max(0, cum - Math.max(normalMin, before));
+      s.overtime = s.extraMin > 0;
+      s.extraKind = s.overtime ? (normalMin === 0 ? 'week-end' : 'heures-sup') : null;
     }
     return {
       date: d.date,
       capacity: d.capacity,
       isWeekend: wd === 0 || wd === 6,
+      normalMin,
+      extraMin: dayData[i].sessions.reduce((a, s) => a + s.extraMin, 0),
       exams: d.examsOfDay.map((e) => {
         const st = parseHHMM(e.start), en = parseHHMM(e.end);
         return { exam: e, label: st !== null ? `${fmt(st)}${en !== null ? '–' + fmt(en) : ''}` : 'horaire à compléter', done: examTimes(e).end <= now };
@@ -400,6 +415,8 @@ export function planPartiels(p: Progress, sessions: Session[], now: number): Par
       plannedMin: up.reduce((a, s) => a + s.plannedMin, 0),
       shortageMin: up.reduce((a, s) => a + s.shortageMin, 0),
       availableMin: days.reduce((a, d) => a + d.capacity, 0),
+      normalAvailableMin: outDays.reduce((a, d) => a + Math.min(d.normalMin, d.capacity), 0),
+      extraPlannedMin: outDays.reduce((a, d) => a + d.extraMin, 0),
     },
   };
 }

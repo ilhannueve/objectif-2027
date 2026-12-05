@@ -4,13 +4,14 @@ import { useStore } from '../state/store';
 import { Button, Card, SectionTitle, Segmented } from '../components/ui';
 import type { Settings } from '../core/schema';
 import { emptyProgress } from '../core/defaults';
-import { requestPersistence } from '../core/storage';
+import { requestPersistence, save } from '../core/storage';
+import { emptyLibrary } from '../core/library';
 import { listAutoBackups, readAutoBackup, autoBackup, type AutoBackup } from '../core/backup';
 import { shareOrDownload } from '../core/io';
 import { formatDateFr } from '../core/dates';
 
 export function Reglages() {
-  const { progress, setSettings, update, setPacks, packs, userLibrary } = useStore();
+  const { progress, setSettings, update, setPacks, packs, userLibrary, timerStop, setLibrary } = useStore();
   const [backups, setBackups] = useState<AutoBackup[]>([]);
   useEffect(() => { listAutoBackups().then(setBackups); }, []);
   const s = progress.settings;
@@ -83,10 +84,10 @@ export function Reglages() {
 
       <Card>
         <SectionTitle>Réinitialisation</SectionTitle>
-        <p className="muted mb-2 text-sm">Efface toute la progression de cet appareil (les cours intégrés restent). Exportez une sauvegarde avant. Tapez EFFACER pour confirmer.</p>
+        <p className="muted mb-2 text-sm">Efface toute la progression et vos contenus ajoutés sur cet appareil (les cours intégrés restent). Une sauvegarde locale est créée automatiquement juste avant ; exportez aussi une sauvegarde. Tapez EFFACER pour confirmer.</p>
         <div className="flex flex-wrap gap-2">
           <input className="input !w-40" value={confirm} onChange={(e) => setConfirm(e.target.value)} placeholder="EFFACER" />
-          <Button variant="danger" disabled={confirm !== 'EFFACER'} onClick={async () => { await autoBackup('Avant réinitialisation', { progress, packs, library: userLibrary }); update(() => emptyProgress()); await setPacks([]); setConfirm(''); window.location.reload(); }}>Tout effacer</Button>
+          <Button variant="danger" disabled={confirm !== 'EFFACER'} onClick={async () => { await autoBackup('Avant réinitialisation', { progress, packs, library: userLibrary }); timerStop(); const fresh = emptyProgress(); update(() => fresh); await save('progress', fresh); await setPacks([]); await setLibrary(() => emptyLibrary()); setConfirm(''); window.location.reload(); }}>Tout effacer</Button>
         </div>
       </Card>
 

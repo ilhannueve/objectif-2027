@@ -145,6 +145,63 @@ const ok = (c, m) => { if (!c) throw new Error('ÉCHEC : ' + m); console.log('�
   const bk = JSON.parse(fs.readFileSync(file, 'utf8'));
   ok(bk.library.items.questions.length === 2 && Object.keys(bk.files).length === 1 && bk.progress.writings.length === 1 && bk.progress.goals.length > 10, 'Sauvegarde complète : progression, planning, rédactions, bibliothèque, PDF');
 
+  // 11 bis. Le planning général et le tableau de bord reprennent exactement le planning des partiels
+  await p.goto(BASE + '#/partiels');
+  await p.waitForSelector('text=Planning jour par jour');
+  const norm = (t) => t.replace(/\s*\(\d+ déc\.\)/, '').trim();
+  const todayCard = p.locator('div.card').filter({ hasText: 'Aujourd’hui —' }).first();
+  const rows = todayCard.locator('div.rounded-xl.bg-slate-50');
+  const expectedRows = [];
+  for (let i = 0; i < (await rows.count()); i++) {
+    const r = rows.nth(i);
+    expectedRows.push(norm(await r.locator('span.font-semibold').first().innerText()) + '|' + (await r.locator('span.w-16').innerText()).trim());
+  }
+  const expected = expectedRows.sort().join(' ; ');
+  ok(expectedRows.length > 0, 'Séances du jour dans Partiels : ' + expected);
+  for (const [route, label] of [['#/', 'Tableau de bord'], ['#/planning', 'Planning général']]) {
+    await p.goto(BASE + route);
+    await p.waitForTimeout(700);
+    const card = p.locator('div.card').filter({ hasText: 'disponible' }).filter({ hasText: 'Aujourd’hui' }).first();
+    const items = card.locator(':scope > div.space-y-1\\.5 > div');
+    const got = [];
+    for (let i = 0; i < (await items.count()); i++) {
+      const chip = (await items.nth(i).locator('span.rounded-lg').first().innerText()).trim();
+      const [n, d] = chip.split(' · ');
+      got.push(norm(n) + '|' + (d || '').trim());
+    }
+    const g = got.sort().join(' ; ');
+    ok(g === expected, label + ' identique au planning des partiels (' + g + ')');
+  }
+
+  // 11 ter. Sauvegarde → effacement → restauration : rien n'est perdu
+  const before = await p.evaluate(async () => {
+    const db = await new Promise((res) => { const r = indexedDB.open('objectif-2027', 1); r.onsuccess = () => res(r.result); });
+    const get = (k) => new Promise((res) => { const tx = db.transaction('kv'); const q = tx.objectStore('kv').get(k); q.onsuccess = () => res(q.result); });
+    const pr = await get('progress');
+    return { entries: pr.timeEntries.length, writings: pr.writings.length, exceptions: pr.availability.exceptions.length, chapters: pr.uniExams.reduce((a, u) => a + u.chapters.filter(Boolean).length, 0) };
+  });
+  await p.goto(BASE + '#/reglages');
+  await p.fill('input[placeholder="EFFACER"]', 'EFFACER');
+  await p.click('text=Tout effacer');
+  await p.waitForTimeout(1500);
+  await p.goto(BASE + '#/chronos');
+  await p.waitForSelector('text=Journal et correction manuelle');
+  ok((await p.locator('text=Le journal est vide').count()) === 1, 'Données effacées (simulation de perte)');
+  await p.goto(BASE + '#/professeur');
+  await p.setInputFiles('input[type=file][accept*="json"]', file);
+  await p.waitForSelector('text=Sauvegarde complète valide');
+  await p.click('button:has-text("Remplacer")');
+  await p.waitForSelector('text=Sauvegarde restaurée');
+  await p.waitForTimeout(800);
+  const after = await p.evaluate(async () => {
+    const db = await new Promise((res) => { const r = indexedDB.open('objectif-2027', 1); r.onsuccess = () => res(r.result); });
+    const get = (k) => new Promise((res) => { const tx = db.transaction('kv'); const q = tx.objectStore('kv').get(k); q.onsuccess = () => res(q.result); });
+    const pr = await get('progress');
+    const lib = await get('library');
+    return { entries: pr.timeEntries.length, writings: pr.writings.length, exceptions: pr.availability.exceptions.length, chapters: pr.uniExams.reduce((a, u) => a + u.chapters.filter(Boolean).length, 0), questions: lib.items.questions.length, files: lib.items.files.length };
+  });
+  ok(after.entries >= bk.progress.timeEntries.length && after.writings === before.writings && after.chapters === before.chapters && after.questions === 2 && after.files === 1, 'Restauration complète : ' + JSON.stringify(after));
+
   // 12. Hors connexion
   await p.goto(BASE);
   await p.waitForTimeout(1500);

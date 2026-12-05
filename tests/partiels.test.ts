@@ -270,3 +270,122 @@ describe('Simulation complète du 5 au 17 décembre 2026', () => {
     expect(parseDayKey('2026-12-17').getDate()).toBe(17);
   });
 });
+
+describe('Vérifications demandées avant la fusion', () => {
+  it('2 h quotidiennes : jamais dépassées sans disponibilité ajoutée, et rien n’est marqué supplémentaire', () => {
+    const p = fresh();
+    const plan = planPartiels(p, [], T(5, 11));
+    for (const d of plan.days) {
+      const used = d.sessions.reduce((a, s) => a + s.minutes, 0);
+      expect(used).toBeLessThanOrEqual(d.isWeekend ? 0 : 120);
+      expect(d.normalMin).toBe(d.isWeekend ? 0 : 120);
+      expect(d.extraMin).toBe(0);
+      expect(d.sessions.every((s) => !s.overtime && s.extraKind === null)).toBe(true);
+    }
+    expect(plan.totals.normalAvailableMin).toBe(9 * 120);
+    expect(plan.totals.extraPlannedMin).toBe(0);
+  });
+
+  it('heures supplémentaires distinguées : au-delà de 2 h en semaine, et journées de week-end activées', () => {
+    const p = fresh();
+    p.availability.exceptions.push({ date: '2026-12-08', minutes: 240 }, { date: '2026-12-06', minutes: 120 });
+    const plan = planPartiels(p, [], T(5, 11));
+    const d8 = plan.days.find((d) => d.date === '2026-12-08')!;
+    expect(d8.sessions.reduce((a, s) => a + s.minutes, 0)).toBe(240);
+    expect(d8.extraMin).toBe(120); // 2 h normales + 2 h supplémentaires
+    expect(d8.sessions.filter((s) => s.extraKind === 'heures-sup').reduce((a, s) => a + s.extraMin, 0)).toBe(120);
+    let cum = 0;
+    for (const s of d8.sessions) {
+      cum += s.minutes;
+      if (cum <= 120) expect(s.extraKind).toBeNull();
+    }
+    const d6 = plan.days.find((d) => d.date === '2026-12-06')!;
+    expect(d6.extraMin).toBe(120);
+    expect(d6.sessions.every((s) => s.extraKind === 'week-end')).toBe(true);
+    expect(plan.totals.extraPlannedMin).toBe(240);
+    expect(plan.totals.normalAvailableMin).toBe(9 * 120);
+  });
+
+  it('redistribution après chaque examen : le temps libéré va aux examens suivants', () => {
+    const p = fresh();
+    p.availability.exceptions.push({ date: '2026-12-09', minutes: 240 });
+    const before = planPartiels(p, [], T(9, 8));
+    const after = planPartiels(p, [], T(9, 16, 5)); // finances publiques terminée (15h–16h)
+    expect(before.subjects.find((s) => s.exam.goalId === 'partiel-fp')!.status).toBe('a-venir');
+    expect(after.subjects.find((s) => s.exam.goalId === 'partiel-fp')!.status).toBe('termine');
+    expect(after.days.flatMap((d) => d.sessions).some((s) => s.goalId === 'partiel-fp')).toBe(false);
+    const fpMinutesBefore = before.days.flatMap((d) => d.sessions).filter((s) => s.goalId === 'partiel-fp').reduce((a, s) => a + s.minutes, 0);
+    expect(fpMinutesBefore).toBeGreaterThan(0);
+    // le reste de la journée du 9 (après 16 h) est utilisé pour d'autres matières
+    expect(after.days[0].sessions.length).toBeGreaterThan(0);
+    expect(after.days[0].sessions.every((s) => s.goalId !== 'partiel-fp')).toBe(true);
+    // et le total planifié pour les matières suivantes n'a pas diminué
+    const next = (pl: PartielPlan) => pl.subjects.filter((s) => s.exam.date > '2026-12-09').reduce((a, s) => a + s.plannedMin, 0);
+    expect(next(after)).toBeGreaterThanOrEqual(next(before) - 60);
+  });
+
+  it('heures non réalisées : visibles dans l’historique, dans le planning général et jamais effacées', () => {
+    const p = fresh();
+    log(p, 'partiel-sfp', T(8, 18), 45);
+    const now = T(12, 10);
+    const pp = planPartiels(p, [], now);
+    const sfp = pp.subjects.find((s) => s.exam.goalId === 'partiel-sfp')!;
+    expect(sfp.status).toBe('termine');
+    expect(sfp.workedMin).toBe(45);
+    expect(sfp.remainingMin).toBe(210 - 45);
+    const g = buildPlan(p, [], now).goals.find((x) => x.goal.id === 'partiel-sfp')!;
+    expect(g.state).toBe('echeance-passee');
+    expect(g.workedMin).toBe(45);
+    expect(g.remainingMin).toBe(165);
+    expect(p.timeEntries).toHaveLength(1);
+  });
+
+  it('le planning général reprend exactement le planning des partiels, jour par jour et matière par matière', () => {
+    for (const [now, extra] of [[T(5, 11), []], [T(8, 8), [{ date: '2026-12-08', minutes: 300 }]], [T(12, 9), [{ date: '2026-12-12', minutes: 120 }]], [T(16, 13), []]] as [number, { date: string; minutes: number }[]][]) {
+      const p = fresh(now);
+      p.availability.exceptions.push(...extra);
+      const pp = planPartiels(p, [], now);
+      const global = buildPlan(p, [], now);
+      for (const d of pp.days) {
+        const agg = new Map<string, number>();
+        for (const s of d.sessions) agg.set(s.goalId, (agg.get(s.goalId) || 0) + s.minutes);
+        const g = global.days.find((x) => x.date === d.date)!;
+        const gAgg = new Map(g.items.filter((i) => i.goal.startsWith('partiel')).map((i) => [i.goal, i.minutes]));
+        expect(Object.fromEntries(gAgg)).toEqual(Object.fromEntries(agg));
+        // aucun autre objectif ne prend de temps pendant les partiels
+        expect(g.items.every((i) => i.goal.startsWith('partiel'))).toBe(true);
+      }
+      for (const s of pp.subjects) expect(global.goals.find((x) => x.goal.id === s.exam.goalId)!.deficitMin).toBe(s.shortageMin);
+    }
+  });
+
+  it('reprise INET et Banque de France le 18 décembre, pas avant', () => {
+    const p = fresh();
+    const plan = buildPlan(p, [], T(5, 11));
+    const goalsOn = (d: string) => plan.days.find((x) => x.date === d)!.items.map((i) => i.goal);
+    for (const d of plan.days.filter((x) => x.date < '2026-12-18')) expect(d.items.every((i) => i.goal.startsWith('partiel'))).toBe(true);
+    expect(goalsOn('2026-12-18').some((g) => g.startsWith('bdf'))).toBe(true);
+    const week = plan.days.filter((d) => d.date >= '2026-12-18' && d.date <= '2026-12-24').flatMap((d) => d.items.map((i) => i.goal));
+    for (const g of ['inet', 'bdf-aptitude', 'bdf-dossier', 'bdf-anglais', 'bdf-eco']) expect(week).toContain(g);
+    expect(p.goals.filter((g) => (g.track === 'bdf' && g.id !== 'bdf-consolidation') || g.id === 'inet').every((g) => g.startDate === '2026-12-18')).toBe(true);
+    expect(p.goals.find((g) => g.id === 'bdf-consolidation')!.startDate).toBe('2027-03-01'); // examens blancs : en fin de préparation
+  });
+
+  it('migration des données v0.2 (ancienne répartition de 36 h 30) sans perte', () => {
+    const v2 = fresh();
+    const old: Record<string, number> = { 'partiel-fp': 3, 'partiel-oral1': 2, 'partiel-ppse': 4.5, 'partiel-gp': 4.5, 'partiel-sfp': 3, 'partiel-eco': 5, 'partiel-gpac': 3.5, 'partiel-ns': 4, 'partiel-cn': 2, 'partiel-cmcag': 3, 'partiel-oral2': 2 };
+    v2.dataVersion = 2;
+    v2.goals = v2.goals.map((g) => (old[g.id] !== undefined ? { ...g, hours: g.id === 'partiel-gp' ? 6 : old[g.id] } : g)); // GP modifié par l'utilisateur
+    log(v2, 'partiel-fp', T(5, 9), 30);
+    v2.writings.push({ id: 'w1', type: 'qrc', title: 'QRC', subject: null, goal: null, prompt: '', text: 'texte', createdAt: 1, updatedAt: 1, seconds: 0, limitMin: null, versions: [], correction: null });
+    const { progress, changed, notes } = migrateProgress(v2);
+    expect(changed).toBe(true);
+    expect(progress.dataVersion).toBe(3);
+    expect(progress.goals.find((g) => g.id === 'partiel-fp')!.hours).toBe(2.25); // recalculé
+    expect(progress.goals.find((g) => g.id === 'partiel-gp')!.hours).toBe(6); // choix de l'utilisateur conservé
+    expect(progress.timeEntries).toHaveLength(1);
+    expect(progress.writings).toHaveLength(1);
+    expect(progress.uniExams.every((u) => Array.isArray(u.chapters))).toBe(true);
+    expect(notes.join(' ')).toMatch(/matière par matière/);
+  });
+});
