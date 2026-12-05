@@ -25,6 +25,7 @@ const exerciseBase = {
   notions: z.array(id).default([]).describe('Identifiants de notions du CURRICULUM'),
   difficulty: z.number().int().min(1).max(3).default(2),
   points: z.number().positive().default(1),
+  chapter: z.string().nullable().optional().describe('Chapitre de révision (ex. « Thème 2 — La procédure budgétaire ») : permet les QCM par chapitre'),
 };
 
 export const McqSchema = z.object({
@@ -384,7 +385,7 @@ export const ErrorNoteSchema = z.object({
 export const PlanItemSchema = z.object({ subject: z.string(), minutes: z.number().min(0), label: z.string().optional() });
 
 export const SettingsSchema = z.object({
-  theme: z.enum(['clair', 'sombre', 'systeme']).default('systeme'),
+  theme: z.enum(['clair', 'sombre', 'systeme']).default('clair'),
   fontScale: z.number().min(0.8).max(1.6).default(1),
   mode: z.enum(['minimum', 'normal', 'intensif']).default('normal'),
   startDate: z.string().describe('Date ISO (AAAA-MM-JJ) du début de la préparation'),

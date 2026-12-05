@@ -104,7 +104,7 @@ export const REVISION_STEPS: [string, string][] = [
 
 /* ---------------- Migration ---------------- */
 
-export const DATA_VERSION = 4;
+export const DATA_VERSION = 5;
 
 /** Migre une progression ancienne : ajoute les nouveautés sans rien supprimer. */
 export function migrateProgress(p: Progress): { progress: Progress; changed: boolean; notes: string[] } {
@@ -143,6 +143,11 @@ export function migrateProgress(p: Progress): { progress: Progress; changed: boo
     return { ...u, chapters: [...FP_M1_CHAPTERS] };
   });
   if (fpFilled) notes.push('Finances publiques : les 6 thèmes de votre cours ont été ajoutés comme chapitres du partiel.');
+  // v5 : nouveau thème clair (fond blanc) par défaut ; le thème sombre choisi explicitement est conservé
+  if ((p.dataVersion ?? 1) < 5 && next.settings.theme === 'systeme') {
+    next.settings.theme = 'clair';
+    notes.push('Nouvel affichage clair : fond blanc et texte bleu marine (modifiable dans Réglages).');
+  }
   next.dataVersion = DATA_VERSION;
   return { progress: next, changed: true, notes };
 }

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import type { Exercise } from '../core/schema';
-import { grade, parseFill, seededShuffle, type GradeResult } from '../core/grading';
+import { grade, normalize, parseFill, seededShuffle, type GradeResult } from '../core/grading';
 import { useStore } from '../state/store';
 import { useExerciseHost } from './context';
 import { AskTeacherButton } from '../components/AskTeacher';
@@ -12,7 +12,7 @@ const TYPE_LABEL: Record<Exercise['type'], string> = {
   mcq: 'QCM',
   truefalse: 'Vrai ou faux',
   fill: 'Texte à trous',
-  match: 'Associations',
+  match: 'À relier',
   order: 'Classement',
   numeric: 'Calcul',
   open: 'Réponse rédigée',
@@ -287,7 +287,7 @@ function Body({ exercise: ex, answer, setAnswer, submitted, showCorrection, resu
                       spellCheck={false}
                       onChange={(e) => setAnswer(vals.map((v, j) => (j === i ? e.target.value : v)))}
                       className={cx(
-                        'mx-1 w-36 rounded-lg border-2 bg-transparent px-2 py-1 text-center text-[0.95em] leading-normal outline-none focus:border-eco',
+                        'mx-1 w-36 rounded-lg border-2 bg-transparent px-2 py-1 text-center text-[0.95em] leading-normal outline-none focus:border-brand',
                         showCorrection ? (result?.details?.[i] ? 'border-emerald-500' : 'border-rose-500') : 'border-slate-300 dark:border-white/20',
                       )}
                     />
@@ -297,6 +297,24 @@ function Body({ exercise: ex, answer, setAnswer, submitted, showCorrection, resu
               </React.Fragment>
             ))}
           </div>
+          {!submitted && blanks.length > 1 && (
+            <div className="mt-3 rounded-xl bg-paper-soft p-3 ring-1 ring-line dark:bg-white/5 dark:ring-white/10">
+              <div className="muted mb-2 text-xs">Banque de mots : touchez un mot pour remplir le premier trou vide (ou tapez directement).</div>
+              <div className="flex flex-wrap gap-2">
+                {seededShuffle(blanks.map((b, k) => ({ w: b[0], k })), ex.id + 'w').map(({ w, k }) => {
+                  const used = vals.some((v) => normalize(v) === normalize(w));
+                  return (
+                    <button key={k} type="button" disabled={used}
+                      onClick={() => { const e = vals.findIndex((v) => !v.trim()); if (e >= 0) setAnswer(vals.map((v, x) => (x === e ? w : v))); }}
+                      className={cx('rounded-full border px-3 py-1.5 text-sm font-medium transition', used ? 'border-line text-slate-300 line-through' : 'border-brand/30 bg-white text-brand-deep hover:bg-brand-soft')}>
+                      {w}
+                    </button>
+                  );
+                })}
+                {vals.some((v) => v.trim()) && <button type="button" className="muted px-2 text-xs underline" onClick={() => setAnswer(vals.map(() => ''))}>Tout effacer</button>}
+              </div>
+            </div>
+          )}
           {showCorrection && (
             <Explanation ok={result?.correct}>
               <Verdict r={result} />
@@ -306,33 +324,10 @@ function Body({ exercise: ex, answer, setAnswer, submitted, showCorrection, resu
         </div>
       );
     }
-    case 'match': {
-      const rights = seededShuffle(ex.pairs.map((_, i) => i), ex.id + 'r');
-      const vals = answer as (number | null)[];
+    case 'match':
       return (
         <div>
-          <div className="mb-3 font-semibold">{ex.instructions || 'Associez chaque élément à sa correspondance.'}</div>
-          <div className="space-y-2">
-            {ex.pairs.map((p, i) => (
-              <div key={i} className={cx('grid gap-2 rounded-xl border-2 p-2.5 sm:grid-cols-2 sm:items-center', showCorrection ? (result?.details?.[i] ? 'border-emerald-400' : 'border-rose-400') : 'border-slate-200 dark:border-white/10')}>
-                <div className="font-medium">{inline(p.left)}</div>
-                <select
-                  disabled={submitted}
-                  value={vals[i] ?? ''}
-                  onChange={(e) => setAnswer(vals.map((v, j) => (j === i ? (e.target.value === '' ? null : Number(e.target.value)) : v)))}
-                  className="input !py-2"
-                >
-                  <option value="">— choisir —</option>
-                  {rights.map((r) => (
-                    <option key={r} value={r}>
-                      {ex.pairs[r].right}
-                    </option>
-                  ))}
-                </select>
-                {showCorrection && !result?.details?.[i] && <div className="text-xs font-semibold text-emerald-700 dark:text-emerald-300 sm:col-span-2">→ {p.right}</div>}
-              </div>
-            ))}
-          </div>
+          <MatchBoard ex={ex} vals={answer as (number | null)[]} setAnswer={setAnswer} submitted={submitted} showCorrection={showCorrection} details={result?.details} />
           {showCorrection && (
             <Explanation ok={result?.correct}>
               <Verdict r={result} />
@@ -341,7 +336,6 @@ function Body({ exercise: ex, answer, setAnswer, submitted, showCorrection, resu
           )}
         </div>
       );
-    }
     case 'order': {
       const list = answer as string[];
       const move = (i: number, d: number) => {
@@ -484,6 +478,71 @@ function Flashcard({ ex, submitted, answer, onRate }: { ex: Extract<Exercise, { 
         </div>
       )}
       {submitted && <div className="mt-2 text-sm text-ink-soft">Auto-évaluation : {answer === 'su' ? 'su' : answer === 'hesitant' ? 'hésitant' : 'pas su'}</div>}
+    </div>
+  );
+}
+
+const LINK_COLORS = ['#2F5BEA', '#0E9F8E', '#D9822B', '#C2417A', '#7C4DDB', '#3B8C3B', '#B5462F', '#1D7FB8'];
+
+/** Associations « à relier » : touchez un élément à gauche, puis sa correspondance à droite. */
+function MatchBoard({ ex, vals, setAnswer, submitted, showCorrection, details }: { ex: Extract<Exercise, { type: 'match' }>; vals: (number | null)[]; setAnswer: (a: unknown) => void; submitted: boolean; showCorrection: boolean; details?: boolean[] }) {
+  const [sel, setSel] = useState<number | null>(null);
+  const rights = seededShuffle(ex.pairs.map((_, i) => i), ex.id + 'r');
+  const leftOf = (r: number) => vals.findIndex((v) => v === r);
+  const colorOf = (left: number) => LINK_COLORS[left % LINK_COLORS.length];
+  const tapLeft = (i: number) => {
+    if (submitted) return;
+    if (vals[i] !== null && sel !== i) { setAnswer(vals.map((v, j) => (j === i ? null : v))); setSel(i); return; }
+    setSel(sel === i ? null : i);
+  };
+  const tapRight = (r: number) => {
+    if (submitted) return;
+    const owner = leftOf(r);
+    if (sel === null) { if (owner >= 0) setAnswer(vals.map((v, j) => (j === owner ? null : v))); return; }
+    setAnswer(vals.map((v, j) => (j === sel ? r : j === owner ? null : v)));
+    setSel(null);
+  };
+  const linked = vals.filter((v) => v !== null).length;
+  return (
+    <div>
+      <div className="mb-1 font-semibold">{ex.instructions || 'Reliez chaque élément à sa correspondance.'}</div>
+      <div className="muted mb-3 text-xs">Touchez un élément à gauche, puis sa réponse à droite · {linked}/{ex.pairs.length} reliés{!submitted && linked > 0 ? ' · touchez un lien pour le défaire' : ''}</div>
+      <div className="grid grid-cols-2 gap-3">
+        <div className="space-y-2">
+          {ex.pairs.map((p, i) => {
+            const on = vals[i] !== null;
+            const ok = details?.[i];
+            return (
+              <button key={i} type="button" onClick={() => tapLeft(i)} disabled={submitted}
+                className={cx('flex min-h-[52px] w-full items-center gap-2 rounded-xl border-2 bg-white px-3 py-2 text-left text-sm font-medium transition dark:bg-white/5',
+                  showCorrection ? (ok ? 'border-emerald-400 bg-emerald-50' : 'border-rose-400 bg-rose-50') : sel === i ? 'border-brand ring-4 ring-brand/15' : on ? 'border-transparent' : 'border-line hover:border-brand/50')}
+                style={!showCorrection && on ? { borderColor: colorOf(i), background: colorOf(i) + '12' } : undefined}>
+                <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-xs font-bold text-white" style={{ background: on || sel === i ? colorOf(i) : '#CBD5E1' }}>{i + 1}</span>
+                <span>{inline(p.left)}</span>
+              </button>
+            );
+          })}
+        </div>
+        <div className="space-y-2">
+          {rights.map((r) => {
+            const owner = leftOf(r);
+            return (
+              <button key={r} type="button" onClick={() => tapRight(r)} disabled={submitted}
+                className={cx('flex min-h-[52px] w-full items-center gap-2 rounded-xl border-2 bg-white px-3 py-2 text-left text-sm transition dark:bg-white/5', owner >= 0 ? 'border-transparent' : sel !== null ? 'border-dashed border-brand/60' : 'border-line')}
+                style={owner >= 0 ? { borderColor: colorOf(owner), background: colorOf(owner) + '12' } : undefined}>
+                {owner >= 0 && <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-xs font-bold text-white" style={{ background: colorOf(owner) }}>{owner + 1}</span>}
+                <span>{inline(ex.pairs[r].right)}</span>
+              </button>
+            );
+          })}
+        </div>
+      </div>
+      {showCorrection && details?.some((d) => !d) && (
+        <div className="mt-3 space-y-1 rounded-xl bg-emerald-50 p-3 text-sm text-emerald-900 dark:bg-emerald-400/10 dark:text-emerald-100">
+          <div className="font-semibold">Bonnes associations :</div>
+          {ex.pairs.map((p, i) => !details[i] && <div key={i}>{i + 1}. {inline(p.left)} → {inline(p.right)}</div>)}
+        </div>
+      )}
     </div>
   );
 }

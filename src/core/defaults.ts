@@ -26,7 +26,7 @@ export const DEFAULT_WEEKLY_PLAN: PlanItem[][] = [
 
 export function defaultSettings(now = Date.now()): Settings {
   return {
-    theme: 'systeme',
+    theme: 'clair',
     fontScale: 1,
     mode: 'normal',
     startDate: dayKey(startOfWeek(now)),

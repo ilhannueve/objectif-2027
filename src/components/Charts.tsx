@@ -125,7 +125,7 @@ export function DayBars({ days }: { days: { label: string; minutes: number; plan
   );
 }
 
-export function Sparkline({ values, color = '#5189D5' }: { values: number[]; color?: string }) {
+export function Sparkline({ values, color = '#2F5BEA' }: { values: number[]; color?: string }) {
   const max = Math.max(1, ...values);
   const pts = values.map((v, i) => `${(i / Math.max(1, values.length - 1)) * 100},${30 - (v / max) * 28}`).join(' ');
   return (

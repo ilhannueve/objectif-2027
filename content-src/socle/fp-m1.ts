@@ -1,4 +1,5 @@
-import { session, page, p, ul, ol, def, info, tip, warn, exam, method, ex, table, flow, figure, X } from '../helpers';
+import { session, page, h, p, ul, ol, def, info, tip, warn, exam, method, ex, table, flow, figure, X } from '../helpers';
+import type { Session } from '../../src/core/schema';
 
 /**
  * Cours « Finances publiques — cahier complet de révision, M1 Administration publique »
@@ -19,7 +20,7 @@ const N = {
   rec: 'fp.recettes',
 };
 
-export const fpM1 = session({
+const fpM1Raw = session({
   id: 'p-fp-m1',
   week: 1,
   day: 3,
@@ -29,7 +30,7 @@ export const fpM1 = session({
   goal: 'partiel-fp',
   title: 'Partiel Finances publiques — cahier complet de révision (M1)',
   summary: 'Votre cours en six thèmes : consentement à l’impôt, procédure budgétaire, pilotage, contrainte européenne, impact du budget, évaluation. Avec fiche de synthèse, 15 questions de contrôle, QCM et sujets rédigés.',
-  durationMin: 120,
+  durationMin: 144,
   status: 'verifie',
   notions: [N.cons, N.proc, N.pil, N.ue, N.imp, N.eval, N.lolf, N.princ, N.def, N.dette, N.rec],
   exams: ['partiels', 'inet'],
@@ -59,7 +60,7 @@ export const fpM1 = session({
       warn(`Les données chiffrées sont datées et doivent être replacées dans leur année. Ce cahier ne remplace pas les consignes particulières de votre enseignant.`, 'Fiabilité des données'),
     ]),
 
-    page('notions', 'Notions à ne jamais confondre et principes budgétaires', 'definitions', 6, [
+    page('notions', 'Notions à ne jamais confondre et principes budgétaires', 'definitions', 9, [
       def('Budget', `Document qui prévoit et autorise recettes et dépenses sur une période, généralement l’année.`),
       def('Déficit', `Sur une période, dépenses supérieures aux recettes.`, N.def),
       def('Dette', `Stock d’engagements financiers accumulés à une date donnée.`, N.dette),
@@ -72,9 +73,12 @@ export const fpM1 = session({
         ['Spécialité', 'Crédits votés selon une destination déterminée'],
         ['Sincérité', 'Prévisions établies de façon sincère, sans volonté de fausser les grandes lignes de l’équilibre'],
       ], 'Les grands principes budgétaires'),
+      h(`Testez-vous`),
+      X.mcq('fpm1-q13', [N.princ], 'Le principe d’universalité signifie :', ['Autorisation budgétaire donnée pour une année', 'Non-compensation entre recettes et dépenses et non-affectation de principe des recettes', 'Crédits votés selon une destination déterminée', 'Prévisions établies de façon sincère'], 1, 'Universalité : non-compensation et non-affectation de principe des recettes.', 1),
+      X.fill('fpm1-f0', [N.princ], `[[Annualité]] : autorisation donnée pour une année. [[Spécialité]] : crédits votés selon une destination déterminée. [[Sincérité]] : prévisions établies sans volonté de fausser les grandes lignes de l’équilibre. [[Unité]] : recettes et dépenses présentées dans un document d’ensemble.`, 'Les grands principes budgétaires.', 'Complétez avec le nom du principe'),
     ]),
 
-    page('theme1', 'Thème 1 — Le consentement à l’impôt', 'lesson', 12, [
+    page('theme1', 'Thème 1 — Le consentement à l’impôt', 'lesson', 15, [
       def('Consentement à l’impôt', `Principe selon lequel la contribution publique est autorisée par les citoyens eux-mêmes ou par leurs représentants. Dans une démocratie représentative, il s’exerce principalement par le **vote de la loi**, et notamment de la loi de finances. Il ne signifie pas que chaque contribuable choisit individuellement ses impôts : l’impôt demeure obligatoire dès lors qu’il est légalement institué.`, N.cons),
       table(['Texte', 'Contenu'], [
         ['Article 13 de la DDHC (1789)', 'La contribution commune est nécessaire pour l’entretien de la force publique et les dépenses d’administration ; elle doit être répartie entre les citoyens selon leurs facultés.'],
@@ -92,9 +96,13 @@ export const fpM1 = session({
       tip(`Leviers pour renforcer l’acceptation : justice fiscale, simplicité des règles, lutte contre la fraude, transparence sur l’usage des fonds publics, qualité des services financés. L’efficacité de la dépense publique compte autant que le prélèvement lui-même : les citoyens acceptent plus facilement l’impôt lorsqu’ils comprennent son utilité collective.`, 'Comment renforcer l’acceptation de l’impôt ?'),
       exam(`Le consentement à l’impôt conserve un fondement juridique fort (DDHC, Constitution, vote parlementaire), mais l’adhésion sociale dépend aussi de la justice ressentie, de la transparence et de la confiance dans l’action publique.`, 'À retenir pour le partiel'),
       ex(`**Sujet : Le consentement à l’impôt a-t-il encore un sens aujourd’hui ?**\n\nL’impôt est indispensable au financement des services publics et à la solidarité nationale. Le consentement à l’impôt, consacré par les articles 13 et 14 de la DDHC de 1789, signifie que la contribution publique est autorisée par les citoyens ou leurs représentants. Aujourd’hui, ce principe demeure essentiel : le Parlement vote la loi de finances et autorise les recettes nécessaires à l’action de l’État. L’impôt permet de financer l’éducation, la santé, la sécurité, la justice et les politiques de redistribution. Il traduit donc un choix collectif.\n\nToutefois, son acceptation peut être fragilisée. Certains contribuables jugent les prélèvements trop élevés, d’autres dénoncent une répartition injuste de l’effort fiscal. La complexité des règles et le manque de compréhension de l’utilisation des recettes peuvent également nourrir la défiance. Le consentement juridique ne garantit donc pas automatiquement l’adhésion de tous.\n\nEn conclusion, le consentement à l’impôt conserve tout son sens démocratique, mais il doit être entretenu par une fiscalité perçue comme équitable, une dépense publique efficace et une information transparente.`, 'Question probable et réponse construite'),
+      h(`Testez-vous`),
+      X.mcq('fpm1-q14', [N.cons], 'Selon l’article 13 de la DDHC, la contribution commune doit être répartie :', ['À parts égales entre tous', 'Entre les citoyens selon leurs facultés', 'Selon le lieu de résidence', 'Librement par chaque administration'], 1, 'Article 13 : répartition entre les citoyens selon leurs facultés.'),
+      X.mcq('fpm1-q15', [N.cons], 'Lequel de ces éléments n’est PAS présenté par le cours comme un facteur de fragilisation du consentement ?', ['La complexité fiscale', 'Le sentiment d’injustice', 'La fraude et l’évasion perçues comme insuffisamment combattues', 'Le vote de la loi de finances par le Parlement'], 3, 'Le vote parlementaire est au contraire le mode d’expression du consentement.'),
+      X.fill('fpm1-f1', [N.cons], `Le consentement à l’impôt est consacré par les articles [[13]] et [[14]] de la DDHC de [[1789]]. L’article [[34]] de la Constitution prévoit que la [[loi]] fixe l’assiette, le taux et les modalités de recouvrement des impositions de toutes natures.`, 'DDHC art. 13 et 14 ; Constitution art. 34.', 'Complétez'),
     ]),
 
-    page('theme2', 'Thème 2 — La procédure budgétaire', 'lesson', 15, [
+    page('theme2', 'Thème 2 — La procédure budgétaire', 'lesson', 18, [
       p(`**Qui prépare et qui vote ?** Le **Gouvernement** prépare le projet de loi de finances (PLF), sous la coordination du ministère chargé des Finances et de la **Direction du Budget**, avec les ministères dépensiers. Le **Parlement** examine et vote la loi de finances. Le **Conseil d’État** rend un avis juridique sur le projet ; le **Haut Conseil des finances publiques (HCFP)** rend un avis public sur les hypothèses macroéconomiques et la cohérence des prévisions.`, ),
       p(`**Préparation** : elle commence plusieurs mois avant l’année budgétaire — échanges avec les ministères, estimation des recettes et dépenses, conférences budgétaires, arbitrages gouvernementaux, finalisation du texte et de ses annexes. Le PLF est présenté au Conseil des ministres puis transmis au Parlement **au plus tard le premier mardi d’octobre**, conformément au cadre organique.`),
       p(`**Examen parlementaire** : l’Assemblée nationale est saisie en premier, le Sénat examine ensuite le texte. En cas de désaccord, une commission mixte paritaire peut rechercher un compromis. L’**article 47 de la Constitution** prévoit un délai global de **70 jours** pour l’examen du PLF. Le Parlement se prononce notamment sur les recettes puis les dépenses. Le droit d’amendement existe mais est encadré, en particulier par l’**article 40 de la Constitution**, qui limite les amendements parlementaires diminuant les ressources publiques ou aggravant les charges publiques dans les conditions prévues par cet article.`),
@@ -121,9 +129,13 @@ export const fpM1 = session({
         { label: 'Contrôle et évaluation' },
       ], 'Schéma à mémoriser'),
       ex(`**Présentez les grandes étapes de la procédure budgétaire.**\n\nLe budget de l’État est préparé par le Gouvernement, qui évalue les ressources et les besoins des ministères et arbitre entre les priorités. Le projet de loi de finances est finalisé, accompagné de documents explicatifs et soumis notamment à l’avis du HCFP et du Conseil d’État. Il est ensuite déposé au Parlement au plus tard le premier mardi d’octobre. L’Assemblée nationale est saisie en premier, puis le Sénat. Les assemblées examinent les recettes et les dépenses et peuvent amender le texte dans les limites constitutionnelles. L’article 47 de la Constitution encadre cet examen dans un délai de 70 jours. Après adoption, le Conseil constitutionnel peut être saisi, puis la loi est promulguée. Le budget est exécuté par les administrations et fait l’objet d’un contrôle parlementaire et juridictionnel, notamment par la Cour des comptes.`, 'Question probable'),
+      h(`Testez-vous`),
+      X.mcq('fpm1-q16', [N.proc], 'Qui rend un avis public sur les hypothèses macroéconomiques et la cohérence des prévisions du PLF ?', ['Le Conseil d’État', 'Le Haut Conseil des finances publiques', 'La Cour des comptes', 'Le Sénat'], 1, 'Le Conseil d’État rend un avis juridique ; le HCFP un avis public sur les hypothèses macroéconomiques.'),
+      X.mcq('fpm1-q17', [N.proc], 'La loi de finances rectificative :', ['Constate les résultats après l’exécution', 'Modifie en cours d’année les prévisions de recettes et les autorisations de dépenses', 'Fixe une trajectoire pluriannuelle', 'Est votée avant la loi de finances initiale'], 1, 'LFR : modification en cours d’année.'),
+      X.fill('fpm1-f2', [N.proc, N.lolf], `La LOLF de [[2001]] structure le budget de l’État en [[missions]], [[programmes]] et [[actions]]. Le PLF est transmis au Parlement au plus tard le premier [[mardi]] d’octobre ; l’article [[47]] de la Constitution prévoit un délai global de [[70]] jours pour son examen.`, 'LOLF du 1er août 2001 ; article 47 : 70 jours.', 'Complétez'),
     ]),
 
-    page('theme3', 'Thème 3 — Le pilotage des finances publiques', 'lesson', 12, [
+    page('theme3', 'Thème 3 — Le pilotage des finances publiques', 'lesson', 16, [
       def('Pilotage des finances publiques', `Prévoir, suivre et maîtriser les recettes, les dépenses, le déficit et la dette des administrations publiques, tout en finançant les politiques publiques. Il suppose des objectifs pluriannuels, des outils de suivi, des arbitrages et une responsabilité des gestionnaires.`, N.pil),
       table(['Acteur', 'Rôle'], [
         ['Gouvernement et ministère chargé des Finances', 'Définissent la stratégie budgétaire et préparent les textes financiers'],
@@ -148,9 +160,14 @@ export const fpM1 = session({
       warn(`Ces données concernent les administrations publiques et **l’année 2025** : elles ne doivent pas être présentées comme des chiffres 2026 définitifs.`, 'Attention à la date'),
       info(`Un bon pilotage ne consiste pas seulement à couper les dépenses. Il faut assurer la soutenabilité de la dette, préserver les investissements utiles, anticiper les risques économiques et mesurer si l’argent public produit les résultats attendus.`, 'Ce qu’il faut savoir expliquer'),
       ex(`**Pourquoi le pilotage des finances publiques est-il devenu essentiel ?**\n\nLe pilotage des finances publiques est essentiel car l’État doit financer des besoins collectifs tout en maîtrisant son déficit et sa dette. Il repose sur la programmation pluriannuelle, la prévision des recettes et des dépenses, le suivi de l’exécution et l’évaluation des résultats. Plusieurs acteurs interviennent : le Gouvernement et la Direction du Budget préparent et suivent le budget, le Parlement autorise et contrôle, le HCFP apprécie les hypothèses et la Cour des comptes contrôle et informe. Le pilotage doit éviter les dérapages, anticiper les chocs économiques et garantir la soutenabilité à moyen terme. Il doit toutefois préserver les dépenses qui soutiennent la croissance, la cohésion sociale et les transitions. L’enjeu est donc de concilier discipline budgétaire et efficacité de l’action publique.`, 'Question probable'),
+      h(`Testez-vous`),
+      X.mcq('fpm1-q18', [N.pil], 'Le pilotage des finances publiques suppose notamment :', ['Des objectifs pluriannuels, des outils de suivi, des arbitrages et une responsabilité des gestionnaires', 'Uniquement des coupes dans les dépenses', 'La suppression du vote parlementaire', 'Un budget exactement équilibré chaque année'], 0, 'Un bon pilotage ne consiste pas seulement à couper les dépenses.', 1),
+      X.mcq('fpm1-q19', [N.pil], 'Quel outil compare régulièrement les dépenses et recettes réalisées aux prévisions ?', ['Les revues de dépenses', 'Le suivi de l’exécution', 'La programmation pluriannuelle', 'Les indicateurs de performance'], 1, 'Suivi de l’exécution.'),
+      X.mcq('fpm1-q20', [N.dette], 'D’après le rapport de la Cour des comptes publié en 2026 (cité par le cours), la dette publique atteint fin 2025 :', ['60 % du PIB', '5,1 % du PIB', '115,7 % du PIB', '152,5 % du PIB'], 2, '115,7 % du PIB (environ 3 460 Md€). 5,1 % du PIB est le déficit 2025 (152,5 Md€). Toujours citer l’année et la source.'),
+      X.fill('fpm1-f3', [N.def, N.dette], `Le déficit est un [[flux]] mesuré sur une période ; la dette est un [[stock]] accumulé à une date donnée. Des déficits répétés augmentent généralement la dette, mais son évolution dépend aussi des ajustements [[stock-flux|stock flux]].`, 'Flux / stock : la distinction la plus demandée.', 'Complétez'),
     ]),
 
-    page('theme4', 'Thème 4 — La contrainte budgétaire européenne', 'lesson', 12, [
+    page('theme4', 'Thème 4 — La contrainte budgétaire européenne', 'lesson', 15, [
       p(`**Pourquoi des règles européennes ?** Les États de la zone euro partagent une monnaie et une politique monétaire, mais conservent des politiques budgétaires nationales. Les règles européennes visent à **coordonner** ces politiques, **prévenir les déficits excessifs** et limiter les risques qu’une situation budgétaire nationale déstabilise l’ensemble de l’Union économique et monétaire.`),
       def('Valeurs de référence', `Un **déficit public de 3 % du PIB** et une **dette publique de 60 % du PIB**. Elles figurent dans le **protocole n° 12** annexé aux traités. Ce sont des références de surveillance, et non une règle selon laquelle chaque budget national devrait être exactement équilibré chaque année.`, N.ue),
       def('Pacte de stabilité et de croissance (PSC)', `Organise la surveillance des politiques budgétaires : un **volet préventif** (surveillance des trajectoires) et un **volet correctif** lorsqu’un déficit ou une dette sont jugés excessifs. Les États transmettent des documents de programmation et font l’objet d’une surveillance par la Commission européenne et le Conseil.`, N.ue),
@@ -164,9 +181,13 @@ export const fpM1 = session({
       ], 'Avantages et limites de la contrainte européenne'),
       exam(`Les repères de 3 % de déficit et 60 % de dette restent centraux. Depuis la réforme de 2024, le cadre repose davantage sur des trajectoires nationales pluriannuelles de dépenses nettes, avec une surveillance européenne renforcée.`, 'À retenir'),
       ex(`**La contrainte budgétaire européenne limite-t-elle la souveraineté des États ?**\n\nLes règles européennes encadrent les politiques budgétaires nationales afin de préserver la stabilité de l’Union économique et monétaire. Les références de 3 % du PIB pour le déficit et de 60 % pour la dette constituent des repères communs. La réforme de 2024 a renforcé une approche pluriannuelle et différenciée, fondée sur des trajectoires de dépenses nettes adaptées à la situation de chaque État. Cette surveillance peut limiter les choix budgétaires nationaux, car les gouvernements doivent tenir compte des recommandations et procédures européennes. Toutefois, elle vise aussi à prévenir les crises de dette et à protéger la stabilité économique commune. La contrainte européenne réduit donc certaines marges de manœuvre, mais elle n’abolit pas la souveraineté budgétaire : elle l’inscrit dans des engagements collectifs négociés.`, 'Question probable'),
+      h(`Testez-vous`),
+      X.mcq('fpm1-q21', [N.ue], 'Le Pacte de stabilité et de croissance comprend :', ['Un volet préventif et un volet correctif', 'Un volet fiscal et un volet social', 'Uniquement des sanctions automatiques', 'Un budget fédéral européen'], 0, 'Surveillance préventive des trajectoires et procédure corrective.'),
+      X.mcq('fpm1-q22', [N.ue], 'Dans la procédure de déficit excessif, qui adresse des recommandations et fixe une trajectoire de correction ?', ['Le Parlement européen', 'Le Conseil', 'La Banque centrale européenne', 'La Cour des comptes'], 1, 'Le Conseil adresse des recommandations et fixe une trajectoire de correction.'),
+      X.fill('fpm1-f4', [N.ue], `Les valeurs de référence sont un déficit public de [[3]] % du PIB et une dette publique de [[60]] % du PIB, inscrites dans le protocole n° [[12]]. Depuis la réforme de [[2024]], le cadre repose davantage sur des trajectoires de [[dépenses nettes]].`, '3 % / 60 % ; protocole n° 12 ; réforme 2024.', 'Complétez'),
     ]),
 
-    page('theme5', 'Thème 5 — L’impact du budget sur les politiques publiques', 'lesson', 10, [
+    page('theme5', 'Thème 5 — L’impact du budget sur les politiques publiques', 'lesson', 14, [
       p(`**Le budget est un instrument politique.** Ce n’est pas seulement un tableau comptable : il traduit les priorités d’un gouvernement. En décidant de financer davantage l’éducation, la défense, la santé, la transition écologique ou les transports, les pouvoirs publics orientent l’action collective. Les choix budgétaires traduisent des **arbitrages** entre des besoins nombreux et des ressources limitées.`),
       table(['Fonction', 'Contenu'], [
         ['Allocation', 'Financer les biens et services collectifs et corriger certaines défaillances du marché (sécurité, éclairage public, recherche)'],
@@ -184,9 +205,14 @@ export const fpM1 = session({
       p(`**Arbitrages et contraintes** : les décideurs arbitrent entre dépenses immédiates et investissements de long terme, entre efficacité économique et équité sociale, entre réduction du déficit et soutien à l’activité. Il faut aussi tenir compte des engagements européens, de la conjoncture, du vieillissement démographique, des transitions écologiques et du coût de la dette.`),
       ex(`Un investissement dans la **rénovation énergétique des bâtiments publics** représente une dépense aujourd’hui. Il peut cependant réduire les factures d’énergie à long terme, améliorer le confort des usagers et contribuer aux objectifs climatiques. Son intérêt doit être apprécié en comparant son coût, ses effets attendus et les résultats réellement obtenus.`, 'Exemple à mobiliser'),
       ex(`**En quoi le budget constitue-t-il un instrument de politique publique ?**\n\nLe budget traduit les priorités du gouvernement et donne aux administrations les moyens d’agir. Par les dépenses et les recettes, il remplit trois fonctions économiques : allocation des ressources, redistribution des revenus et stabilisation de l’activité. Il finance les services publics, les investissements, les aides et les politiques sociales. Il peut soutenir l’emploi et la croissance, réduire les inégalités ou accompagner les transitions. Toutefois, les ressources étant limitées, les pouvoirs publics doivent effectuer des choix entre priorités concurrentes et tenir compte du déficit, de la dette et des engagements européens. L’efficacité d’une politique ne dépend donc pas uniquement du montant dépensé, mais aussi de la qualité de sa conception, de son ciblage et de son évaluation.`, 'Question probable'),
+      h(`Testez-vous`),
+      X.mcq('fpm1-q23', [N.imp], 'Financer la sécurité, l’éclairage public ou la recherche relève de la fonction :', ['D’allocation', 'De redistribution', 'De stabilisation', 'De contrôle'], 0, 'Allocation : biens et services collectifs, correction de défaillances du marché.', 1),
+      X.mcq('fpm1-q24', [N.imp], 'Les subventions, aides, prestations et transferts sont des dépenses :', ['De fonctionnement', 'De personnel', 'D’intervention', 'D’investissement'], 2, 'Dépenses d’intervention.'),
+      X.mcq('fpm1-q25', [N.imp], 'Selon le cours, un financement par endettement :', ['N’a aucun coût', 'Augmente les charges futures', 'Réduit automatiquement la dette', 'Est réservé aux collectivités'], 1, 'Il augmente les charges futures.'),
+      X.fill('fpm1-f5', [N.imp], `Les trois fonctions économiques des finances publiques sont l’[[allocation]], la [[redistribution]] et la [[stabilisation]]. Les dépenses d’[[investissement]] financent infrastructures, équipements, bâtiments et recherche.`, 'Allocation, redistribution, stabilisation.', 'Complétez'),
     ]),
 
-    page('theme6', 'Thème 6 — L’évaluation des politiques publiques', 'lesson', 12, [
+    page('theme6', 'Thème 6 — L’évaluation des politiques publiques', 'lesson', 16, [
       def('Évaluation des politiques publiques', `Porter un jugement argumenté sur la conception, la mise en œuvre et les effets d’une intervention publique, au regard de ses objectifs, de ses moyens et des besoins auxquels elle répond. Elle cherche à savoir si une politique est pertinente, efficace, efficiente et cohérente, et si ses effets sont équitables et durables.`, N.eval),
       table(['Notion', 'Ce qu’elle fait'], [
         ['Contrôle', 'Vérifie la régularité et le respect des règles'],
@@ -215,6 +241,11 @@ export const fpM1 = session({
       warn(`Il est parfois difficile d’isoler l’effet propre d’une politique, car de nombreux facteurs extérieurs influencent les résultats. Les données peuvent être incomplètes, les indicateurs mal choisis ou les objectifs trop généraux. Les effets à long terme sont difficiles à mesurer et les résultats peuvent être instrumentalisés politiquement. L’évaluation doit donc être transparente sur ses méthodes et ses limites.`, 'Les limites de l’évaluation'),
       ex(`Pour évaluer un dispositif de **formation des demandeurs d’emploi**, on ne compte pas seulement le nombre de personnes formées. On examine aussi le taux de retour à l’emploi, la qualité et la durée des emplois obtenus, les différences selon les publics, le coût par retour à l’emploi et la situation qui aurait existé sans le dispositif.`, 'Exemple simple'),
       ex(`**Pourquoi faut-il évaluer les politiques publiques ?**\n\nL’évaluation permet de savoir si une politique répond réellement au problème pour lequel elle a été créée et si les moyens publics sont utilisés efficacement. Elle examine la pertinence des objectifs, la cohérence des moyens, l’efficacité des résultats, l’efficience des dépenses et les impacts à long terme. Elle repose sur des données quantitatives et qualitatives et peut conduire à maintenir, modifier ou abandonner un dispositif. Elle renforce la transparence et la responsabilité des décideurs devant les citoyens et le Parlement. Toutefois, elle présente des limites : les effets d’une politique sont parfois difficiles à isoler, les données peuvent être insuffisantes et les résultats dépendent des méthodes choisies. Malgré ces difficultés, l’évaluation est indispensable pour améliorer la qualité de l’action publique et mieux utiliser l’argent des contribuables.`, 'Question probable'),
+      h(`Testez-vous`),
+      X.mcq('fpm1-q26', [N.eval], '« Les résultats sont-ils obtenus au meilleur coût raisonnable ? » correspond au critère :', ['D’efficacité', 'D’efficience', 'De pertinence', 'D’impact'], 1, 'Efficience. L’efficacité = atteinte des objectifs.'),
+      X.mcq('fpm1-q27', [N.eval], 'Vérifier la régularité et le respect des règles, c’est :', ['L’évaluation', 'Le contrôle', 'Le suivi', 'L’audit'], 1, 'Contrôle.', 1),
+      X.mcq('fpm1-q28', [N.eval], 'En France, selon le cours, contribuent à l’évaluation selon leurs compétences :', ['La Cour des comptes, les inspections générales et le Parlement', 'Uniquement le Conseil constitutionnel', 'Uniquement les ministères dépensiers', 'La Commission européenne seule'], 0, 'Cour des comptes, inspections générales, Parlement.'),
+      X.fill('fpm1-f6', [N.eval], `Les critères d’évaluation sont la [[pertinence]], la [[cohérence]], l’[[efficacité]], l’[[efficience]], l’[[impact]] et la [[durabilité]].`, 'Les six critères.', 'Complétez'),
     ]),
 
     page('synthese', 'Fiche de synthèse et 15 questions de contrôle', 'synthesis', 10, [
@@ -279,3 +310,41 @@ export const fpM1 = session({
     ]),
   ],
 });
+
+/* Chapitre de révision de chaque exercice : permet les QCM, flashcards à relier et textes à trous par thème. */
+const CH = {
+  m: 'Méthode et principes budgétaires',
+  t1: 'Thème 1 — Le consentement à l’impôt',
+  t2: 'Thème 2 — La procédure budgétaire',
+  t3: 'Thème 3 — Le pilotage des finances publiques',
+  t4: 'Thème 4 — La contrainte budgétaire européenne',
+  t5: 'Thème 5 — L’impact du budget sur les politiques publiques',
+  t6: 'Thème 6 — L’évaluation des politiques publiques',
+};
+const BY_ID: Record<string, string> = {
+  'fpm1-c01': CH.t3, 'fpm1-c02': CH.t1, 'fpm1-c03': CH.t1, 'fpm1-c04': CH.t2, 'fpm1-c05': CH.t2, 'fpm1-c06': CH.t2, 'fpm1-c07': CH.t2, 'fpm1-c08': CH.t3,
+  'fpm1-c09': CH.m, 'fpm1-c10': CH.t4, 'fpm1-c11': CH.t4, 'fpm1-c12': CH.t5, 'fpm1-c13': CH.t5, 'fpm1-c14': CH.t6, 'fpm1-c15': CH.t6,
+  'fpm1-q01': CH.t1, 'fpm1-q02': CH.t1, 'fpm1-q03': CH.t2, 'fpm1-q04': CH.t2, 'fpm1-q05': CH.t2, 'fpm1-q06': CH.t2, 'fpm1-q07': CH.t2, 'fpm1-q08': CH.t2,
+  'fpm1-q09': CH.t4, 'fpm1-q10': CH.t4, 'fpm1-q11': CH.t5, 'fpm1-q12': CH.t6,
+  'fpm1-tf1': CH.m, 'fpm1-tf2': CH.t4, 'fpm1-tf3': CH.t3, 'fpm1-tf4': CH.t2, 'fpm1-tf5': CH.t3,
+  'fpm1-m1': CH.m, 'fpm1-m2': CH.t6, 'fpm1-m3': CH.t3, 'fpm1-o1': CH.t2, 'fpm1-o2': CH.t6,
+  'fpm1-r1': CH.t1, 'fpm1-r2': CH.t2, 'fpm1-r3': CH.t4, 'fpm1-r4': CH.t6,
+};
+const BY_PAGE: Record<string, string> = { notions: CH.m, theme1: CH.t1, theme2: CH.t2, theme3: CH.t3, theme4: CH.t4, theme5: CH.t5, theme6: CH.t6 };
+
+function withChapters(s: Session): Session {
+  return {
+    ...s,
+    pages: s.pages.map((pg) => ({
+      ...pg,
+      blocks: pg.blocks.map((b) => {
+        if (b.type !== 'exercise') return b;
+        const chapter = BY_ID[b.exercise.id] ?? BY_PAGE[pg.id];
+        return chapter ? { ...b, exercise: { ...b.exercise, chapter } } : b;
+      }),
+    })),
+  };
+}
+
+export const fpM1 = withChapters(fpM1Raw);
+
