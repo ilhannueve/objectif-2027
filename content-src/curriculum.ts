@@ -97,6 +97,7 @@ export const curriculum: Curriculum = {
       chapters: [
         { id: 'fp.agregats', name: 'Agrégats', notions: [n('fp.apu', 'Périmètre des administrations publiques', PUB), n('fp.recettes', 'Recettes publiques et prélèvements obligatoires', PUB), n('fp.depenses', 'Dépenses publiques', PUB), n('fp.deficit', 'Solde public : effectif, primaire, structurel', PUB), n('fp.dette', 'Dette publique et sa dynamique', PUB)] },
         { id: 'fp.cadre', name: 'Cadre juridique', notions: [n('fp.lolf', 'LOLF et budget de l’État', PUB), n('fp.regles-ue', 'Règles budgétaires européennes', PUB), n('fp.principes', 'Principes budgétaires', PUB), n('fp.lfss', 'Lois de financement de la sécurité sociale', PUB)] },
+        { id: 'fp.m1', name: 'Programme du partiel M1', notions: [n('fp.consentement', 'Le consentement à l’impôt', PUB), n('fp.procedure', 'La procédure budgétaire', PUB), n('fp.pilotage', 'Le pilotage des finances publiques', PUB), n('fp.impact', 'L’impact du budget sur les politiques publiques', PUB), n('fp.evaluation', 'L’évaluation des politiques publiques', PUB)] },
       ],
     },
     {

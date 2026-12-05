@@ -77,7 +77,12 @@ const ok = (c, m) => { if (!c) throw new Error('ÉCHEC : ' + m); console.log('�
   await p.goto(BASE + '#/partiels');
   await p.locator('text=▶ Réviser maintenant').first().click();
   await p.waitForTimeout(1500);
-  ok(/seance\/s01-mer-fp/.test(p.url()), 'Révision du partiel de finances publiques : ouverture du cours lié');
+  ok(/seance\/p-fp-m1/.test(p.url()), 'Révision du partiel de finances publiques : ouverture du cours lié (cahier M1)');
+  const fpText = await p.locator('body').innerText();
+  ok(/cahier complet de révision/i.test(fpText), 'Cours de finances publiques M1 affiché');
+  await p.goto(BASE + '#/seance/p-fp-m1?p=8');
+  await p.waitForTimeout(800);
+  ok(/15 questions pour vérifier/.test(await p.locator('body').innerText()), 'Fiche de synthèse et 15 questions du cours');
 
   // 5. Entraînement QCM avec points
   await p.goto(BASE + '#/entrainement');

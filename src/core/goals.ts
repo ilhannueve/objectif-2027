@@ -63,11 +63,21 @@ export function defaultGoals(): Goal[] {
   ];
 }
 
+/** Chapitres du cours de finances publiques fourni (cahier complet de révision M1). */
+export const FP_M1_CHAPTERS = [
+  'Thème 1 — Le consentement à l’impôt',
+  'Thème 2 — La procédure budgétaire',
+  'Thème 3 — Le pilotage des finances publiques',
+  'Thème 4 — La contrainte budgétaire européenne',
+  'Thème 5 — L’impact du budget sur les politiques publiques',
+  'Thème 6 — L’évaluation des politiques publiques',
+];
+
 const U = (id: string, subject: string, date: string, start: string | null, end: string | null, goalId: string, kind: 'ecrit' | 'oral' = 'ecrit'): UniExam => ({ id, subject, date, start, end, kind, goalId, checklist: {}, chapters: [] });
 
 export function defaultUniExams(): UniExam[] {
   return [
-    U('ue-fp', 'Finances publiques', '2026-12-09', '15:00', '16:00', 'partiel-fp'),
+    { ...U('ue-fp', 'Finances publiques', '2026-12-09', '15:00', '16:00', 'partiel-fp'), chapters: [...FP_M1_CHAPTERS] },
     U('ue-oral1', 'Exposé-discussion oral', '2026-12-09', null, null, 'partiel-oral1', 'oral'),
     U('ue-ppse', 'Problèmes politiques, sociaux et environnementaux', '2026-12-10', '14:00', '17:00', 'partiel-ppse'),
     U('ue-gp', 'Gestion publique', '2026-12-11', '09:00', '12:00', 'partiel-gp'),
@@ -94,7 +104,7 @@ export const REVISION_STEPS: [string, string][] = [
 
 /* ---------------- Migration ---------------- */
 
-export const DATA_VERSION = 3;
+export const DATA_VERSION = 4;
 
 /** Migre une progression ancienne : ajoute les nouveautés sans rien supprimer. */
 export function migrateProgress(p: Progress): { progress: Progress; changed: boolean; notes: string[] } {
@@ -125,6 +135,14 @@ export function migrateProgress(p: Progress): { progress: Progress; changed: boo
     return { ...g, hours: recommendedMinutes(u) / 60 };
   });
   if (recalculated) notes.push('Partiels : volume de révision recalculé matière par matière selon la durée et le type de chaque épreuve.');
+  // v4 : chapitres du cours de finances publiques (uniquement si aucun chapitre n'a été saisi)
+  let fpFilled = false;
+  next.uniExams = next.uniExams.map((u) => {
+    if (u.id !== 'ue-fp' || (u.chapters?.length ?? 0) > 0) return u;
+    fpFilled = true;
+    return { ...u, chapters: [...FP_M1_CHAPTERS] };
+  });
+  if (fpFilled) notes.push('Finances publiques : les 6 thèmes de votre cours ont été ajoutés comme chapitres du partiel.');
   next.dataVersion = DATA_VERSION;
   return { progress: next, changed: true, notes };
 }

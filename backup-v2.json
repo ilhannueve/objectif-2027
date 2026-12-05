@@ -1,0 +1,2943 @@
+{
+  "type": "backup",
+  "schemaVersion": "1.1",
+  "exportedAt": "2026-12-05T12:49:00.495Z",
+  "app": "objectif-2027",
+  "progress": {
+    "type": "progress",
+    "schemaVersion": "1.0",
+    "exportedAt": "2026-12-05T12:49:00.495Z",
+    "settings": {
+      "theme": "systeme",
+      "fontScale": 1,
+      "mode": "normal",
+      "startDate": "2026-11-30",
+      "weeklyPlan": [
+        [
+          {
+            "subject": "economie",
+            "minutes": 60,
+            "label": "Économie"
+          },
+          {
+            "subject": "bdf",
+            "minutes": 60,
+            "label": "Tests d’aptitude"
+          }
+        ],
+        [
+          {
+            "subject": "droit",
+            "minutes": 60,
+            "label": "Droit public et institutions"
+          },
+          {
+            "subject": "anglais",
+            "minutes": 60,
+            "label": "Anglais"
+          }
+        ],
+        [
+          {
+            "subject": "finances",
+            "minutes": 60,
+            "label": "Finances publiques"
+          },
+          {
+            "subject": "bdf",
+            "minutes": 60,
+            "label": "Étude de dossier"
+          }
+        ],
+        [
+          {
+            "subject": "collectivites",
+            "minutes": 60,
+            "label": "Collectivités territoriales"
+          },
+          {
+            "subject": "bdf",
+            "minutes": 60,
+            "label": "Étude de dossier"
+          }
+        ],
+        [
+          {
+            "subject": "geopolitique",
+            "minutes": 60,
+            "label": "Géopolitique et culture générale"
+          },
+          {
+            "subject": "anglais",
+            "minutes": 60,
+            "label": "Anglais"
+          }
+        ],
+        [],
+        []
+      ],
+      "autoStartTimer": true,
+      "pauseReminderMin": 50,
+      "includeSaturday": false
+    },
+    "sessions": {
+      "s01-lun-eco": {
+        "sessionId": "s01-lun-eco",
+        "status": "terminee",
+        "lastPageIndex": 0,
+        "visitedPages": [],
+        "startedAt": 1796274933591,
+        "completedAt": 1796274933591,
+        "completions": 1,
+        "prerequisiteOverride": false
+      },
+      "p-fp-m1": {
+        "sessionId": "p-fp-m1",
+        "status": "en-cours",
+        "lastPageIndex": 8,
+        "visitedPages": [
+          "methode",
+          "synthese"
+        ],
+        "startedAt": 1796474935066,
+        "completedAt": null,
+        "completions": 0,
+        "prerequisiteOverride": false,
+        "contentVersion": 1
+      },
+      "dar-01": {
+        "sessionId": "dar-01",
+        "status": "en-cours",
+        "lastPageIndex": 2,
+        "visitedPages": [
+          "dialogue1"
+        ],
+        "startedAt": 1796474940447,
+        "completedAt": null,
+        "completions": 0,
+        "prerequisiteOverride": false,
+        "contentVersion": 1
+      }
+    },
+    "notions": {},
+    "timeEntries": [
+      {
+        "id": "old1",
+        "start": 1796274933591,
+        "end": 1796278533591,
+        "seconds": 3600,
+        "sessionId": "s01-lun-eco",
+        "pageId": "intro",
+        "subject": "macroeconomie",
+        "manual": false
+      },
+      {
+        "id": "t_mxaeskjuy3sj0j",
+        "start": 1796474935055,
+        "end": 1796474936580,
+        "seconds": 2,
+        "sessionId": "p-fp-m1",
+        "pageId": "methode",
+        "subject": "finances-publiques",
+        "manual": false,
+        "goal": "partiel-fp",
+        "activity": "cours"
+      },
+      {
+        "id": "t_mxaesnj32256ig",
+        "start": 1796474938131,
+        "end": 1796474940438,
+        "seconds": 2,
+        "sessionId": null,
+        "pageId": null,
+        "subject": "aptitude",
+        "manual": false,
+        "goal": "bdf-aptitude",
+        "activity": "exercices"
+      }
+    ],
+    "attempts": [
+      {
+        "id": "a_mxaesl9nwxei",
+        "exerciseId": "fp-q1",
+        "sessionId": null,
+        "pageId": null,
+        "subject": null,
+        "notions": [
+          "fp.dette"
+        ],
+        "type": "mcq",
+        "answer": [
+          0
+        ],
+        "correct": false,
+        "score": 0,
+        "at": 1796474937515,
+        "context": "revision"
+      }
+    ],
+    "errors": [],
+    "applications": {},
+    "calendarOverrides": [],
+    "rewards": [],
+    "lastLocation": {
+      "sessionId": "dar-01",
+      "pageIndex": 2
+    },
+    "dataVersion": 4,
+    "goals": [
+      {
+        "id": "partiel-fp",
+        "name": "Partiel — Finances publiques",
+        "track": "partiels",
+        "hours": 2.25,
+        "startDate": "2026-12-05",
+        "deadline": "2026-12-09",
+        "priority": 1,
+        "active": true,
+        "inCapacity": true,
+        "color": "#DB2777"
+      },
+      {
+        "id": "partiel-oral1",
+        "name": "Partiel — Exposé-discussion oral (9 déc.)",
+        "track": "partiels",
+        "hours": 1.5,
+        "startDate": "2026-12-05",
+        "deadline": "2026-12-09",
+        "priority": 1,
+        "active": true,
+        "inCapacity": true,
+        "color": "#DB2777"
+      },
+      {
+        "id": "partiel-ppse",
+        "name": "Partiel — Problèmes politiques, sociaux et environnementaux",
+        "track": "partiels",
+        "hours": 4.75,
+        "startDate": "2026-12-05",
+        "deadline": "2026-12-10",
+        "priority": 1,
+        "active": true,
+        "inCapacity": true,
+        "color": "#DB2777"
+      },
+      {
+        "id": "partiel-gp",
+        "name": "Partiel — Gestion publique",
+        "track": "partiels",
+        "hours": 4.75,
+        "startDate": "2026-12-05",
+        "deadline": "2026-12-11",
+        "priority": 1,
+        "active": true,
+        "inCapacity": true,
+        "color": "#DB2777"
+      },
+      {
+        "id": "partiel-sfp",
+        "name": "Partiel — Statut de la fonction publique",
+        "track": "partiels",
+        "hours": 3.5,
+        "startDate": "2026-12-05",
+        "deadline": "2026-12-11",
+        "priority": 1,
+        "active": true,
+        "inCapacity": true,
+        "color": "#DB2777"
+      },
+      {
+        "id": "partiel-eco",
+        "name": "Partiel — Économie",
+        "track": "partiels",
+        "hours": 4.75,
+        "startDate": "2026-12-05",
+        "deadline": "2026-12-14",
+        "priority": 1,
+        "active": true,
+        "inCapacity": true,
+        "color": "#DB2777"
+      },
+      {
+        "id": "partiel-gpac",
+        "name": "Partiel — Grands problèmes administratifs contemporains",
+        "track": "partiels",
+        "hours": 3.5,
+        "startDate": "2026-12-05",
+        "deadline": "2026-12-15",
+        "priority": 1,
+        "active": true,
+        "inCapacity": true,
+        "color": "#DB2777"
+      },
+      {
+        "id": "partiel-ns",
+        "name": "Partiel — Note de synthèse",
+        "track": "partiels",
+        "hours": 4.75,
+        "startDate": "2026-12-05",
+        "deadline": "2026-12-16",
+        "priority": 1,
+        "active": true,
+        "inCapacity": true,
+        "color": "#DB2777"
+      },
+      {
+        "id": "partiel-cn",
+        "name": "Partiel — Culture numérique",
+        "track": "partiels",
+        "hours": 2.25,
+        "startDate": "2026-12-05",
+        "deadline": "2026-12-16",
+        "priority": 1,
+        "active": true,
+        "inCapacity": true,
+        "color": "#DB2777"
+      },
+      {
+        "id": "partiel-cmcag",
+        "name": "Partiel — Conférences de méthodes en culture administrative générale",
+        "track": "partiels",
+        "hours": 3.5,
+        "startDate": "2026-12-05",
+        "deadline": "2026-12-17",
+        "priority": 1,
+        "active": true,
+        "inCapacity": true,
+        "color": "#DB2777"
+      },
+      {
+        "id": "partiel-oral2",
+        "name": "Partiel — Exposé-discussion oral (17 déc.)",
+        "track": "partiels",
+        "hours": 1.5,
+        "startDate": "2026-12-05",
+        "deadline": "2026-12-17",
+        "priority": 1,
+        "active": true,
+        "inCapacity": true,
+        "color": "#DB2777"
+      },
+      {
+        "id": "bdf-aptitude",
+        "name": "Banque de France — Tests d’aptitude",
+        "track": "bdf",
+        "hours": 18,
+        "startDate": "2026-12-18",
+        "deadline": "2027-03-20",
+        "priority": 1,
+        "active": true,
+        "inCapacity": true,
+        "color": "#1F5FA8"
+      },
+      {
+        "id": "bdf-dossier",
+        "name": "Banque de France — Étude de dossier",
+        "track": "bdf",
+        "hours": 48,
+        "startDate": "2026-12-18",
+        "deadline": "2027-03-20",
+        "priority": 1,
+        "active": true,
+        "inCapacity": true,
+        "color": "#1F5FA8"
+      },
+      {
+        "id": "bdf-anglais",
+        "name": "Banque de France — Anglais",
+        "track": "bdf",
+        "hours": 24,
+        "startDate": "2026-12-18",
+        "deadline": "2027-03-20",
+        "priority": 1,
+        "active": true,
+        "inCapacity": true,
+        "color": "#1F5FA8"
+      },
+      {
+        "id": "bdf-eco",
+        "name": "Banque de France — Économie et culture financière",
+        "track": "bdf",
+        "hours": 8,
+        "startDate": "2026-12-18",
+        "deadline": "2027-03-20",
+        "priority": 1,
+        "active": true,
+        "inCapacity": true,
+        "color": "#1F5FA8"
+      },
+      {
+        "id": "bdf-consolidation",
+        "name": "Banque de France — Examens blancs et consolidation",
+        "track": "bdf",
+        "hours": 7,
+        "startDate": "2027-03-01",
+        "deadline": "2027-03-20",
+        "priority": 1,
+        "active": true,
+        "inCapacity": true,
+        "color": "#1F5FA8"
+      },
+      {
+        "id": "inet",
+        "name": "INET — Préparation parallèle",
+        "track": "inet",
+        "hours": 25,
+        "startDate": "2026-12-18",
+        "deadline": "2027-03-20",
+        "priority": 1,
+        "active": true,
+        "inCapacity": true,
+        "color": "#9673CE"
+      },
+      {
+        "id": "inet-printemps",
+        "name": "INET — Montée en puissance avant les écrits",
+        "track": "inet",
+        "hours": 100,
+        "startDate": "2027-03-21",
+        "deadline": "2027-06-21",
+        "priority": 1,
+        "active": true,
+        "inCapacity": true,
+        "color": "#9673CE",
+        "notes": "Volume estimé, à ajuster quand le calendrier officiel sera publié."
+      },
+      {
+        "id": "darija",
+        "name": "Darija marocain (personnel)",
+        "track": "perso",
+        "hours": 20,
+        "startDate": "2026-12-05",
+        "deadline": "2027-06-30",
+        "priority": 4,
+        "active": true,
+        "inCapacity": false,
+        "color": "#C0392B",
+        "notes": "Hors capacité : ne réduit pas le temps des concours."
+      }
+    ],
+    "uniExams": [
+      {
+        "id": "ue-fp",
+        "subject": "Finances publiques",
+        "date": "2026-12-09",
+        "start": "15:00",
+        "end": "16:00",
+        "kind": "ecrit",
+        "goalId": "partiel-fp",
+        "checklist": {
+          "cours": true
+        },
+        "chapters": [
+          "Ch. 1 Budget de l’État",
+          "Ch. 2 Dette"
+        ]
+      },
+      {
+        "id": "ue-oral1",
+        "subject": "Exposé-discussion oral",
+        "date": "2026-12-09",
+        "start": null,
+        "end": null,
+        "kind": "oral",
+        "goalId": "partiel-oral1",
+        "checklist": {},
+        "chapters": []
+      },
+      {
+        "id": "ue-ppse",
+        "subject": "Problèmes politiques, sociaux et environnementaux",
+        "date": "2026-12-10",
+        "start": "14:00",
+        "end": "17:00",
+        "kind": "ecrit",
+        "goalId": "partiel-ppse",
+        "checklist": {},
+        "chapters": []
+      },
+      {
+        "id": "ue-gp",
+        "subject": "Gestion publique",
+        "date": "2026-12-11",
+        "start": "09:00",
+        "end": "12:00",
+        "kind": "ecrit",
+        "goalId": "partiel-gp",
+        "checklist": {},
+        "chapters": []
+      },
+      {
+        "id": "ue-sfp",
+        "subject": "Statut de la fonction publique",
+        "date": "2026-12-11",
+        "start": "14:00",
+        "end": "16:00",
+        "kind": "ecrit",
+        "goalId": "partiel-sfp",
+        "checklist": {},
+        "chapters": []
+      },
+      {
+        "id": "ue-eco",
+        "subject": "Économie",
+        "date": "2026-12-14",
+        "start": "09:00",
+        "end": "12:00",
+        "kind": "ecrit",
+        "goalId": "partiel-eco",
+        "checklist": {},
+        "chapters": []
+      },
+      {
+        "id": "ue-gpac",
+        "subject": "Grands problèmes administratifs contemporains",
+        "date": "2026-12-15",
+        "start": "14:00",
+        "end": "16:00",
+        "kind": "ecrit",
+        "goalId": "partiel-gpac",
+        "checklist": {},
+        "chapters": []
+      },
+      {
+        "id": "ue-ns",
+        "subject": "Note de synthèse",
+        "date": "2026-12-16",
+        "start": "09:00",
+        "end": "12:00",
+        "kind": "ecrit",
+        "goalId": "partiel-ns",
+        "checklist": {},
+        "chapters": []
+      },
+      {
+        "id": "ue-cn",
+        "subject": "Culture numérique",
+        "date": "2026-12-16",
+        "start": "14:00",
+        "end": "15:00",
+        "kind": "ecrit",
+        "goalId": "partiel-cn",
+        "checklist": {},
+        "chapters": []
+      },
+      {
+        "id": "ue-cmcag",
+        "subject": "Conférences de méthodes en culture administrative générale",
+        "date": "2026-12-17",
+        "start": "14:00",
+        "end": "16:00",
+        "kind": "ecrit",
+        "goalId": "partiel-cmcag",
+        "checklist": {},
+        "chapters": []
+      },
+      {
+        "id": "ue-oral2",
+        "subject": "Exposé-discussion oral",
+        "date": "2026-12-17",
+        "start": null,
+        "end": null,
+        "kind": "oral",
+        "goalId": "partiel-oral2",
+        "checklist": {},
+        "chapters": []
+      }
+    ],
+    "availability": {
+      "weekly": [
+        120,
+        120,
+        120,
+        120,
+        120,
+        0,
+        0
+      ],
+      "exceptions": [
+        {
+          "date": "2026-12-05",
+          "minutes": 120,
+          "note": "Réorganisation acceptée (partiels)"
+        },
+        {
+          "date": "2026-12-06",
+          "minutes": 120,
+          "note": "Réorganisation acceptée (partiels)"
+        },
+        {
+          "date": "2026-12-07",
+          "minutes": 210,
+          "note": "Réorganisation acceptée (partiels)"
+        },
+        {
+          "date": "2026-12-08",
+          "minutes": 210,
+          "note": "Réorganisation acceptée (partiels)"
+        },
+        {
+          "date": "2026-12-09",
+          "minutes": 210,
+          "note": "Réorganisation acceptée (partiels)"
+        },
+        {
+          "date": "2026-12-10",
+          "minutes": 210,
+          "note": "Réorganisation acceptée (partiels)"
+        },
+        {
+          "date": "2026-12-11",
+          "minutes": 210,
+          "note": "Réorganisation acceptée (partiels)"
+        },
+        {
+          "date": "2026-12-12",
+          "minutes": 120,
+          "note": "Réorganisation acceptée (partiels)"
+        },
+        {
+          "date": "2026-12-13",
+          "minutes": 120,
+          "note": "Réorganisation acceptée (partiels)"
+        },
+        {
+          "date": "2026-12-14",
+          "minutes": 210,
+          "note": "Réorganisation acceptée (partiels)"
+        },
+        {
+          "date": "2026-12-15",
+          "minutes": 210,
+          "note": "Réorganisation acceptée (partiels)"
+        },
+        {
+          "date": "2026-12-16",
+          "minutes": 210,
+          "note": "Réorganisation acceptée (partiels)"
+        },
+        {
+          "date": "2026-12-17",
+          "minutes": 210,
+          "note": "Réorganisation acceptée (partiels)"
+        }
+      ]
+    },
+    "initialPlan": {
+      "createdAt": 1796474933818,
+      "days": [
+        {
+          "date": "2026-12-05",
+          "items": []
+        },
+        {
+          "date": "2026-12-06",
+          "items": []
+        },
+        {
+          "date": "2026-12-07",
+          "items": [
+            {
+              "goal": "partiel-oral1",
+              "minutes": 30
+            },
+            {
+              "goal": "partiel-ppse",
+              "minutes": 60
+            },
+            {
+              "goal": "partiel-gp",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2026-12-08",
+          "items": [
+            {
+              "goal": "partiel-gp",
+              "minutes": 90
+            },
+            {
+              "goal": "partiel-sfp",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2026-12-09",
+          "items": [
+            {
+              "goal": "partiel-fp",
+              "minutes": 60
+            },
+            {
+              "goal": "partiel-eco",
+              "minutes": 60
+            }
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "items": [
+            {
+              "goal": "partiel-ppse",
+              "minutes": 60
+            },
+            {
+              "goal": "partiel-eco",
+              "minutes": 60
+            }
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "items": [
+            {
+              "goal": "partiel-sfp",
+              "minutes": 60
+            },
+            {
+              "goal": "partiel-gpac",
+              "minutes": 30
+            },
+            {
+              "goal": "partiel-ns",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2026-12-12",
+          "items": []
+        },
+        {
+          "date": "2026-12-13",
+          "items": []
+        },
+        {
+          "date": "2026-12-14",
+          "items": [
+            {
+              "goal": "partiel-ns",
+              "minutes": 90
+            },
+            {
+              "goal": "partiel-cmcag",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "items": [
+            {
+              "goal": "partiel-gpac",
+              "minutes": 60
+            },
+            {
+              "goal": "partiel-oral2",
+              "minutes": 30
+            },
+            {
+              "goal": "partiel-ns",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "items": [
+            {
+              "goal": "partiel-cn",
+              "minutes": 60
+            },
+            {
+              "goal": "partiel-cmcag",
+              "minutes": 60
+            }
+          ]
+        },
+        {
+          "date": "2026-12-17",
+          "items": [
+            {
+              "goal": "partiel-cmcag",
+              "minutes": 60
+            }
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "items": [
+            {
+              "goal": "bdf-aptitude",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-dossier",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-eco",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2026-12-19",
+          "items": []
+        },
+        {
+          "date": "2026-12-20",
+          "items": []
+        },
+        {
+          "date": "2026-12-21",
+          "items": [
+            {
+              "goal": "bdf-aptitude",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-dossier",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-eco",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "items": [
+            {
+              "goal": "inet",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-aptitude",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-dossier",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "items": [
+            {
+              "goal": "bdf-eco",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-aptitude",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-dossier",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "items": [
+            {
+              "goal": "inet",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-aptitude",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-dossier",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "items": [
+            {
+              "goal": "bdf-eco",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-aptitude",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-dossier",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2026-12-26",
+          "items": []
+        },
+        {
+          "date": "2026-12-27",
+          "items": []
+        },
+        {
+          "date": "2026-12-28",
+          "items": [
+            {
+              "goal": "inet",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-aptitude",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-dossier",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "items": [
+            {
+              "goal": "bdf-eco",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-aptitude",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-dossier",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "items": [
+            {
+              "goal": "inet",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-aptitude",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-dossier",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2026-12-31",
+          "items": [
+            {
+              "goal": "bdf-eco",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-aptitude",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-dossier",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "items": [
+            {
+              "goal": "inet",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-aptitude",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-dossier",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "items": []
+        },
+        {
+          "date": "2027-01-03",
+          "items": []
+        },
+        {
+          "date": "2027-01-04",
+          "items": [
+            {
+              "goal": "bdf-eco",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-aptitude",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-dossier",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-01-05",
+          "items": [
+            {
+              "goal": "inet",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-aptitude",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-dossier",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-01-06",
+          "items": [
+            {
+              "goal": "bdf-eco",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-aptitude",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-dossier",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-01-07",
+          "items": [
+            {
+              "goal": "inet",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-aptitude",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-dossier",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-01-08",
+          "items": [
+            {
+              "goal": "bdf-eco",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-aptitude",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-dossier",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-01-09",
+          "items": []
+        },
+        {
+          "date": "2027-01-10",
+          "items": []
+        },
+        {
+          "date": "2027-01-11",
+          "items": [
+            {
+              "goal": "inet",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-aptitude",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-dossier",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-01-12",
+          "items": [
+            {
+              "goal": "bdf-eco",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-aptitude",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-dossier",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-01-13",
+          "items": [
+            {
+              "goal": "inet",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-aptitude",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-dossier",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-01-14",
+          "items": [
+            {
+              "goal": "bdf-eco",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-aptitude",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-dossier",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-01-15",
+          "items": [
+            {
+              "goal": "inet",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-aptitude",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-dossier",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-01-16",
+          "items": []
+        },
+        {
+          "date": "2027-01-17",
+          "items": []
+        },
+        {
+          "date": "2027-01-18",
+          "items": [
+            {
+              "goal": "bdf-eco",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-aptitude",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-dossier",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-01-19",
+          "items": [
+            {
+              "goal": "inet",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-aptitude",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-dossier",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-01-20",
+          "items": [
+            {
+              "goal": "bdf-eco",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-aptitude",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-dossier",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-01-21",
+          "items": [
+            {
+              "goal": "inet",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-aptitude",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-dossier",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-01-22",
+          "items": [
+            {
+              "goal": "bdf-eco",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-aptitude",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-dossier",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-01-23",
+          "items": []
+        },
+        {
+          "date": "2027-01-24",
+          "items": []
+        },
+        {
+          "date": "2027-01-25",
+          "items": [
+            {
+              "goal": "inet",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-aptitude",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-dossier",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-01-26",
+          "items": [
+            {
+              "goal": "bdf-eco",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-aptitude",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-dossier",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-01-27",
+          "items": [
+            {
+              "goal": "inet",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-aptitude",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-dossier",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-01-28",
+          "items": [
+            {
+              "goal": "bdf-eco",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-aptitude",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-dossier",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-01-29",
+          "items": [
+            {
+              "goal": "inet",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-aptitude",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-dossier",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-01-30",
+          "items": []
+        },
+        {
+          "date": "2027-01-31",
+          "items": []
+        },
+        {
+          "date": "2027-02-01",
+          "items": [
+            {
+              "goal": "bdf-aptitude",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-dossier",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            },
+            {
+              "goal": "inet",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-02-02",
+          "items": [
+            {
+              "goal": "bdf-aptitude",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-dossier",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            },
+            {
+              "goal": "inet",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-02-03",
+          "items": [
+            {
+              "goal": "bdf-aptitude",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-dossier",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            },
+            {
+              "goal": "inet",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-02-04",
+          "items": [
+            {
+              "goal": "bdf-aptitude",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-dossier",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            },
+            {
+              "goal": "inet",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-02-05",
+          "items": [
+            {
+              "goal": "bdf-aptitude",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-dossier",
+              "minutes": 30
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            },
+            {
+              "goal": "inet",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-02-06",
+          "items": []
+        },
+        {
+          "date": "2027-02-07",
+          "items": []
+        },
+        {
+          "date": "2027-02-08",
+          "items": [
+            {
+              "goal": "bdf-dossier",
+              "minutes": 60
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            },
+            {
+              "goal": "inet",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-02-09",
+          "items": [
+            {
+              "goal": "bdf-dossier",
+              "minutes": 60
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            },
+            {
+              "goal": "inet",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-02-10",
+          "items": [
+            {
+              "goal": "bdf-dossier",
+              "minutes": 60
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            },
+            {
+              "goal": "inet",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-02-11",
+          "items": [
+            {
+              "goal": "bdf-dossier",
+              "minutes": 60
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            },
+            {
+              "goal": "inet",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-02-12",
+          "items": [
+            {
+              "goal": "bdf-dossier",
+              "minutes": 60
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            },
+            {
+              "goal": "inet",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-02-13",
+          "items": []
+        },
+        {
+          "date": "2027-02-14",
+          "items": []
+        },
+        {
+          "date": "2027-02-15",
+          "items": [
+            {
+              "goal": "bdf-dossier",
+              "minutes": 60
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            },
+            {
+              "goal": "inet",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-02-16",
+          "items": [
+            {
+              "goal": "bdf-dossier",
+              "minutes": 60
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            },
+            {
+              "goal": "inet",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-02-17",
+          "items": [
+            {
+              "goal": "bdf-dossier",
+              "minutes": 60
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            },
+            {
+              "goal": "inet",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-02-18",
+          "items": [
+            {
+              "goal": "bdf-dossier",
+              "minutes": 60
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            },
+            {
+              "goal": "inet",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-02-19",
+          "items": [
+            {
+              "goal": "bdf-dossier",
+              "minutes": 60
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            },
+            {
+              "goal": "inet",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-02-20",
+          "items": []
+        },
+        {
+          "date": "2027-02-21",
+          "items": []
+        },
+        {
+          "date": "2027-02-22",
+          "items": [
+            {
+              "goal": "bdf-dossier",
+              "minutes": 60
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            },
+            {
+              "goal": "inet",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-02-23",
+          "items": [
+            {
+              "goal": "bdf-dossier",
+              "minutes": 60
+            },
+            {
+              "goal": "bdf-anglais",
+              "minutes": 30
+            },
+            {
+              "goal": "inet",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-02-24",
+          "items": [
+            {
+              "goal": "bdf-dossier",
+              "minutes": 60
+            },
+            {
+              "goal": "inet",
+              "minutes": 60
+            }
+          ]
+        },
+        {
+          "date": "2027-02-25",
+          "items": [
+            {
+              "goal": "bdf-dossier",
+              "minutes": 60
+            },
+            {
+              "goal": "inet",
+              "minutes": 60
+            }
+          ]
+        },
+        {
+          "date": "2027-02-26",
+          "items": [
+            {
+              "goal": "bdf-dossier",
+              "minutes": 60
+            },
+            {
+              "goal": "inet",
+              "minutes": 60
+            }
+          ]
+        },
+        {
+          "date": "2027-02-27",
+          "items": []
+        },
+        {
+          "date": "2027-02-28",
+          "items": []
+        },
+        {
+          "date": "2027-03-01",
+          "items": [
+            {
+              "goal": "bdf-dossier",
+              "minutes": 60
+            },
+            {
+              "goal": "bdf-consolidation",
+              "minutes": 30
+            },
+            {
+              "goal": "inet",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-03-02",
+          "items": [
+            {
+              "goal": "bdf-dossier",
+              "minutes": 60
+            },
+            {
+              "goal": "bdf-consolidation",
+              "minutes": 30
+            },
+            {
+              "goal": "inet",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-03-03",
+          "items": [
+            {
+              "goal": "bdf-dossier",
+              "minutes": 60
+            },
+            {
+              "goal": "bdf-consolidation",
+              "minutes": 30
+            },
+            {
+              "goal": "inet",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-03-04",
+          "items": [
+            {
+              "goal": "bdf-dossier",
+              "minutes": 60
+            },
+            {
+              "goal": "bdf-consolidation",
+              "minutes": 30
+            },
+            {
+              "goal": "inet",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-03-05",
+          "items": [
+            {
+              "goal": "bdf-dossier",
+              "minutes": 60
+            },
+            {
+              "goal": "bdf-consolidation",
+              "minutes": 30
+            },
+            {
+              "goal": "inet",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-03-06",
+          "items": []
+        },
+        {
+          "date": "2027-03-07",
+          "items": []
+        },
+        {
+          "date": "2027-03-08",
+          "items": [
+            {
+              "goal": "bdf-dossier",
+              "minutes": 60
+            },
+            {
+              "goal": "bdf-consolidation",
+              "minutes": 30
+            },
+            {
+              "goal": "inet",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-03-09",
+          "items": [
+            {
+              "goal": "bdf-dossier",
+              "minutes": 60
+            },
+            {
+              "goal": "bdf-consolidation",
+              "minutes": 30
+            },
+            {
+              "goal": "inet",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-03-10",
+          "items": [
+            {
+              "goal": "bdf-dossier",
+              "minutes": 60
+            },
+            {
+              "goal": "bdf-consolidation",
+              "minutes": 30
+            },
+            {
+              "goal": "inet",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-03-11",
+          "items": [
+            {
+              "goal": "bdf-dossier",
+              "minutes": 60
+            },
+            {
+              "goal": "bdf-consolidation",
+              "minutes": 30
+            },
+            {
+              "goal": "inet",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-03-12",
+          "items": [
+            {
+              "goal": "bdf-dossier",
+              "minutes": 60
+            },
+            {
+              "goal": "bdf-consolidation",
+              "minutes": 30
+            },
+            {
+              "goal": "inet",
+              "minutes": 30
+            }
+          ]
+        },
+        {
+          "date": "2027-03-13",
+          "items": []
+        },
+        {
+          "date": "2027-03-14",
+          "items": []
+        },
+        {
+          "date": "2027-03-15",
+          "items": [
+            {
+              "goal": "bdf-dossier",
+              "minutes": 60
+            },
+            {
+              "goal": "bdf-consolidation",
+              "minutes": 60
+            }
+          ]
+        },
+        {
+          "date": "2027-03-16",
+          "items": [
+            {
+              "goal": "bdf-dossier",
+              "minutes": 60
+            },
+            {
+              "goal": "bdf-consolidation",
+              "minutes": 60
+            }
+          ]
+        },
+        {
+          "date": "2027-03-17",
+          "items": [
+            {
+              "goal": "bdf-dossier",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-03-18",
+          "items": [
+            {
+              "goal": "bdf-dossier",
+              "minutes": 60
+            }
+          ]
+        },
+        {
+          "date": "2027-03-19",
+          "items": []
+        },
+        {
+          "date": "2027-03-20",
+          "items": []
+        },
+        {
+          "date": "2027-03-21",
+          "items": []
+        },
+        {
+          "date": "2027-03-22",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-03-23",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-03-24",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-03-25",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-03-26",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-03-27",
+          "items": []
+        },
+        {
+          "date": "2027-03-28",
+          "items": []
+        },
+        {
+          "date": "2027-03-29",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-03-30",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-03-31",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-04-01",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-04-02",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-04-03",
+          "items": []
+        },
+        {
+          "date": "2027-04-04",
+          "items": []
+        },
+        {
+          "date": "2027-04-05",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-04-06",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-04-07",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-04-08",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-04-09",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-04-10",
+          "items": []
+        },
+        {
+          "date": "2027-04-11",
+          "items": []
+        },
+        {
+          "date": "2027-04-12",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-04-13",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-04-14",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-04-15",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-04-16",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-04-17",
+          "items": []
+        },
+        {
+          "date": "2027-04-18",
+          "items": []
+        },
+        {
+          "date": "2027-04-19",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-04-20",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-04-21",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-04-22",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-04-23",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-04-24",
+          "items": []
+        },
+        {
+          "date": "2027-04-25",
+          "items": []
+        },
+        {
+          "date": "2027-04-26",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-04-27",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-04-28",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-04-29",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-04-30",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-05-01",
+          "items": []
+        },
+        {
+          "date": "2027-05-02",
+          "items": []
+        },
+        {
+          "date": "2027-05-03",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-05-04",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-05-05",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-05-06",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-05-07",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-05-08",
+          "items": []
+        },
+        {
+          "date": "2027-05-09",
+          "items": []
+        },
+        {
+          "date": "2027-05-10",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-05-11",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-05-12",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-05-13",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-05-14",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-05-15",
+          "items": []
+        },
+        {
+          "date": "2027-05-16",
+          "items": []
+        },
+        {
+          "date": "2027-05-17",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-05-18",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-05-19",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-05-20",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-05-21",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-05-22",
+          "items": []
+        },
+        {
+          "date": "2027-05-23",
+          "items": []
+        },
+        {
+          "date": "2027-05-24",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-05-25",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-05-26",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-05-27",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-05-28",
+          "items": [
+            {
+              "goal": "inet-printemps",
+              "minutes": 120
+            }
+          ]
+        },
+        {
+          "date": "2027-05-29",
+          "items": []
+        },
+        {
+          "date": "2027-05-30",
+          "items": []
+        },
+        {
+          "date": "2027-05-31",
+          "items": []
+        },
+        {
+          "date": "2027-06-01",
+          "items": []
+        },
+        {
+          "date": "2027-06-02",
+          "items": []
+        },
+        {
+          "date": "2027-06-03",
+          "items": []
+        },
+        {
+          "date": "2027-06-04",
+          "items": []
+        },
+        {
+          "date": "2027-06-05",
+          "items": []
+        },
+        {
+          "date": "2027-06-06",
+          "items": []
+        },
+        {
+          "date": "2027-06-07",
+          "items": []
+        },
+        {
+          "date": "2027-06-08",
+          "items": []
+        },
+        {
+          "date": "2027-06-09",
+          "items": []
+        },
+        {
+          "date": "2027-06-10",
+          "items": []
+        },
+        {
+          "date": "2027-06-11",
+          "items": []
+        },
+        {
+          "date": "2027-06-12",
+          "items": []
+        },
+        {
+          "date": "2027-06-13",
+          "items": []
+        },
+        {
+          "date": "2027-06-14",
+          "items": []
+        },
+        {
+          "date": "2027-06-15",
+          "items": []
+        },
+        {
+          "date": "2027-06-16",
+          "items": []
+        },
+        {
+          "date": "2027-06-17",
+          "items": []
+        },
+        {
+          "date": "2027-06-18",
+          "items": []
+        },
+        {
+          "date": "2027-06-19",
+          "items": []
+        },
+        {
+          "date": "2027-06-20",
+          "items": []
+        },
+        {
+          "date": "2027-06-21",
+          "items": []
+        },
+        {
+          "date": "2027-06-22",
+          "items": []
+        }
+      ]
+    },
+    "cardStates": {
+      "dar2-c3": {
+        "box": 1,
+        "due": 1796515200000,
+        "reps": 1,
+        "lapses": 0,
+        "last": 1796474938080,
+        "history": [
+          {
+            "at": 1796474938080,
+            "grade": 2
+          }
+        ]
+      }
+    },
+    "writings": [
+      {
+        "id": "w_mxaesm4g8gw9qn",
+        "type": "qrc",
+        "title": "QRC — Déficit et dette",
+        "subject": null,
+        "goal": null,
+        "prompt": "",
+        "text": "Le déficit est un flux annuel alors que la dette est un stock.",
+        "createdAt": 1796474938624,
+        "updatedAt": 1796474939434,
+        "seconds": 0,
+        "limitMin": 20,
+        "versions": [],
+        "correction": {
+          "note": 14,
+          "comments": "",
+          "errors": "",
+          "improvements": "",
+          "model": "",
+          "date": "2026-12-05"
+        }
+      }
+    ],
+    "aptitudeRuns": [
+      {
+        "id": "apt_mxaeslspzasye3",
+        "at": 1796474938201,
+        "mode": "calcul-flash",
+        "total": 15,
+        "correct": 0,
+        "points": 0,
+        "seconds": 0,
+        "byType": {
+          "calcul": {
+            "n": 15,
+            "ok": 0
+          }
+        },
+        "mistakes": [
+          {
+            "type": "calcul",
+            "prompt": "100 ÷ 10 = ?",
+            "answer": "(sans réponse)",
+            "expected": "10"
+          },
+          {
+            "type": "calcul",
+            "prompt": "330 ÷ 11 = ?",
+            "answer": "(sans réponse)",
+            "expected": "30"
+          },
+          {
+            "type": "calcul",
+            "prompt": "81 × 6 = ?",
+            "answer": "(sans réponse)",
+            "expected": "486"
+          },
+          {
+            "type": "calcul",
+            "prompt": "70 × 8 = ?",
+            "answer": "(sans réponse)",
+            "expected": "560"
+          },
+          {
+            "type": "calcul",
+            "prompt": "19 × 3 = ?",
+            "answer": "(sans réponse)",
+            "expected": "57"
+          },
+          {
+            "type": "calcul",
+            "prompt": "12 × 6 = ?",
+            "answer": "(sans réponse)",
+            "expected": "72"
+          },
+          {
+            "type": "calcul",
+            "prompt": "709 + 328 − 150 = ?",
+            "answer": "(sans réponse)",
+            "expected": "887"
+          },
+          {
+            "type": "calcul",
+            "prompt": "20 × 7 = ?",
+            "answer": "(sans réponse)",
+            "expected": "140"
+          },
+          {
+            "type": "calcul",
+            "prompt": "96 ÷ 8 = ?",
+            "answer": "(sans réponse)",
+            "expected": "12"
+          },
+          {
+            "type": "calcul",
+            "prompt": "344 + 310 − 97 = ?",
+            "answer": "(sans réponse)",
+            "expected": "557"
+          },
+          {
+            "type": "calcul",
+            "prompt": "96 ÷ 8 = ?",
+            "answer": "(sans réponse)",
+            "expected": "12"
+          },
+          {
+            "type": "calcul",
+            "prompt": "116 ÷ 4 = ?",
+            "answer": "(sans réponse)",
+            "expected": "29"
+          },
+          {
+            "type": "calcul",
+            "prompt": "152 ÷ 4 = ?",
+            "answer": "(sans réponse)",
+            "expected": "38"
+          },
+          {
+            "type": "calcul",
+            "prompt": "68 × 9 = ?",
+            "answer": "(sans réponse)",
+            "expected": "612"
+          },
+          {
+            "type": "calcul",
+            "prompt": "368 + 188 − 141 = ?",
+            "answer": "(sans réponse)",
+            "expected": "415"
+          }
+        ]
+      }
+    ]
+  },
+  "packs": [],
+  "library": {
+    "items": {
+      "subjects": [],
+      "courses": [],
+      "questions": [
+        {
+          "id": "q-financespubliques-mxaesngs6m6hir",
+          "notions": [],
+          "difficulty": 2,
+          "points": 1,
+          "type": "mcq",
+          "question": "Le solde primaire est égal à :",
+          "options": [
+            "Solde public + intérêts",
+            "Solde public − intérêts",
+            "Dette − déficit",
+            "Recettes − dette"
+          ],
+          "correct": [
+            0
+          ],
+          "multiple": false,
+          "explanation": "On ajoute la charge d’intérêts au solde public.",
+          "subject": "finances-publiques",
+          "chapter": "Déficit et dette",
+          "subchapter": null,
+          "keywords": [
+            "solde primaire",
+            "déficit"
+          ]
+        },
+        {
+          "id": "q-financespubliques-mxaesngs9dhobn",
+          "notions": [],
+          "difficulty": 1,
+          "points": 1,
+          "type": "truefalse",
+          "statement": "Le déficit est un stock.",
+          "answer": false,
+          "explanation": "Le déficit est un flux, la dette un stock.",
+          "subject": "finances-publiques",
+          "chapter": "Déficit et dette",
+          "subchapter": null,
+          "keywords": [
+            "déficit",
+            "dette"
+          ]
+        }
+      ],
+      "cards": [],
+      "resources": [],
+      "dossiers": [],
+      "files": [
+        {
+          "id": "pdf_mxaesni2qr85ik",
+          "subject": "culture-generale",
+          "chapter": null,
+          "subchapter": null,
+          "name": "test.pdf",
+          "size": 44,
+          "mime": "application/pdf",
+          "addedAt": 1796474940412
+        }
+      ]
+    },
+    "hidden": []
+  },
+  "files": {
+    "pdf_mxaesni2qr85ik": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iajw8Pj5lbmRvYmoKdHJhaWxlcjw8Pj4KJSVFT0Y="
+  }
+}

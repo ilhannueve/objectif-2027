@@ -238,7 +238,7 @@ describe('Contenus v0.2', () => {
   it('le pack socle est valide et ses durées cohérentes', () => {
     const pack = ContentPackSchema.parse(socle);
     for (const s of pack.sessions) expect(s.pages.reduce((a, p) => a + p.durationMin, 0)).toBe(s.durationMin);
-    expect(pack.sessions.map((s) => s.goal)).toEqual(['partiel-sfp', 'partiel-ns', 'bdf-dossier', 'bdf-eco', 'darija', 'darija']);
+    expect(pack.sessions.map((s) => s.goal)).toEqual(['partiel-fp', 'partiel-sfp', 'partiel-ns', 'bdf-dossier', 'bdf-eco', 'darija', 'darija']);
   });
   it('le calendrier ne présente aucune date comme confirmée et garde le 20 mars comme date de travail', () => {
     for (const e of calendar.events) expect(e.dateStatus).not.toBe('confirmee');
@@ -249,5 +249,19 @@ describe('Contenus v0.2', () => {
     expect(u.find((x) => x.id === 'ue-fp')).toMatchObject({ date: '2026-12-09', start: '15:00', end: '16:00' });
     expect(u.filter((x) => x.kind === 'oral').every((x) => x.start === null)).toBe(true);
     expect(dayKey(NOW)).toBe('2026-12-05');
+  });
+
+});
+
+describe('Cours de finances publiques M1', () => {
+  it('séance complète : 6 thèmes, 15 flashcards, durées cohérentes, rattachée au partiel', () => {
+    const pack = ContentPackSchema.parse(socle);
+    const s = pack.sessions.find((x) => x.id === 'p-fp-m1')!;
+    expect(s.goal).toBe('partiel-fp');
+    expect(s.pages.reduce((a, p) => a + p.durationMin, 0)).toBe(s.durationMin);
+    for (const t of [1, 2, 3, 4, 5, 6]) expect(s.pages.some((p) => p.title.startsWith(`Thème ${t}`))).toBe(true);
+    const ex = s.pages.flatMap((p) => p.blocks).filter((b) => b.type === 'exercise').map((b) => (b as { exercise: { type: string } }).exercise);
+    expect(ex.filter((e) => e.type === 'flashcard')).toHaveLength(15);
+    expect(ex.filter((e) => e.type === 'mcq').length).toBeGreaterThanOrEqual(10);
   });
 });
