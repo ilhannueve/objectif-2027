@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { useStore } from '../state/store';
 import { Badge, Button, Card, Empty, SectionTitle, Segmented, Stat, cx } from '../components/ui';
@@ -12,6 +12,8 @@ import { Rich } from '../components/Rich';
 export function Entrainement() {
   const [params] = useSearchParams();
   const [tab, setTab] = useState<'qcm' | 'cartes'>(params.get('tab') === 'cartes' ? 'cartes' : 'qcm');
+  const tabParam = params.get('tab');
+  useEffect(() => { setTab(tabParam === 'cartes' ? 'cartes' : 'qcm'); }, [tabParam]);
   return (
     <div className="space-y-6 pb-8 pt-2">
       <header>

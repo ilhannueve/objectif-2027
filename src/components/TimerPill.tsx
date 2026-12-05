@@ -44,7 +44,7 @@ export function FreeTimerButton() {
   if (timer.status !== 'arrete') return null;
   return (
     <>
-      <button onClick={() => setOpen(true)} className="mb-2 flex min-h-[40px] items-center justify-center gap-2 rounded-xl bg-emerald-600 px-3 text-sm font-semibold text-white">⏱️ Démarrer le chronomètre</button>
+      <button onClick={() => setOpen(true)} className="mb-2 flex min-h-[40px] w-full items-center justify-center gap-2 rounded-xl bg-emerald-600 px-3 text-sm font-semibold text-white">⏱️ Démarrer le chronomètre</button>
       {open && (
         <Modal open onClose={() => setOpen(false)} title="Chronomètre libre">
           <div className="space-y-3">

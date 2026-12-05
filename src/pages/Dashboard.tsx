@@ -15,6 +15,7 @@ import { notionViews, results } from '../core/stats';
 import { CURRICULUM } from '../content';
 import { DaysList } from './Planning';
 import type { Goal } from '../core/schema';
+import { FreeTimerButton } from '../components/TimerPill';
 
 const SECTIONS = [
   ['partiels', 'Partiels'],
@@ -159,7 +160,10 @@ export function Dashboard() {
           <div className="muted text-sm capitalize">{formatDateFr(now, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}</div>
           <h1 className="h1">{hour < 12 ? 'Bonjour' : hour < 18 ? 'Bon après-midi' : 'Bonsoir'} 👋</h1>
         </div>
-        <button className="muted text-sm underline" onClick={() => setCustom((c) => !c)}>Personnaliser</button>
+        <div className="flex items-center gap-3">
+          <div className="lg:hidden"><FreeTimerButton /></div>
+          <button className="muted text-sm underline" onClick={() => setCustom((c) => !c)}>Personnaliser</button>
+        </div>
       </header>
 
       {custom && (

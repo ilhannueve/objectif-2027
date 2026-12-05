@@ -178,7 +178,7 @@ describe('Planning dynamique', () => {
     p.timeEntries.push({ id: 't', start: startOfWeek(now) + 3600_000, end: startOfWeek(now) + 3600_000 + 12 * 3600_000, seconds: 12 * 3600, sessionId: null, pageId: null, subject: 'economie', manual: true });
     const w = weekTime(p, now);
     expect(w.ratio).toBeGreaterThan(1);
-    expect(w.extraMin).toBeCloseTo(12 * 60 - 570, 0);
+    expect(w.extraMin).toBeCloseTo(12 * 60 - 600, 0); // objectif : 2 h × 5 jours
   });
 
   it('la projection déduit le temps déjà travaillé aujourd’hui et ne bloque rien', () => {

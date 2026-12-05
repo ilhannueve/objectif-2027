@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { useStore } from '../state/store';
 import { Badge, Button, Card, Empty, Modal, cx } from '../components/ui';
@@ -39,6 +39,8 @@ const kw = (s: string) => s.split(/[|,]/).map((x) => x.trim()).filter(Boolean);
 export function Bibliotheque() {
   const [params] = useSearchParams();
   const [tab, setTab] = useState<Tab>((params.get('tab') as Tab) || 'courses');
+  const tabParam = params.get('tab') as Tab | null;
+  useEffect(() => { if (tabParam) setTab(tabParam); }, [tabParam]);
   const [q, setQ] = useState('');
   const [editing, setEditing] = useState<{ c: Collection; item: Record<string, unknown> | null } | null>(null);
   const { library, setLibrary, userLibrary, progress } = useStore();
