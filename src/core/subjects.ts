@@ -19,6 +19,10 @@ export const GROUPS: SubjectGroup[] = [
   { id: 'societe', name: 'Social, santé, justice', color: '#7F9A55', emoji: '🤝' },
   { id: 'gestion', name: 'Gestion & finance d’entreprise', color: '#5C9BB8', emoji: '💼' },
   { id: 'revision', name: 'Révisions', color: '#8E7CC3', emoji: '🔁' },
+  { id: 'geopolitique', name: 'Géopolitique', color: '#B5643C', emoji: '🌍' },
+  { id: 'bdf', name: 'Banque de France', color: '#1F5FA8', emoji: '🏦' },
+  { id: 'darija', name: 'Darija marocain', color: '#C0392B', emoji: '🗣️' },
+  { id: 'partiels', name: 'Partiels', color: '#DB2777', emoji: '🎓' },
 ];
 
 const byId = new Map(GROUPS.map((g) => [g.id, g]));

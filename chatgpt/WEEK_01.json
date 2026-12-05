@@ -32,7 +32,6 @@
       "exams": [
         "inet",
         "insp",
-        "dh",
         "crc",
         "assemblees",
         "score-iae",
@@ -1461,7 +1460,6 @@
         "ta-caa",
         "crc",
         "assemblees",
-        "it",
         "dsp",
         "dpip"
       ],
@@ -2843,8 +2841,6 @@
         "insp",
         "crc",
         "assemblees",
-        "dh",
-        "d3s",
         "attache",
         "ira"
       ],
@@ -5586,9 +5582,6 @@
       "exams": [
         "inet",
         "insp",
-        "dh",
-        "d3s",
-        "it",
         "iass",
         "ta-caa",
         "crc",
@@ -6790,9 +6783,6 @@
       "exams": [
         "inet",
         "insp",
-        "dh",
-        "d3s",
-        "it",
         "iass",
         "ta-caa",
         "crc",

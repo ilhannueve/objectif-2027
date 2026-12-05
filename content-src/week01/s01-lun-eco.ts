@@ -12,7 +12,7 @@ export const s01LunEco = session({
   summary: 'Mesurer la production d’un pays, distinguer valeur nominale et valeur réelle, comprendre les sources de la croissance et les limites du PIB.',
   durationMin: 60,
   notions: N,
-  exams: ['inet', 'insp', 'dh', 'crc', 'assemblees', 'score-iae', 'ast', 'master'],
+  exams: ['inet', 'insp', 'crc', 'assemblees', 'score-iae', 'ast', 'master'],
   sources: [
     { label: 'INSEE — Définition du produit intérieur brut (PIB)', url: 'https://www.insee.fr/fr/metadonnees/definition/c1365', kind: 'officiel', verified: false },
     { label: 'INSEE — Comptes nationaux annuels', url: 'https://www.insee.fr/fr/statistiques', kind: 'officiel', verified: false },

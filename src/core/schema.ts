@@ -6,7 +6,7 @@
 import { z } from 'zod';
 
 export const CONTENT_SCHEMA_VERSION = '1.0';
-export const PROGRESS_SCHEMA_VERSION = '1.0';
+export const PROGRESS_SCHEMA_VERSION = '1.1';
 
 const id = z.string().min(1).regex(/^[a-z0-9][a-z0-9._-]*$/i, 'Identifiant : lettres, chiffres, . _ - uniquement');
 const text = z.string().min(1);
@@ -180,6 +180,12 @@ export const BlockSchema = z.discriminatedUnion('type', [
     verified: z.boolean().default(false),
   }),
   z.object({ type: z.literal('argument'), thesis: text, arguments: z.array(text).min(1), examples: z.array(z.string()).default([]) }),
+  z.object({
+    type: z.literal('dialogue'),
+    title: z.string().optional(),
+    lang: z.string().default('ar-MA').describe('Langue pour la synthèse vocale'),
+    lines: z.array(z.object({ speaker: z.string().optional(), ar: z.string().optional(), latin: text, fr: text })).min(1),
+  }),
   z.object({ type: z.literal('exercise'), exercise: ExerciseSchema }),
   z.object({ type: z.literal('chatgpt'), prompt: text.describe('Suggestion d’échange avec ChatGPT') }),
 ]);
@@ -222,6 +228,7 @@ export const SessionSchema = z.object({
   durationMin: z.number().positive(),
   optional: z.boolean().default(false),
   track: z.string().optional().describe('Parcours spécifique : tage-mage, iae-message, toeic…'),
+  goal: z.string().optional().describe('Objectif de planification auquel le temps est imputé (ex. inet, bdf-dossier, partiel-fp, darija)'),
   prerequisites: z.array(id).default([]).describe('Identifiants de séances à terminer avant'),
   notions: z.array(id).default([]),
   exams: z.array(id).default([]),
@@ -296,6 +303,11 @@ export const CalendarEventSchema = z.object({
   officialUrl: z.string().url().optional(),
   lastVerified: z.string().nullable().default(null),
   notes: z.string().optional(),
+  registrationState: z.enum(['non-publie', 'a-venir', 'ouverte', 'cloturee']).optional(),
+  diplomas: z.string().optional(),
+  program: z.string().optional(),
+  posts: z.string().optional(),
+  links: z.array(z.object({ label: z.string(), url: z.string().url() })).default([]),
 });
 
 export const CalendarPackSchema = z.object({
@@ -317,6 +329,8 @@ export const TimeEntrySchema = z.object({
   subject: z.string().nullable(),
   manual: z.boolean().default(false),
   note: z.string().optional(),
+  goal: z.string().nullable().optional().describe('Objectif imputé (planning)'),
+  activity: z.enum(['cours', 'exercices', 'memorisation', 'revision', 'examen', 'redaction', 'autre']).optional(),
 });
 
 export const AttemptSchema = z.object({
@@ -386,6 +400,200 @@ export const ApplicationStatusSchema = z.object({
   note: z.string().optional(),
 });
 
+/* ---------------- Planification par objectifs ---------------- */
+
+export const GoalSchema = z.object({
+  id: z.string(),
+  name: z.string(),
+  track: z.enum(['partiels', 'bdf', 'inet', 'perso', 'autre']),
+  hours: z.number().min(0).describe('Volume cible (heures)'),
+  startDate: z.string().describe('AAAA-MM-JJ'),
+  deadline: z.string().describe('AAAA-MM-JJ : le travail doit être fini la veille'),
+  priority: z.number().int().min(1).max(5).default(3),
+  active: z.boolean().default(true),
+  inCapacity: z.boolean().default(true).describe('false = matière personnelle qui ne prend pas sur le temps des concours'),
+  color: z.string().optional(),
+  notes: z.string().optional(),
+});
+
+export const UniExamSchema = z.object({
+  id: z.string(),
+  subject: z.string(),
+  date: z.string().describe('AAAA-MM-JJ'),
+  start: z.string().nullable().default(null).describe('HH:MM ou null si non communiqué'),
+  end: z.string().nullable().default(null),
+  kind: z.enum(['ecrit', 'oral']).default('ecrit'),
+  goalId: z.string(),
+  note: z.string().optional(),
+  checklist: z.record(z.boolean()).default({}),
+});
+
+export const AvailabilitySchema = z.object({
+  weekly: z.array(z.number().min(0)).length(7).describe('Minutes disponibles par jour, index 0 = lundi'),
+  exceptions: z.array(z.object({ date: z.string(), minutes: z.number().min(0), note: z.string().optional() })).default([]),
+});
+
+export const PlanSnapshotSchema = z.object({
+  createdAt: z.number(),
+  days: z.array(z.object({ date: z.string(), items: z.array(z.object({ goal: z.string(), minutes: z.number() })) })),
+});
+
+export const CardStateSchema = z.object({
+  box: z.number().int().min(0).max(6).default(0),
+  due: z.number().default(0),
+  reps: z.number().int().default(0),
+  lapses: z.number().int().default(0),
+  last: z.number().nullable().default(null),
+  history: z.array(z.object({ at: z.number(), grade: z.number() })).default([]),
+});
+
+export const CorrectionSchema = z.object({
+  note: z.number().min(0).max(20).nullable().default(null),
+  comments: z.string().default(''),
+  errors: z.string().default(''),
+  improvements: z.string().default(''),
+  model: z.string().default(''),
+  date: z.string().default(''),
+});
+
+export const WritingSchema = z.object({
+  id: z.string(),
+  type: z.enum(['qrc', 'dissertation', 'note-synthese', 'cas-pratique', 'synthese-dossier', 'etude-dossier', 'autre']),
+  title: z.string(),
+  subject: z.string().nullable().default(null),
+  goal: z.string().nullable().default(null),
+  prompt: z.string().default(''),
+  text: z.string().default(''),
+  createdAt: z.number(),
+  updatedAt: z.number(),
+  seconds: z.number().default(0),
+  limitMin: z.number().nullable().default(null),
+  versions: z.array(z.object({ at: z.number(), text: z.string() })).default([]),
+  correction: CorrectionSchema.nullable().default(null),
+});
+
+export const AptitudeRunSchema = z.object({
+  id: z.string(),
+  at: z.number(),
+  mode: z.string(),
+  total: z.number(),
+  correct: z.number(),
+  points: z.number(),
+  seconds: z.number(),
+  byType: z.record(z.object({ n: z.number(), ok: z.number() })).default({}),
+  mistakes: z.array(z.object({ type: z.string(), prompt: z.string(), answer: z.string(), expected: z.string() })).default([]),
+});
+
+/* ---------------- Bibliothèque modifiable sans programmation ---------------- */
+
+const libMeta = {
+  subject: z.string(),
+  chapter: z.string().nullable().default(null),
+  subchapter: z.string().nullable().default(null),
+};
+
+export const LibQuestionSchema = z.intersection(ExerciseSchema, z.object({ ...libMeta, keywords: z.array(z.string()).default([]), source: z.string().optional() }));
+
+export const LibCardSchema = z.object({
+  id,
+  ...libMeta,
+  front: text,
+  back: text,
+  kind: z.enum(['definition', 'comparaison', 'application', 'raisonnement', 'vocabulaire', 'autre']).default('definition'),
+  difficulty: z.number().int().min(1).max(3).default(2),
+  keywords: z.array(z.string()).default([]),
+});
+
+export const LibCourseSchema = z.object({
+  id,
+  ...libMeta,
+  title: text,
+  kind: z.enum(['cours', 'fiche']).default('cours'),
+  body: z.string().describe('Markdown simple : # titres, - listes, **gras**'),
+  minutes: z.number().min(0).nullable().default(null),
+  updatedAt: z.string().default(''),
+});
+
+export const LibResourceSchema = z.object({
+  id,
+  ...libMeta,
+  title: text,
+  author: z.string().default(''),
+  org: z.string().default(''),
+  type: z.enum(['video', 'conference', 'podcast', 'article', 'rapport', 'publication', 'statistiques', 'texte-juridique', 'document', 'site']).default('site'),
+  minutes: z.number().min(0).nullable().default(null),
+  level: z.number().int().min(1).max(3).default(2),
+  interest: z.string().default(''),
+  url: z.string().url(),
+  publishedAt: z.string().default(''),
+  category: z.enum(['indispensable', 'complementaire', 'approfondissement', 'actualite']).default('complementaire'),
+});
+
+export const LibSubjectSchema = z.object({
+  id,
+  name: text,
+  color: z.string().default('#64748b'),
+  group: z.string().default('autre'),
+  track: z.string().optional(),
+  chapters: z.array(z.object({ id, name: text, subchapters: z.array(z.object({ id, name: text })).default([]) })).default([]),
+});
+
+export const DOSSIER_SECTIONS = [
+  ['introduction', 'Introduction'],
+  ['contexte', 'Contexte historique'],
+  ['economie', 'Analyse économique'],
+  ['politique', 'Analyse politique'],
+  ['geopolitique', 'Analyse géopolitique'],
+  ['acteurs', 'Acteurs'],
+  ['enjeux', 'Enjeux'],
+  ['donnees', 'Données statistiques'],
+  ['exemples', 'Exemples'],
+  ['debats', 'Débats et controverses'],
+  ['perspectives', 'Perspectives'],
+  ['sources', 'Sources'],
+  ['questions', 'Questions de réflexion'],
+  ['exercices', 'Exercices'],
+] as const;
+
+export const LibDossierSchema = z.object({
+  id,
+  title: text,
+  date: z.string().describe('Date de rédaction / mise à jour (AAAA-MM-JJ)'),
+  theme: z.string().default('economie'),
+  subject: z.string().default('geopolitique'),
+  status: z.enum(['provisoire', 'verifie']).default('provisoire'),
+  sections: z.record(z.string()).default({}),
+  exercises: z.array(ExerciseSchema).default([]),
+});
+
+export const LibFileSchema = z.object({ id: z.string(), ...libMeta, name: z.string(), size: z.number(), mime: z.string(), addedAt: z.number() });
+
+export const LibraryItemsSchema = z.object({
+  subjects: z.array(LibSubjectSchema).default([]),
+  courses: z.array(LibCourseSchema).default([]),
+  questions: z.array(LibQuestionSchema).default([]),
+  cards: z.array(LibCardSchema).default([]),
+  resources: z.array(LibResourceSchema).default([]),
+  dossiers: z.array(LibDossierSchema).default([]),
+  files: z.array(LibFileSchema).default([]),
+});
+
+export const LibraryPackSchema = z.object({
+  type: z.literal('library'),
+  schemaVersion: z.string(),
+  title: z.string().optional(),
+  items: LibraryItemsSchema.partial(),
+});
+
+export const LibraryStateSchema = z.object({ items: LibraryItemsSchema, hidden: z.array(z.string()).default([]) });
+
+export const CorrectionPackSchema = z.object({
+  type: z.literal('correction'),
+  schemaVersion: z.string(),
+  writingId: z.string(),
+  correction: CorrectionSchema,
+});
+
 export const ProgressSchema = z.object({
   type: z.literal('progress'),
   schemaVersion: z.string(),
@@ -400,6 +608,14 @@ export const ProgressSchema = z.object({
   calendarOverrides: z.array(CalendarEventSchema).default([]),
   rewards: z.array(z.object({ id: z.string(), at: z.number() })).default([]),
   lastLocation: z.object({ sessionId: z.string(), pageIndex: z.number().int() }).nullable().default(null),
+  dataVersion: z.number().int().default(1),
+  goals: z.array(z.lazy(() => GoalSchema)).default([]),
+  uniExams: z.array(z.lazy(() => UniExamSchema)).default([]),
+  availability: z.lazy(() => AvailabilitySchema).default({ weekly: [120, 120, 120, 120, 120, 0, 0], exceptions: [] }),
+  initialPlan: z.lazy(() => PlanSnapshotSchema).nullable().default(null),
+  cardStates: z.record(z.lazy(() => CardStateSchema)).default({}),
+  writings: z.array(z.lazy(() => WritingSchema)).default([]),
+  aptitudeRuns: z.array(z.lazy(() => AptitudeRunSchema)).default([]),
 });
 
 export const BackupSchema = z.object({
@@ -409,6 +625,8 @@ export const BackupSchema = z.object({
   app: z.literal('objectif-2027'),
   progress: ProgressSchema,
   packs: z.array(ContentPackSchema).default([]),
+  library: LibraryStateSchema.optional(),
+  files: z.record(z.string()).default({}).describe('Fichiers (PDF) encodés en data URL'),
 });
 
 export type Source = z.infer<typeof SourceSchema>;
@@ -430,6 +648,25 @@ export type PlanItem = z.infer<typeof PlanItemSchema>;
 export type Progress = z.infer<typeof ProgressSchema>;
 export type Backup = z.infer<typeof BackupSchema>;
 export type ApplicationStatus = z.infer<typeof ApplicationStatusSchema>;
+export type Goal = z.infer<typeof GoalSchema>;
+export type UniExam = z.infer<typeof UniExamSchema>;
+export type Availability = z.infer<typeof AvailabilitySchema>;
+export type PlanSnapshot = z.infer<typeof PlanSnapshotSchema>;
+export type CardState = z.infer<typeof CardStateSchema>;
+export type Writing = z.infer<typeof WritingSchema>;
+export type Correction = z.infer<typeof CorrectionSchema>;
+export type AptitudeRun = z.infer<typeof AptitudeRunSchema>;
+export type LibQuestion = z.infer<typeof LibQuestionSchema>;
+export type LibCard = z.infer<typeof LibCardSchema>;
+export type LibCourse = z.infer<typeof LibCourseSchema>;
+export type LibResource = z.infer<typeof LibResourceSchema>;
+export type LibSubject = z.infer<typeof LibSubjectSchema>;
+export type LibDossier = z.infer<typeof LibDossierSchema>;
+export type LibFile = z.infer<typeof LibFileSchema>;
+export type LibraryItems = z.infer<typeof LibraryItemsSchema>;
+export type LibraryState = z.infer<typeof LibraryStateSchema>;
+export type LibraryPack = z.infer<typeof LibraryPackSchema>;
+export type Activity = NonNullable<TimeEntry['activity']>;
 
 /** Résumé lisible d’erreurs zod */
 export function formatZodError(err: z.ZodError, max = 8): string {

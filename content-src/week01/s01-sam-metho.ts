@@ -11,7 +11,7 @@ export const s01SamMetho = session({
   summary: 'Analyser un sujet, formuler une problématique, bâtir un plan cohérent, rédiger des paragraphes argumentés, une introduction et une conclusion.',
   durationMin: 60,
   notions: ['meth.problematique', 'meth.plan', 'meth.argumentation', 'meth.introduction'],
-  exams: ['inet', 'insp', 'dh', 'd3s', 'it', 'iass', 'ta-caa', 'crc', 'assemblees', 'dsp', 'dpip', 'attache', 'ira', 'ast'],
+  exams: ['inet', 'insp', 'iass', 'ta-caa', 'crc', 'assemblees', 'dsp', 'dpip', 'attache', 'ira', 'ast'],
   sources: [
     { label: 'Rapports de jury des concours (INET, INSP…) — à consulter sur les sites officiels', url: 'https://inet.cnfpt.fr/', kind: 'officiel', verified: false },
   ],

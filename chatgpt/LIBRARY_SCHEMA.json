@@ -1,0 +1,1513 @@
+{
+  "$ref": "#/definitions/LibraryPack",
+  "definitions": {
+    "LibraryPack": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "const": "library"
+        },
+        "schemaVersion": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "items": {
+          "type": "object",
+          "properties": {
+            "subjects": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "^[a-z0-9][a-z0-9._-]*$"
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "color": {
+                    "type": "string",
+                    "default": "#64748b"
+                  },
+                  "group": {
+                    "type": "string",
+                    "default": "autre"
+                  },
+                  "track": {
+                    "type": "string"
+                  },
+                  "chapters": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "id": {
+                          "type": "string",
+                          "minLength": 1,
+                          "pattern": "^[a-z0-9][a-z0-9._-]*$"
+                        },
+                        "name": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "subchapters": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "id": {
+                                "type": "string",
+                                "minLength": 1,
+                                "pattern": "^[a-z0-9][a-z0-9._-]*$"
+                              },
+                              "name": {
+                                "type": "string",
+                                "minLength": 1
+                              }
+                            },
+                            "required": [
+                              "id",
+                              "name"
+                            ],
+                            "additionalProperties": false
+                          },
+                          "default": []
+                        }
+                      },
+                      "required": [
+                        "id",
+                        "name"
+                      ],
+                      "additionalProperties": false
+                    },
+                    "default": []
+                  }
+                },
+                "required": [
+                  "id",
+                  "name"
+                ],
+                "additionalProperties": false
+              },
+              "default": []
+            },
+            "courses": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "^[a-z0-9][a-z0-9._-]*$"
+                  },
+                  "subject": {
+                    "type": "string"
+                  },
+                  "chapter": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "default": null
+                  },
+                  "subchapter": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "default": null
+                  },
+                  "title": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "kind": {
+                    "type": "string",
+                    "enum": [
+                      "cours",
+                      "fiche"
+                    ],
+                    "default": "cours"
+                  },
+                  "body": {
+                    "type": "string",
+                    "description": "Markdown simple : # titres, - listes, **gras**"
+                  },
+                  "minutes": {
+                    "anyOf": [
+                      {
+                        "type": "number",
+                        "minimum": 0
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ],
+                    "default": null
+                  },
+                  "updatedAt": {
+                    "type": "string",
+                    "default": ""
+                  }
+                },
+                "required": [
+                  "id",
+                  "subject",
+                  "title",
+                  "body"
+                ],
+                "additionalProperties": false
+              },
+              "default": []
+            },
+            "questions": {
+              "type": "array",
+              "items": {
+                "allOf": [
+                  {
+                    "anyOf": [
+                      {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string",
+                            "minLength": 1,
+                            "pattern": "^[a-z0-9][a-z0-9._-]*$"
+                          },
+                          "notions": {
+                            "type": "array",
+                            "items": {
+                              "type": "string",
+                              "minLength": 1,
+                              "pattern": "^[a-z0-9][a-z0-9._-]*$"
+                            },
+                            "default": [],
+                            "description": "Identifiants de notions du CURRICULUM"
+                          },
+                          "difficulty": {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 3,
+                            "default": 2
+                          },
+                          "points": {
+                            "type": "number",
+                            "exclusiveMinimum": 0,
+                            "default": 1
+                          },
+                          "type": {
+                            "type": "string",
+                            "const": "mcq"
+                          },
+                          "question": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "options": {
+                            "type": "array",
+                            "items": {
+                              "type": "string",
+                              "minLength": 1
+                            },
+                            "minItems": 2
+                          },
+                          "correct": {
+                            "type": "array",
+                            "items": {
+                              "type": "integer",
+                              "minimum": 0
+                            },
+                            "minItems": 1,
+                            "description": "Index (0-based) des bonnes réponses"
+                          },
+                          "multiple": {
+                            "type": "boolean",
+                            "default": false
+                          },
+                          "explanation": {
+                            "type": "string",
+                            "minLength": 1
+                          }
+                        },
+                        "required": [
+                          "id",
+                          "type",
+                          "question",
+                          "options",
+                          "correct",
+                          "explanation"
+                        ],
+                        "additionalProperties": false
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string",
+                            "minLength": 1,
+                            "pattern": "^[a-z0-9][a-z0-9._-]*$"
+                          },
+                          "notions": {
+                            "type": "array",
+                            "items": {
+                              "type": "string",
+                              "minLength": 1,
+                              "pattern": "^[a-z0-9][a-z0-9._-]*$"
+                            },
+                            "default": [],
+                            "description": "Identifiants de notions du CURRICULUM"
+                          },
+                          "difficulty": {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 3,
+                            "default": 2
+                          },
+                          "points": {
+                            "type": "number",
+                            "exclusiveMinimum": 0,
+                            "default": 1
+                          },
+                          "type": {
+                            "type": "string",
+                            "const": "truefalse"
+                          },
+                          "statement": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "answer": {
+                            "type": "boolean"
+                          },
+                          "explanation": {
+                            "type": "string",
+                            "minLength": 1
+                          }
+                        },
+                        "required": [
+                          "id",
+                          "type",
+                          "statement",
+                          "answer",
+                          "explanation"
+                        ],
+                        "additionalProperties": false
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string",
+                            "minLength": 1,
+                            "pattern": "^[a-z0-9][a-z0-9._-]*$"
+                          },
+                          "notions": {
+                            "type": "array",
+                            "items": {
+                              "type": "string",
+                              "minLength": 1,
+                              "pattern": "^[a-z0-9][a-z0-9._-]*$"
+                            },
+                            "default": [],
+                            "description": "Identifiants de notions du CURRICULUM"
+                          },
+                          "difficulty": {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 3,
+                            "default": 2
+                          },
+                          "points": {
+                            "type": "number",
+                            "exclusiveMinimum": 0,
+                            "default": 1
+                          },
+                          "type": {
+                            "type": "string",
+                            "const": "fill"
+                          },
+                          "instructions": {
+                            "type": "string"
+                          },
+                          "text": {
+                            "type": "string",
+                            "minLength": 1,
+                            "description": "Texte avec trous notés [[réponse]] ou [[réponse|variante|variante]]"
+                          },
+                          "explanation": {
+                            "type": "string",
+                            "minLength": 1
+                          }
+                        },
+                        "required": [
+                          "id",
+                          "type",
+                          "text",
+                          "explanation"
+                        ],
+                        "additionalProperties": false
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string",
+                            "minLength": 1,
+                            "pattern": "^[a-z0-9][a-z0-9._-]*$"
+                          },
+                          "notions": {
+                            "type": "array",
+                            "items": {
+                              "type": "string",
+                              "minLength": 1,
+                              "pattern": "^[a-z0-9][a-z0-9._-]*$"
+                            },
+                            "default": [],
+                            "description": "Identifiants de notions du CURRICULUM"
+                          },
+                          "difficulty": {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 3,
+                            "default": 2
+                          },
+                          "points": {
+                            "type": "number",
+                            "exclusiveMinimum": 0,
+                            "default": 1
+                          },
+                          "type": {
+                            "type": "string",
+                            "const": "match"
+                          },
+                          "instructions": {
+                            "type": "string"
+                          },
+                          "pairs": {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "properties": {
+                                "left": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "right": {
+                                  "type": "string",
+                                  "minLength": 1
+                                }
+                              },
+                              "required": [
+                                "left",
+                                "right"
+                              ],
+                              "additionalProperties": false
+                            },
+                            "minItems": 2
+                          },
+                          "explanation": {
+                            "type": "string",
+                            "minLength": 1
+                          }
+                        },
+                        "required": [
+                          "id",
+                          "type",
+                          "pairs",
+                          "explanation"
+                        ],
+                        "additionalProperties": false
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string",
+                            "minLength": 1,
+                            "pattern": "^[a-z0-9][a-z0-9._-]*$"
+                          },
+                          "notions": {
+                            "type": "array",
+                            "items": {
+                              "type": "string",
+                              "minLength": 1,
+                              "pattern": "^[a-z0-9][a-z0-9._-]*$"
+                            },
+                            "default": [],
+                            "description": "Identifiants de notions du CURRICULUM"
+                          },
+                          "difficulty": {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 3,
+                            "default": 2
+                          },
+                          "points": {
+                            "type": "number",
+                            "exclusiveMinimum": 0,
+                            "default": 1
+                          },
+                          "type": {
+                            "type": "string",
+                            "const": "order"
+                          },
+                          "instructions": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "items": {
+                            "type": "array",
+                            "items": {
+                              "type": "string",
+                              "minLength": 1
+                            },
+                            "minItems": 2,
+                            "description": "Éléments dans le BON ordre (mélangés à l’affichage)"
+                          },
+                          "explanation": {
+                            "type": "string",
+                            "minLength": 1
+                          }
+                        },
+                        "required": [
+                          "id",
+                          "type",
+                          "instructions",
+                          "items",
+                          "explanation"
+                        ],
+                        "additionalProperties": false
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string",
+                            "minLength": 1,
+                            "pattern": "^[a-z0-9][a-z0-9._-]*$"
+                          },
+                          "notions": {
+                            "type": "array",
+                            "items": {
+                              "type": "string",
+                              "minLength": 1,
+                              "pattern": "^[a-z0-9][a-z0-9._-]*$"
+                            },
+                            "default": [],
+                            "description": "Identifiants de notions du CURRICULUM"
+                          },
+                          "difficulty": {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 3,
+                            "default": 2
+                          },
+                          "points": {
+                            "type": "number",
+                            "exclusiveMinimum": 0,
+                            "default": 1
+                          },
+                          "type": {
+                            "type": "string",
+                            "const": "numeric"
+                          },
+                          "question": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "answer": {
+                            "type": "number"
+                          },
+                          "tolerance": {
+                            "type": "number",
+                            "minimum": 0,
+                            "default": 0
+                          },
+                          "unit": {
+                            "type": "string"
+                          },
+                          "explanation": {
+                            "type": "string",
+                            "minLength": 1
+                          }
+                        },
+                        "required": [
+                          "id",
+                          "type",
+                          "question",
+                          "answer",
+                          "explanation"
+                        ],
+                        "additionalProperties": false
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string",
+                            "minLength": 1,
+                            "pattern": "^[a-z0-9][a-z0-9._-]*$"
+                          },
+                          "notions": {
+                            "type": "array",
+                            "items": {
+                              "type": "string",
+                              "minLength": 1,
+                              "pattern": "^[a-z0-9][a-z0-9._-]*$"
+                            },
+                            "default": [],
+                            "description": "Identifiants de notions du CURRICULUM"
+                          },
+                          "difficulty": {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 3,
+                            "default": 2
+                          },
+                          "points": {
+                            "type": "number",
+                            "exclusiveMinimum": 0,
+                            "default": 1
+                          },
+                          "type": {
+                            "type": "string",
+                            "const": "open"
+                          },
+                          "kind": {
+                            "type": "string",
+                            "enum": [
+                              "question",
+                              "dissertation",
+                              "note-synthese",
+                              "note-operationnelle",
+                              "simulation",
+                              "analyse-document",
+                              "oral"
+                            ],
+                            "default": "question"
+                          },
+                          "prompt": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "document": {
+                            "type": "string",
+                            "description": "Document à analyser (texte)"
+                          },
+                          "guidance": {
+                            "type": "string",
+                            "description": "Conseils de méthode affichés avant la rédaction"
+                          },
+                          "modelAnswer": {
+                            "type": "string",
+                            "description": "Éléments de corrigé affichés APRÈS la tentative"
+                          },
+                          "expectedMinutes": {
+                            "type": "number",
+                            "exclusiveMinimum": 0
+                          }
+                        },
+                        "required": [
+                          "id",
+                          "type",
+                          "prompt"
+                        ],
+                        "additionalProperties": false
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string",
+                            "minLength": 1,
+                            "pattern": "^[a-z0-9][a-z0-9._-]*$"
+                          },
+                          "notions": {
+                            "type": "array",
+                            "items": {
+                              "type": "string",
+                              "minLength": 1,
+                              "pattern": "^[a-z0-9][a-z0-9._-]*$"
+                            },
+                            "default": [],
+                            "description": "Identifiants de notions du CURRICULUM"
+                          },
+                          "difficulty": {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 3,
+                            "default": 2
+                          },
+                          "points": {
+                            "type": "number",
+                            "exclusiveMinimum": 0,
+                            "default": 1
+                          },
+                          "type": {
+                            "type": "string",
+                            "const": "flashcard"
+                          },
+                          "front": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "back": {
+                            "type": "string",
+                            "minLength": 1
+                          }
+                        },
+                        "required": [
+                          "id",
+                          "type",
+                          "front",
+                          "back"
+                        ],
+                        "additionalProperties": false
+                      }
+                    ]
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "subject": {
+                        "type": "string"
+                      },
+                      "chapter": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "default": null
+                      },
+                      "subchapter": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "default": null
+                      },
+                      "keywords": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        },
+                        "default": []
+                      },
+                      "source": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "subject"
+                    ]
+                  }
+                ]
+              },
+              "default": []
+            },
+            "cards": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "^[a-z0-9][a-z0-9._-]*$"
+                  },
+                  "subject": {
+                    "type": "string"
+                  },
+                  "chapter": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "default": null
+                  },
+                  "subchapter": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "default": null
+                  },
+                  "front": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "back": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "kind": {
+                    "type": "string",
+                    "enum": [
+                      "definition",
+                      "comparaison",
+                      "application",
+                      "raisonnement",
+                      "vocabulaire",
+                      "autre"
+                    ],
+                    "default": "definition"
+                  },
+                  "difficulty": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 3,
+                    "default": 2
+                  },
+                  "keywords": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    },
+                    "default": []
+                  }
+                },
+                "required": [
+                  "id",
+                  "subject",
+                  "front",
+                  "back"
+                ],
+                "additionalProperties": false
+              },
+              "default": []
+            },
+            "resources": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "^[a-z0-9][a-z0-9._-]*$"
+                  },
+                  "subject": {
+                    "type": "string"
+                  },
+                  "chapter": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "default": null
+                  },
+                  "subchapter": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "default": null
+                  },
+                  "title": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "author": {
+                    "type": "string",
+                    "default": ""
+                  },
+                  "org": {
+                    "type": "string",
+                    "default": ""
+                  },
+                  "type": {
+                    "type": "string",
+                    "enum": [
+                      "video",
+                      "conference",
+                      "podcast",
+                      "article",
+                      "rapport",
+                      "publication",
+                      "statistiques",
+                      "texte-juridique",
+                      "document",
+                      "site"
+                    ],
+                    "default": "site"
+                  },
+                  "minutes": {
+                    "anyOf": [
+                      {
+                        "type": "number",
+                        "minimum": 0
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ],
+                    "default": null
+                  },
+                  "level": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 3,
+                    "default": 2
+                  },
+                  "interest": {
+                    "type": "string",
+                    "default": ""
+                  },
+                  "url": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "publishedAt": {
+                    "type": "string",
+                    "default": ""
+                  },
+                  "category": {
+                    "type": "string",
+                    "enum": [
+                      "indispensable",
+                      "complementaire",
+                      "approfondissement",
+                      "actualite"
+                    ],
+                    "default": "complementaire"
+                  }
+                },
+                "required": [
+                  "id",
+                  "subject",
+                  "title",
+                  "url"
+                ],
+                "additionalProperties": false
+              },
+              "default": []
+            },
+            "dossiers": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "^[a-z0-9][a-z0-9._-]*$"
+                  },
+                  "title": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "date": {
+                    "type": "string",
+                    "description": "Date de rédaction / mise à jour (AAAA-MM-JJ)"
+                  },
+                  "theme": {
+                    "type": "string",
+                    "default": "economie"
+                  },
+                  "subject": {
+                    "type": "string",
+                    "default": "geopolitique"
+                  },
+                  "status": {
+                    "type": "string",
+                    "enum": [
+                      "provisoire",
+                      "verifie"
+                    ],
+                    "default": "provisoire"
+                  },
+                  "sections": {
+                    "type": "object",
+                    "additionalProperties": {
+                      "type": "string"
+                    },
+                    "default": {}
+                  },
+                  "exercises": {
+                    "type": "array",
+                    "items": {
+                      "anyOf": [
+                        {
+                          "type": "object",
+                          "properties": {
+                            "id": {
+                              "type": "string",
+                              "minLength": 1,
+                              "pattern": "^[a-z0-9][a-z0-9._-]*$"
+                            },
+                            "notions": {
+                              "type": "array",
+                              "items": {
+                                "type": "string",
+                                "minLength": 1,
+                                "pattern": "^[a-z0-9][a-z0-9._-]*$"
+                              },
+                              "default": [],
+                              "description": "Identifiants de notions du CURRICULUM"
+                            },
+                            "difficulty": {
+                              "type": "integer",
+                              "minimum": 1,
+                              "maximum": 3,
+                              "default": 2
+                            },
+                            "points": {
+                              "type": "number",
+                              "exclusiveMinimum": 0,
+                              "default": 1
+                            },
+                            "type": {
+                              "type": "string",
+                              "const": "mcq"
+                            },
+                            "question": {
+                              "type": "string",
+                              "minLength": 1
+                            },
+                            "options": {
+                              "type": "array",
+                              "items": {
+                                "type": "string",
+                                "minLength": 1
+                              },
+                              "minItems": 2
+                            },
+                            "correct": {
+                              "type": "array",
+                              "items": {
+                                "type": "integer",
+                                "minimum": 0
+                              },
+                              "minItems": 1,
+                              "description": "Index (0-based) des bonnes réponses"
+                            },
+                            "multiple": {
+                              "type": "boolean",
+                              "default": false
+                            },
+                            "explanation": {
+                              "type": "string",
+                              "minLength": 1
+                            }
+                          },
+                          "required": [
+                            "id",
+                            "type",
+                            "question",
+                            "options",
+                            "correct",
+                            "explanation"
+                          ],
+                          "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "id": {
+                              "type": "string",
+                              "minLength": 1,
+                              "pattern": "^[a-z0-9][a-z0-9._-]*$"
+                            },
+                            "notions": {
+                              "type": "array",
+                              "items": {
+                                "type": "string",
+                                "minLength": 1,
+                                "pattern": "^[a-z0-9][a-z0-9._-]*$"
+                              },
+                              "default": [],
+                              "description": "Identifiants de notions du CURRICULUM"
+                            },
+                            "difficulty": {
+                              "type": "integer",
+                              "minimum": 1,
+                              "maximum": 3,
+                              "default": 2
+                            },
+                            "points": {
+                              "type": "number",
+                              "exclusiveMinimum": 0,
+                              "default": 1
+                            },
+                            "type": {
+                              "type": "string",
+                              "const": "truefalse"
+                            },
+                            "statement": {
+                              "type": "string",
+                              "minLength": 1
+                            },
+                            "answer": {
+                              "type": "boolean"
+                            },
+                            "explanation": {
+                              "type": "string",
+                              "minLength": 1
+                            }
+                          },
+                          "required": [
+                            "id",
+                            "type",
+                            "statement",
+                            "answer",
+                            "explanation"
+                          ],
+                          "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "id": {
+                              "type": "string",
+                              "minLength": 1,
+                              "pattern": "^[a-z0-9][a-z0-9._-]*$"
+                            },
+                            "notions": {
+                              "type": "array",
+                              "items": {
+                                "type": "string",
+                                "minLength": 1,
+                                "pattern": "^[a-z0-9][a-z0-9._-]*$"
+                              },
+                              "default": [],
+                              "description": "Identifiants de notions du CURRICULUM"
+                            },
+                            "difficulty": {
+                              "type": "integer",
+                              "minimum": 1,
+                              "maximum": 3,
+                              "default": 2
+                            },
+                            "points": {
+                              "type": "number",
+                              "exclusiveMinimum": 0,
+                              "default": 1
+                            },
+                            "type": {
+                              "type": "string",
+                              "const": "fill"
+                            },
+                            "instructions": {
+                              "type": "string"
+                            },
+                            "text": {
+                              "type": "string",
+                              "minLength": 1,
+                              "description": "Texte avec trous notés [[réponse]] ou [[réponse|variante|variante]]"
+                            },
+                            "explanation": {
+                              "type": "string",
+                              "minLength": 1
+                            }
+                          },
+                          "required": [
+                            "id",
+                            "type",
+                            "text",
+                            "explanation"
+                          ],
+                          "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "id": {
+                              "type": "string",
+                              "minLength": 1,
+                              "pattern": "^[a-z0-9][a-z0-9._-]*$"
+                            },
+                            "notions": {
+                              "type": "array",
+                              "items": {
+                                "type": "string",
+                                "minLength": 1,
+                                "pattern": "^[a-z0-9][a-z0-9._-]*$"
+                              },
+                              "default": [],
+                              "description": "Identifiants de notions du CURRICULUM"
+                            },
+                            "difficulty": {
+                              "type": "integer",
+                              "minimum": 1,
+                              "maximum": 3,
+                              "default": 2
+                            },
+                            "points": {
+                              "type": "number",
+                              "exclusiveMinimum": 0,
+                              "default": 1
+                            },
+                            "type": {
+                              "type": "string",
+                              "const": "match"
+                            },
+                            "instructions": {
+                              "type": "string"
+                            },
+                            "pairs": {
+                              "type": "array",
+                              "items": {
+                                "type": "object",
+                                "properties": {
+                                  "left": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  },
+                                  "right": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  }
+                                },
+                                "required": [
+                                  "left",
+                                  "right"
+                                ],
+                                "additionalProperties": false
+                              },
+                              "minItems": 2
+                            },
+                            "explanation": {
+                              "type": "string",
+                              "minLength": 1
+                            }
+                          },
+                          "required": [
+                            "id",
+                            "type",
+                            "pairs",
+                            "explanation"
+                          ],
+                          "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "id": {
+                              "type": "string",
+                              "minLength": 1,
+                              "pattern": "^[a-z0-9][a-z0-9._-]*$"
+                            },
+                            "notions": {
+                              "type": "array",
+                              "items": {
+                                "type": "string",
+                                "minLength": 1,
+                                "pattern": "^[a-z0-9][a-z0-9._-]*$"
+                              },
+                              "default": [],
+                              "description": "Identifiants de notions du CURRICULUM"
+                            },
+                            "difficulty": {
+                              "type": "integer",
+                              "minimum": 1,
+                              "maximum": 3,
+                              "default": 2
+                            },
+                            "points": {
+                              "type": "number",
+                              "exclusiveMinimum": 0,
+                              "default": 1
+                            },
+                            "type": {
+                              "type": "string",
+                              "const": "order"
+                            },
+                            "instructions": {
+                              "type": "string",
+                              "minLength": 1
+                            },
+                            "items": {
+                              "type": "array",
+                              "items": {
+                                "type": "string",
+                                "minLength": 1
+                              },
+                              "minItems": 2,
+                              "description": "Éléments dans le BON ordre (mélangés à l’affichage)"
+                            },
+                            "explanation": {
+                              "type": "string",
+                              "minLength": 1
+                            }
+                          },
+                          "required": [
+                            "id",
+                            "type",
+                            "instructions",
+                            "items",
+                            "explanation"
+                          ],
+                          "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "id": {
+                              "type": "string",
+                              "minLength": 1,
+                              "pattern": "^[a-z0-9][a-z0-9._-]*$"
+                            },
+                            "notions": {
+                              "type": "array",
+                              "items": {
+                                "type": "string",
+                                "minLength": 1,
+                                "pattern": "^[a-z0-9][a-z0-9._-]*$"
+                              },
+                              "default": [],
+                              "description": "Identifiants de notions du CURRICULUM"
+                            },
+                            "difficulty": {
+                              "type": "integer",
+                              "minimum": 1,
+                              "maximum": 3,
+                              "default": 2
+                            },
+                            "points": {
+                              "type": "number",
+                              "exclusiveMinimum": 0,
+                              "default": 1
+                            },
+                            "type": {
+                              "type": "string",
+                              "const": "numeric"
+                            },
+                            "question": {
+                              "type": "string",
+                              "minLength": 1
+                            },
+                            "answer": {
+                              "type": "number"
+                            },
+                            "tolerance": {
+                              "type": "number",
+                              "minimum": 0,
+                              "default": 0
+                            },
+                            "unit": {
+                              "type": "string"
+                            },
+                            "explanation": {
+                              "type": "string",
+                              "minLength": 1
+                            }
+                          },
+                          "required": [
+                            "id",
+                            "type",
+                            "question",
+                            "answer",
+                            "explanation"
+                          ],
+                          "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "id": {
+                              "type": "string",
+                              "minLength": 1,
+                              "pattern": "^[a-z0-9][a-z0-9._-]*$"
+                            },
+                            "notions": {
+                              "type": "array",
+                              "items": {
+                                "type": "string",
+                                "minLength": 1,
+                                "pattern": "^[a-z0-9][a-z0-9._-]*$"
+                              },
+                              "default": [],
+                              "description": "Identifiants de notions du CURRICULUM"
+                            },
+                            "difficulty": {
+                              "type": "integer",
+                              "minimum": 1,
+                              "maximum": 3,
+                              "default": 2
+                            },
+                            "points": {
+                              "type": "number",
+                              "exclusiveMinimum": 0,
+                              "default": 1
+                            },
+                            "type": {
+                              "type": "string",
+                              "const": "open"
+                            },
+                            "kind": {
+                              "type": "string",
+                              "enum": [
+                                "question",
+                                "dissertation",
+                                "note-synthese",
+                                "note-operationnelle",
+                                "simulation",
+                                "analyse-document",
+                                "oral"
+                              ],
+                              "default": "question"
+                            },
+                            "prompt": {
+                              "type": "string",
+                              "minLength": 1
+                            },
+                            "document": {
+                              "type": "string",
+                              "description": "Document à analyser (texte)"
+                            },
+                            "guidance": {
+                              "type": "string",
+                              "description": "Conseils de méthode affichés avant la rédaction"
+                            },
+                            "modelAnswer": {
+                              "type": "string",
+                              "description": "Éléments de corrigé affichés APRÈS la tentative"
+                            },
+                            "expectedMinutes": {
+                              "type": "number",
+                              "exclusiveMinimum": 0
+                            }
+                          },
+                          "required": [
+                            "id",
+                            "type",
+                            "prompt"
+                          ],
+                          "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "id": {
+                              "type": "string",
+                              "minLength": 1,
+                              "pattern": "^[a-z0-9][a-z0-9._-]*$"
+                            },
+                            "notions": {
+                              "type": "array",
+                              "items": {
+                                "type": "string",
+                                "minLength": 1,
+                                "pattern": "^[a-z0-9][a-z0-9._-]*$"
+                              },
+                              "default": [],
+                              "description": "Identifiants de notions du CURRICULUM"
+                            },
+                            "difficulty": {
+                              "type": "integer",
+                              "minimum": 1,
+                              "maximum": 3,
+                              "default": 2
+                            },
+                            "points": {
+                              "type": "number",
+                              "exclusiveMinimum": 0,
+                              "default": 1
+                            },
+                            "type": {
+                              "type": "string",
+                              "const": "flashcard"
+                            },
+                            "front": {
+                              "type": "string",
+                              "minLength": 1
+                            },
+                            "back": {
+                              "type": "string",
+                              "minLength": 1
+                            }
+                          },
+                          "required": [
+                            "id",
+                            "type",
+                            "front",
+                            "back"
+                          ],
+                          "additionalProperties": false
+                        }
+                      ]
+                    },
+                    "default": []
+                  }
+                },
+                "required": [
+                  "id",
+                  "title",
+                  "date"
+                ],
+                "additionalProperties": false
+              },
+              "default": []
+            },
+            "files": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string"
+                  },
+                  "subject": {
+                    "type": "string"
+                  },
+                  "chapter": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "default": null
+                  },
+                  "subchapter": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "default": null
+                  },
+                  "name": {
+                    "type": "string"
+                  },
+                  "size": {
+                    "type": "number"
+                  },
+                  "mime": {
+                    "type": "string"
+                  },
+                  "addedAt": {
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "id",
+                  "subject",
+                  "name",
+                  "size",
+                  "mime",
+                  "addedAt"
+                ],
+                "additionalProperties": false
+              },
+              "default": []
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "type",
+        "schemaVersion",
+        "items"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Objectif 2027 — bibliothèque (QCM, flashcards, cours, ressources, dossiers)"
+}

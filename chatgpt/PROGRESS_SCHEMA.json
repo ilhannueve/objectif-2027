@@ -274,6 +274,25 @@
               },
               "note": {
                 "type": "string"
+              },
+              "goal": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "Objectif imputé (planning)"
+              },
+              "activity": {
+                "type": "string",
+                "enum": [
+                  "cours",
+                  "exercices",
+                  "memorisation",
+                  "revision",
+                  "examen",
+                  "redaction",
+                  "autre"
+                ]
               }
             },
             "required": [
@@ -537,6 +556,45 @@
               },
               "notes": {
                 "type": "string"
+              },
+              "registrationState": {
+                "type": "string",
+                "enum": [
+                  "non-publie",
+                  "a-venir",
+                  "ouverte",
+                  "cloturee"
+                ]
+              },
+              "diplomas": {
+                "type": "string"
+              },
+              "program": {
+                "type": "string"
+              },
+              "posts": {
+                "type": "string"
+              },
+              "links": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "label": {
+                      "type": "string"
+                    },
+                    "url": {
+                      "type": "string",
+                      "format": "uri"
+                    }
+                  },
+                  "required": [
+                    "label",
+                    "url"
+                  ],
+                  "additionalProperties": false
+                },
+                "default": []
               }
             },
             "required": [
@@ -593,6 +651,535 @@
             }
           ],
           "default": null
+        },
+        "dataVersion": {
+          "type": "integer",
+          "default": 1
+        },
+        "goals": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "name": {
+                "type": "string"
+              },
+              "track": {
+                "type": "string",
+                "enum": [
+                  "partiels",
+                  "bdf",
+                  "inet",
+                  "perso",
+                  "autre"
+                ]
+              },
+              "hours": {
+                "type": "number",
+                "minimum": 0,
+                "description": "Volume cible (heures)"
+              },
+              "startDate": {
+                "type": "string",
+                "description": "AAAA-MM-JJ"
+              },
+              "deadline": {
+                "type": "string",
+                "description": "AAAA-MM-JJ : le travail doit être fini la veille"
+              },
+              "priority": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 5,
+                "default": 3
+              },
+              "active": {
+                "type": "boolean",
+                "default": true
+              },
+              "inCapacity": {
+                "type": "boolean",
+                "default": true,
+                "description": "false = matière personnelle qui ne prend pas sur le temps des concours"
+              },
+              "color": {
+                "type": "string"
+              },
+              "notes": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "name",
+              "track",
+              "hours",
+              "startDate",
+              "deadline"
+            ],
+            "additionalProperties": false
+          },
+          "default": []
+        },
+        "uniExams": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "subject": {
+                "type": "string"
+              },
+              "date": {
+                "type": "string",
+                "description": "AAAA-MM-JJ"
+              },
+              "start": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "default": null,
+                "description": "HH:MM ou null si non communiqué"
+              },
+              "end": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "default": null
+              },
+              "kind": {
+                "type": "string",
+                "enum": [
+                  "ecrit",
+                  "oral"
+                ],
+                "default": "ecrit"
+              },
+              "goalId": {
+                "type": "string"
+              },
+              "note": {
+                "type": "string"
+              },
+              "checklist": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "boolean"
+                },
+                "default": {}
+              }
+            },
+            "required": [
+              "id",
+              "subject",
+              "date",
+              "goalId"
+            ],
+            "additionalProperties": false
+          },
+          "default": []
+        },
+        "availability": {
+          "type": "object",
+          "properties": {
+            "weekly": {
+              "type": "array",
+              "items": {
+                "type": "number",
+                "minimum": 0
+              },
+              "minItems": 7,
+              "maxItems": 7,
+              "description": "Minutes disponibles par jour, index 0 = lundi"
+            },
+            "exceptions": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "date": {
+                    "type": "string"
+                  },
+                  "minutes": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "note": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "date",
+                  "minutes"
+                ],
+                "additionalProperties": false
+              },
+              "default": []
+            }
+          },
+          "required": [
+            "weekly"
+          ],
+          "additionalProperties": false,
+          "default": {
+            "weekly": [
+              120,
+              120,
+              120,
+              120,
+              120,
+              0,
+              0
+            ],
+            "exceptions": []
+          }
+        },
+        "initialPlan": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "createdAt": {
+                  "type": "number"
+                },
+                "days": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "date": {
+                        "type": "string"
+                      },
+                      "items": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "goal": {
+                              "type": "string"
+                            },
+                            "minutes": {
+                              "type": "number"
+                            }
+                          },
+                          "required": [
+                            "goal",
+                            "minutes"
+                          ],
+                          "additionalProperties": false
+                        }
+                      }
+                    },
+                    "required": [
+                      "date",
+                      "items"
+                    ],
+                    "additionalProperties": false
+                  }
+                }
+              },
+              "required": [
+                "createdAt",
+                "days"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "cardStates": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "box": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 6,
+                "default": 0
+              },
+              "due": {
+                "type": "number",
+                "default": 0
+              },
+              "reps": {
+                "type": "integer",
+                "default": 0
+              },
+              "lapses": {
+                "type": "integer",
+                "default": 0
+              },
+              "last": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "default": null
+              },
+              "history": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "at": {
+                      "type": "number"
+                    },
+                    "grade": {
+                      "type": "number"
+                    }
+                  },
+                  "required": [
+                    "at",
+                    "grade"
+                  ],
+                  "additionalProperties": false
+                },
+                "default": []
+              }
+            },
+            "additionalProperties": false
+          },
+          "default": {}
+        },
+        "writings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "type": {
+                "type": "string",
+                "enum": [
+                  "qrc",
+                  "dissertation",
+                  "note-synthese",
+                  "cas-pratique",
+                  "synthese-dossier",
+                  "etude-dossier",
+                  "autre"
+                ]
+              },
+              "title": {
+                "type": "string"
+              },
+              "subject": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "default": null
+              },
+              "goal": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "default": null
+              },
+              "prompt": {
+                "type": "string",
+                "default": ""
+              },
+              "text": {
+                "type": "string",
+                "default": ""
+              },
+              "createdAt": {
+                "type": "number"
+              },
+              "updatedAt": {
+                "type": "number"
+              },
+              "seconds": {
+                "type": "number",
+                "default": 0
+              },
+              "limitMin": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "default": null
+              },
+              "versions": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "at": {
+                      "type": "number"
+                    },
+                    "text": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "at",
+                    "text"
+                  ],
+                  "additionalProperties": false
+                },
+                "default": []
+              },
+              "correction": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "note": {
+                        "anyOf": [
+                          {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 20
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ],
+                        "default": null
+                      },
+                      "comments": {
+                        "type": "string",
+                        "default": ""
+                      },
+                      "errors": {
+                        "type": "string",
+                        "default": ""
+                      },
+                      "improvements": {
+                        "type": "string",
+                        "default": ""
+                      },
+                      "model": {
+                        "type": "string",
+                        "default": ""
+                      },
+                      "date": {
+                        "type": "string",
+                        "default": ""
+                      }
+                    },
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null
+              }
+            },
+            "required": [
+              "id",
+              "type",
+              "title",
+              "createdAt",
+              "updatedAt"
+            ],
+            "additionalProperties": false
+          },
+          "default": []
+        },
+        "aptitudeRuns": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "at": {
+                "type": "number"
+              },
+              "mode": {
+                "type": "string"
+              },
+              "total": {
+                "type": "number"
+              },
+              "correct": {
+                "type": "number"
+              },
+              "points": {
+                "type": "number"
+              },
+              "seconds": {
+                "type": "number"
+              },
+              "byType": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "object",
+                  "properties": {
+                    "n": {
+                      "type": "number"
+                    },
+                    "ok": {
+                      "type": "number"
+                    }
+                  },
+                  "required": [
+                    "n",
+                    "ok"
+                  ],
+                  "additionalProperties": false
+                },
+                "default": {}
+              },
+              "mistakes": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "type": {
+                      "type": "string"
+                    },
+                    "prompt": {
+                      "type": "string"
+                    },
+                    "answer": {
+                      "type": "string"
+                    },
+                    "expected": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "type",
+                    "prompt",
+                    "answer",
+                    "expected"
+                  ],
+                  "additionalProperties": false
+                },
+                "default": []
+              }
+            },
+            "required": [
+              "id",
+              "at",
+              "mode",
+              "total",
+              "correct",
+              "points",
+              "seconds"
+            ],
+            "additionalProperties": false
+          },
+          "default": []
         }
       },
       "required": [

@@ -11,6 +11,8 @@ import { buildWeek01, buildExample } from '../content-src/week01';
 import { curriculum } from '../content-src/curriculum';
 import { calendar } from '../content-src/calendar';
 import { progressExample } from '../content-src/progress-example';
+import { libraryBase } from '../content-src/library';
+import { LibraryPackSchema } from '../src/core/schema';
 
 const OUT = new URL('../chatgpt/', import.meta.url);
 mkdirSync(OUT, { recursive: true });
@@ -47,12 +49,15 @@ if (unknown.length) {
 check('CALENDAR', CalendarPackSchema, calendar);
 const example = check('CONTENT_EXAMPLE', ContentPackSchema, buildExample());
 check('PROGRESS_EXAMPLE', ProgressSchema, progressExample);
+const lib = check('LIBRARY_BASE', LibraryPackSchema, libraryBase);
 
 write('WEEK_01.json', week);
 write('CURRICULUM.json', cur);
 write('CALENDAR.json', calendar);
 write('CONTENT_EXAMPLE.json', example);
 write('PROGRESS_EXAMPLE.json', progressExample);
+write('LIBRARY_BASE.json', lib);
+write('LIBRARY_SCHEMA.json', { ...zodToJsonSchema(LibraryPackSchema, { name: 'LibraryPack', $refStrategy: 'none' }), title: 'Objectif 2027 — bibliothèque (QCM, flashcards, cours, ressources, dossiers)' });
 write('CONTENT_SCHEMA.json', { ...zodToJsonSchema(ContentPackSchema, { name: 'ContentPack', $refStrategy: 'none' }), title: `Objectif 2027 — pack de cours (schemaVersion ${CONTENT_SCHEMA_VERSION})` });
 write('PROGRESS_SCHEMA.json', { ...zodToJsonSchema(ProgressSchema, { name: 'Progress', $refStrategy: 'none' }), title: 'Objectif 2027 — export de progression' });
 

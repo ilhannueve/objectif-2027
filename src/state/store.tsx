@@ -1,25 +1,31 @@
 import React, { createContext, useCallback, useContext, useEffect, useMemo, useReducer, useRef, useState } from 'react';
-import type { Attempt, CalendarEvent, ContentPack, Progress, Session, Settings } from '../core/schema';
-import { ProgressSchema } from '../core/schema';
+import type { Attempt, CalendarEvent, ContentPack, Progress, Session, Settings, Activity, LibraryState, LibraryItems } from '../core/schema';
+import { ProgressSchema, LibraryStateSchema } from '../core/schema';
+import { migrateProgress } from '../core/goals';
+import { autoBackup } from '../core/backup';
+import { mergeLibrary, emptyLibrary } from '../core/library';
 import { emptyProgress } from '../core/defaults';
 import { closeSegment, idleTimer, type TimerState } from '../core/time';
 import { load, save, requestPersistence } from '../core/storage';
-import { BUILTIN_CALENDAR, BUILTIN_PACKS } from '../content';
+import { BUILTIN_CALENDAR, BUILTIN_PACKS, BUILTIN_LIBRARY } from '../content';
 import { mergeCalendar, resolveSessions } from '../core/merge';
 
 interface State {
   progress: Progress;
   timer: TimerState;
   packs: ContentPack[];
+  library: LibraryState;
   loaded: boolean;
 }
 
 type Action =
-  | { type: 'LOADED'; progress: Progress; packs: ContentPack[] }
+  | { type: 'LOADED'; progress: Progress; packs: ContentPack[]; library: LibraryState }
+  | { type: 'SET_LIBRARY'; library: LibraryState }
+  | { type: 'TIMER'; op: 'meta'; goal: string | null; activity: Activity; now: number }
   | { type: 'UPDATE'; fn: (p: Progress) => Progress }
   | { type: 'SET_PACKS'; packs: ContentPack[] }
-  | { type: 'TIMER'; op: 'start'; sessionId: string | null; pageId: string | null; subject: string | null; now: number }
-  | { type: 'TIMER'; op: 'page'; pageId: string | null; now: number }
+  | { type: 'TIMER'; op: 'start'; sessionId: string | null; pageId: string | null; subject: string | null; goal: string | null; activity: Activity; now: number }
+  | { type: 'TIMER'; op: 'page'; pageId: string | null; activity?: Activity; now: number }
   | { type: 'TIMER'; op: 'pause' | 'resume' | 'stop' | 'checkpoint'; now: number };
 
 function commit(p: Progress, t: TimerState, now: number): Progress {
@@ -30,7 +36,9 @@ function commit(p: Progress, t: TimerState, now: number): Progress {
 function reducer(s: State, a: Action): State {
   switch (a.type) {
     case 'LOADED':
-      return { ...s, progress: a.progress, packs: a.packs, loaded: true };
+      return { ...s, progress: a.progress, packs: a.packs, library: a.library, loaded: true };
+    case 'SET_LIBRARY':
+      return { ...s, library: a.library };
     case 'UPDATE':
       return { ...s, progress: a.fn(s.progress) };
     case 'SET_PACKS':
@@ -40,13 +48,17 @@ function reducer(s: State, a: Action): State {
       switch (a.op) {
         case 'start': {
           const progress = commit(s.progress, t, a.now);
-          return { ...s, progress, timer: { sessionId: a.sessionId, pageId: a.pageId, subject: a.subject, segmentStart: a.now, status: 'en-cours' } };
+          return { ...s, progress, timer: { sessionId: a.sessionId, pageId: a.pageId, subject: a.subject, goal: a.goal, activity: a.activity, segmentStart: a.now, status: 'en-cours' } };
+        }
+        case 'meta': {
+          if (t.status === 'en-cours') return { ...s, progress: commit(s.progress, t, a.now), timer: { ...t, goal: a.goal, activity: a.activity, segmentStart: a.now } };
+          return { ...s, timer: { ...t, goal: a.goal, activity: a.activity } };
         }
         case 'page': {
           if (t.status === 'en-cours') {
-            return { ...s, progress: commit(s.progress, t, a.now), timer: { ...t, pageId: a.pageId, segmentStart: a.now } };
+            return { ...s, progress: commit(s.progress, t, a.now), timer: { ...t, pageId: a.pageId, activity: a.activity ?? t.activity, segmentStart: a.now } };
           }
-          return { ...s, timer: { ...t, pageId: a.pageId } };
+          return { ...s, timer: { ...t, pageId: a.pageId, activity: a.activity ?? t.activity } };
         }
         case 'checkpoint':
           if (t.status !== 'en-cours') return s;
@@ -77,8 +89,14 @@ export interface Store {
   update: (fn: (p: Progress) => Progress) => void;
   setSettings: (patch: Partial<Settings>) => void;
   setPacks: (packs: ContentPack[]) => Promise<void>;
-  timerStart: (sessionId: string | null, pageId: string | null, subject: string | null) => void;
-  timerPage: (pageId: string | null) => void;
+  timerStart: (sessionId: string | null, pageId: string | null, subject: string | null, goal?: string | null, activity?: Activity) => void;
+  timerPage: (pageId: string | null, activity?: Activity) => void;
+  timerMeta: (goal: string | null, activity: Activity) => void;
+  library: LibraryItems;
+  userLibrary: LibraryState;
+  setLibrary: (fn: (l: LibraryState) => LibraryState) => Promise<void>;
+  migrationNotes: string[];
+  dismissMigrationNotes: () => void;
   timerPause: () => void;
   timerResume: () => void;
   timerStop: () => void;
@@ -97,7 +115,8 @@ export function useStore(): Store {
 const CHECKPOINT_MS = 20_000;
 
 export function StoreProvider({ children }: { children: React.ReactNode }) {
-  const [state, dispatch] = useReducer(reducer, { progress: emptyProgress(), timer: idleTimer, packs: [], loaded: false });
+  const [state, dispatch] = useReducer(reducer, { progress: emptyProgress(), timer: idleTimer, packs: [], library: emptyLibrary(), loaded: false });
+  const [migrationNotes, setMigrationNotes] = useState<string[]>([]);
   const [now, setNow] = useState(Date.now());
   const [autoPaused, setAutoPaused] = useState(false);
   const stateRef = useRef(state);
@@ -117,7 +136,18 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
           progress = { ...emptyProgress(), ...(raw as object) } as Progress;
         }
       }
-      dispatch({ type: 'LOADED', progress, packs });
+      // Migration sans perte, précédée d'une sauvegarde automatique
+      const mig = migrateProgress(progress);
+      if (mig.changed) {
+        if (raw) await autoBackup('Avant mise à jour des données (v' + (progress.dataVersion ?? 1) + ' → v' + mig.progress.dataVersion + ')', { progress: raw, packs });
+        progress = mig.progress;
+        await save('progress', progress);
+        if (raw) setMigrationNotes(mig.notes);
+      }
+      const rawLib = await load<unknown>('library');
+      const libParsed = rawLib ? LibraryStateSchema.safeParse(rawLib) : null;
+      const library = libParsed?.success ? libParsed.data : emptyLibrary();
+      dispatch({ type: 'LOADED', progress, packs, library });
       requestPersistence();
     })();
   }, []);
@@ -170,6 +200,15 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
   }, []);
 
   const sessions = useMemo(() => resolveSessions(BUILTIN_PACKS, state.packs), [state.packs]);
+  const library = useMemo(() => mergeLibrary(BUILTIN_LIBRARY, state.library), [state.library]);
+  const stateRefLib = useRef(state.library);
+  stateRefLib.current = state.library;
+  const setLibrary = useCallback(async (fn: (l: LibraryState) => LibraryState) => {
+    const next = fn(stateRefLib.current);
+    stateRefLib.current = next;
+    dispatch({ type: 'SET_LIBRARY', library: next });
+    await save('library', next);
+  }, []);
   const calendar = useMemo(() => mergeCalendar(BUILTIN_CALENDAR, state.progress.calendarOverrides), [state.progress.calendarOverrides]);
 
   const store: Store = {
@@ -184,11 +223,17 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
     update,
     setSettings,
     setPacks,
-    timerStart: (sessionId, pageId, subject) => {
+    timerStart: (sessionId, pageId, subject, goal = null, activity = 'autre') => {
       setAutoPaused(false);
-      dispatch({ type: 'TIMER', op: 'start', sessionId, pageId, subject, now: Date.now() });
+      dispatch({ type: 'TIMER', op: 'start', sessionId, pageId, subject, goal, activity, now: Date.now() });
     },
-    timerPage: (pageId) => dispatch({ type: 'TIMER', op: 'page', pageId, now: Date.now() }),
+    timerPage: (pageId, activity) => dispatch({ type: 'TIMER', op: 'page', pageId, activity, now: Date.now() }),
+    timerMeta: (goal, activity) => dispatch({ type: 'TIMER', op: 'meta', goal, activity, now: Date.now() }),
+    library,
+    userLibrary: state.library,
+    setLibrary,
+    migrationNotes,
+    dismissMigrationNotes: () => setMigrationNotes([]),
     timerPause: () => dispatch({ type: 'TIMER', op: 'pause', now: Date.now() }),
     timerResume: () => {
       setAutoPaused(false);

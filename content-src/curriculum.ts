@@ -2,28 +2,32 @@
 import type { Curriculum } from '../src/core/schema';
 import { CONTENT_SCHEMA_VERSION } from '../src/core/schema';
 
-const PUB = ['inet', 'insp', 'dh', 'd3s', 'it', 'iass', 'ta-caa', 'crc', 'assemblees', 'dsp', 'dpip', 'attache', 'ira'];
-const PUB_CORE = ['inet', 'insp', 'dh', 'd3s', 'iass', 'assemblees', 'attache', 'ira'];
+const PUB = ['inet', 'insp', 'iass', 'ta-caa', 'crc', 'assemblees', 'dsp', 'dpip', 'attache', 'ira'];
+const PUB_CORE = ['inet', 'insp', 'iass', 'assemblees', 'attache', 'ira'];
 const TERR = ['inet', 'attache', 'insp', 'crc', 'ta-caa'];
-const JUR = ['inet', 'insp', 'ta-caa', 'crc', 'assemblees', 'it', 'dsp', 'dpip', 'attache', 'ira'];
-const ECO = ['inet', 'insp', 'dh', 'crc', 'assemblees', 'score-iae', 'ast', 'master', 'attache', 'ira'];
+const JUR = ['inet', 'insp', 'ta-caa', 'crc', 'assemblees', 'dsp', 'dpip', 'attache', 'ira', 'partiels'];
+const ECO = ['inet', 'bdf', 'insp', 'crc', 'assemblees', 'score-iae', 'ast', 'master', 'attache', 'ira', 'partiels'];
 const PRIV = ['tage-mage', 'score-iae', 'ast', 'master', 'iae'];
 const ALL_CG = [...PUB, 'score-iae', 'ast', 'entretien'];
 const ORAL = [...PUB, 'entretien', 'ast', 'master', 'iae', 'dossier'];
 
 const n = (id: string, name: string, exams: string[]) => ({ id, name, exams });
+const GEO = ['inet', 'bdf'];
+const BDF = ['bdf'];
+const INET = ['inet', 'partiels'];
+const DAR: string[] = [];
+const ch = (id: string, name: string, notions: [string, string][], exams: string[]) => ({ id, name, notions: notions.map(([i, nm]) => n(i, nm, exams)) });
 
 export const curriculum: Curriculum = {
   type: 'curriculum',
   schemaVersion: CONTENT_SCHEMA_VERSION,
-  version: 1,
-  updatedAt: '2026-11-28',
+  version: 2,
+  updatedAt: '2026-12-05',
   exams: [
+    { id: 'bdf', name: 'Cadre de la Banque de France', sector: 'public', priority: 1, officialUrl: 'https://www.recrutement.banque-france.fr/', programStatus: 'a-verifier', notes: 'Objectif principal. Structure retenue selon les informations de l’utilisateur (tests d’aptitude, étude de dossier, anglais, économie et culture financière) : à confirmer sur l’avis de concours officiel. Date de travail de l’écrit : 20 mars 2027, non confirmée.' },
+    { id: 'partiels', name: 'Partiels universitaires de décembre 2026', sector: 'public', priority: 1, programStatus: 'a-verifier', notes: 'Du 5 au 17 décembre 2026 : priorité absolue.' },
     { id: 'inet', name: 'Administrateur territorial (INET)', sector: 'public', priority: 1, officialUrl: 'https://inet.cnfpt.fr/', programStatus: 'a-verifier', notes: 'Priorité absolue. Programme et épreuves à confronter à l’arrêté en vigueur (Légifrance) et aux rapports de jury.' },
     { id: 'insp', name: 'Administrateur de l’État (INSP)', sector: 'public', priority: 2, officialUrl: 'https://insp.gouv.fr/', programStatus: 'a-verifier' },
-    { id: 'dh', name: 'Directeur d’hôpital (EHESP)', sector: 'public', priority: 2, officialUrl: 'https://www.ehesp.fr/', programStatus: 'a-verifier' },
-    { id: 'd3s', name: 'Directeur d’établissement sanitaire, social et médico-social (D3S)', sector: 'public', priority: 3, officialUrl: 'https://www.ehesp.fr/', programStatus: 'a-verifier' },
-    { id: 'it', name: 'Inspecteur du travail', sector: 'public', priority: 3, officialUrl: 'https://travail-emploi.gouv.fr/', programStatus: 'a-verifier' },
     { id: 'iass', name: 'Inspecteur de l’action sanitaire et sociale', sector: 'public', priority: 3, officialUrl: 'https://www.ehesp.fr/', programStatus: 'a-verifier' },
     { id: 'ta-caa', name: 'Magistrat administratif (TA-CAA)', sector: 'public', priority: 3, officialUrl: 'https://www.conseil-etat.fr/', programStatus: 'a-verifier' },
     { id: 'crc', name: 'Magistrat financier (chambres régionales des comptes)', sector: 'public', priority: 3, officialUrl: 'https://www.ccomptes.fr/', programStatus: 'a-verifier' },
@@ -103,20 +107,20 @@ export const curriculum: Curriculum = {
       id: 'culture-generale', name: 'Culture générale', color: '#C49B4C', group: 'culture',
       chapters: [
         { id: 'cg.politique', name: 'Démocratie et État', notions: [n('cg.democratie', 'Démocratie : origines et formes', ALL_CG), n('cg.citoyennete', 'Citoyenneté', ALL_CG), n('cg.etat-de-droit', 'État de droit', ALL_CG), n('cg.separation-pouvoirs', 'Séparation des pouvoirs', ALL_CG), n('cg.crise-democratie', 'Défiance et renouvellement démocratique', ALL_CG)] },
-        { id: 'cg.societe', name: 'Grands enjeux', notions: [n('cg.laicite', 'Laïcité', ALL_CG), n('cg.ecologie', 'Transition écologique', ALL_CG), n('cg.numerique', 'Numérique et société', ALL_CG), n('cg.travail', 'Travail et emploi', ALL_CG)] },
+        { id: 'cg.societe', name: 'Grands enjeux', notions: [n('cg.laicite', 'Laïcité', ALL_CG), n('cg.ecologie', 'Transition écologique', ALL_CG), n('cg.numerique', 'Numérique et société', ALL_CG), n('cg.travail', 'Travail et emploi', ALL_CG), n('cg.demographie', 'Démographie', ALL_CG), n('cg.sante', 'Santé', ALL_CG), n('cg.education', 'Éducation', ALL_CG), n('cg.ia', 'Intelligence artificielle', ALL_CG), n('cg.inegalites', 'Inégalités', ALL_CG)] },
       ],
     },
     { id: 'histoire-contemporaine', name: 'Histoire contemporaine', color: '#C49B4C', group: 'culture', chapters: [{ id: 'hc.france', name: 'France depuis 1789', notions: [n('hc.republiques', 'Les Républiques françaises', ALL_CG), n('hc.etat-providence', 'Naissance de l’État-providence', ALL_CG), n('hc.construction-europeenne', 'Construction européenne', ALL_CG)] }] },
     { id: 'sociologie', name: 'Sociologie', color: '#7F9A55', group: 'societe', chapters: [{ id: 'soc.base', name: 'Fondamentaux', notions: [n('soc.classiques', 'Durkheim, Weber, Bourdieu', ALL_CG), n('soc.inegalites', 'Inégalités et mobilité sociale', ALL_CG), n('soc.lien-social', 'Lien social et intégration', ALL_CG)] }] },
     { id: 'politiques-publiques', name: 'Politiques publiques', color: '#4CAAA8', group: 'collectivites', chapters: [{ id: 'pp.cycle', name: 'Analyse des politiques', notions: [n('pp.cycle', 'Cycle d’une politique publique', PUB), n('pp.evaluation', 'Évaluation des politiques publiques', PUB), n('pp.logement', 'Logement et urbanisme', TERR), n('pp.education', 'Éducation et formation', PUB)] }] },
-    { id: 'management-public', name: 'Management public', color: '#8395AC', group: 'methodo', chapters: [{ id: 'mp.base', name: 'Management des organisations publiques', notions: [n('mp.npm', 'Nouveau management public', PUB), n('mp.rh', 'Gestion des ressources humaines publiques', PUB), n('mp.projet', 'Conduite de projet et du changement', PUB), n('mp.performance', 'Pilotage de la performance', PUB)] }] },
-    { id: 'union-europeenne', name: 'Union européenne', color: '#9673CE', group: 'droit', chapters: [{ id: 'ue.institutions', name: 'Institutions et politiques', notions: [n('ue.institutions', 'Institutions de l’UE', PUB), n('ue.droit', 'Primauté et effet direct', JUR), n('ue.politiques', 'Grandes politiques européennes', PUB)] }] },
+    { id: 'management-public', name: 'Management public', color: '#8395AC', group: 'methodo', chapters: [{ id: 'mp.base', name: 'Management des organisations publiques', notions: [n('mp.npm', 'Nouveau management public', PUB), n('mp.rh', 'Gestion des ressources humaines publiques', PUB), n('mp.projet', 'Conduite de projet et du changement', PUB), n('mp.performance', 'Pilotage de la performance', PUB), n('mp.leadership', 'Leadership', PUB), n('mp.crise', 'Gestion de crise', PUB)] }] },
+    { id: 'union-europeenne', name: 'Union européenne', color: '#9673CE', group: 'droit', chapters: [{ id: 'ue.institutions', name: 'Institutions et politiques', notions: [n('ue.institutions', 'Institutions de l’UE', PUB), n('ue.droit', 'Primauté et effet direct', JUR), n('ue.politiques', 'Grandes politiques européennes', PUB), n('ue.elargissement', 'Élargissement', PUB)] }] },
     { id: 'relations-internationales', name: 'Relations internationales', color: '#C49B4C', group: 'culture', chapters: [{ id: 'ri.base', name: 'Monde contemporain', notions: [n('ri.multilateralisme', 'Multilatéralisme et ONU', ALL_CG), n('ri.geopolitique', 'Grands enjeux géopolitiques', ALL_CG)] }] },
-    { id: 'droit-du-travail', name: 'Droit du travail', color: '#7F9A55', group: 'societe', chapters: [{ id: 'dt.base', name: 'Relations de travail', notions: [n('dt.contrat', 'Contrat de travail', ['it', 'dpip', 'd3s']), n('dt.dialogue-social', 'Dialogue social et négociation collective', ['it', 'inet', 'dh']), n('dt.sante-securite', 'Santé et sécurité au travail', ['it', 'dh', 'd3s'])] }] },
-    { id: 'sante-protection-sociale', name: 'Santé et protection sociale', color: '#7F9A55', group: 'societe', chapters: [{ id: 'sps.base', name: 'Système de santé et protection sociale', notions: [n('sps.securite-sociale', 'Organisation de la sécurité sociale', ['dh', 'd3s', 'iass', 'inet', 'insp']), n('sps.hopital', 'Organisation hospitalière', ['dh', 'd3s']), n('sps.action-sociale', 'Action sociale et médico-sociale', ['d3s', 'iass', 'inet'])] }] },
+    { id: 'droit-du-travail', name: 'Droit du travail', color: '#7F9A55', group: 'societe', chapters: [{ id: 'dt.base', name: 'Relations de travail', notions: [n('dt.contrat', 'Contrat de travail', ['dpip']), n('dt.dialogue-social', 'Dialogue social et négociation collective', ['inet']), n('dt.sante-securite', 'Santé et sécurité au travail', [])] }] },
+    { id: 'sante-protection-sociale', name: 'Santé et protection sociale', color: '#7F9A55', group: 'societe', chapters: [{ id: 'sps.base', name: 'Système de santé et protection sociale', notions: [n('sps.securite-sociale', 'Organisation de la sécurité sociale', ['iass', 'inet', 'insp']), n('sps.hopital', 'Organisation hospitalière', []), n('sps.action-sociale', 'Action sociale et médico-sociale', ['iass', 'inet'])] }] },
     { id: 'justice-penitentiaire', name: 'Justice et administration pénitentiaire', color: '#7F9A55', group: 'societe', chapters: [{ id: 'jp.base', name: 'Justice et peine', notions: [n('jp.organisation', 'Organisation de la justice', ['dsp', 'dpip', 'ta-caa']), n('jp.peine', 'Sens et exécution de la peine', ['dsp', 'dpip']), n('jp.probation', 'Insertion et probation', ['dpip', 'dsp'])] }] },
     { id: 'finance-entreprise', name: 'Finance d’entreprise', color: '#5C9BB8', group: 'gestion', chapters: [{ id: 'fe.base', name: 'Analyse financière', notions: [n('fe.bilan', 'Bilan et compte de résultat', ['ast', 'master', 'iae', 'score-iae']), n('fe.rentabilite', 'Rentabilité et effet de levier', ['ast', 'master', 'iae']), n('fe.investissement', 'Choix d’investissement (VAN)', ['ast', 'master', 'iae'])] }] },
-    { id: 'comptabilite-gestion', name: 'Comptabilité et gestion', color: '#5C9BB8', group: 'gestion', chapters: [{ id: 'cpt.base', name: 'Comptabilité', notions: [n('cpt.partie-double', 'Partie double et écritures', ['ast', 'master', 'iae']), n('cpt.couts', 'Calcul des coûts', ['ast', 'master', 'iae', 'dh'])] }] },
+    { id: 'comptabilite-gestion', name: 'Comptabilité et gestion', color: '#5C9BB8', group: 'gestion', chapters: [{ id: 'cpt.base', name: 'Comptabilité', notions: [n('cpt.partie-double', 'Partie double et écritures', ['ast', 'master', 'iae']), n('cpt.couts', 'Calcul des coûts', ['ast', 'master', 'iae'])] }] },
     {
       id: 'mathematiques', name: 'Mathématiques', color: '#E6A14E', group: 'logique',
       chapters: [
@@ -143,7 +147,7 @@ export const curriculum: Curriculum = {
       id: 'anglais', name: 'Anglais', color: '#50A88A', group: 'anglais',
       chapters: [
         { id: 'en.grammaire', name: 'Grammaire', notions: [n('en.present-tenses', 'Présent simple et présent continu', ['toeic', 'score-iae', 'insp']), n('en.past-tenses', 'Prétérit et present perfect', ['toeic', 'score-iae', 'insp']), n('en.prepositions', 'Prépositions et collocations', ['toeic', 'score-iae'])] },
-        { id: 'en.vocab', name: 'Vocabulaire', notions: [n('en.vocab-pro', 'Vocabulaire professionnel', ['toeic', 'score-iae', 'insp', 'ast']), n('en.faux-amis', 'Faux amis', ['toeic', 'score-iae'])] },
+        { id: 'en.vocab', name: 'Vocabulaire', notions: [n('en.vocab-pro', 'Vocabulaire professionnel', ['toeic', 'score-iae', 'insp', 'ast']), n('en.faux-amis', 'Faux amis', ['toeic', 'score-iae']), n('en.vocab-banque', 'Vocabulaire bancaire et financier', ['bdf']), n('en.presse', 'Lecture de la presse économique', ['bdf', 'inet'])] },
         { id: 'en.toeic', name: 'Épreuves TOEIC', notions: [n('en.toeic-listening', 'TOEIC Listening (parties 1-4)', ['toeic']), n('en.toeic-part5', 'TOEIC partie 5 : phrases incomplètes', ['toeic']), n('en.toeic-part6', 'TOEIC partie 6 : textes à compléter', ['toeic']), n('en.toeic-part7', 'TOEIC partie 7 : compréhension écrite', ['toeic', 'score-iae'])] },
       ],
     },
@@ -151,13 +155,88 @@ export const curriculum: Curriculum = {
       id: 'methodologie', name: 'Méthodologie des concours', color: '#8395AC', group: 'methodo',
       chapters: [
         { id: 'meth.dissertation', name: 'Dissertation', notions: [n('meth.problematique', 'Construire une problématique', PUB), n('meth.plan', 'Construire un plan', PUB), n('meth.introduction', 'Rédiger introduction et conclusion', PUB), n('meth.argumentation', 'Argumenter : idée, explication, exemple', [...PUB, 'ast'])] },
-        { id: 'meth.notes', name: 'Notes', notions: [n('meth.note-synthese', 'Note de synthèse', PUB), n('meth.note-operationnelle', 'Note opérationnelle / cas pratique', ['inet', 'attache', 'dh', 'd3s', 'iass'])] },
+        { id: 'meth.notes', name: 'Notes', notions: [n('meth.note-synthese', 'Note de synthèse', PUB), n('meth.note-operationnelle', 'Note opérationnelle / cas pratique', ['inet', 'attache', 'iass'])] },
       ],
     },
     { id: 'oraux', name: 'Préparation des oraux', color: '#8395AC', group: 'methodo', chapters: [{ id: 'oral.base', name: 'Oraux', notions: [n('oral.presentation', 'Présentation de parcours', ORAL), n('oral.motivation', 'Motivation et projet professionnel', ORAL), n('oral.mise-situation', 'Mises en situation', ORAL)] }] },
+    {
+      id: 'institutions-politiques', name: 'Institutions politiques', color: '#9673CE', group: 'droit',
+      chapters: [
+        ch('ip.constitution', 'Constitution et Ve République', [['ip.ve', 'Genèse et esprit de la Ve République'], ['ip.revision', 'Révision de la Constitution']], INET),
+        ch('ip.executif', 'Pouvoir exécutif', [['ip.president', 'Président de la République'], ['ip.premier-ministre', 'Premier ministre et Gouvernement'], ['ip.cohabitation', 'Cohabitation et fait majoritaire']], INET),
+        ch('ip.parlement', 'Parlement', [['ip.bicamerisme', 'Assemblée nationale et Sénat'], ['ip.procedure', 'Procédure législative'], ['ip.controle', 'Contrôle du Gouvernement (49 al. 3, motion de censure)']], INET),
+        ch('ip.cc', 'Conseil constitutionnel', [['ip.cc-composition', 'Composition et saisine'], ['ip.cc-role', 'Rôle et jurisprudence']], INET),
+        ch('ip.vie-politique', 'Vie politique', [['ip.partis', 'Partis politiques'], ['ip.elections', 'Systèmes électoraux'], ['ip.comparaison', 'Régimes politiques comparés']], INET),
+      ],
+    },
+    {
+      id: 'fonction-publique', name: 'Fonction publique', color: '#9673CE', group: 'droit',
+      chapters: [
+        ch('fpub.statut', 'Statut général', [['fpub.versants', 'Les trois versants et le CGFP'], ['fpub.categories', 'Catégories, corps et cadres d’emplois'], ['fpub.contractuels', 'Titulaires et contractuels']], INET),
+        ch('fpub.droits', 'Droits et obligations', [['fpub.obligations', 'Obligations déontologiques'], ['fpub.droits', 'Droits et garanties']], INET),
+        ch('fpub.carriere', 'Carrière', [['fpub.recrutement', 'Recrutement et concours'], ['fpub.carriere', 'Carrière, mobilité, discipline']], INET),
+      ],
+    },
+    {
+      id: 'economie-internationale', name: 'Économie internationale et européenne', color: '#5189D5', group: 'economie',
+      chapters: [
+        ch('ei.developpement', 'Développement', [['ei.developpement', 'Croissance et développement']], GEO),
+        ch('ei.commerce', 'Commerce international et mondialisation', [['ei.commerce', 'Théories du commerce international'], ['ei.mondialisation', 'Mondialisation et ses limites']], GEO),
+        ch('ei.europe', 'Économie européenne', [['ei.zone-euro', 'Zone euro et union monétaire'], ['ei.marche-unique', 'Marché unique']], GEO),
+        ch('ei.travail', 'Économie du travail', [['ei.marche-travail', 'Marché du travail et chômage']], GEO),
+      ],
+    },
+    {
+      id: 'geopolitique', name: 'Géopolitique', color: '#B5643C', group: 'geopolitique',
+      chapters: [
+        ch('geo.histoire', 'Histoire des relations internationales', [['geo.1945', 'Le monde depuis 1945'], ['geo.guerre-froide', 'Guerre froide et après']], GEO),
+        ch('geo.puissances', 'Grandes puissances', [['geo.etats-unis', 'États-Unis'], ['geo.chine', 'Chine'], ['geo.russie', 'Russie'], ['geo.europe', 'Europe']], GEO),
+        ch('geo.regions', 'Espaces régionaux', [['geo.afrique', 'Afrique'], ['geo.moyen-orient', 'Moyen-Orient'], ['geo.asie', 'Asie'], ['geo.amerique-latine', 'Amérique latine']], GEO),
+        ch('geo.enjeux', 'Enjeux transversaux', [['geo.mondialisation', 'Mondialisation'], ['geo.ressources', 'Ressources stratégiques et énergie'], ['geo.conflits', 'Conflits et diplomatie'], ['geo.puissance', 'Rapports de puissance'], ['geo.commerce', 'Commerce international']], GEO),
+      ],
+    },
+    {
+      id: 'culture-financiere', name: 'Économie et culture financière (Banque de France)', color: '#1F5FA8', group: 'bdf',
+      chapters: [
+        ch('cf.banque-centrale', 'Banque centrale et politique monétaire', [['cf.banque-centrale', 'Rôle d’une banque centrale'], ['cf.bce', 'BCE et Eurosystème'], ['cf.politique-monetaire', 'Instruments de politique monétaire'], ['cf.inflation', 'Inflation et stabilité des prix'], ['cf.taux', 'Taux d’intérêt et transmission']], BDF),
+        ch('cf.monnaie', 'Monnaie et banques', [['cf.monnaie', 'Monnaie et création monétaire'], ['cf.banques', 'Système bancaire et supervision'], ['cf.marches', 'Marchés financiers']], BDF),
+        ch('cf.macro', 'Macroéconomie appliquée', [['cf.dette', 'Dette publique et marchés'], ['cf.international', 'Économie internationale'], ['cf.statistiques', 'Statistiques économiques']], BDF),
+      ],
+    },
+    {
+      id: 'etude-dossier', name: 'Étude de dossier', color: '#1F5FA8', group: 'bdf',
+      chapters: [
+        ch('ed.methode', 'Méthode', [['ed.epreuve', 'Comprendre l’épreuve'], ['ed.lecture', 'Lecture rapide et sélection des documents'], ['ed.plan', 'Construire une réponse structurée'], ['ed.redaction', 'Rédaction et gestion du temps']], BDF),
+        ch('ed.donnees', 'Données', [['ed.tableaux', 'Lire un tableau'], ['ed.graphiques', 'Interpréter un graphique'], ['ed.statistiques', 'Indicateurs statistiques (évolutions, indices, moyennes)'], ['ed.comparaison', 'Croiser plusieurs documents']], BDF),
+      ],
+    },
+    {
+      id: 'aptitude', name: 'Tests d’aptitude', color: '#E6A14E', group: 'logique',
+      chapters: [
+        ch('apt.numerique', 'Raisonnement numérique', [['apt.calcul', 'Calcul mental'], ['apt.proportions', 'Pourcentages et proportions'], ['apt.suites', 'Suites numériques']], BDF),
+        ch('apt.logique', 'Raisonnement logique et verbal', [['apt.deduction', 'Déductions'], ['apt.verbal', 'Raisonnement verbal et compréhension']], BDF),
+        ch('apt.abstrait', 'Raisonnement abstrait', [['apt.formes', 'Suites de formes'], ['apt.matrices', 'Matrices']], BDF),
+      ],
+    },
+    {
+      id: 'darija', name: 'Darija marocain', color: '#C0392B', group: 'darija',
+      chapters: [
+        ch('dar.bases', 'Premiers échanges', [['dar.salutations', 'Salutations'], ['dar.presentations', 'Se présenter'], ['dar.prononciation', 'Prononciation et transcription'], ['dar.famille', 'La famille']], DAR),
+        ch('dar.quotidien', 'Vie quotidienne', [['dar.nourriture', 'Nourriture et restaurant'], ['dar.achats', 'Achats et prix'], ['dar.deplacements', 'Déplacements'], ['dar.expressions', 'Expressions courantes']], DAR),
+      ],
+    },
     { id: 'revision', name: 'Révisions', color: '#8E7CC3', group: 'revision', chapters: [] },
   ],
   tracks: [
+    {
+      id: 'bdf', name: 'Parcours Banque de France', exam: 'bdf',
+      categories: [
+        { id: 'bdf-aptitude', name: 'Tests d’aptitude (18 h)', subject: 'aptitude', notions: ['apt.calcul', 'apt.proportions', 'apt.suites', 'apt.deduction', 'apt.verbal', 'apt.formes', 'apt.matrices'] },
+        { id: 'bdf-dossier', name: 'Étude de dossier (48 h)', subject: 'etude-dossier', notions: ['ed.epreuve', 'ed.lecture', 'ed.plan', 'ed.redaction', 'ed.tableaux', 'ed.graphiques', 'ed.statistiques', 'ed.comparaison'] },
+        { id: 'bdf-anglais', name: 'Anglais (24 h)', subject: 'anglais', notions: ['en.present-tenses', 'en.past-tenses', 'en.vocab-pro', 'en.vocab-banque', 'en.presse', 'en.toeic-part7'] },
+        { id: 'bdf-eco', name: 'Économie et culture financière (8 h)', subject: 'culture-financiere', notions: ['cf.banque-centrale', 'cf.bce', 'cf.politique-monetaire', 'cf.inflation', 'cf.taux', 'cf.monnaie', 'cf.banques', 'cf.marches', 'cf.dette', 'cf.statistiques'] },
+      ],
+    },
     {
       id: 'tage-mage', name: 'Parcours TAGE MAGE', exam: 'tage-mage',
       categories: [

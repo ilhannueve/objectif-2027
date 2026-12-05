@@ -10,7 +10,7 @@ export const s01VenCg = session({
   summary: 'Trois notions au cœur des sujets de culture générale : leurs origines, leurs tensions et leurs transformations contemporaines.',
   durationMin: 60,
   notions: ['cg.democratie', 'cg.citoyennete', 'cg.etat-de-droit', 'cg.separation-pouvoirs', 'cg.crise-democratie'],
-  exams: ['inet', 'insp', 'dh', 'd3s', 'it', 'iass', 'ta-caa', 'crc', 'assemblees', 'dsp', 'dpip', 'score-iae', 'ast', 'entretien'],
+  exams: ['inet', 'insp', 'iass', 'ta-caa', 'crc', 'assemblees', 'dsp', 'dpip', 'score-iae', 'ast', 'entretien'],
   sources: [
     { label: 'Déclaration des droits de l’homme et du citoyen de 1789 (Légifrance / Conseil constitutionnel)', url: 'https://www.conseil-constitutionnel.fr/', kind: 'officiel', verified: false },
     { label: 'Constitution du 4 octobre 1958, art. 1er à 4', url: 'https://www.legifrance.gouv.fr/', kind: 'officiel', verified: false },
