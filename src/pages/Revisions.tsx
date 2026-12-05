@@ -48,7 +48,7 @@ export function Revisions() {
         <h1 className="h1">Révision : {notionName(active)}</h1>
         <p className="muted text-sm">Répondez sans regarder le cours. Le résultat ajuste la prochaine révision (J+1 → J+30).</p>
         {items.length === 0 && <Empty>Aucun exercice disponible pour cette notion. Auto-évaluez-vous ci-dessous ou demandez des exercices à ChatGPT.</Empty>}
-        <ExerciseHostCtx.Provider value={{ context: 'revision', deferred: false, revealed: true }}>
+        <ExerciseHostCtx.Provider value={{ context: 'revision', deferred: false, revealed: true, fresh: true }}>
           {items.map((it) => (
             <ExerciseCard key={it.exercise.id + startAt} exercise={it.exercise} />
           ))}

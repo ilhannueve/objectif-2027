@@ -15,20 +15,20 @@
           "label": "Économie"
         },
         {
-          "subject": "logique",
-          "minutes": 30,
-          "label": "TAGE MAGE"
+          "subject": "bdf",
+          "minutes": 60,
+          "label": "Tests d’aptitude"
         }
       ],
       [
         {
           "subject": "droit",
           "minutes": 60,
-          "label": "Droit public"
+          "label": "Droit public et institutions"
         },
         {
           "subject": "anglais",
-          "minutes": 30,
+          "minutes": 60,
           "label": "Anglais"
         }
       ],
@@ -39,9 +39,9 @@
           "label": "Finances publiques"
         },
         {
-          "subject": "logique",
-          "minutes": 30,
-          "label": "Logique et calcul"
+          "subject": "bdf",
+          "minutes": 60,
+          "label": "Étude de dossier"
         }
       ],
       [
@@ -51,40 +51,29 @@
           "label": "Collectivités territoriales"
         },
         {
-          "subject": "francais",
-          "minutes": 30,
-          "label": "Score IAE Message"
+          "subject": "bdf",
+          "minutes": 60,
+          "label": "Étude de dossier"
         }
       ],
       [
         {
-          "subject": "culture",
+          "subject": "geopolitique",
           "minutes": 60,
-          "label": "Culture générale"
+          "label": "Géopolitique et culture générale"
         },
         {
           "subject": "anglais",
-          "minutes": 30,
+          "minutes": 60,
           "label": "Anglais"
         }
       ],
-      [
-        {
-          "subject": "methodo",
-          "minutes": 60,
-          "label": "Méthodologie"
-        },
-        {
-          "subject": "revision",
-          "minutes": 60,
-          "label": "Révisions et exercices"
-        }
-      ],
+      [],
       []
     ],
     "autoStartTimer": true,
     "pauseReminderMin": 50,
-    "includeSaturday": true
+    "includeSaturday": false
   },
   "sessions": {
     "s01-lun-eco": {
@@ -159,7 +148,9 @@
       "sessionId": "s01-lun-eco",
       "pageId": "intro",
       "subject": "macroeconomie",
-      "manual": false
+      "manual": false,
+      "goal": "partiel-eco",
+      "activity": "cours"
     },
     {
       "id": "t_ex2",
@@ -232,5 +223,441 @@
   "lastLocation": {
     "sessionId": "s01-lun-tage",
     "pageIndex": 3
-  }
+  },
+  "dataVersion": 2,
+  "goals": [
+    {
+      "id": "partiel-fp",
+      "name": "Partiel — Finances publiques",
+      "track": "partiels",
+      "hours": 2.25,
+      "startDate": "2026-12-05",
+      "deadline": "2026-12-09",
+      "priority": 1,
+      "active": true,
+      "inCapacity": true,
+      "color": "#DB2777"
+    },
+    {
+      "id": "partiel-oral1",
+      "name": "Partiel — Exposé-discussion oral (9 déc.)",
+      "track": "partiels",
+      "hours": 1.5,
+      "startDate": "2026-12-05",
+      "deadline": "2026-12-09",
+      "priority": 1,
+      "active": true,
+      "inCapacity": true,
+      "color": "#DB2777"
+    },
+    {
+      "id": "partiel-ppse",
+      "name": "Partiel — Problèmes politiques, sociaux et environnementaux",
+      "track": "partiels",
+      "hours": 4.75,
+      "startDate": "2026-12-05",
+      "deadline": "2026-12-10",
+      "priority": 1,
+      "active": true,
+      "inCapacity": true,
+      "color": "#DB2777"
+    },
+    {
+      "id": "partiel-gp",
+      "name": "Partiel — Gestion publique",
+      "track": "partiels",
+      "hours": 4.75,
+      "startDate": "2026-12-05",
+      "deadline": "2026-12-11",
+      "priority": 1,
+      "active": true,
+      "inCapacity": true,
+      "color": "#DB2777"
+    },
+    {
+      "id": "partiel-sfp",
+      "name": "Partiel — Statut de la fonction publique",
+      "track": "partiels",
+      "hours": 3.5,
+      "startDate": "2026-12-05",
+      "deadline": "2026-12-11",
+      "priority": 1,
+      "active": true,
+      "inCapacity": true,
+      "color": "#DB2777"
+    },
+    {
+      "id": "partiel-eco",
+      "name": "Partiel — Économie",
+      "track": "partiels",
+      "hours": 4.75,
+      "startDate": "2026-12-05",
+      "deadline": "2026-12-14",
+      "priority": 1,
+      "active": true,
+      "inCapacity": true,
+      "color": "#DB2777"
+    },
+    {
+      "id": "partiel-gpac",
+      "name": "Partiel — Grands problèmes administratifs contemporains",
+      "track": "partiels",
+      "hours": 3.5,
+      "startDate": "2026-12-05",
+      "deadline": "2026-12-15",
+      "priority": 1,
+      "active": true,
+      "inCapacity": true,
+      "color": "#DB2777"
+    },
+    {
+      "id": "partiel-ns",
+      "name": "Partiel — Note de synthèse",
+      "track": "partiels",
+      "hours": 4.75,
+      "startDate": "2026-12-05",
+      "deadline": "2026-12-16",
+      "priority": 1,
+      "active": true,
+      "inCapacity": true,
+      "color": "#DB2777"
+    },
+    {
+      "id": "partiel-cn",
+      "name": "Partiel — Culture numérique",
+      "track": "partiels",
+      "hours": 2.25,
+      "startDate": "2026-12-05",
+      "deadline": "2026-12-16",
+      "priority": 1,
+      "active": true,
+      "inCapacity": true,
+      "color": "#DB2777"
+    },
+    {
+      "id": "partiel-cmcag",
+      "name": "Partiel — Conférences de méthodes en culture administrative générale",
+      "track": "partiels",
+      "hours": 3.5,
+      "startDate": "2026-12-05",
+      "deadline": "2026-12-17",
+      "priority": 1,
+      "active": true,
+      "inCapacity": true,
+      "color": "#DB2777"
+    },
+    {
+      "id": "partiel-oral2",
+      "name": "Partiel — Exposé-discussion oral (17 déc.)",
+      "track": "partiels",
+      "hours": 1.5,
+      "startDate": "2026-12-05",
+      "deadline": "2026-12-17",
+      "priority": 1,
+      "active": true,
+      "inCapacity": true,
+      "color": "#DB2777"
+    },
+    {
+      "id": "bdf-aptitude",
+      "name": "Banque de France — Tests d’aptitude",
+      "track": "bdf",
+      "hours": 18,
+      "startDate": "2026-12-18",
+      "deadline": "2027-03-20",
+      "priority": 1,
+      "active": true,
+      "inCapacity": true,
+      "color": "#1F5FA8"
+    },
+    {
+      "id": "bdf-dossier",
+      "name": "Banque de France — Étude de dossier",
+      "track": "bdf",
+      "hours": 48,
+      "startDate": "2026-12-18",
+      "deadline": "2027-03-20",
+      "priority": 1,
+      "active": true,
+      "inCapacity": true,
+      "color": "#1F5FA8"
+    },
+    {
+      "id": "bdf-anglais",
+      "name": "Banque de France — Anglais",
+      "track": "bdf",
+      "hours": 24,
+      "startDate": "2026-12-18",
+      "deadline": "2027-03-20",
+      "priority": 1,
+      "active": true,
+      "inCapacity": true,
+      "color": "#1F5FA8"
+    },
+    {
+      "id": "bdf-eco",
+      "name": "Banque de France — Économie et culture financière",
+      "track": "bdf",
+      "hours": 8,
+      "startDate": "2026-12-18",
+      "deadline": "2027-03-20",
+      "priority": 1,
+      "active": true,
+      "inCapacity": true,
+      "color": "#1F5FA8"
+    },
+    {
+      "id": "bdf-consolidation",
+      "name": "Banque de France — Examens blancs et consolidation",
+      "track": "bdf",
+      "hours": 7,
+      "startDate": "2027-03-01",
+      "deadline": "2027-03-20",
+      "priority": 1,
+      "active": true,
+      "inCapacity": true,
+      "color": "#1F5FA8"
+    },
+    {
+      "id": "inet",
+      "name": "INET — Préparation parallèle",
+      "track": "inet",
+      "hours": 25,
+      "startDate": "2026-12-18",
+      "deadline": "2027-03-20",
+      "priority": 1,
+      "active": true,
+      "inCapacity": true,
+      "color": "#9673CE"
+    },
+    {
+      "id": "inet-printemps",
+      "name": "INET — Montée en puissance avant les écrits",
+      "track": "inet",
+      "hours": 100,
+      "startDate": "2027-03-21",
+      "deadline": "2027-06-21",
+      "priority": 1,
+      "active": true,
+      "inCapacity": true,
+      "color": "#9673CE",
+      "notes": "Volume estimé, à ajuster quand le calendrier officiel sera publié."
+    },
+    {
+      "id": "darija",
+      "name": "Darija marocain (personnel)",
+      "track": "perso",
+      "hours": 20,
+      "startDate": "2026-12-05",
+      "deadline": "2027-06-30",
+      "priority": 4,
+      "active": true,
+      "inCapacity": false,
+      "color": "#C0392B",
+      "notes": "Hors capacité : ne réduit pas le temps des concours."
+    }
+  ],
+  "uniExams": [
+    {
+      "id": "ue-fp",
+      "subject": "Finances publiques",
+      "date": "2026-12-09",
+      "start": "15:00",
+      "end": "16:00",
+      "kind": "ecrit",
+      "goalId": "partiel-fp",
+      "checklist": {},
+      "chapters": []
+    },
+    {
+      "id": "ue-oral1",
+      "subject": "Exposé-discussion oral",
+      "date": "2026-12-09",
+      "start": null,
+      "end": null,
+      "kind": "oral",
+      "goalId": "partiel-oral1",
+      "checklist": {},
+      "chapters": []
+    },
+    {
+      "id": "ue-ppse",
+      "subject": "Problèmes politiques, sociaux et environnementaux",
+      "date": "2026-12-10",
+      "start": "14:00",
+      "end": "17:00",
+      "kind": "ecrit",
+      "goalId": "partiel-ppse",
+      "checklist": {},
+      "chapters": []
+    },
+    {
+      "id": "ue-gp",
+      "subject": "Gestion publique",
+      "date": "2026-12-11",
+      "start": "09:00",
+      "end": "12:00",
+      "kind": "ecrit",
+      "goalId": "partiel-gp",
+      "checklist": {},
+      "chapters": []
+    },
+    {
+      "id": "ue-sfp",
+      "subject": "Statut de la fonction publique",
+      "date": "2026-12-11",
+      "start": "14:00",
+      "end": "16:00",
+      "kind": "ecrit",
+      "goalId": "partiel-sfp",
+      "checklist": {},
+      "chapters": []
+    },
+    {
+      "id": "ue-eco",
+      "subject": "Économie",
+      "date": "2026-12-14",
+      "start": "09:00",
+      "end": "12:00",
+      "kind": "ecrit",
+      "goalId": "partiel-eco",
+      "checklist": {},
+      "chapters": []
+    },
+    {
+      "id": "ue-gpac",
+      "subject": "Grands problèmes administratifs contemporains",
+      "date": "2026-12-15",
+      "start": "14:00",
+      "end": "16:00",
+      "kind": "ecrit",
+      "goalId": "partiel-gpac",
+      "checklist": {},
+      "chapters": []
+    },
+    {
+      "id": "ue-ns",
+      "subject": "Note de synthèse",
+      "date": "2026-12-16",
+      "start": "09:00",
+      "end": "12:00",
+      "kind": "ecrit",
+      "goalId": "partiel-ns",
+      "checklist": {},
+      "chapters": []
+    },
+    {
+      "id": "ue-cn",
+      "subject": "Culture numérique",
+      "date": "2026-12-16",
+      "start": "14:00",
+      "end": "15:00",
+      "kind": "ecrit",
+      "goalId": "partiel-cn",
+      "checklist": {},
+      "chapters": []
+    },
+    {
+      "id": "ue-cmcag",
+      "subject": "Conférences de méthodes en culture administrative générale",
+      "date": "2026-12-17",
+      "start": "14:00",
+      "end": "16:00",
+      "kind": "ecrit",
+      "goalId": "partiel-cmcag",
+      "checklist": {},
+      "chapters": []
+    },
+    {
+      "id": "ue-oral2",
+      "subject": "Exposé-discussion oral",
+      "date": "2026-12-17",
+      "start": null,
+      "end": null,
+      "kind": "oral",
+      "goalId": "partiel-oral2",
+      "checklist": {},
+      "chapters": []
+    }
+  ],
+  "availability": {
+    "weekly": [
+      120,
+      120,
+      120,
+      120,
+      120,
+      0,
+      0
+    ],
+    "exceptions": [
+      {
+        "date": "2026-12-12",
+        "minutes": 240,
+        "note": "Révisions partiels"
+      }
+    ]
+  },
+  "initialPlan": null,
+  "cardStates": {
+    "c-exemple": {
+      "box": 2,
+      "due": 1796925600000,
+      "reps": 2,
+      "lapses": 0,
+      "last": 1796666400000,
+      "history": [
+        {
+          "at": 1796666400000,
+          "grade": 2
+        }
+      ]
+    }
+  },
+  "writings": [
+    {
+      "id": "w_ex1",
+      "type": "qrc",
+      "title": "QRC — Déficit et dette",
+      "subject": "finances-publiques",
+      "goal": "partiel-fp",
+      "prompt": "Distinguez déficit et dette publics.",
+      "text": "Le déficit est un flux…",
+      "createdAt": 1796666400000,
+      "updatedAt": 1796667300000,
+      "seconds": 900,
+      "limitMin": 20,
+      "versions": [],
+      "correction": {
+        "note": 13,
+        "comments": "Bonne distinction flux/stock.",
+        "errors": "Pas de chiffres sourcés.",
+        "improvements": "Citer la dette au sens de Maastricht.",
+        "model": "Éléments de corrigé…",
+        "date": "2026-12-08"
+      }
+    }
+  ],
+  "aptitudeRuns": [
+    {
+      "id": "r_ex1",
+      "at": 1796666400000,
+      "mode": "mixte",
+      "total": 10,
+      "correct": 7,
+      "points": 7,
+      "seconds": 480,
+      "byType": {
+        "suites": {
+          "n": 4,
+          "ok": 3
+        },
+        "pourcentages": {
+          "n": 6,
+          "ok": 4
+        }
+      },
+      "mistakes": []
+    }
+  ]
 }

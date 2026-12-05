@@ -12,6 +12,14 @@ import { Carnet } from './pages/Carnet';
 import { Calendrier } from './pages/Calendrier';
 import { Professeur } from './pages/Professeur';
 import { Reglages } from './pages/Reglages';
+import { Partiels } from './pages/Partiels';
+import { Entrainement } from './pages/Entrainement';
+import { Aptitude } from './pages/Aptitude';
+import { Redactions } from './pages/Redactions';
+import { Bibliotheque } from './pages/Bibliotheque';
+import { Matieres, MatiereDetail } from './pages/Matieres';
+import { Dossiers, DossierDetail, Ressources } from './pages/Dossiers';
+import { Prepa } from './pages/Prepa';
 
 function Routed() {
   const { loaded } = useStore();
@@ -30,6 +38,17 @@ function Routed() {
         <Route path="/calendrier" element={<Calendrier />} />
         <Route path="/professeur" element={<Professeur />} />
         <Route path="/reglages" element={<Reglages />} />
+        <Route path="/partiels" element={<Partiels />} />
+        <Route path="/entrainement" element={<Entrainement />} />
+        <Route path="/aptitude" element={<Aptitude />} />
+        <Route path="/redactions" element={<Redactions />} />
+        <Route path="/bibliotheque" element={<Bibliotheque />} />
+        <Route path="/matieres" element={<Matieres />} />
+        <Route path="/matieres/:id" element={<MatiereDetail />} />
+        <Route path="/dossiers" element={<Dossiers />} />
+        <Route path="/dossiers/:id" element={<DossierDetail />} />
+        <Route path="/ressources" element={<Ressources />} />
+        <Route path="/prepa/:track" element={<Prepa />} />
         <Route path="*" element={<Dashboard />} />
       </Routes>
     </Layout>

@@ -10,7 +10,7 @@ export const s01MarDroit = session({
   summary: 'Les fondements du droit public : qu’est-ce que l’État, à quoi sert une Constitution, comment s’ordonnent les normes et qui garantit cet ordre.',
   durationMin: 60,
   notions: ['dc.etat', 'dc.formes-etat', 'dc.constitution', 'dc.hierarchie-normes', 'dc.bloc-constitutionnalite', 'dc.controle-constitutionnalite', 'dc.traites', 'dc.loi-reglement', 'da.legalite'],
-  exams: ['inet', 'insp', 'ta-caa', 'crc', 'assemblees', 'it', 'dsp', 'dpip'],
+  exams: ['inet', 'insp', 'ta-caa', 'crc', 'assemblees', 'dsp', 'dpip'],
   sources: [
     { label: 'Constitution du 4 octobre 1958 (Légifrance)', url: 'https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356', kind: 'officiel', verified: false },
     { label: 'Conseil constitutionnel — décisions et fiches pédagogiques', url: 'https://www.conseil-constitutionnel.fr/', kind: 'officiel', verified: false },

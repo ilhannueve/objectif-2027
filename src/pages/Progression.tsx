@@ -10,9 +10,16 @@ import { advanceStats } from '../core/planning';
 import { formatDateFr, formatDuration } from '../core/dates';
 import { secondsBySubject, sumSeconds } from '../core/time';
 import { LEVEL_LABELS } from '../core/srs';
+import { aggregate, buildBank, gaps as computeGaps, oftenMissed, weeklySuccess } from '../core/practice';
 
 export function ProgressionPage() {
-  const { progress, sessions, now } = useStore();
+  const { progress, sessions, now, library } = useStore();
+  const bank = useMemo(() => buildBank(sessions, library), [sessions, library]);
+  const gapList = useMemo(() => computeGaps(progress, bank), [progress, bank]);
+  const agg = useMemo(() => aggregate(progress, bank), [progress, bank]);
+  const missed = oftenMissed(progress);
+  const weekly = weeklySuccess(progress, now);
+  const bankById = new Map(bank.map((b) => [b.ex.id, b]));
   const views = useMemo(() => notionViews(CURRICULUM, progress), [progress]);
   const [subject, setSubject] = useState(CURRICULUM.subjects[0]?.id);
   const [sector, setSector] = useState<'public' | 'prive'>('public');
@@ -54,6 +61,52 @@ export function ProgressionPage() {
         <Stat label="Notions fragiles" value={cats.fragile.length} color="#E6A14E" />
         <Stat label="Non comprises" value={cats.nonComprise.length} color="#D77878" sub={`${cats.consultee.length} notion(s) consultée(s)`} />
       </div>
+
+      <section>
+        <SectionTitle>🎯 Identification des lacunes</SectionTitle>
+        <p className="muted -mt-1 mb-3 text-sm">Fondée uniquement sur vos réponses enregistrées. Une difficulté est dite persistante après au moins 3 erreurs sur 2 jours différents (réussite inférieure à 60 %), ou 2 erreurs sur les 3 dernières tentatives. Les réponses rédigées ne sont pas analysées automatiquement.</p>
+        <div className="grid gap-4 lg:grid-cols-2">
+          <Card>
+            <div className="mb-2 font-bold">Difficultés persistantes</div>
+            {gapList.filter((g) => g.persistent).length ? gapList.filter((g) => g.persistent).slice(0, 8).map((g) => (
+              <div key={g.kind + g.key} className="mb-2 rounded-xl bg-fin/10 p-3 text-sm">
+                <div>{g.message}</div>
+                <Link to={`/entrainement?${g.kind === 'chapitre' ? 'chapter' : 'keyword'}=${encodeURIComponent(g.key)}`} className="mt-1 inline-block text-xs font-semibold text-fin">Exercices ciblés →</Link>
+              </div>
+            )) : <div className="muted text-sm">Aucune pour l’instant.</div>}
+            <div className="mb-1 mt-4 text-sm font-semibold">Erreurs ponctuelles (à surveiller)</div>
+            <div className="flex flex-wrap gap-1">{gapList.filter((g) => !g.persistent && g.kind === 'notion').slice(0, 15).map((g) => <Badge key={g.key} color="#E6A14E">{g.key} ({g.errors}/{g.n})</Badge>)}</div>
+          </Card>
+          <Card>
+            <div className="mb-2 font-bold">Résultats par chapitre</div>
+            <HBars rows={agg.chapitre.sort((a, b) => a.rate - b.rate).slice(0, 8).map((c) => ({ label: c.key, value: Math.round(c.rate * 100), color: c.rate < 0.6 ? '#D77878' : '#50A88A', sub: `${Math.round(c.rate * 100)} % · ${c.n} rép. · ${Math.round(c.points * 10) / 10}/${c.maxPoints} pt` }))} max={100} />
+            {!agg.chapitre.length && <div className="muted text-sm">Pas encore de données.</div>}
+            <div className="mb-2 mt-4 font-bold">Par type d’exercice</div>
+            <div className="flex flex-wrap gap-1.5">{agg.type.map((t) => <Badge key={t.key} color={t.rate < 0.6 ? '#D77878' : '#50A88A'}>{t.key} : {Math.round(t.rate * 100)} % ({t.n})</Badge>)}</div>
+          </Card>
+          <Card>
+            <div className="mb-2 font-bold">Questions régulièrement ratées</div>
+            {missed.length ? missed.slice(0, 8).map((m) => {
+              const b = bankById.get(m.exerciseId);
+              const label = b ? ('question' in b.ex ? (b.ex as { question: string }).question : 'statement' in b.ex ? (b.ex as { statement: string }).statement : m.exerciseId) : m.exerciseId;
+              return <div key={m.exerciseId} className="mb-1 text-sm"><Badge color="#D77878">{m.fails}/{m.n}</Badge> <span className="line-clamp-1">{label}</span></div>;
+            }) : <div className="muted text-sm">Aucune question ratée deux fois.</div>}
+          </Card>
+          <Card>
+            <div className="mb-2 font-bold">Progression (réussite moyenne par semaine)</div>
+            <div className="flex h-28 items-end gap-1.5">
+              {weekly.map((w) => (
+                <div key={w.week} className="flex flex-1 flex-col items-center gap-1">
+                  <div className="muted text-[10px]">{w.rate === null ? '' : Math.round(w.rate * 100) + '%'}</div>
+                  <div className="w-full rounded-t-md bg-eco" style={{ height: `${(w.rate ?? 0) * 80}px`, opacity: w.rate === null ? 0.15 : 1 }} />
+                  <div className="muted text-[9px]">{w.week.slice(5)}</div>
+                </div>
+              ))}
+            </div>
+            <div className="muted mt-2 text-xs">Le score global n’est qu’un indicateur parmi d’autres : regardez aussi la maîtrise des notions et la régularité.</div>
+          </Card>
+        </div>
+      </section>
 
       <section>
         <SectionTitle>Par matière</SectionTitle>

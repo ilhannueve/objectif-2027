@@ -15,6 +15,8 @@ import { notionName } from '../content';
 import { sessionAnalysisPrompt } from '../core/prompts';
 import { copyText, CHATGPT_URL } from '../core/io';
 import { sessionScore } from '../core/stats';
+import { activityOfPage, goalOfSession } from '../core/goals';
+import { GoalSelect } from '../components/GoalSelect';
 
 const KIND_LABEL: Record<Page['kind'], string> = {
   intro: 'Introduction',
@@ -89,7 +91,7 @@ function baseSP(sessionId: string) {
 
 function ReaderInner({ session }: { session: Session }) {
   const store = useStore();
-  const { progress, update, timer, now, timerStart, timerPage, timerPause, timerResume, setSettings } = store;
+  const { progress, update, timer, now, timerStart, timerPage, timerPause, timerResume, setSettings, timerMeta } = store;
   const [params, setParams] = useSearchParams();
   const sp = progress.sessions[session.id];
   const initial = params.get('p') !== null ? Number(params.get('p')) : sp?.status === 'terminee' && params.get('reprendre') === null ? 0 : sp?.lastPageIndex ?? 0;
@@ -109,8 +111,8 @@ function ReaderInner({ session }: { session: Session }) {
 
   // Démarrage / changement de page du chronomètre
   useEffect(() => {
-    if (timer.sessionId === session.id && timer.status !== 'arrete') timerPage(page.id);
-    else if (progress.settings.autoStartTimer) timerStart(session.id, page.id, session.subject);
+    if (timer.sessionId === session.id && timer.status !== 'arrete') timerPage(page.id, activityOfPage(page));
+    else if (progress.settings.autoStartTimer) timerStart(session.id, page.id, session.subject, goalOfSession(session), activityOfPage(page));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [page.id]);
 
@@ -206,7 +208,13 @@ function ReaderInner({ session }: { session: Session }) {
             <span className="muted">/ {session.durationMin} min (repère : {cumul} min à la fin de cette page)</span>
           </span>
           <span className="ml-auto flex gap-1.5">
-            {!timerMine && <button className="rounded-lg bg-emerald-600 px-3 py-1.5 font-semibold text-white" onClick={() => timerStart(session.id, page.id, session.subject)}>▶ Démarrer</button>}
+            {timerMine && (
+              <span className="flex items-center gap-1">
+                <span className="muted hidden sm:inline">Compté pour</span>
+                <GoalSelect className="input !w-44 !py-1 !text-xs" value={timer.goal ?? null} onChange={(g) => timerMeta(g, timer.activity ?? activityOfPage(page))} />
+              </span>
+            )}
+            {!timerMine && <button className="rounded-lg bg-emerald-600 px-3 py-1.5 font-semibold text-white" onClick={() => timerStart(session.id, page.id, session.subject, goalOfSession(session), activityOfPage(page))}>▶ Démarrer</button>}
             {timerMine && timer.status === 'en-cours' && <button className="rounded-lg bg-slate-200 px-3 py-1.5 font-semibold dark:bg-white/10" onClick={timerPause}>⏸ Pause</button>}
             {timerMine && timer.status === 'pause' && <button className="rounded-lg bg-emerald-600 px-3 py-1.5 font-semibold text-white" onClick={timerResume}>▶ Reprendre</button>}
           </span>

@@ -1,0 +1,848 @@
+{
+  "type": "library",
+  "schemaVersion": "1.0",
+  "title": "Bibliothèque intégrée — Objectif 2027",
+  "items": {
+    "cards": [
+      {
+        "id": "lc-decent-deconc",
+        "subject": "institutions-administratives",
+        "chapter": "Organisation administrative",
+        "subchapter": null,
+        "front": "Décentralisation et déconcentration : quelle différence ?",
+        "back": "La **décentralisation** transfère des compétences à des personnes morales distinctes de l’État, administrées par des conseils élus (collectivités). La **déconcentration** confie des pouvoirs de décision à des agents de l’État placés sur le territoire (préfet) : c’est toujours l’État qui décide.",
+        "kind": "comparaison",
+        "difficulty": 2,
+        "keywords": [
+          "décentralisation",
+          "déconcentration"
+        ]
+      },
+      {
+        "id": "lc-tutelle-controle",
+        "subject": "collectivites-territoriales",
+        "chapter": "Contrôle",
+        "subchapter": null,
+        "front": "Tutelle et contrôle de légalité : quelle différence ?",
+        "back": "La tutelle (supprimée en 1982 pour les collectivités) permettait à l’État d’annuler ou d’approuver les actes. Le contrôle de légalité est a posteriori : le préfet peut seulement saisir le juge administratif (déféré préfectoral).",
+        "kind": "comparaison",
+        "difficulty": 2,
+        "keywords": [
+          "contrôle de légalité",
+          "décentralisation"
+        ]
+      },
+      {
+        "id": "lc-acte1",
+        "subject": "collectivites-territoriales",
+        "chapter": "Décentralisation",
+        "subchapter": null,
+        "front": "Loi du 2 mars 1982 : trois apports majeurs ?",
+        "back": "Suppression de la tutelle a priori, exécutif départemental transféré au président du conseil général, région érigée en collectivité territoriale.",
+        "kind": "definition",
+        "difficulty": 2,
+        "keywords": [
+          "décentralisation"
+        ]
+      },
+      {
+        "id": "lc-ve-art49",
+        "subject": "institutions-politiques",
+        "chapter": "Parlement",
+        "subchapter": null,
+        "front": "Que permet l’article 49, alinéa 3, de la Constitution ?",
+        "back": "Le Premier ministre peut engager la responsabilité du Gouvernement sur le vote d’un texte : celui-ci est considéré comme adopté sauf si une motion de censure est votée dans les conditions prévues.",
+        "kind": "definition",
+        "difficulty": 2,
+        "keywords": [
+          "49.3",
+          "responsabilité du Gouvernement"
+        ]
+      },
+      {
+        "id": "lc-cc-saisine",
+        "subject": "institutions-politiques",
+        "chapter": "Conseil constitutionnel",
+        "subchapter": null,
+        "front": "Qui peut saisir le Conseil constitutionnel avant la promulgation d’une loi ?",
+        "back": "Le Président de la République, le Premier ministre, le président de l’Assemblée nationale, le président du Sénat, 60 députés ou 60 sénateurs (art. 61).",
+        "kind": "definition",
+        "difficulty": 1,
+        "keywords": [
+          "contrôle de constitutionnalité"
+        ]
+      },
+      {
+        "id": "lc-fp-versants",
+        "subject": "fonction-publique",
+        "chapter": "Statut général",
+        "subchapter": null,
+        "front": "Quels sont les trois versants de la fonction publique ?",
+        "back": "Fonction publique de l’État, fonction publique territoriale, fonction publique hospitalière.",
+        "kind": "definition",
+        "difficulty": 1,
+        "keywords": [
+          "fonction publique"
+        ]
+      },
+      {
+        "id": "lc-fp-cgfp",
+        "subject": "fonction-publique",
+        "chapter": "Statut général",
+        "subchapter": null,
+        "front": "Quel code regroupe depuis 2022 le statut général des fonctionnaires ?",
+        "back": "Le code général de la fonction publique (CGFP), entré en vigueur le 1er mars 2022 (à vérifier sur Légifrance).",
+        "kind": "definition",
+        "difficulty": 2,
+        "keywords": [
+          "statut général"
+        ]
+      },
+      {
+        "id": "lc-solde-primaire",
+        "subject": "finances-publiques",
+        "chapter": "Déficit et dette",
+        "subchapter": null,
+        "front": "Comment calcule-t-on le solde primaire ?",
+        "back": "Solde public + charge d’intérêts de la dette.",
+        "kind": "application",
+        "difficulty": 2,
+        "keywords": [
+          "solde primaire"
+        ]
+      },
+      {
+        "id": "lc-flux-stock",
+        "subject": "finances-publiques",
+        "chapter": "Déficit et dette",
+        "subchapter": null,
+        "front": "Déficit et dette : flux ou stock ?",
+        "back": "Le déficit est un flux annuel ; la dette est un stock alimenté par les déficits successifs.",
+        "kind": "comparaison",
+        "difficulty": 1,
+        "keywords": [
+          "déficit",
+          "dette"
+        ]
+      },
+      {
+        "id": "lc-boule-neige",
+        "subject": "finances-publiques",
+        "chapter": "Déficit et dette",
+        "subchapter": null,
+        "front": "Quand parle-t-on d’effet « boule de neige » de la dette ?",
+        "back": "Quand le taux d’intérêt apparent de la dette dépasse le taux de croissance nominal du PIB : le ratio de dette augmente même sans déficit primaire.",
+        "kind": "raisonnement",
+        "difficulty": 3,
+        "keywords": [
+          "dette",
+          "boule de neige"
+        ]
+      },
+      {
+        "id": "lc-bce-mandat",
+        "subject": "culture-financiere",
+        "chapter": "Banque centrale",
+        "subchapter": null,
+        "front": "Mandat principal de la BCE et article du traité ?",
+        "back": "La stabilité des prix (art. 127 TFUE) ; cible de 2 % à moyen terme, symétrique, depuis 2021.",
+        "kind": "definition",
+        "difficulty": 1,
+        "keywords": [
+          "BCE",
+          "stabilité des prix"
+        ]
+      },
+      {
+        "id": "lc-taux-directeurs",
+        "subject": "culture-financiere",
+        "chapter": "Banque centrale",
+        "subchapter": null,
+        "front": "Quels sont les trois taux directeurs de la BCE ?",
+        "back": "Taux de la facilité de dépôt, taux des opérations principales de refinancement, taux de la facilité de prêt marginal.",
+        "kind": "definition",
+        "difficulty": 2,
+        "keywords": [
+          "taux directeurs"
+        ]
+      },
+      {
+        "id": "lc-transmission",
+        "subject": "culture-financiere",
+        "chapter": "Banque centrale",
+        "subchapter": null,
+        "front": "Citez quatre canaux de transmission de la politique monétaire.",
+        "back": "Taux d’intérêt, crédit, prix des actifs, change (et canal des anticipations).",
+        "kind": "raisonnement",
+        "difficulty": 2,
+        "keywords": [
+          "transmission"
+        ]
+      },
+      {
+        "id": "lc-creation-monetaire",
+        "subject": "culture-financiere",
+        "chapter": "Monnaie",
+        "subchapter": null,
+        "front": "« Les crédits font les dépôts » : que signifie cette formule ?",
+        "back": "Lorsqu’une banque accorde un crédit, elle crée de la monnaie en inscrivant un dépôt sur le compte de l’emprunteur ; le remboursement du crédit détruit cette monnaie.",
+        "kind": "raisonnement",
+        "difficulty": 3,
+        "keywords": [
+          "création monétaire"
+        ]
+      },
+      {
+        "id": "lc-inflation-def",
+        "subject": "culture-financiere",
+        "chapter": "Inflation",
+        "subchapter": null,
+        "front": "Inflation, désinflation, déflation ?",
+        "back": "Inflation : hausse générale et durable des prix. Désinflation : ralentissement de l’inflation (les prix montent moins vite). Déflation : baisse générale et durable des prix.",
+        "kind": "comparaison",
+        "difficulty": 1,
+        "keywords": [
+          "inflation"
+        ]
+      },
+      {
+        "id": "lc-ed-lecture",
+        "subject": "etude-dossier",
+        "chapter": "Méthode",
+        "subchapter": null,
+        "front": "Étude de dossier : quelle est la première chose à lire ?",
+        "back": "Le sujet et la commande (destinataire, question posée, format attendu), puis le sommaire du dossier, avant les documents eux-mêmes.",
+        "kind": "application",
+        "difficulty": 1,
+        "keywords": [
+          "méthode",
+          "étude de dossier"
+        ]
+      },
+      {
+        "id": "lc-ed-points",
+        "subject": "etude-dossier",
+        "chapter": "Données",
+        "subchapter": null,
+        "front": "Une part passe de 20 % à 25 % : quelle hausse en points et en pourcentage ?",
+        "back": "+5 points de pourcentage ; +25 % en valeur relative (5/20).",
+        "kind": "application",
+        "difficulty": 2,
+        "keywords": [
+          "points de pourcentage"
+        ]
+      },
+      {
+        "id": "lc-ed-indice",
+        "subject": "etude-dossier",
+        "chapter": "Données",
+        "subchapter": null,
+        "front": "Un indice base 100 en 2015 vaut 118 en 2025 : que signifie-t-il ?",
+        "back": "La grandeur a augmenté de 18 % entre 2015 et 2025.",
+        "kind": "application",
+        "difficulty": 1,
+        "keywords": [
+          "indice"
+        ]
+      },
+      {
+        "id": "lc-geo-puissance",
+        "subject": "geopolitique",
+        "chapter": "Rapports de puissance",
+        "subchapter": null,
+        "front": "Hard power et soft power ?",
+        "back": "Le hard power repose sur la contrainte (militaire, économique) ; le soft power sur l’attraction et l’influence (culture, valeurs, institutions). Notion de soft power popularisée par Joseph Nye.",
+        "kind": "comparaison",
+        "difficulty": 2,
+        "keywords": [
+          "puissance"
+        ]
+      },
+      {
+        "id": "lc-en-interest-rate",
+        "subject": "anglais",
+        "chapter": "Vocabulaire bancaire",
+        "subchapter": null,
+        "front": "Key interest rate / deposit facility rate ?",
+        "back": "Taux directeur / taux de la facilité de dépôt.",
+        "kind": "vocabulaire",
+        "difficulty": 1,
+        "keywords": [
+          "vocabulaire bancaire"
+        ]
+      },
+      {
+        "id": "lc-en-tightening",
+        "subject": "anglais",
+        "chapter": "Vocabulaire bancaire",
+        "subchapter": null,
+        "front": "Monetary tightening / easing ?",
+        "back": "Resserrement monétaire / assouplissement monétaire.",
+        "kind": "vocabulaire",
+        "difficulty": 1,
+        "keywords": [
+          "vocabulaire bancaire"
+        ]
+      },
+      {
+        "id": "lc-en-headline",
+        "subject": "anglais",
+        "chapter": "Vocabulaire bancaire",
+        "subchapter": null,
+        "front": "Headline inflation vs core inflation ?",
+        "back": "Inflation totale vs inflation sous-jacente (hors énergie et alimentation, selon les définitions).",
+        "kind": "vocabulaire",
+        "difficulty": 2,
+        "keywords": [
+          "vocabulaire bancaire"
+        ]
+      }
+    ],
+    "resources": [
+      {
+        "id": "res-vie-publique",
+        "subject": "institutions-administratives",
+        "chapter": null,
+        "subchapter": null,
+        "title": "Vie publique — fiches thématiques",
+        "author": "",
+        "org": "Direction de l’information légale et administrative",
+        "type": "site",
+        "minutes": null,
+        "level": 1,
+        "interest": "Fiches officielles de synthèse sur les institutions, les collectivités, les finances publiques et les politiques publiques.",
+        "url": "https://www.vie-publique.fr/fiches",
+        "publishedAt": "",
+        "category": "indispensable"
+      },
+      {
+        "id": "res-legifrance",
+        "subject": "droit-administratif",
+        "chapter": null,
+        "subchapter": null,
+        "title": "Légifrance",
+        "author": "",
+        "org": "Secrétariat général du Gouvernement",
+        "type": "texte-juridique",
+        "minutes": null,
+        "level": 2,
+        "interest": "Textes officiels : Constitution, codes (CGCT, CGFP), lois, décrets, jurisprudence.",
+        "url": "https://www.legifrance.gouv.fr/",
+        "publishedAt": "",
+        "category": "indispensable"
+      },
+      {
+        "id": "res-conseil-constit",
+        "subject": "institutions-politiques",
+        "chapter": null,
+        "subchapter": null,
+        "title": "Conseil constitutionnel",
+        "author": "",
+        "org": "Conseil constitutionnel",
+        "type": "site",
+        "minutes": null,
+        "level": 2,
+        "interest": "Décisions, Constitution commentée, dossiers pédagogiques.",
+        "url": "https://www.conseil-constitutionnel.fr/",
+        "publishedAt": "",
+        "category": "indispensable"
+      },
+      {
+        "id": "res-conseil-etat",
+        "subject": "droit-administratif",
+        "chapter": null,
+        "subchapter": null,
+        "title": "Conseil d’État",
+        "author": "",
+        "org": "Conseil d’État",
+        "type": "site",
+        "minutes": null,
+        "level": 2,
+        "interest": "Grandes décisions, études annuelles, rapports.",
+        "url": "https://www.conseil-etat.fr/",
+        "publishedAt": "",
+        "category": "complementaire"
+      },
+      {
+        "id": "res-collectivites",
+        "subject": "collectivites-territoriales",
+        "chapter": null,
+        "subchapter": null,
+        "title": "Portail de l’État au service des collectivités",
+        "author": "",
+        "org": "Direction générale des collectivités locales",
+        "type": "statistiques",
+        "minutes": null,
+        "level": 2,
+        "interest": "Chiffres clés des collectivités, finances locales, intercommunalité.",
+        "url": "https://www.collectivites-locales.gouv.fr/",
+        "publishedAt": "",
+        "category": "indispensable"
+      },
+      {
+        "id": "res-fonction-publique",
+        "subject": "fonction-publique",
+        "chapter": null,
+        "subchapter": null,
+        "title": "Portail de la fonction publique",
+        "author": "",
+        "org": "DGAFP",
+        "type": "site",
+        "minutes": null,
+        "level": 1,
+        "interest": "Statut, carrières, rapports annuels sur l’état de la fonction publique.",
+        "url": "https://www.fonction-publique.gouv.fr/",
+        "publishedAt": "",
+        "category": "indispensable"
+      },
+      {
+        "id": "res-ccomptes",
+        "subject": "finances-publiques",
+        "chapter": null,
+        "subchapter": null,
+        "title": "Cour des comptes",
+        "author": "",
+        "org": "Cour des comptes",
+        "type": "rapport",
+        "minutes": null,
+        "level": 3,
+        "interest": "Rapport sur la situation et les perspectives des finances publiques, rapport public annuel.",
+        "url": "https://www.ccomptes.fr/",
+        "publishedAt": "",
+        "category": "indispensable"
+      },
+      {
+        "id": "res-budget",
+        "subject": "finances-publiques",
+        "chapter": null,
+        "subchapter": null,
+        "title": "Portail du budget de l’État",
+        "author": "",
+        "org": "Ministère chargé des comptes publics",
+        "type": "document",
+        "minutes": null,
+        "level": 2,
+        "interest": "Projets de loi de finances, chiffres clés du budget.",
+        "url": "https://www.budget.gouv.fr/",
+        "publishedAt": "",
+        "category": "complementaire"
+      },
+      {
+        "id": "res-insee",
+        "subject": "macroeconomie",
+        "chapter": null,
+        "subchapter": null,
+        "title": "INSEE",
+        "author": "",
+        "org": "INSEE",
+        "type": "statistiques",
+        "minutes": null,
+        "level": 2,
+        "interest": "PIB, inflation, emploi, comptes publics : la source statistique de référence.",
+        "url": "https://www.insee.fr/fr/accueil",
+        "publishedAt": "",
+        "category": "indispensable"
+      },
+      {
+        "id": "res-bdf",
+        "subject": "culture-financiere",
+        "chapter": null,
+        "subchapter": null,
+        "title": "Banque de France",
+        "author": "",
+        "org": "Banque de France",
+        "type": "site",
+        "minutes": null,
+        "level": 2,
+        "interest": "Publications, statistiques, missions de la Banque de France.",
+        "url": "https://www.banque-france.fr/",
+        "publishedAt": "",
+        "category": "indispensable"
+      },
+      {
+        "id": "res-bdf-recrutement",
+        "subject": "etude-dossier",
+        "chapter": null,
+        "subchapter": null,
+        "title": "Recrutement de la Banque de France",
+        "author": "",
+        "org": "Banque de France",
+        "type": "site",
+        "minutes": null,
+        "level": 1,
+        "interest": "Avis de concours, descriptif officiel des épreuves, calendrier : à consulter pour vérifier les modalités.",
+        "url": "https://www.recrutement.banque-france.fr/",
+        "publishedAt": "",
+        "category": "indispensable"
+      },
+      {
+        "id": "res-citeco",
+        "subject": "culture-financiere",
+        "chapter": null,
+        "subchapter": null,
+        "title": "Citéco — Cité de l’économie",
+        "author": "",
+        "org": "Cité de l’économie (Banque de France)",
+        "type": "site",
+        "minutes": null,
+        "level": 1,
+        "interest": "Explications pédagogiques sur la monnaie, les banques et l’économie.",
+        "url": "https://www.citeco.fr/",
+        "publishedAt": "",
+        "category": "complementaire"
+      },
+      {
+        "id": "res-ecb",
+        "subject": "culture-financiere",
+        "chapter": null,
+        "subchapter": null,
+        "title": "Banque centrale européenne",
+        "author": "",
+        "org": "BCE",
+        "type": "site",
+        "minutes": null,
+        "level": 2,
+        "interest": "Décisions de politique monétaire, communiqués, explications.",
+        "url": "https://www.ecb.europa.eu/",
+        "publishedAt": "",
+        "category": "indispensable"
+      },
+      {
+        "id": "res-acpr",
+        "subject": "culture-financiere",
+        "chapter": null,
+        "subchapter": null,
+        "title": "ACPR — supervision bancaire",
+        "author": "",
+        "org": "Autorité de contrôle prudentiel et de résolution",
+        "type": "site",
+        "minutes": null,
+        "level": 3,
+        "interest": "Supervision des banques et assurances en France.",
+        "url": "https://acpr.banque-france.fr/",
+        "publishedAt": "",
+        "category": "approfondissement"
+      },
+      {
+        "id": "res-amf",
+        "subject": "culture-financiere",
+        "chapter": null,
+        "subchapter": null,
+        "title": "Autorité des marchés financiers",
+        "author": "",
+        "org": "AMF",
+        "type": "site",
+        "minutes": null,
+        "level": 3,
+        "interest": "Régulation des marchés financiers.",
+        "url": "https://www.amf-france.org/",
+        "publishedAt": "",
+        "category": "approfondissement"
+      },
+      {
+        "id": "res-ofce",
+        "subject": "macroeconomie",
+        "chapter": null,
+        "subchapter": null,
+        "title": "OFCE (Sciences Po)",
+        "author": "",
+        "org": "Observatoire français des conjonctures économiques",
+        "type": "publication",
+        "minutes": null,
+        "level": 3,
+        "interest": "Analyses et prévisions macroéconomiques.",
+        "url": "https://www.ofce.sciences-po.fr/",
+        "publishedAt": "",
+        "category": "approfondissement"
+      },
+      {
+        "id": "res-cepii",
+        "subject": "economie-internationale",
+        "chapter": null,
+        "subchapter": null,
+        "title": "CEPII",
+        "author": "",
+        "org": "Centre d’études prospectives et d’informations internationales",
+        "type": "publication",
+        "minutes": null,
+        "level": 3,
+        "interest": "Économie internationale, commerce, mondialisation.",
+        "url": "https://www.cepii.fr/",
+        "publishedAt": "",
+        "category": "approfondissement"
+      },
+      {
+        "id": "res-ocde",
+        "subject": "economie-internationale",
+        "chapter": null,
+        "subchapter": null,
+        "title": "OCDE",
+        "author": "",
+        "org": "OCDE",
+        "type": "statistiques",
+        "minutes": null,
+        "level": 2,
+        "interest": "Comparaisons internationales et perspectives économiques.",
+        "url": "https://www.oecd.org/fr/",
+        "publishedAt": "",
+        "category": "complementaire"
+      },
+      {
+        "id": "res-banque-mondiale",
+        "subject": "economie-internationale",
+        "chapter": null,
+        "subchapter": null,
+        "title": "Données de la Banque mondiale",
+        "author": "",
+        "org": "Banque mondiale",
+        "type": "statistiques",
+        "minutes": null,
+        "level": 2,
+        "interest": "Indicateurs de développement par pays.",
+        "url": "https://data.worldbank.org/",
+        "publishedAt": "",
+        "category": "complementaire"
+      },
+      {
+        "id": "res-imf",
+        "subject": "economie-internationale",
+        "chapter": null,
+        "subchapter": null,
+        "title": "Fonds monétaire international",
+        "author": "",
+        "org": "FMI",
+        "type": "publication",
+        "minutes": null,
+        "level": 3,
+        "interest": "Perspectives de l’économie mondiale, rapports par pays.",
+        "url": "https://www.imf.org/",
+        "publishedAt": "",
+        "category": "approfondissement"
+      },
+      {
+        "id": "res-diplomatie",
+        "subject": "geopolitique",
+        "chapter": null,
+        "subchapter": null,
+        "title": "France Diplomatie",
+        "author": "",
+        "org": "Ministère de l’Europe et des Affaires étrangères",
+        "type": "site",
+        "minutes": null,
+        "level": 2,
+        "interest": "Fiches pays et politique étrangère de la France.",
+        "url": "https://www.diplomatie.gouv.fr/",
+        "publishedAt": "",
+        "category": "complementaire"
+      },
+      {
+        "id": "res-ifri",
+        "subject": "geopolitique",
+        "chapter": null,
+        "subchapter": null,
+        "title": "IFRI",
+        "author": "",
+        "org": "Institut français des relations internationales",
+        "type": "publication",
+        "minutes": null,
+        "level": 3,
+        "interest": "Analyses géopolitiques de référence.",
+        "url": "https://www.ifri.org/",
+        "publishedAt": "",
+        "category": "approfondissement"
+      },
+      {
+        "id": "res-touteleurope",
+        "subject": "union-europeenne",
+        "chapter": null,
+        "subchapter": null,
+        "title": "Toute l’Europe",
+        "author": "",
+        "org": "Toute l’Europe",
+        "type": "site",
+        "minutes": null,
+        "level": 1,
+        "interest": "Explications claires sur les institutions et politiques européennes.",
+        "url": "https://www.touteleurope.eu/",
+        "publishedAt": "",
+        "category": "indispensable"
+      },
+      {
+        "id": "res-ue",
+        "subject": "union-europeenne",
+        "chapter": null,
+        "subchapter": null,
+        "title": "Portail officiel de l’Union européenne",
+        "author": "",
+        "org": "Union européenne",
+        "type": "site",
+        "minutes": null,
+        "level": 2,
+        "interest": "Institutions, droit et politiques de l’UE.",
+        "url": "https://european-union.europa.eu/index_fr",
+        "publishedAt": "",
+        "category": "complementaire"
+      },
+      {
+        "id": "res-inet",
+        "subject": "methodologie",
+        "chapter": null,
+        "subchapter": null,
+        "title": "INET — concours d’administrateur territorial",
+        "author": "",
+        "org": "CNFPT / INET",
+        "type": "site",
+        "minutes": null,
+        "level": 1,
+        "interest": "Épreuves, annales, rapports de jury.",
+        "url": "https://inet.cnfpt.fr/",
+        "publishedAt": "",
+        "category": "indispensable"
+      },
+      {
+        "id": "res-franceculture",
+        "subject": "culture-generale",
+        "chapter": null,
+        "subchapter": null,
+        "title": "France Culture (podcasts)",
+        "author": "",
+        "org": "Radio France",
+        "type": "podcast",
+        "minutes": null,
+        "level": 2,
+        "interest": "Émissions d’histoire, d’économie, de géopolitique et de philosophie, gratuites.",
+        "url": "https://www.radiofrance.fr/franceculture",
+        "publishedAt": "",
+        "category": "complementaire"
+      },
+      {
+        "id": "res-bbc-le",
+        "subject": "anglais",
+        "chapter": null,
+        "subchapter": null,
+        "title": "BBC Learning English",
+        "author": "",
+        "org": "BBC",
+        "type": "podcast",
+        "minutes": null,
+        "level": 1,
+        "interest": "Grammaire, vocabulaire et podcasts courts gratuits.",
+        "url": "https://www.bbc.co.uk/learningenglish",
+        "publishedAt": "",
+        "category": "indispensable"
+      }
+    ],
+    "dossiers": [
+      {
+        "id": "dos-bce-2022-2025",
+        "title": "La politique monétaire de la zone euro face au retour de l’inflation (2021-2025)",
+        "date": "2026-12-05",
+        "theme": "politique-monetaire",
+        "subject": "culture-financiere",
+        "status": "provisoire",
+        "sections": {
+          "introduction": "Après une décennie d’inflation faible et de taux d’intérêt nuls ou négatifs, la zone euro a connu à partir de 2021 une poussée d’inflation inédite depuis la création de l’euro. La Banque centrale européenne (BCE) a répondu par un resserrement monétaire rapide, puis a commencé à assouplir sa politique à partir de 2024. Ce dossier analyse les causes de cette inflation, la réponse de la BCE et les débats qu’elle suscite.\n\n**Avertissement** : les données de ce dossier s’arrêtent aux informations disponibles à la mi-2025. Vérifiez les décisions et chiffres plus récents sur le site de la BCE et de la Banque de France avant tout usage à l’écrit.",
+          "contexte": "- **1998** : création de la BCE ; **1999** : naissance de l’euro (monnaie scripturale), billets et pièces en **2002**.\n- **2008-2012** : crise financière puis crise des dettes souveraines ; « whatever it takes » (Mario Draghi, 2012).\n- **2014-2015** : taux de dépôt négatif, puis programme d’achats d’actifs (APP) pour lutter contre le risque de déflation.\n- **Mars 2020** : programme d’achats d’urgence face à la pandémie (PEPP).\n- **2021** : la BCE révise sa stratégie et adopte une cible d’inflation de **2 % à moyen terme, symétrique**.\n- **2021-2022** : reprise post-Covid, tensions sur les chaînes d’approvisionnement, puis guerre en Ukraine (février 2022) et flambée des prix de l’énergie.",
+          "economie": "**Nature de l’inflation** : principalement une inflation **par les coûts** (énergie, alimentation, goulets d’étranglement), renforcée par une demande dynamique à la sortie de la crise sanitaire, puis diffusée aux services et aux salaires.\n\n**Mécanismes de transmission de la politique monétaire** : la hausse des taux directeurs renchérit le crédit (canal du taux d’intérêt et du crédit), réduit la valeur des actifs (canal des prix d’actifs), tend à apprécier l’euro (canal du change) et, surtout, ancre les **anticipations d’inflation**. Ces effets agissent avec des **délais longs et variables** (souvent estimés à un à deux ans).\n\n**Dilemme** : une inflation d’origine énergétique est en partie hors de portée de la politique monétaire ; resserrer trop fort risque de provoquer une récession, ne pas réagir risque de désancrer les anticipations (spirale prix-salaires).",
+          "politique": "La BCE est **indépendante** (art. 130 TFUE) et son mandat principal est la **stabilité des prix** (art. 127 TFUE) ; sans préjudice de cet objectif, elle soutient les politiques économiques générales de l’Union. Son indépendance est contestée par certains qui y voient un déficit démocratique, mais elle rend compte au Parlement européen. Le resserrement monétaire a des effets sur le coût de la dette publique des États, ce qui crée des tensions avec les politiques budgétaires nationales.",
+          "geopolitique": "La guerre en Ukraine a révélé la dépendance énergétique européenne au gaz russe. La politique monétaire de la Réserve fédérale américaine, qui a relevé ses taux dès mars 2022, a pesé sur le taux de change de l’euro. La fragmentation financière de la zone euro (écarts de taux entre pays du Nord et du Sud) reste un enjeu de souveraineté et de cohésion.",
+          "acteurs": "- **Conseil des gouverneurs de la BCE** : les six membres du directoire et les gouverneurs des banques centrales nationales de la zone euro ; il décide des taux.\n- **Présidente de la BCE** : Christine Lagarde (depuis novembre 2019).\n- **Banque de France** : membre de l’Eurosystème ; son gouverneur siège au Conseil des gouverneurs ; elle met en œuvre la politique monétaire en France et assure la supervision bancaire avec l’ACPR.\n- **États membres** : responsables de la politique budgétaire.\n- **Banques commerciales, ménages, entreprises** : destinataires de la transmission.",
+          "enjeux": "- Ramener durablement l’inflation vers 2 % sans provoquer de récession.\n- Éviter la fragmentation financière de la zone euro.\n- Préserver la crédibilité et l’indépendance de la banque centrale.\n- Gérer la réduction du bilan de l’Eurosystème (« resserrement quantitatif »).\n- Intégrer les enjeux climatiques dans la politique monétaire.",
+          "donnees": "Chiffres repères (à vérifier sur le site de la BCE / Eurostat) :\n- Inflation de la zone euro (IPCH) : pic à environ **10,6 % sur un an en octobre 2022**.\n- Taux de la facilité de dépôt : **−0,50 %** jusqu’en juillet 2022 ; première hausse en **juillet 2022** ; **4 %** à partir de **septembre 2023** ; première baisse en **juin 2024** ; **2 %** à partir de **juin 2025** selon les dernières informations disponibles lors de la rédaction.\n- Enveloppe du PEPP : 1 850 milliards d’euros (fixée en décembre 2020).",
+          "exemples": "- **Juillet 2022** : la BCE relève ses taux pour la première fois depuis 2011 et sort des taux négatifs.\n- **Juillet 2022** : création de l’**instrument de protection de la transmission (TPI)** pour contrer des écarts de taux injustifiés entre États.\n- **2023** : hausse des taux de crédit immobilier en France et recul de la production de crédits nouveaux (illustration du canal du crédit).",
+          "debats": "- La BCE a-t-elle réagi **trop tard** (inflation qualifiée de « transitoire » en 2021) ou **trop fort** (risque pour la croissance) ?\n- Une banque centrale peut-elle agir sur une inflation d’origine énergétique ?\n- **Indépendance** des banques centrales et légitimité démocratique.\n- Effets **redistributifs** des taux : épargnants contre emprunteurs, États endettés.\n- Faut-il « verdir » la politique monétaire ?",
+          "perspectives": "Normalisation de la politique monétaire, réflexion sur le niveau du taux neutre, réduction du bilan, articulation avec la gouvernance budgétaire européenne réformée en 2024, et projet d’euro numérique porté par la BCE.",
+          "sources": "- Banque centrale européenne : décisions de politique monétaire (communiqués de presse) — https://www.ecb.europa.eu/\n- Banque de France : publications et statistiques — https://www.banque-france.fr/\n- Traité sur le fonctionnement de l’Union européenne, art. 127 et 130 — EUR-Lex / Légifrance\n- Eurostat : indice des prix à la consommation harmonisé (IPCH)",
+          "questions": "1. Pourquoi une inflation d’origine énergétique pose-t-elle un dilemme particulier à une banque centrale ?\n2. Expliquez les canaux de transmission d’une hausse des taux directeurs.\n3. En quoi la politique monétaire de la BCE influence-t-elle les finances publiques françaises ?\n4. L’indépendance de la BCE est-elle compatible avec l’exigence démocratique ?",
+          "exercices": "Rédigez une note de 2 pages à l’attention d’un directeur : « L’impact de la hausse des taux de 2022-2023 sur une collectivité territoriale fortement endettée ». Utilisez la rubrique Rédactions de l’application, puis faites corriger votre note par ChatGPT."
+        },
+        "exercises": [
+          {
+            "id": "dos-bce-q1",
+            "notions": [
+              "cf.bce"
+            ],
+            "difficulty": 2,
+            "points": 1,
+            "type": "mcq",
+            "question": "Quel est le mandat principal de la BCE ?",
+            "options": [
+              "Le plein emploi",
+              "La stabilité des prix",
+              "La stabilité du taux de change",
+              "Le financement des États"
+            ],
+            "correct": [
+              1
+            ],
+            "multiple": false,
+            "explanation": "Article 127 TFUE : l’objectif principal du SEBC est la stabilité des prix."
+          },
+          {
+            "id": "dos-bce-q2",
+            "notions": [
+              "cf.inflation"
+            ],
+            "difficulty": 2,
+            "points": 1,
+            "type": "mcq",
+            "question": "Depuis la revue stratégique de 2021, la cible d’inflation de la BCE est :",
+            "options": [
+              "Inférieure mais proche de 2 %",
+              "2 % à moyen terme, symétrique",
+              "3 % maximum",
+              "Une fourchette de 1 à 3 %"
+            ],
+            "correct": [
+              1
+            ],
+            "multiple": false,
+            "explanation": "La formulation « inférieure à, mais proche de 2 % » a été remplacée en 2021 par une cible symétrique de 2 %."
+          },
+          {
+            "id": "dos-bce-q3",
+            "notions": [
+              "cf.taux"
+            ],
+            "difficulty": 2,
+            "points": 1,
+            "type": "mcq",
+            "question": "Une hausse des taux directeurs tend, toutes choses égales par ailleurs, à :",
+            "options": [
+              "Déprécier l’euro",
+              "Augmenter la demande de crédit",
+              "Renchérir le crédit et freiner la demande",
+              "Augmenter les prix immobiliers"
+            ],
+            "correct": [
+              2
+            ],
+            "multiple": false,
+            "explanation": "Canal du taux d’intérêt et du crédit : le coût de l’emprunt augmente, ce qui freine l’investissement et la consommation à crédit."
+          },
+          {
+            "id": "dos-bce-q4",
+            "notions": [
+              "cf.politique-monetaire"
+            ],
+            "difficulty": 2,
+            "points": 1,
+            "type": "mcq",
+            "question": "Le TPI (2022) vise à :",
+            "options": [
+              "Financer directement les États",
+              "Contrer des écarts de taux souverains injustifiés qui gênent la transmission de la politique monétaire",
+              "Augmenter l’inflation",
+              "Remplacer les taux directeurs"
+            ],
+            "correct": [
+              1
+            ],
+            "multiple": false,
+            "explanation": "L’instrument de protection de la transmission doit éviter la fragmentation financière de la zone euro."
+          }
+        ]
+      }
+    ]
+  }
+}

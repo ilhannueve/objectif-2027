@@ -4,24 +4,22 @@ Ce document explique à ChatGPT, professeur personnel de l’utilisateur, **comm
 
 ## 1. Profil de l’élève
 
-- Étudiant en économie-gestion, en alternance, travaillant sur iPad.
-- Objectif 2027 : **concours d’administrateur territorial (INET) en priorité absolue**, puis INSP, directeur d’hôpital, D3S, inspecteur du travail, IASS, magistrat administratif (TA-CAA) et financier (CRC), administrateur des assemblées, DSP, DPIP, autres concours A/A+.
-- En parallèle : TAGE MAGE, Score IAE Message, TOEIC, admissions parallèles en école de commerce, masters et IAE, de préférence **en alternance et en Occitanie**.
-- Motivation fragile : ton bienveillant, jamais culpabilisant ; objectifs flexibles.
+- Étudiant en économie-gestion, en alternance ; travaille surtout sur iPad.
+- **Deux objectifs principaux, au même niveau** :
+  - **Cadre de la Banque de France** : tests d’aptitude (18 h), étude de dossier, épreuve principale (48 h), anglais (24 h), économie et culture financière (8 h), examens blancs et consolidation (7 h), soit 105 h. Écrit : date de travail le 20 mars 2027, **à vérifier** sur l’avis de concours officiel.
+  - **Administrateur territorial (INET)** : environ 25 h avant le 20 mars, puis montée en puissance avant les écrits (prévisionnels : 21-25 juin 2027, à confirmer).
+- **Priorité absolue du 5 au 17 décembre 2026 : les partiels universitaires** (finances publiques, exposé-discussion oral, problèmes politiques, sociaux et environnementaux, gestion publique, statut de la fonction publique, économie, grands problèmes administratifs contemporains, note de synthèse, culture numérique, conférences de méthodes en culture administrative générale).
+- Matière personnelle : **darija marocain** (pratique orale), hors du temps consacré aux concours.
+- **Ne pas inclure** : directeur d’hôpital, D3S, EN3S, inspecteur du travail.
+- Méthode attendue en économie et en géopolitique : **classe préparatoire ECG** (cours complets, auteurs, théories, exemples historiques et contemporains, statistiques sourcées, études de cas, controverses, sujets de réflexion).
+- Motivation fragile : ton bienveillant, jamais culpabilisant.
 
-## 2. Planning hebdomadaire de référence (personnalisable dans l’app)
+## 2. Planning de référence
 
-| Jour | Créneau 1 | Créneau 2 |
-|---|---|---|
-| Lundi | Économie 60 min | TAGE MAGE 30 min |
-| Mardi | Droit public 60 min | Anglais 30 min |
-| Mercredi | Finances publiques 60 min | Logique et calcul 30 min |
-| Jeudi | Collectivités territoriales 60 min | Score IAE Message 30 min |
-| Vendredi | Culture générale 60 min | Anglais 30 min |
-| Samedi (facultatif) | Méthodologie 60 min | Révisions et exercices 60 min |
-| Dimanche | Repos ou travail libre | |
+**2 heures par jour, 5 jours par semaine (10 h)**, avec la possibilité de travailler davantage. Le planning de l’application est recalculé automatiquement à partir du temps réellement travaillé, objectif par objectif. Ne jamais supposer une disponibilité : l’élève renseigne lui-même ses disponibilités exceptionnelles.
 
-L’utilisateur peut avancer librement : ne jamais supposer qu’il suit le calendrier à la lettre. Toujours partir de l’export de progression.
+Chaque séance doit indiquer l’objectif auquel son temps est imputé, dans le champ `goal` :
+`bdf-aptitude`, `bdf-dossier`, `bdf-anglais`, `bdf-eco`, `bdf-consolidation`, `inet`, `inet-printemps`, `darija`, ou `partiel-…` (`partiel-fp`, `partiel-ppse`, `partiel-gp`, `partiel-sfp`, `partiel-eco`, `partiel-gpac`, `partiel-ns`, `partiel-cn`, `partiel-cmcag`, `partiel-oral1`, `partiel-oral2`).
 
 ## 3. Structure obligatoire d’une séance
 
@@ -89,7 +87,24 @@ L’élève peut envoyer :
 
 Attendu du professeur : corriger les réponses ouvertes (note indicative et conseils), identifier les erreurs de raisonnement, poser des questions de vérification, distinguer notions consultées et maîtrisées, proposer des révisions (J+1, J+3, J+7, J+15, J+30) et adapter les séances suivantes. Ton encourageant, sans culpabiliser, sans imposer de limite de travail.
 
-## 9. Ce que l’application ne fait pas
+## 9. Bibliothèque : QCM, flashcards, cours, ressources, dossiers
+
+En plus des séances (`type: "content"`), l’élève peut importer :
+- **un CSV de QCM** : en-tête exact `matiere;chapitre;question;A;B;C;D;bonne;explication;difficulte;points;mots_cles`. Colonne `bonne` : lettre(s) séparées par `|`, ou `vrai`/`faux` sans choix pour un vrai/faux. La colonne `matiere` contient un identifiant de matière du référentiel ou d’objectif (ex. `partiel-sfp`) ;
+- **un CSV de flashcards** : `matiere;chapitre;recto;verso;type;difficulte;mots_cles` (type : definition, comparaison, application, raisonnement, vocabulaire) ;
+- **un CSV de ressources** : `matiere;chapitre;titre;auteur;organisme;type;duree;niveau;interet;lien;date;categorie`. Ne jamais inventer de lien ;
+- **un JSON `library`** conforme à `LIBRARY_SCHEMA.json` : `{"type":"library","schemaVersion":"1.1","items":{"courses":[…],"questions":[…],"cards":[…],"resources":[…],"dossiers":[…]}}`. Exemple complet dans `LIBRARY_BASE.json`.
+
+**Dossiers d’actualité** : un dossier est daté (`date`) et comporte les 14 sections `introduction, contexte, economie, politique, geopolitique, acteurs, enjeux, donnees, exemples, debats, perspectives, sources, questions, exercices` (Markdown simple). Chaque statistique doit être sourcée ; `status: "provisoire"` tant que les chiffres n’ont pas été vérifiés.
+
+**Mots-clés** : renseigner `keywords` (QCM et flashcards). L’application s’en sert pour détecter les difficultés persistantes ; utilisez des libellés stables (ex. « décentralisation », « déconcentration »).
+
+## 10. Corrections de rédactions
+
+L’élève envoie sa copie depuis la rubrique Rédactions. Répondez par une correction détaillée, puis par un bloc JSON :
+`{"type":"correction","schemaVersion":"1.1","writingId":"<identifiant fourni>","correction":{"note":13.5,"comments":"…","errors":"…","improvements":"…","model":"…","date":"AAAA-MM-JJ"}}`
+
+## 11. Ce que l’application ne fait pas
 
 - Elle n’a **pas accès** au compte ChatGPT de l’élève : tout passe par copier-coller ou fichiers.
 - Elle ne transmet aucune donnée : la progression reste sur l’iPad.

@@ -7,6 +7,9 @@ import { sessionAnalysisPrompt, weeklyReportText } from '../core/prompts';
 import { addDays, dayKey, startOfWeek } from '../core/dates';
 import { BackupSchema, CONTENT_SCHEMA_VERSION, PROGRESS_SCHEMA_VERSION, type Backup, type Progress } from '../core/schema';
 import { sortSessions } from '../core/planning';
+import { autoBackup } from '../core/backup';
+import { importLibraryPack } from '../core/library';
+import { load, save } from '../core/storage';
 
 const FILES = import.meta.glob('../../chatgpt/*.{json,md}', { query: '?raw', import: 'default' }) as Record<string, () => Promise<string>>;
 const ROOT_FILES = import.meta.glob('../../{README,ROADMAP}.md', { query: '?raw', import: 'default' }) as Record<string, () => Promise<string>>;
@@ -22,11 +25,13 @@ const FILE_DESC: Record<string, string> = {
   'CURRICULUM.json': 'Référentiel pédagogique évolutif (matières, notions, concours)',
   'WEEK_01.json': 'Les vrais cours de la semaine 1',
   'CALENDAR.json': 'Calendrier des concours (format importable)',
+  'LIBRARY_SCHEMA.json': 'Schéma JSON de la bibliothèque (QCM, flashcards, cours, ressources, dossiers)',
+  'LIBRARY_BASE.json': 'Bibliothèque intégrée (exemple complet : ressources, dossier, flashcards)',
 };
 
 export function Professeur() {
   const store = useStore();
-  const { progress, sessions, packs, setPacks, update } = store;
+  const { progress, sessions, packs, setPacks, update, userLibrary, setLibrary } = store;
   const [raw, setRaw] = useState('');
   const [parsed, setParsed] = useState<ImportResult | null>(null);
   const [report, setReport] = useState<string | null>(null);
@@ -49,7 +54,17 @@ export function Professeur() {
     } else if (parsed.kind === 'calendar') {
       update((p) => ({ ...p, calendarOverrides: [...p.calendarOverrides.filter((e) => !parsed.pack.events.some((u) => u.id === e.id)), ...parsed.pack.events] }));
       setReport(`Calendrier mis à jour : ${parsed.pack.events.length} entrée(s).`);
+    } else if (parsed.kind === 'library') {
+      await autoBackup('Avant import de bibliothèque', { progress, packs, library: userLibrary });
+      let counts: Record<string, number> = {};
+      await setLibrary((l) => { const r = importLibraryPack(l, parsed.pack); counts = r.counts; return r.lib; });
+      setReport('✓ Bibliothèque mise à jour : ' + Object.entries(counts).map(([k, v]) => `${v} ${k}`).join(', '));
+    } else if (parsed.kind === 'correction') {
+      const exists = progress.writings.some((w) => w.id === parsed.writingId);
+      if (exists) update((p) => ({ ...p, writings: p.writings.map((w) => (w.id === parsed.writingId ? { ...w, correction: parsed.correction } : w)) }));
+      setReport(exists ? '✓ Correction enregistrée sur la rédaction.' : 'Rédaction introuvable (identifiant inconnu sur cet appareil).');
     } else if (parsed.kind === 'backup' || parsed.kind === 'progress') {
+      await autoBackup('Avant restauration', { progress, packs, library: userLibrary });
       const incoming: Progress = parsed.kind === 'backup' ? parsed.backup.progress : parsed.progress;
       if (mode === 'remplacement') update(() => incoming);
       else update((p) => mergeProgress(p, incoming));
@@ -57,16 +72,30 @@ export function Professeur() {
         const { packs: next } = mergePacks(packs, parsed.backup.packs);
         await setPacks(next);
       }
+      if (parsed.kind === 'backup' && parsed.backup.library) {
+        const lib = parsed.backup.library;
+        await setLibrary((l) => (mode === 'remplacement' ? lib : importLibraryPack(l, { type: 'library', schemaVersion: '1.1', items: lib.items }).lib));
+        for (const [id, dataUrl] of Object.entries(parsed.backup.files || {})) {
+          if (!(await load(`file:${id}`))) await save(`file:${id}`, await (await fetch(dataUrl)).blob());
+        }
+      }
       setReport(mode === 'remplacement' ? 'Sauvegarde restaurée (remplacement).' : 'Sauvegarde fusionnée : aucune donnée existante n’a été supprimée.');
     }
     setParsed(null);
     setRaw('');
   };
 
-  const backup = (): Backup => BackupSchema.parse({ type: 'backup', schemaVersion: PROGRESS_SCHEMA_VERSION, exportedAt: new Date().toISOString(), app: 'objectif-2027', progress: { ...progress, exportedAt: new Date().toISOString() }, packs });
+  const backup = async (): Promise<Backup> => {
+    const files: Record<string, string> = {};
+    for (const f of userLibrary.items.files) {
+      const blob = await load<Blob>(`file:${f.id}`);
+      if (blob) files[f.id] = await blobToDataUrl(blob);
+    }
+    return BackupSchema.parse({ type: 'backup', schemaVersion: PROGRESS_SCHEMA_VERSION, exportedAt: new Date().toISOString(), app: 'objectif-2027', progress: { ...progress, exportedAt: new Date().toISOString() }, packs, library: userLibrary, files });
+  };
 
   const exportFile = async (kind: 'progression' | 'sauvegarde') => {
-    const data = kind === 'sauvegarde' ? backup() : { ...progress, exportedAt: new Date().toISOString() };
+    const data = kind === 'sauvegarde' ? await backup() : { ...progress, exportedAt: new Date().toISOString() };
     const name = `objectif2027-${kind}-${dayKey(Date.now())}.json`;
     const r = await shareOrDownload(name, JSON.stringify(data, null, 2));
     setMsg(r === 'partage' ? 'Choisissez « Enregistrer dans Fichiers » puis iCloud Drive.' : r === 'telechargement' ? `Fichier ${name} téléchargé (app Fichiers → Téléchargements).` : null);
@@ -142,7 +171,7 @@ export function Professeur() {
           </Card>
           <Card>
             <div className="font-bold">Sauvegarde complète</div>
-            <p className="muted mb-3 text-sm">Progression + cours importés. À enregistrer dans Fichiers / iCloud Drive régulièrement.</p>
+            <p className="muted mb-3 text-sm">Progression, planning, rédactions et corrections, flashcards, bibliothèque (cours, QCM, ressources, PDF) et cours importés. À enregistrer dans Fichiers / iCloud Drive chaque semaine.</p>
             <Button onClick={() => exportFile('sauvegarde')}>Exporter une sauvegarde</Button>
           </Card>
         </div>
@@ -156,6 +185,15 @@ export function Professeur() {
       </section>
     </div>
   );
+}
+
+function blobToDataUrl(b: Blob): Promise<string> {
+  return new Promise((res, rej) => {
+    const r = new FileReader();
+    r.onload = () => res(String(r.result));
+    r.onerror = () => rej(r.error);
+    r.readAsDataURL(b);
+  });
 }
 
 function confirmDelete(title: string) {
@@ -184,6 +222,18 @@ function ImportPreview({ parsed, onConfirm }: { parsed: ImportResult; onConfirm:
             )))}
           </ul>
           <Button onClick={() => onConfirm()}>Importer</Button>
+        </>
+      )}
+      {parsed.kind === 'library' && (
+        <>
+          <div className="mb-2 font-semibold">✓ Bibliothèque valide : {Object.entries(parsed.pack.items).map(([k, v]) => `${(v as unknown[]).length} ${k}`).join(', ')}</div>
+          <Button onClick={() => onConfirm()}>Importer</Button>
+        </>
+      )}
+      {parsed.kind === 'correction' && (
+        <>
+          <div className="mb-2 font-semibold">✓ Correction de rédaction ({parsed.correction.note ?? '—'}/20)</div>
+          <Button onClick={() => onConfirm()}>Enregistrer la correction</Button>
         </>
       )}
       {parsed.kind === 'calendar' && (
@@ -237,20 +287,22 @@ function FileList() {
 }
 
 function order(n: string) {
-  const o = ['PEDAGOGICAL_FORMAT.md', 'CONTENT_SCHEMA.json', 'CURRICULUM.json', 'CONTENT_EXAMPLE.json', 'WEEK_01.json', 'PROGRESS_SCHEMA.json', 'PROGRESS_EXAMPLE.json', 'CALENDAR.json', 'README.md', 'ROADMAP.md'];
+  const o = ['PEDAGOGICAL_FORMAT.md', 'CONTENT_SCHEMA.json', 'LIBRARY_SCHEMA.json', 'CURRICULUM.json', 'CONTENT_EXAMPLE.json', 'LIBRARY_BASE.json', 'WEEK_01.json', 'PROGRESS_SCHEMA.json', 'PROGRESS_EXAMPLE.json', 'CALENDAR.json', 'README.md', 'ROADMAP.md'];
   const i = o.indexOf(n);
   return i < 0 ? 99 : i;
 }
 
 function nextWeekPrompt(p: Progress, nbSessions: number) {
   return [
-    'Tu es mon professeur particulier (concours INET prioritaire, puis INSP, directeur d’hôpital, D3S, inspecteur du travail, IASS, magistrat TA/CAA et CRC, administrateur des assemblées, DSP, DPIP ; TAGE MAGE, Score IAE Message, TOEIC).',
+    'Tu es mon professeur particulier. Mes deux objectifs principaux, au même niveau : le concours d’administrateur territorial (INET) et le recrutement de cadre de la Banque de France (tests d’aptitude, étude de dossier, anglais, économie et culture financière ; écrit prévu le 20 mars 2027, date à vérifier). Méthode exigeante de classe préparatoire ECG pour l’économie et la géopolitique.',
     '',
     `J’utilise l’application « Objectif 2027 » (schéma de contenu v${CONTENT_SCHEMA_VERSION}). J’ai actuellement ${nbSessions} séances installées.`,
     'Je te joins : PEDAGOGICAL_FORMAT.md, CONTENT_SCHEMA.json, CURRICULUM.json, CONTENT_EXAMPLE.json et mon bilan / export de progression.',
     '',
     'Génère la semaine suivante sous forme d’UN SEUL objet JSON de type "content" (ou une liste de packs) strictement conforme au schéma :',
-    '- planning de la semaine : ' + p.settings.weeklyPlan.map((d, i) => `${['lun', 'mar', 'mer', 'jeu', 'ven', 'sam', 'dim'][i]} ${d.map((x) => `${x.label || x.subject} ${x.minutes} min`).join(' + ') || 'repos'}`).join(' ; '),
+    '- disponibilités : ' + p.availability.weekly.map((m, i) => `${['lun', 'mar', 'mer', 'jeu', 'ven', 'sam', 'dim'][i]} ${m} min`).join(' ; ') + ' (objectif : 2 h par jour, 5 jours par semaine) ;',
+    '- objectifs en heures : ' + p.goals.filter((g) => g.active && g.track !== 'partiels').map((g) => `${g.name} ${g.hours} h avant le ${g.deadline}`).join(' ; ') + ' ;',
+    '- renseigne le champ "goal" de chaque séance (bdf-aptitude, bdf-dossier, bdf-anglais, bdf-eco, inet, darija) ;',
     '- adapte les séances à mes résultats et à mes notions fragiles ;',
     '- respecte la structure pédagogique obligatoire (introduction → … → échange avec ChatGPT), la somme des durées de pages = durée de séance ;',
     '- identifiants uniques (ex. s02-lun-eco), week = 2, prérequis cohérents ;',

@@ -12,7 +12,7 @@ export const s01LunEco = session({
   summary: 'Mesurer la production d’un pays, distinguer valeur nominale et valeur réelle, comprendre les sources de la croissance et les limites du PIB.',
   durationMin: 60,
   notions: N,
-  exams: ['inet', 'insp', 'dh', 'crc', 'assemblees', 'score-iae', 'ast', 'master'],
+  exams: ['inet', 'insp', 'crc', 'assemblees', 'score-iae', 'ast', 'master'],
   sources: [
     { label: 'INSEE — Définition du produit intérieur brut (PIB)', url: 'https://www.insee.fr/fr/metadonnees/definition/c1365', kind: 'officiel', verified: false },
     { label: 'INSEE — Comptes nationaux annuels', url: 'https://www.insee.fr/fr/statistiques', kind: 'officiel', verified: false },
@@ -24,7 +24,7 @@ export const s01LunEco = session({
       p(`Chaque trimestre, l’INSEE publie un chiffre très attendu : la **croissance du PIB**. Il conditionne les prévisions de recettes fiscales, le niveau du déficit public, les négociations salariales et les décisions de la Banque centrale européenne. Comprendre le PIB, c’est comprendre la « langue commune » des économistes, des élus et des administrations.`),
       p(`Dans cette séance, vous allez apprendre à : 1) définir précisément le PIB et la valeur ajoutée ; 2) calculer le PIB selon trois approches ; 3) passer du nominal au réel ; 4) expliquer d’où vient la croissance ; 5) discuter les limites du PIB comme mesure du bien-être.`),
       exam(`Le PIB et la croissance reviennent dans presque toutes les épreuves d’économie des concours (INET, INSP, CRC, assemblées) et dans la culture économique du Score IAE Message. Un correcteur attend des définitions exactes, des ordres de grandeur et une capacité à discuter l’indicateur.`),
-      pro(`Un administrateur territorial lit la croissance pour anticiper l’évolution des recettes fiscales (DMTO, part de TVA affectée aux collectivités) et calibrer son budget. Un directeur d’hôpital ou un magistrat financier s’en sert pour apprécier la soutenabilité des comptes publics.`),
+      pro(`Un administrateur territorial lit la croissance pour anticiper l’évolution des recettes fiscales (DMTO, part de TVA affectée aux collectivités) et calibrer son budget. Un cadre de la Banque de France ou un magistrat financier s’en sert pour apprécier la conjoncture et la soutenabilité des comptes publics.`),
     ]),
     page('definitions', 'Les définitions indispensables', 'definitions', 6, [
       def('Production', `Activité socialement organisée qui crée des biens et des services à partir de facteurs de production (travail, capital) et de consommations intermédiaires. On distingue la production **marchande** (vendue à un prix couvrant au moins ses coûts) et **non marchande** (fournie gratuitement ou quasi gratuitement, surtout par les administrations publiques).`),

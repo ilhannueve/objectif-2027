@@ -84,6 +84,10 @@
                 "type": "string",
                 "description": "Parcours spécifique : tage-mage, iae-message, toeic…"
               },
+              "goal": {
+                "type": "string",
+                "description": "Objectif de planification auquel le temps est imputé (ex. inet, bdf-dossier, partiel-fp, darija)"
+              },
               "prerequisites": {
                 "type": "array",
                 "items": {
@@ -771,6 +775,56 @@
                               "type",
                               "thesis",
                               "arguments"
+                            ],
+                            "additionalProperties": false
+                          },
+                          {
+                            "type": "object",
+                            "properties": {
+                              "type": {
+                                "type": "string",
+                                "const": "dialogue"
+                              },
+                              "title": {
+                                "type": "string"
+                              },
+                              "lang": {
+                                "type": "string",
+                                "default": "ar-MA",
+                                "description": "Langue pour la synthèse vocale"
+                              },
+                              "lines": {
+                                "type": "array",
+                                "items": {
+                                  "type": "object",
+                                  "properties": {
+                                    "speaker": {
+                                      "type": "string"
+                                    },
+                                    "ar": {
+                                      "type": "string"
+                                    },
+                                    "latin": {
+                                      "type": "string",
+                                      "minLength": 1
+                                    },
+                                    "fr": {
+                                      "type": "string",
+                                      "minLength": 1
+                                    }
+                                  },
+                                  "required": [
+                                    "latin",
+                                    "fr"
+                                  ],
+                                  "additionalProperties": false
+                                },
+                                "minItems": 1
+                              }
+                            },
+                            "required": [
+                              "type",
+                              "lines"
                             ],
                             "additionalProperties": false
                           },

@@ -8,6 +8,9 @@ import {
   CalendarPackSchema,
   ContentPackSchema,
   ProgressSchema,
+  LibraryPackSchema,
+  CorrectionPackSchema,
+  type LibraryPack,
   formatZodError,
   type Backup,
   type CalendarEvent,
@@ -22,6 +25,8 @@ export type ImportResult =
   | { kind: 'calendar'; pack: CalendarPack }
   | { kind: 'backup'; backup: Backup }
   | { kind: 'progress'; progress: Progress }
+  | { kind: 'library'; pack: LibraryPack }
+  | { kind: 'correction'; writingId: string; correction: import('./schema').Correction }
   | { kind: 'error'; message: string };
 
 export function parseImport(raw: string): ImportResult {
@@ -50,6 +55,8 @@ export function parseImport(raw: string): ImportResult {
     ['calendar', CalendarPackSchema],
     ['backup', BackupSchema],
     ['progress', ProgressSchema],
+    ['library', LibraryPackSchema],
+    ['correction', CorrectionPackSchema],
   ];
   for (const [name, schema] of schemas) {
     if (t === name) {
@@ -57,10 +64,12 @@ export function parseImport(raw: string): ImportResult {
       if (!r.success) return { kind: 'error', message: `Fichier « ${name} » invalide :\n${formatZodError(r.error)}` };
       if (name === 'calendar') return { kind: 'calendar', pack: r.data };
       if (name === 'backup') return { kind: 'backup', backup: r.data };
+      if (name === 'library') return { kind: 'library', pack: r.data };
+      if (name === 'correction') return { kind: 'correction', writingId: r.data.writingId, correction: r.data.correction };
       return { kind: 'progress', progress: r.data };
     }
   }
-  return { kind: 'error', message: 'Type de fichier non reconnu : le champ "type" doit valoir "content", "calendar", "backup" ou "progress".' };
+  return { kind: 'error', message: 'Type de fichier non reconnu : le champ "type" doit valoir "content", "library", "calendar", "correction", "backup" ou "progress".' };
 }
 
 export function stripCodeFence(raw: string): string {

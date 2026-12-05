@@ -27,6 +27,7 @@ export const juris = (name: string, principle: string, verified = true): Block =
 export const figure = (label: string, value: string, source: string, year?: string, verified = false): Block => ({ type: 'keyfigure', label, value, source, verified, ...(year ? { year } : {}) });
 export const arg = (thesis: string, args: string[], examples: string[] = []): Block => ({ type: 'argument', thesis, arguments: args, examples });
 export const gpt = (prompt: string): Block => ({ type: 'chatgpt', prompt });
+export const dialogue = (lines: { speaker?: string; ar?: string; latin: string; fr: string }[], title?: string): Block => ({ type: 'dialogue', lang: 'ar-MA', lines, ...(title ? { title } : {}) });
 
 const base = { notions: [] as string[], difficulty: 2, points: 1 };
 export const X = {

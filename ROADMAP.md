@@ -1,29 +1,45 @@
 # Feuille de route — Objectif 2027
 
-## Version 0.1 (novembre 2026) — livrée
+## v0.2 (5 décembre 2026) — livrée
 
-- [x] Phase 1 — Architecture PWA (React, TypeScript, Vite, Tailwind), navigation iPad portrait/paysage, tableau de bord, lecteur de cours page par page, mode clair/sombre, taille de texte.
-- [x] Phase 2 — Exercices interactifs (8 types + examens blancs), chronomètres (page, séance, matière, jour, semaine, mois, total ; pause en arrière-plan ; correction manuelle), progression et niveaux de maîtrise, révisions espacées, planning dynamique, sauvegardes automatiques (IndexedDB).
-- [x] Phase 3 — Import/export JSON (cours, calendrier, progression, sauvegarde complète), « Demander à mon professeur », « Faire analyser ma séance », bilans, calendrier des concours.
-- [x] Phase 4 — 12 séances complètes de la semaine 1 (105 pages, 166 exercices, 9 h 30).
-- [x] Phase 5 — Hors connexion (service worker), 29 tests unitaires, scénario de bout en bout, configuration Cloudflare Pages.
+Les 15 phases du cahier des charges intégral, en première version fonctionnelle :
 
-## Limites connues de la v0.1
+- [x] 1. Examen du projet existant et préservation des données (migration v0.1 → v0.2 testée, sauvegarde automatique préalable)
+- [x] 2. Architecture et design (navigation latérale groupée, onglets sur iPad portrait et iPhone)
+- [x] 3. Tableau de bord (partiels en tête, puis INET et Banque de France côte à côte ; sections masquables)
+- [x] 4. Calendrier des partiels (11 épreuves, horaires manquants modifiables)
+- [x] 5. Planning dynamique de 2 h par jour (objectifs, échéances, report, avance, charge irréaliste, trois vues)
+- [x] 6. Chronomètre imputé à un objectif et à un type d’activité
+- [x] 7. Matières, chapitres, sous-chapitres, cours, fiches, PDF
+- [x] 8. QCM aléatoires avec points, flashcards à répétition espacée
+- [x] 9. Identification des lacunes (règles explicites, sans IA)
+- [x] 10. Préparations INET et Banque de France (pages dédiées, blocs horaires)
+- [x] 11. Tests d’aptitude générés, méthode d’étude de dossier, anglais
+- [x] 12. Géopolitique (structure), économie, dossiers d’actualité
+- [x] 13. Darija marocain (2 leçons orales)
+- [x] 14. Calendrier des concours modifiable, ressources officielles
+- [x] 15. Sauvegarde, sécurité, 55 tests unitaires et scénario de bout en bout (20 vérifications)
 
-- Les **exercices d’écoute TOEIC** (Listening) ne disposent pas encore d’audio : prévoir des scripts lus par la synthèse vocale de l’iPad (Web Speech API, gratuite) ou des liens vers les ressources officielles.
-- Les **graphiques à compléter** ne sont pas encore un type d’exercice dédié (contournement : QCM ou calcul sur un graphique affiché).
-- Le chronomètre ne détecte pas l’inactivité **à l’intérieur** de l’application (seulement le passage en arrière-plan) ; une période sans interaction n’est pas déduite automatiquement. Correction manuelle possible dans Chronos.
-- Les dates du calendrier sont pour la plupart « non publiées » : à compléter par des mises à jour importables vérifiées.
-- Pas de synchronisation entre appareils (choix volontaire de la v1 : données uniquement sur l’iPad).
-- Safari peut purger les données d’un site non utilisé : exporter une sauvegarde chaque semaine.
+## À compléter (contenus)
 
-## Prochaines étapes proposées
+- **Partiels** : vos propres QCM et fiches, générés par ChatGPT à partir de vos cours (aucun syllabus universitaire n’est connu de l’application).
+- **Banque de France** : intégrer l’avis de concours officiel (épreuves, durées, barèmes, date réelle), les annales et exemples de tests officiels ; poursuivre la progression de l’étude de dossier (plan et rédaction, documents en anglais, examens blancs de 3 h).
+- **INET** : séances des matières encore vides (institutions politiques, fonction publique avancée, management public, politiques publiques, Union européenne).
+- **Géopolitique** : les chapitres sont structurés mais sans cours ; à produire selon la méthode ECG (cartes, chronologies, études de cas).
+- **Anglais** : articles de presse économique, traduction, compréhension orale (ressources gratuites à ajouter).
+- **Darija** : leçons famille, déplacements, expressions, conversations informelles.
 
-1. **Semaine 2 et suivantes** générées par ChatGPT à partir des résultats (aucune semaine pré-générée).
-2. Vérification des cours de la semaine 1 par ChatGPT (chiffres clés INSEE à actualiser, références juridiques à contrôler) puis passage en `status: "verifie"`.
-3. Exercice « graphique à compléter » (placer des points / lire une courbe).
-4. Lecture audio des textes anglais (synthèse vocale) pour s’entraîner au Listening.
-5. Simulations de métiers enrichies (journée type d’un DGS, d’un directeur d’hôpital, d’un inspecteur du travail).
-6. Annales et rapports de jury : fiches de synthèse par concours (après lecture des sources officielles).
-7. Rappels d’échéances : export `.ics` des dates du calendrier vers l’app Calendrier de l’iPad.
-8. Statistiques avancées : courbe d’oubli personnelle, heures par concours visé.
+## Limites connues
+
+- Pas d’audio intégré : la lecture du darija passe par la voix arabe de l’appareil (prononciation de l’arabe standard, donc approximative pour le darija).
+- Pas de cartes géographiques interactives (prévoir des images ou des PDF dans la bibliothèque).
+- Les rappels d’échéance s’affichent dans l’application, sans notification système.
+- Le chronomètre ne détecte pas l’inactivité à l’intérieur de l’application. Correction possible dans Chronos.
+- Les données ne sont pas synchronisées entre appareils : passez par une sauvegarde puis une restauration.
+
+## Pistes
+
+1. Export `.ics` des échéances vers l’app Calendrier.
+2. Exercices « graphique à compléter » pour l’étude de dossier.
+3. Notes de cours personnelles attachées à chaque page.
+4. Statistiques de rédaction (évolution des notes sur 20 par type d’épreuve).

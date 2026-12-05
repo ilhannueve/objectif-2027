@@ -8,7 +8,9 @@ import { GROUPS, groupOf, subjectName } from '../core/subjects';
 import { weeklyReportText } from '../core/prompts';
 import { copyText } from '../core/io';
 import { uid } from '../core/uid';
-import type { TimeEntry } from '../core/schema';
+import type { TimeEntry, Activity } from '../core/schema';
+import { ACTIVITY_LABELS, goalOfEntry } from '../core/goals';
+import { GoalSelect } from '../components/GoalSelect';
 
 export function Chronos() {
   const { progress, sessions, now, timer, timerStart, update } = useStore();
@@ -16,12 +18,20 @@ export function Chronos() {
   const b = periodBounds(now);
   const [period, setPeriod] = useState<'today' | 'week' | 'month' | 'all'>('week');
   const [freeSubject, setFreeSubject] = useState('revision');
+  const [freeGoal, setFreeGoal] = useState<string | null>(null);
+  const [freeActivity, setFreeActivity] = useState<Activity>('revision');
   const [editing, setEditing] = useState<TimeEntry | null>(null);
   const [toast, setToast] = useState('');
   const range = period === 'all' ? {} : b[period];
   const bySubj = secondsBySubject(progress.timeEntries, range);
   const total = (f: { from?: number; to?: number }) => sumSeconds(progress.timeEntries, f) + (timer.status === 'en-cours' && (!f.from || (timer.segmentStart ?? 0) >= f.from) ? live : 0);
 
+  const rr = range as { from?: number; to?: number };
+  const inRange = (e: TimeEntry) => rr.from === undefined || (e.start >= rr.from && e.start < (rr.to ?? Infinity));
+  const sessionsById = useMemo(() => new Map(sessions.map((x) => [x.id, x])), [sessions]);
+  const goalTotals = new Map<string, number>();
+  for (const e of progress.timeEntries) if (inRange(e)) { const g = goalOfEntry(e, sessionsById); if (g) goalTotals.set(g, (goalTotals.get(g) || 0) + e.seconds); }
+  const byGoalRows = [...goalTotals.entries()].sort((a, b) => b[1] - a[1]).map(([g, v]) => { const goal = progress.goals.find((x) => x.id === g); return { label: goal?.name || g, value: v, color: goal?.color || '#64748b', sub: formatDuration(v) }; });
   const perSession = useMemo(
     () =>
       sessions
@@ -58,10 +68,14 @@ export function Chronos() {
         <div className="mb-2 font-bold">⏱️ Travail libre</div>
         <p className="muted mb-3 text-sm">Pour compter un travail hors séance (lecture, annales, fiches…).</p>
         <div className="flex flex-wrap items-center gap-2">
-          <select className="input !w-auto" value={freeSubject} onChange={(e) => setFreeSubject(e.target.value)}>
+          <div className="w-64"><GoalSelect value={freeGoal} onChange={setFreeGoal} /></div>
+          <select className="input !w-auto" value={freeActivity} onChange={(e) => setFreeActivity(e.target.value as Activity)}>
+            {Object.entries(ACTIVITY_LABELS).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
+          </select>
+          <select className="input !w-auto" value={freeSubject} onChange={(e) => setFreeSubject(e.target.value)} aria-label="Matière">
             {GROUPS.map((g) => <option key={g.id} value={g.id}>{g.name}</option>)}
           </select>
-          <Button onClick={() => timerStart(null, null, freeSubject)} disabled={timer.status === 'en-cours' && timer.sessionId === null && timer.subject === freeSubject}>▶ Démarrer</Button>
+          <Button onClick={() => timerStart(null, null, freeSubject, freeGoal, freeActivity)} disabled={timer.status === 'en-cours' && timer.sessionId === null}>▶ Démarrer</Button>
           <Button variant="soft" onClick={() => setEditing({ id: uid('t'), start: Date.now() - 1800_000, end: Date.now(), seconds: 1800, sessionId: null, pageId: null, subject: freeSubject, manual: true })}>+ Ajouter du temps manuellement</Button>
         </div>
       </Card>
@@ -73,6 +87,20 @@ export function Chronos() {
             <HBars rows={Object.entries(bySubj).sort((a, b) => b[1] - a[1]).map(([k, v]) => ({ label: subjectName(k), value: v, color: groupOf(k).color, sub: formatDuration(v) }))} />
           ) : <div className="muted text-sm">Aucun temps enregistré sur cette période.</div>}
         </Card>
+      </section>
+
+      <section>
+        <SectionTitle>Par type d’activité et par objectif</SectionTitle>
+        <div className="grid gap-4 md:grid-cols-2">
+          <Card>
+            <HBars rows={(Object.keys(ACTIVITY_LABELS) as Activity[]).map((a) => ({ a, v: progress.timeEntries.filter((e) => inRange(e) && (e.activity || 'autre') === a).reduce((x, e) => x + e.seconds, 0) })).filter((x) => x.v > 0).map((x) => ({ label: ACTIVITY_LABELS[x.a], value: x.v, color: '#5189D5', sub: formatDuration(x.v) }))} />
+            {!progress.timeEntries.some(inRange) && <div className="muted text-sm">Aucun temps sur la période.</div>}
+          </Card>
+          <Card>
+            <HBars rows={byGoalRows} />
+            {!byGoalRows.length && <div className="muted text-sm">Aucun temps imputé à un objectif sur la période.</div>}
+          </Card>
+        </div>
       </section>
 
       <section>
@@ -155,6 +183,8 @@ function EntryEditor({ entry, onClose, onSave, onDelete }: { entry: TimeEntry; o
   const [minutes, setMinutes] = useState(Math.round(entry.seconds / 60));
   const [subject, setSubject] = useState(entry.subject || 'revision');
   const [note, setNote] = useState(entry.note || '');
+  const [goal, setGoal] = useState<string | null>(entry.goal ?? null);
+  const [activity, setActivity] = useState<Activity>(entry.activity || 'autre');
   const exists = progress.timeEntries.some((x) => x.id === entry.id);
   return (
     <Modal open onClose={onClose} title={exists ? 'Corriger une entrée de temps' : 'Ajouter du temps'}>
@@ -166,12 +196,14 @@ function EntryEditor({ entry, onClose, onSave, onDelete }: { entry: TimeEntry; o
             <select className="input mt-1" value={subject} onChange={(e) => setSubject(e.target.value)}>{GROUPS.map((g) => <option key={g.id} value={g.id}>{g.name}</option>)}</select>
           </label>
         )}
+        <label className="block text-sm font-semibold">Objectif<div className="mt-1"><GoalSelect value={goal} onChange={setGoal} /></div></label>
+        <label className="block text-sm font-semibold">Type d’activité<select className="input mt-1" value={activity} onChange={(e) => setActivity(e.target.value as Activity)}>{Object.entries(ACTIVITY_LABELS).map(([k, v]) => <option key={k} value={k}>{v}</option>)}</select></label>
         <label className="block text-sm font-semibold">Note<input className="input mt-1" value={note} onChange={(e) => setNote(e.target.value)} placeholder="Ex. : annales INET 2024" /></label>
         <p className="muted text-xs">Attention à ne pas saisir un temps déjà chronométré (double comptage).</p>
         <div className="flex flex-wrap gap-2">
           <Button onClick={() => {
             const s = new Date(start).getTime() || entry.start;
-            onSave({ ...entry, start: s, end: s + minutes * 60000, seconds: minutes * 60, subject: entry.sessionId ? entry.subject : subject, note: note || undefined, manual: entry.manual || exists });
+            onSave({ ...entry, start: s, end: s + minutes * 60000, seconds: minutes * 60, subject: entry.sessionId ? entry.subject : subject, note: note || undefined, manual: entry.manual || exists, goal, activity });
           }}>Enregistrer</Button>
           {exists && <Button variant="danger" onClick={() => onDelete(entry.id)}>Supprimer</Button>}
           <Button variant="ghost" onClick={onClose}>Annuler</Button>

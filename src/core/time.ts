@@ -2,7 +2,7 @@
  * Chronomètre global unique (un seul chronomètre actif → pas de double comptage)
  * et agrégations du temps de travail.
  */
-import type { TimeEntry } from './schema';
+import type { TimeEntry, Activity } from './schema';
 import { dayKey, startOfDay, startOfMonth, startOfWeek, addDays } from './dates';
 import { uid } from './uid';
 
@@ -14,6 +14,9 @@ export interface TimerState {
   segmentStart: number | null;
   /** secondes déjà enregistrées pour la séance en cours depuis son ouverture */
   status: 'arrete' | 'en-cours' | 'pause';
+  /** objectif de planification imputé (partiel, bloc Banque de France, INET…) */
+  goal?: string | null;
+  activity?: Activity;
 }
 
 export const idleTimer: TimerState = { sessionId: null, pageId: null, subject: null, segmentStart: null, status: 'arrete' };
@@ -45,6 +48,8 @@ export function closeSegment(t: TimerState, now: number): TimeEntry[] {
       pageId: t.pageId,
       subject: t.subject,
       manual: false,
+      goal: t.goal ?? null,
+      activity: t.activity ?? 'autre',
     });
     cur = segEnd;
   }

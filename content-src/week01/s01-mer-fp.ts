@@ -10,7 +10,7 @@ export const s01MerFp = session({
   summary: 'Le périmètre des administrations publiques, la structure des recettes et des dépenses, les différentes notions de solde et la dynamique de la dette.',
   durationMin: 60,
   notions: ['fp.apu', 'fp.recettes', 'fp.depenses', 'fp.deficit', 'fp.dette', 'fp.regles-ue', 'fp.lolf', 'fp.principes'],
-  exams: ['inet', 'insp', 'crc', 'assemblees', 'dh', 'd3s', 'attache', 'ira'],
+  exams: ['inet', 'insp', 'crc', 'assemblees', 'attache', 'ira'],
   prerequisites: [],
   sources: [
     { label: 'INSEE — Comptes de la Nation et comptes des administrations publiques', url: 'https://www.insee.fr/', kind: 'officiel', verified: false },

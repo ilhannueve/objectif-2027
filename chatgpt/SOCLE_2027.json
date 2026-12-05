@@ -1,0 +1,2706 @@
+{
+  "type": "content",
+  "schemaVersion": "1.0",
+  "packId": "socle-2027",
+  "title": "Socle 2027 — partiels, Banque de France, darija",
+  "version": 1,
+  "createdAt": "2026-12-05",
+  "author": "Claude (développement) — à vérifier et enrichir par ChatGPT",
+  "notes": "Contenus provisoires : références et chiffres à vérifier sur les sources officielles.",
+  "sessions": [
+    {
+      "id": "p-sfp-statut",
+      "week": 1,
+      "day": 5,
+      "order": 3,
+      "subject": "fonction-publique",
+      "title": "Statut de la fonction publique : l’essentiel pour le partiel",
+      "summary": "Les trois versants, le code général de la fonction publique, la carrière, les droits et les obligations des agents publics.",
+      "durationMin": 45,
+      "optional": true,
+      "goal": "partiel-sfp",
+      "prerequisites": [],
+      "notions": [
+        "fpub.versants",
+        "fpub.categories",
+        "fpub.contractuels",
+        "fpub.obligations",
+        "fpub.droits",
+        "fpub.recrutement",
+        "fpub.carriere"
+      ],
+      "exams": [
+        "partiels",
+        "inet"
+      ],
+      "status": "provisoire",
+      "version": 1,
+      "sources": [
+        {
+          "label": "Code général de la fonction publique (Légifrance)",
+          "url": "https://www.legifrance.gouv.fr/",
+          "kind": "officiel",
+          "verified": false
+        },
+        {
+          "label": "Portail de la fonction publique (DGAFP)",
+          "url": "https://www.fonction-publique.gouv.fr/",
+          "kind": "officiel",
+          "verified": false
+        },
+        {
+          "label": "Vie publique — fiches « Fonction publique »",
+          "url": "https://www.vie-publique.fr/fiches",
+          "kind": "institutionnel",
+          "verified": false
+        }
+      ],
+      "pages": [
+        {
+          "id": "intro",
+          "title": "Pourquoi un statut ?",
+          "kind": "intro",
+          "durationMin": 3,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "En France, la plupart des agents publics ne sont pas liés à leur employeur par un contrat, mais placés dans une **situation statutaire et réglementaire** : leurs droits et obligations sont fixés par la loi et le règlement, et peuvent être modifiés unilatéralement. Ce choix traduit une conception : protéger l’agent des pressions (politiques, économiques) pour garantir la **neutralité** et la **continuité** du service public."
+            },
+            {
+              "type": "callout",
+              "variant": "exam",
+              "text": "Ce cours est un socle général. Votre partiel porte sur **votre** cours : relisez-le en priorité et faites générer par ChatGPT des QCM à partir de vos propres notes (bouton « Faire créer des QCM » dans la page Partiels)."
+            },
+            {
+              "type": "callout",
+              "variant": "pro",
+              "text": "Comme futur cadre (administrateur territorial, cadre de la Banque de France), vous recruterez, évaluerez et encadrerez des agents : maîtriser leurs droits et obligations est indispensable."
+            }
+          ]
+        },
+        {
+          "id": "cadre",
+          "title": "Le cadre juridique et les trois versants",
+          "kind": "definitions",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "definition",
+              "term": "Fonctionnaire",
+              "text": "Agent nommé dans un emploi permanent et **titularisé** dans un grade de la hiérarchie administrative. Il est dans une situation statutaire et réglementaire, et non contractuelle.",
+              "notion": "fpub.versants"
+            },
+            {
+              "type": "definition",
+              "term": "Agent contractuel",
+              "text": "Agent public recruté par contrat (de droit public, le plus souvent). Son recrutement, longtemps dérogatoire, a été élargi par la loi de transformation de la fonction publique du 6 août 2019.",
+              "notion": "fpub.contractuels"
+            },
+            {
+              "type": "table",
+              "caption": "Les trois versants",
+              "headers": [
+                "Versant",
+                "Employeurs",
+                "Exemples"
+              ],
+              "rows": [
+                [
+                  "Fonction publique de l’État (FPE)",
+                  "Ministères, établissements publics de l’État",
+                  "Enseignants, policiers, agents des finances publiques"
+                ],
+                [
+                  "Fonction publique territoriale (FPT)",
+                  "Communes, départements, régions, EPCI",
+                  "Administrateurs et attachés territoriaux, agents techniques"
+                ],
+                [
+                  "Fonction publique hospitalière (FPH)",
+                  "Hôpitaux publics, établissements sociaux et médico-sociaux",
+                  "Infirmiers, aides-soignants, directeurs d’hôpital"
+                ]
+              ]
+            },
+            {
+              "type": "timeline",
+              "title": "Repères (dates à vérifier sur Légifrance)",
+              "events": [
+                {
+                  "date": "1946",
+                  "label": "Premier statut général des fonctionnaires"
+                },
+                {
+                  "date": "1983-1986",
+                  "label": "Statut général en quatre lois",
+                  "text": "Loi du 13 juillet 1983 (droits et obligations, dite « loi Le Pors »), puis lois de 1984 (État et territoriale) et de 1986 (hospitalière)."
+                },
+                {
+                  "date": "2016",
+                  "label": "Loi du 20 avril 2016",
+                  "text": "Déontologie et droits et obligations des fonctionnaires."
+                },
+                {
+                  "date": "2019",
+                  "label": "Loi du 6 août 2019",
+                  "text": "Transformation de la fonction publique (contractuels, dialogue social, mobilité)."
+                },
+                {
+                  "date": "2022",
+                  "label": "Code général de la fonction publique",
+                  "text": "Entré en vigueur le 1er mars 2022 : il regroupe les dispositions législatives du statut."
+                }
+              ]
+            },
+            {
+              "type": "keyfigure",
+              "label": "Effectif de la fonction publique",
+              "value": "environ 5,7 millions d’agents",
+              "year": "récent",
+              "source": "DGAFP, rapport annuel sur l’état de la fonction publique — vérifier le dernier chiffre",
+              "verified": false
+            }
+          ]
+        },
+        {
+          "id": "carriere",
+          "title": "Leçon : la carrière",
+          "kind": "lesson",
+          "durationMin": 9,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "definition",
+              "term": "Catégories hiérarchiques",
+              "text": "**A** : conception, direction, encadrement ; **B** : application, encadrement intermédiaire ; **C** : exécution.",
+              "notion": "fpub.categories"
+            },
+            {
+              "type": "definition",
+              "term": "Corps / cadre d’emplois",
+              "text": "Les fonctionnaires de l’État appartiennent à des **corps** ; ceux de la territoriale à des **cadres d’emplois**. Chaque corps ou cadre d’emplois a son statut particulier (recrutement, grades, échelons).",
+              "notion": "fpub.categories"
+            },
+            {
+              "type": "definition",
+              "term": "Séparation du grade et de l’emploi",
+              "text": "Le **grade** (titre qui donne vocation à occuper un emploi) appartient au fonctionnaire ; l’**emploi** est le poste occupé. La suppression d’un emploi ne fait pas perdre le grade : c’est une garantie essentielle de la fonction publique de carrière.",
+              "notion": "fpub.carriere"
+            },
+            {
+              "type": "flow",
+              "title": "Le déroulement de carrière",
+              "steps": [
+                {
+                  "label": "Concours",
+                  "text": "Externe, interne, 3e concours"
+                },
+                {
+                  "label": "Nomination stagiaire",
+                  "text": "Période de stage et de formation"
+                },
+                {
+                  "label": "Titularisation",
+                  "text": "Entrée dans le grade"
+                },
+                {
+                  "label": "Avancement",
+                  "text": "D’échelon (ancienneté) et de grade (choix, examen)"
+                },
+                {
+                  "label": "Mobilité",
+                  "text": "Détachement, mise à disposition, disponibilité"
+                }
+              ]
+            },
+            {
+              "type": "definition",
+              "term": "Principe d’égal accès",
+              "text": "Fondé sur l’article 6 de la DDHC (« tous les citoyens… sont également admissibles à toutes dignités, places et emplois publics, selon leur capacité, et sans autre distinction que celle de leurs vertus et de leurs talents »), il explique la règle du **concours**.",
+              "notion": "fpub.recrutement"
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "text": "Positions statutaires : activité, détachement, disponibilité, congé parental (et, selon les versants, position hors cadres). La territoriale connaît aussi la règle de la **« liste d’aptitude »** : le lauréat d’un concours doit trouver lui-même un poste auprès d’une collectivité."
+            }
+          ]
+        },
+        {
+          "id": "obligations",
+          "title": "Mécanismes : obligations et droits",
+          "kind": "mechanisms",
+          "durationMin": 10,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "mindmap",
+              "center": "Obligations de l’agent public",
+              "branches": [
+                {
+                  "label": "Neutralité et laïcité",
+                  "children": [
+                    "Pas de manifestation de ses opinions dans le service",
+                    "Égalité de traitement des usagers"
+                  ]
+                },
+                {
+                  "label": "Probité, intégrité, dignité",
+                  "children": [
+                    "Prévention des conflits d’intérêts (loi de 2016)",
+                    "Impartialité"
+                  ]
+                },
+                {
+                  "label": "Obéissance hiérarchique",
+                  "children": [
+                    "Sauf ordre manifestement illégal et de nature à compromettre gravement un intérêt public"
+                  ]
+                },
+                {
+                  "label": "Secret et discrétion",
+                  "children": [
+                    "Secret professionnel",
+                    "Discrétion professionnelle sur les faits connus dans le service"
+                  ]
+                },
+                {
+                  "label": "Réserve",
+                  "children": [
+                    "Mesure dans l’expression publique, appréciée au cas par cas par le juge"
+                  ]
+                },
+                {
+                  "label": "Service",
+                  "children": [
+                    "Exercer ses fonctions (cumul d’activités encadré)",
+                    "Assurer la continuité du service"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "table",
+              "caption": "Principaux droits",
+              "headers": [
+                "Droit",
+                "Contenu"
+              ],
+              "rows": [
+                [
+                  "Liberté d’opinion",
+                  "Aucune distinction selon les opinions politiques, syndicales, religieuses (mais neutralité dans le service)"
+                ],
+                [
+                  "Droit syndical et de grève",
+                  "Le droit de grève s’exerce dans le cadre des lois qui le réglementent (Préambule de 1946)"
+                ],
+                [
+                  "Protection fonctionnelle",
+                  "L’administration protège l’agent contre les attaques liées à ses fonctions"
+                ],
+                [
+                  "Rémunération",
+                  "Après service fait : traitement indiciaire, primes"
+                ],
+                [
+                  "Formation, participation",
+                  "Formation tout au long de la vie, instances de dialogue social"
+                ]
+              ]
+            },
+            {
+              "type": "case",
+              "name": "CE, Ass., 7 juillet 1950, Dehaene",
+              "principle": "En l’absence de loi d’ensemble, il appartient au Gouvernement (et aux chefs de service) de réglementer le droit de grève des agents publics pour éviter un usage abusif ou contraire à l’ordre public : conciliation entre droit de grève et continuité du service public.",
+              "verified": true
+            },
+            {
+              "type": "case",
+              "name": "CE, avis, 3 mai 2000, Mlle Marteaux",
+              "principle": "Le principe de laïcité fait obstacle à ce que les agents publics manifestent leurs croyances religieuses dans l’exercice de leurs fonctions : l’obligation de neutralité est stricte.",
+              "verified": true
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "text": "Ne confondez pas **secret professionnel** (protection des informations concernant les personnes, pénalement sanctionné) et **discrétion professionnelle** (faits et documents dont l’agent a connaissance dans le service)."
+            }
+          ]
+        },
+        {
+          "id": "exercices",
+          "title": "Exercices",
+          "kind": "exercises",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "sfp-m1",
+                "notions": [
+                  "fpub.obligations",
+                  "fpub.droits"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "match",
+                "pairs": [
+                  {
+                    "left": "Neutralité",
+                    "right": "Ne pas manifester ses opinions dans le service"
+                  },
+                  {
+                    "left": "Protection fonctionnelle",
+                    "right": "Défense de l’agent attaqué en raison de ses fonctions"
+                  },
+                  {
+                    "left": "Obéissance hiérarchique",
+                    "right": "Exécuter les ordres, sauf illégalité manifeste et grave"
+                  },
+                  {
+                    "left": "Discrétion professionnelle",
+                    "right": "Ne pas divulguer les faits connus dans le service"
+                  }
+                ],
+                "explanation": "Distinguez obligations (neutralité, obéissance, discrétion) et droits (protection fonctionnelle)."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "sfp-q1",
+                "notions": [
+                  "fpub.versants"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "mcq",
+                "question": "Combien de versants compte la fonction publique ?",
+                "options": [
+                  "Deux",
+                  "Trois",
+                  "Quatre",
+                  "Cinq"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "État, territoriale, hospitalière."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "sfp-q2",
+                "notions": [
+                  "fpub.carriere"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "La séparation du grade et de l’emploi signifie que :",
+                "options": [
+                  "Le fonctionnaire perd son grade si son poste est supprimé",
+                  "Le grade appartient au fonctionnaire, indépendamment de l’emploi occupé",
+                  "L’emploi est attribué à vie",
+                  "Les contractuels ont un grade"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "C’est une garantie de la fonction publique de carrière."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "sfp-q3",
+                "notions": [
+                  "fpub.obligations"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "Un agent peut refuser d’exécuter un ordre :",
+                "options": [
+                  "Jamais",
+                  "S’il le juge inopportun",
+                  "S’il est manifestement illégal et de nature à compromettre gravement un intérêt public",
+                  "Avec l’accord de son syndicat"
+                ],
+                "correct": [
+                  2
+                ],
+                "multiple": false,
+                "explanation": "Ce sont les deux conditions cumulatives posées par le statut."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "sfp-tf1",
+                "notions": [
+                  "fpub.contractuels"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "truefalse",
+                "statement": "Le fonctionnaire est lié à son administration par un contrat de travail.",
+                "answer": false,
+                "explanation": "Il est dans une situation statutaire et réglementaire."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "sfp-tf2",
+                "notions": [
+                  "fpub.droits"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "truefalse",
+                "statement": "Le droit de grève des agents publics est reconnu mais peut être encadré pour assurer la continuité du service public.",
+                "answer": true,
+                "explanation": "Préambule de 1946 et jurisprudence Dehaene (1950)."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "sfp-o1",
+                "notions": [
+                  "fpub.obligations"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "Question de réflexion (15 lignes) : « La neutralité de l’agent public est-elle compatible avec sa liberté d’opinion ? »",
+                "modelAnswer": "Distinguer la liberté d’opinion (garantie : aucune discrimination selon les opinions) et sa manifestation dans le service (interdite par la neutralité) ; hors service, l’obligation de réserve module l’expression selon le niveau hiérarchique ; exemples : avis Marteaux (2000), loi de 2016 ; conclusion : la neutralité protège à la fois l’usager (égalité) et l’agent.",
+                "expectedMinutes": 10
+              }
+            }
+          ]
+        },
+        {
+          "id": "synthese",
+          "title": "Synthèse et échange avec ChatGPT",
+          "kind": "synthesis",
+          "durationMin": 7,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Fonctionnaire = situation statutaire et réglementaire ; trois versants ; code général de la fonction publique (2022).",
+                "Carrière : concours, stage, titularisation, avancement ; séparation du grade et de l’emploi.",
+                "Obligations : neutralité, laïcité, probité, obéissance (sauf illégalité manifeste et grave), secret, discrétion, réserve.",
+                "Droits : opinion, syndicat, grève encadrée, protection fonctionnelle, rémunération après service fait.",
+                "Loi de 2019 : recours élargi aux contractuels."
+              ]
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "sfp-c1",
+                "notions": [
+                  "fpub.carriere"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Corps ou cadre d’emplois ?",
+                "back": "Corps : fonction publique de l’État et hospitalière ; cadre d’emplois : fonction publique territoriale."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "sfp-c2",
+                "notions": [
+                  "fpub.recrutement"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Fondement de l’égal accès aux emplois publics ?",
+                "back": "Article 6 de la DDHC ; il justifie le recrutement par concours."
+              }
+            },
+            {
+              "type": "chatgpt",
+              "prompt": "« Voici mon cours de statut de la fonction publique [coller]. Pose-moi 10 questions de partiel, corrige mes réponses, puis donne-moi les 5 notions qui tombent le plus souvent. »"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-ns-methode",
+      "week": 1,
+      "day": 5,
+      "order": 4,
+      "subject": "methodologie",
+      "title": "Note de synthèse : la méthode complète",
+      "summary": "Comprendre l’exercice, dépouiller un dossier, construire un plan, rédiger une note neutre et gérer son temps.",
+      "durationMin": 45,
+      "optional": true,
+      "goal": "partiel-ns",
+      "prerequisites": [],
+      "notions": [
+        "meth.note-synthese",
+        "meth.plan",
+        "meth.introduction",
+        "ed.lecture"
+      ],
+      "exams": [
+        "partiels",
+        "inet",
+        "bdf"
+      ],
+      "status": "provisoire",
+      "version": 1,
+      "sources": [
+        {
+          "label": "Rapports de jury des concours administratifs (sites officiels)",
+          "url": "https://inet.cnfpt.fr/",
+          "kind": "officiel",
+          "verified": false
+        }
+      ],
+      "pages": [
+        {
+          "id": "intro",
+          "title": "Ce qu’on attend d’une note de synthèse",
+          "kind": "intro",
+          "durationMin": 3,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "La note de synthèse consiste à rendre compte, de manière **objective, ordonnée et concise**, d’un dossier de documents, pour permettre à un décideur de comprendre rapidement une question. Elle ne contient **ni opinion personnelle, ni connaissance extérieure au dossier** (sauf consigne contraire)."
+            },
+            {
+              "type": "callout",
+              "variant": "exam",
+              "text": "Vérifiez dans votre cours les consignes propres à votre partiel (durée, nombre de pages, citation des documents). Elles priment sur les conseils généraux de cette séance."
+            },
+            {
+              "type": "callout",
+              "variant": "pro",
+              "text": "C’est l’écrit le plus proche du travail quotidien d’un cadre : informer sa hiérarchie avec rigueur. L’étude de dossier de la Banque de France mobilise les mêmes compétences."
+            }
+          ]
+        },
+        {
+          "id": "etapes",
+          "title": "Leçon : les cinq étapes",
+          "kind": "lesson",
+          "durationMin": 9,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                "**Lire le sujet et la commande** : qui est le destinataire ? Quelle question ? Quelle longueur ?",
+                "**Survoler le dossier** : sommaire, nature et date des documents, auteurs.",
+                "**Lire activement** chaque document en relevant les idées utiles au sujet (et seulement elles).",
+                "**Construire le plan** à partir d’un tableau de dépouillement : regrouper les idées par thème.",
+                "**Rédiger** : introduction, deux parties équilibrées, transitions, sans conclusion longue (selon les consignes)."
+              ]
+            },
+            {
+              "type": "table",
+              "caption": "Le tableau de dépouillement : une ligne par idée, une colonne par document",
+              "headers": [
+                "Idée",
+                "Doc 1",
+                "Doc 2",
+                "Doc 3",
+                "Doc 4"
+              ],
+              "rows": [
+                [
+                  "Constat du problème",
+                  "✓",
+                  "",
+                  "✓",
+                  ""
+                ],
+                [
+                  "Causes",
+                  "",
+                  "✓",
+                  "✓",
+                  ""
+                ],
+                [
+                  "Réponses publiques",
+                  "",
+                  "",
+                  "",
+                  "✓"
+                ],
+                [
+                  "Limites",
+                  "✓",
+                  "",
+                  "",
+                  "✓"
+                ]
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "text": "Répartition du temps indicative pour 3 heures : lecture et dépouillement 1 h 15 ; plan 20 à 30 min ; rédaction 1 h 15 ; relecture 10 min."
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "title": "Explications : le plan et l’introduction",
+          "kind": "explanation",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Le plan est en général en **deux parties et deux sous-parties**, avec des titres apparents et informatifs. Il doit répondre à la question posée et couvrir **tous les documents importants**."
+            },
+            {
+              "type": "example",
+              "title": "Plan type constat / réponses",
+              "text": "Sujet : « Les politiques locales de lutte contre la désertification médicale ». I. Un phénomène aux causes multiples qui fragilise l’accès aux soins (A. Constat ; B. Causes). II. Des réponses locales nombreuses mais aux effets limités (A. Leviers des collectivités ; B. Limites et pistes)."
+            },
+            {
+              "type": "definition",
+              "term": "Introduction",
+              "text": "Accroche liée au dossier, définition du sujet, contexte, problématique (souvent la question de la commande reformulée), annonce du plan.",
+              "notion": "meth.introduction"
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "text": "Erreurs fréquentes : paraphraser document par document ; donner son avis ; oublier un document essentiel ; dépasser la longueur imposée ; titres vagues (« Les avantages »)."
+            },
+            {
+              "type": "callout",
+              "variant": "method",
+              "text": "Citez les documents entre parenthèses (doc. 3) quand vos consignes le prévoient ; reformulez plutôt que de recopier ; un paragraphe = une idée."
+            }
+          ]
+        },
+        {
+          "id": "entrainement",
+          "title": "Entraînement : dépouiller un mini-dossier",
+          "kind": "exercises",
+          "durationMin": 15,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "callout",
+              "variant": "info",
+              "title": "Mini-dossier",
+              "text": "**Document 1 (fictif, à visée pédagogique)** — Une enquête réalisée dans un département rural indique que la moitié des médecins généralistes ont plus de 60 ans et que plusieurs communes n’ont plus de cabinet.\n\n**Document 2 (fictif)** — Selon une association d’élus, les jeunes médecins privilégient l’exercice collectif et la proximité de services (écoles, emploi du conjoint).\n\n**Document 3 (fictif)** — Une communauté de communes a ouvert une maison de santé pluriprofessionnelle ; trois médecins s’y sont installés en deux ans.\n\n**Document 4 (fictif)** — Un rapport souligne que les aides financières à l’installation ont des effets limités si l’environnement de vie n’est pas attractif."
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ns-m1",
+                "notions": [
+                  "meth.note-synthese"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "match",
+                "pairs": [
+                  {
+                    "left": "Vieillissement des médecins",
+                    "right": "Document 1"
+                  },
+                  {
+                    "left": "Attentes des jeunes médecins",
+                    "right": "Document 2"
+                  },
+                  {
+                    "left": "Maison de santé pluriprofessionnelle",
+                    "right": "Document 3"
+                  },
+                  {
+                    "left": "Limites des aides financières",
+                    "right": "Document 4"
+                  }
+                ],
+                "explanation": "C’est la première étape du dépouillement : associer chaque idée à sa source."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ns-q1",
+                "notions": [
+                  "meth.plan"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "Quel plan est le plus adapté à ce mini-dossier ?",
+                "options": [
+                  "I. Doc 1 et 2 ; II. Doc 3 et 4",
+                  "I. Un accès aux soins fragilisé par la démographie médicale et les attentes des praticiens ; II. Des réponses locales prometteuses mais insuffisantes seules",
+                  "I. Mon avis ; II. L’avis des élus",
+                  "I. Les médecins ; II. Les communes ; III. L’argent"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Plan thématique couvrant tous les documents, avec des titres informatifs ; A et C sont des plans document par document ou d’opinion."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ns-o1",
+                "notions": [
+                  "meth.note-synthese",
+                  "meth.introduction"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "open",
+                "kind": "note-synthese",
+                "prompt": "Rédigez l’introduction (8 à 10 lignes) d’une note destinée au président de la communauté de communes, à partir de ce mini-dossier.",
+                "guidance": "Accroche factuelle tirée du dossier, enjeu (accès aux soins), problématique, annonce du plan. Aucune donnée extérieure.",
+                "modelAnswer": "Exemple : « Dans plusieurs communes du territoire, aucun cabinet médical n’est plus ouvert, et la moitié des généralistes du département ont plus de 60 ans (doc. 1). Cette situation menace l’égal accès aux soins. Les collectivités, sans compétence directe en matière de santé, disposent pourtant de leviers (doc. 3). Quelles réponses locales permettent d’attirer durablement des médecins ? Après avoir analysé les causes de la désertification (I), la présente note examine les réponses engagées et leurs limites (II). »",
+                "expectedMinutes": 10
+              }
+            }
+          ]
+        },
+        {
+          "id": "synthese",
+          "title": "Synthèse et échange avec ChatGPT",
+          "kind": "synthesis",
+          "durationMin": 10,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Objectivité : ni opinion, ni connaissance extérieure.",
+                "Tableau de dépouillement → plan thématique en 2 × 2.",
+                "Introduction : accroche, définition, contexte, problématique, annonce.",
+                "Tous les documents essentiels sont exploités et cités.",
+                "Gestion du temps : environ 40 % lecture, 15 % plan, 40 % rédaction."
+              ]
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ns-c1",
+                "notions": [
+                  "meth.note-synthese"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Deux interdits de la note de synthèse ?",
+                "back": "Donner son opinion ; ajouter des connaissances extérieures au dossier (sauf consigne contraire)."
+              }
+            },
+            {
+              "type": "chatgpt",
+              "prompt": "« Voici un sujet de note de synthèse de mes annales et ma copie. Corrige-la selon les critères d’un jury : fidélité au dossier, plan, objectivité, expression. Donne une note indicative sur 20. »"
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "text": "Faites une note complète en conditions réelles dans Rédactions → « Note de synthèse » avec un temps imparti."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bdf-ed-01",
+      "week": 2,
+      "day": 1,
+      "order": 1,
+      "subject": "etude-dossier",
+      "title": "Étude de dossier (1) : lire, sélectionner et chiffrer",
+      "summary": "Première séance de la progression : comprendre la commande, lire vite, sélectionner les documents, maîtriser les calculs d’évolution et lire graphiques et tableaux.",
+      "durationMin": 60,
+      "optional": false,
+      "goal": "bdf-dossier",
+      "prerequisites": [],
+      "notions": [
+        "ed.epreuve",
+        "ed.lecture",
+        "ed.tableaux",
+        "ed.graphiques",
+        "ed.statistiques",
+        "ed.comparaison"
+      ],
+      "exams": [
+        "bdf",
+        "inet"
+      ],
+      "status": "provisoire",
+      "version": 1,
+      "sources": [
+        {
+          "label": "Recrutement de la Banque de France — descriptif officiel des épreuves (à consulter)",
+          "url": "https://www.recrutement.banque-france.fr/",
+          "kind": "officiel",
+          "verified": false
+        },
+        {
+          "label": "INSEE — définitions (indice, taux de croissance annuel moyen)",
+          "url": "https://www.insee.fr/fr/accueil",
+          "kind": "officiel",
+          "verified": false
+        }
+      ],
+      "pages": [
+        {
+          "id": "intro",
+          "title": "Une épreuve de cadre",
+          "kind": "intro",
+          "durationMin": 3,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "L’étude de dossier évalue la capacité à **traiter rapidement une information abondante** (textes, tableaux, graphiques, parfois en anglais), à en extraire l’essentiel et à produire une **réponse structurée et argumentée** pour un décideur. C’est le cœur du métier de cadre dans une banque centrale."
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "Modalités à vérifier",
+              "text": "Les modalités exactes (durée, nature de la production, place de l’anglais, barème) doivent être vérifiées dans l’avis de concours officiel. D’après une source de préparation, des documents peuvent être rédigés en anglais. Cette progression prépare aux compétences communes à toutes les études de dossier."
+            },
+            {
+              "type": "callout",
+              "variant": "pro",
+              "text": "À la Banque de France comme en collectivité, on vous demandera des notes d’analyse à partir de statistiques et de rapports : savoir chiffrer juste et synthétiser vite est un atout professionnel durable."
+            }
+          ]
+        },
+        {
+          "id": "lecture",
+          "title": "Leçon : lire un dossier en temps limité",
+          "kind": "lesson",
+          "durationMin": 10,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "flow",
+              "title": "Méthode de lecture",
+              "steps": [
+                {
+                  "label": "1. Commande",
+                  "text": "Destinataire, question, format, longueur"
+                },
+                {
+                  "label": "2. Survol",
+                  "text": "Sommaire, types de documents, dates, sources"
+                },
+                {
+                  "label": "3. Tri",
+                  "text": "Documents essentiels / secondaires / hors sujet"
+                },
+                {
+                  "label": "4. Lecture active",
+                  "text": "Idées, chiffres clés, contradictions"
+                },
+                {
+                  "label": "5. Classement",
+                  "text": "Tableau de dépouillement par thèmes"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "**Lire la commande deux fois** et reformuler la question en une phrase.",
+                "Repérer pour chaque document : **auteur, date, nature** (rapport officiel, article de presse, tribune d’opinion, statistique). Un document d’opinion se cite comme tel.",
+                "Pour un document en anglais : lire titre, chapeau et premières phrases de paragraphes ; noter les idées en français directement.",
+                "Ne pas tout lire avec la même attention : un document central se lit intégralement, un document secondaire se survole."
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "method",
+              "text": "Repérez les contradictions entre documents (deux chiffres différents pour une même grandeur, deux analyses opposées) : les signaler montre votre esprit critique, à condition d’expliquer l’origine possible de l’écart (dates, champ, définition)."
+            }
+          ]
+        },
+        {
+          "id": "chiffres",
+          "title": "Explications : les calculs indispensables",
+          "kind": "explanation",
+          "durationMin": 14,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "formula",
+              "expr": "Taux d’évolution = (V_arrivée − V_départ) / V_départ",
+              "explanation": "En pourcentage. Exemple : de 250 à 275 → +10 %."
+            },
+            {
+              "type": "formula",
+              "expr": "Écart en points = taux₂ − taux₁",
+              "explanation": "Si un taux de chômage passe de 7,3 % à 7,8 %, il augmente de 0,5 point (et de 6,8 % en valeur relative)."
+            },
+            {
+              "type": "formula",
+              "expr": "Indice base 100 = (V_t / V_base) × 100",
+              "explanation": "Un indice de 112 signifie +12 % depuis l’année de base. Entre deux indices, l’évolution se calcule comme un taux : de 112 à 120 → +7,1 % (et non +8 %)."
+            },
+            {
+              "type": "formula",
+              "expr": "TCAM = (V_arrivée / V_départ)^(1/n) − 1",
+              "explanation": "Taux de croissance annuel moyen sur n années. Exemple : de 100 à 121 en 2 ans → (1,21)^(1/2) − 1 = 10 % par an."
+            },
+            {
+              "type": "formula",
+              "expr": "Part = sous-ensemble / ensemble × 100",
+              "explanation": "Attention à l’effet de structure : une part peut baisser alors que la valeur augmente."
+            },
+            {
+              "type": "definition",
+              "term": "Moyenne pondérée",
+              "text": "Moyenne où chaque valeur compte selon son poids. La moyenne de deux taux d’inflation nationaux n’est pas l’inflation de la zone : il faut pondérer par le poids de chaque pays.",
+              "notion": "ed.statistiques"
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "text": "**Corrélation n’est pas causalité.** Deux grandeurs qui évoluent ensemble peuvent dépendre d’un troisième facteur. Écrivez « va de pair avec » plutôt que « provoque », sauf si le dossier démontre le lien."
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "text": "Arrondissez de façon cohérente (une décimale suffit le plus souvent) et indiquez toujours l’unité et la source : « +2,1 % sur un an (doc. 3) »."
+            }
+          ]
+        },
+        {
+          "id": "graphiques",
+          "title": "Schémas : lire un graphique et un tableau",
+          "kind": "diagram",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "chart",
+              "chart": "line",
+              "title": "Exemple : deux séries sur des axes différents (données fictives)",
+              "labels": [
+                "T1",
+                "T2",
+                "T3",
+                "T4",
+                "T5",
+                "T6"
+              ],
+              "series": [
+                {
+                  "name": "Taux de crédit (%)",
+                  "data": [
+                    1.2,
+                    1.6,
+                    2.4,
+                    3.1,
+                    3.8,
+                    4
+                  ]
+                },
+                {
+                  "name": "Crédits nouveaux (indice 100 en T1)",
+                  "data": [
+                    4,
+                    3.92,
+                    3.6,
+                    3.12,
+                    2.8,
+                    2.72
+                  ]
+                }
+              ],
+              "note": "Données entièrement fictives. La seconde série est divisée par 25 pour tenir sur le même axe : vérifiez toujours les unités et les échelles avant de comparer."
+            },
+            {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                "Titre, source, date, champ géographique.",
+                "Unités et échelles (pourcentages, milliards, indice ; axe qui ne commence pas à zéro ?).",
+                "Tendance générale, puis ruptures et points extrêmes.",
+                "Chiffrer : variation entre deux dates clés.",
+                "Interpréter avec prudence et relier aux autres documents."
+              ]
+            },
+            {
+              "type": "table",
+              "caption": "Tableau fictif pour les exercices",
+              "headers": [
+                "Région",
+                "Année 1",
+                "Année 2"
+              ],
+              "rows": [
+                [
+                  "Nord",
+                  "200",
+                  "230"
+                ],
+                [
+                  "Sud",
+                  "400",
+                  "420"
+                ],
+                [
+                  "Total",
+                  "600",
+                  "650"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "exercices",
+          "title": "Exercices chiffrés",
+          "kind": "exercises",
+          "durationMin": 12,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ed-n1",
+                "notions": [
+                  "ed.statistiques"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "numeric",
+                "question": "D’après le tableau fictif, quelle est l’évolution du total entre l’année 1 et l’année 2 (en %, à 0,1 près) ?",
+                "answer": 8.3,
+                "tolerance": 0.05,
+                "unit": "%",
+                "explanation": "(650 − 600) / 600 = 8,3 %."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ed-n2",
+                "notions": [
+                  "ed.statistiques"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "numeric",
+                "question": "Quelle est la part du Nord dans le total en année 2 (en %, à 0,1 près) ?",
+                "answer": 35.4,
+                "tolerance": 0.05,
+                "unit": "%",
+                "explanation": "230 / 650 = 35,4 % (contre 33,3 % en année 1)."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ed-n3",
+                "notions": [
+                  "ed.statistiques"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "numeric",
+                "question": "Un indice passe de 125 à 135. Évolution en % (à 0,1 près) ?",
+                "answer": 8,
+                "tolerance": 0.05,
+                "unit": "%",
+                "explanation": "(135 − 125)/125 = 8,0 %. Ce n’est pas 10 % : on ne soustrait pas des indices."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ed-n4",
+                "notions": [
+                  "ed.statistiques"
+                ],
+                "difficulty": 3,
+                "points": 1,
+                "type": "numeric",
+                "question": "Une grandeur passe de 200 à 242 en 2 ans. TCAM en % (à 0,1 près) ?",
+                "answer": 10,
+                "tolerance": 0.05,
+                "unit": "%",
+                "explanation": "(242/200)^(1/2) − 1 = 1,1 − 1 = 10 %."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ed-q1",
+                "notions": [
+                  "ed.statistiques"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "Le taux de chômage passe de 7,5 % à 8,1 %. Quelle formulation est exacte ?",
+                "options": [
+                  "Le chômage augmente de 0,6 %",
+                  "Le taux de chômage augmente de 0,6 point",
+                  "Le taux de chômage augmente de 6 %",
+                  "Le chômage baisse"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Écart entre deux taux = points de pourcentage (et +8 % en valeur relative)."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ed-q2",
+                "notions": [
+                  "ed.comparaison"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "Deux documents donnent des taux de croissance différents pour la même année. Que faire ?",
+                "options": [
+                  "Choisir le plus favorable",
+                  "Ignorer les deux",
+                  "Signaler l’écart et chercher son origine (date de publication, définition, champ)",
+                  "Faire la moyenne"
+                ],
+                "correct": [
+                  2
+                ],
+                "multiple": false,
+                "explanation": "Les écarts viennent souvent d’estimations révisées ou de définitions différentes : les expliquer montre votre rigueur."
+              }
+            }
+          ]
+        },
+        {
+          "id": "synthese",
+          "title": "Synthèse et suite de la progression",
+          "kind": "synthesis",
+          "durationMin": 13,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Commande → survol → tri → lecture active → tableau de dépouillement.",
+                "Taux d’évolution, points, indices, TCAM, parts : calculs à automatiser.",
+                "Graphique : titre, source, unités, échelle, tendance, chiffrage, interprétation prudente.",
+                "Corrélation ≠ causalité ; signaler les contradictions entre documents."
+              ]
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ed-c1",
+                "notions": [
+                  "ed.statistiques"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Formule du TCAM ?",
+                "back": "(V_arrivée / V_départ)^(1/n) − 1"
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ed-c2",
+                "notions": [
+                  "ed.graphiques"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Cinq réflexes devant un graphique ?",
+                "back": "Titre et source ; unités et échelles ; tendance ; chiffrage de dates clés ; interprétation prudente reliée au dossier."
+              }
+            },
+            {
+              "type": "callout",
+              "variant": "exam",
+              "text": "Progression prévue (48 h) : 1) méthode et chiffres (cette séance) ; 2) plan et rédaction d’une réponse structurée ; 3) documents en anglais ; 4) exercices partiels de 1 h ; 5) examens blancs complets en conditions réelles. Demandez à ChatGPT des dossiers d’entraînement datés et sourcés, puis rédigez dans « Rédactions »."
+            },
+            {
+              "type": "chatgpt",
+              "prompt": "« Prépare-moi un dossier d’entraînement de 6 documents (dont 2 en anglais et 2 tableaux statistiques réels avec leurs sources) sur l’inflation en zone euro, et une commande de type note à un directeur. Ne me donne pas le corrigé avant que je t’envoie ma copie. »"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bdf-eco-01",
+      "week": 2,
+      "day": 2,
+      "order": 1,
+      "subject": "culture-financiere",
+      "title": "Monnaie, banque centrale et politique monétaire",
+      "summary": "Les fonctions et la création de la monnaie, le rôle de la BCE et de la Banque de France, les instruments et la transmission de la politique monétaire.",
+      "durationMin": 60,
+      "optional": false,
+      "goal": "bdf-eco",
+      "prerequisites": [],
+      "notions": [
+        "cf.monnaie",
+        "cf.banque-centrale",
+        "cf.bce",
+        "cf.politique-monetaire",
+        "cf.inflation",
+        "cf.taux",
+        "cf.banques"
+      ],
+      "exams": [
+        "bdf",
+        "inet"
+      ],
+      "status": "provisoire",
+      "version": 1,
+      "sources": [
+        {
+          "label": "Banque centrale européenne — politique monétaire",
+          "url": "https://www.ecb.europa.eu/",
+          "kind": "officiel",
+          "verified": false
+        },
+        {
+          "label": "Banque de France — missions",
+          "url": "https://www.banque-france.fr/",
+          "kind": "officiel",
+          "verified": false
+        },
+        {
+          "label": "Traité sur le fonctionnement de l’UE, art. 127 et 130",
+          "kind": "officiel",
+          "verified": false
+        }
+      ],
+      "pages": [
+        {
+          "id": "intro",
+          "title": "Pourquoi c’est central",
+          "kind": "intro",
+          "durationMin": 3,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "La politique monétaire influence le coût du crédit, l’inflation, l’activité, la valeur de l’euro et le coût de la dette publique. Pour un futur cadre de la Banque de France, c’est le cœur du métier ; pour un administrateur territorial, c’est ce qui détermine le coût des emprunts de sa collectivité."
+            },
+            {
+              "type": "callout",
+              "variant": "exam",
+              "text": "Questions classiques : la création monétaire, l’indépendance des banques centrales, la transmission de la politique monétaire, la réponse de la BCE à l’inflation de 2021-2023 (voir le dossier d’actualité correspondant)."
+            }
+          ]
+        },
+        {
+          "id": "monnaie",
+          "title": "Définitions : la monnaie",
+          "kind": "definitions",
+          "durationMin": 9,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "definition",
+              "term": "Monnaie",
+              "text": "Actif accepté par tous en règlement des échanges. Trois fonctions, depuis Aristote : **unité de compte**, **intermédiaire des échanges**, **réserve de valeur**.",
+              "notion": "cf.monnaie"
+            },
+            {
+              "type": "table",
+              "headers": [
+                "Forme",
+                "Définition",
+                "Émetteur"
+              ],
+              "rows": [
+                [
+                  "Monnaie fiduciaire",
+                  "Billets et pièces",
+                  "Banque centrale (billets), État (pièces)"
+                ],
+                [
+                  "Monnaie scripturale",
+                  "Dépôts à vue sur des comptes bancaires",
+                  "Banques commerciales"
+                ],
+                [
+                  "Monnaie centrale",
+                  "Billets + réserves des banques auprès de la banque centrale",
+                  "Banque centrale"
+                ]
+              ]
+            },
+            {
+              "type": "definition",
+              "term": "Agrégats monétaires",
+              "text": "**M1** : billets, pièces et dépôts à vue ; **M2** : M1 + dépôts à court terme (livrets, dépôts à terme courts) ; **M3** : M2 + instruments négociables à court terme. Définitions de l’Eurosystème.",
+              "notion": "cf.monnaie"
+            },
+            {
+              "type": "definition",
+              "term": "Création monétaire",
+              "text": "Ce sont principalement les **banques commerciales** qui créent la monnaie, en accordant des crédits : « les crédits font les dépôts ». Le remboursement d’un crédit détruit la monnaie correspondante. La banque centrale encadre ce processus car les banques ont besoin de monnaie centrale (retraits de billets, paiements interbancaires, réserves obligatoires).",
+              "notion": "cf.monnaie"
+            }
+          ]
+        },
+        {
+          "id": "bce",
+          "title": "Leçon : la BCE et l’Eurosystème",
+          "kind": "lesson",
+          "durationMin": 10,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "mindmap",
+              "center": "Banque centrale européenne",
+              "branches": [
+                {
+                  "label": "Mandat",
+                  "children": [
+                    "Stabilité des prix (art. 127 TFUE)",
+                    "Cible : 2 % à moyen terme, symétrique (depuis 2021)",
+                    "Soutien aux politiques économiques de l’UE, sans préjudice de la stabilité des prix"
+                  ]
+                },
+                {
+                  "label": "Indépendance",
+                  "children": [
+                    "Art. 130 TFUE",
+                    "Interdiction du financement monétaire des États (art. 123 TFUE)"
+                  ]
+                },
+                {
+                  "label": "Gouvernance",
+                  "children": [
+                    "Directoire (6 membres)",
+                    "Conseil des gouverneurs : directoire + gouverneurs des banques centrales de la zone euro"
+                  ]
+                },
+                {
+                  "label": "Eurosystème",
+                  "children": [
+                    "BCE + banques centrales nationales de la zone euro",
+                    "Banque de France : mise en œuvre en France"
+                  ]
+                },
+                {
+                  "label": "Supervision",
+                  "children": [
+                    "Mécanisme de surveillance unique (depuis 2014) : grandes banques",
+                    "En France, ACPR adossée à la Banque de France"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "La **Banque de France** participe aux décisions (son gouverneur siège au Conseil des gouverneurs) et à leur mise en œuvre ; elle exerce aussi des missions de **stabilité financière** et de **services à l’économie** (par exemple le secrétariat des commissions de surendettement, la gestion de fichiers d’incidents, la cotation des entreprises). Vérifiez la liste à jour sur son site."
+            }
+          ]
+        },
+        {
+          "id": "instruments",
+          "title": "Mécanismes : instruments et transmission",
+          "kind": "mechanisms",
+          "durationMin": 12,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "table",
+              "caption": "Les instruments de l’Eurosystème",
+              "headers": [
+                "Instrument",
+                "Fonctionnement"
+              ],
+              "rows": [
+                [
+                  "Taux directeurs",
+                  "Taux de la facilité de dépôt, des opérations principales de refinancement, de la facilité de prêt marginal"
+                ],
+                [
+                  "Opérations d’open market",
+                  "Prêts aux banques contre garanties (refinancement)"
+                ],
+                [
+                  "Réserves obligatoires",
+                  "Dépôts minimaux des banques auprès de la banque centrale"
+                ],
+                [
+                  "Achats d’actifs (assouplissement quantitatif)",
+                  "Achats de titres (APP depuis 2015, PEPP en 2020) pour peser sur les taux longs"
+                ],
+                [
+                  "Indications prospectives (forward guidance)",
+                  "Communication sur l’orientation future des taux"
+                ]
+              ]
+            },
+            {
+              "type": "flow",
+              "title": "Canal du taux d’intérêt (hausse des taux)",
+              "steps": [
+                {
+                  "label": "Taux directeurs ↑",
+                  "text": "Décision du Conseil des gouverneurs"
+                },
+                {
+                  "label": "Taux interbancaires ↑",
+                  "text": "Coût de la monnaie centrale"
+                },
+                {
+                  "label": "Taux des crédits ↑",
+                  "text": "Ménages, entreprises, États"
+                },
+                {
+                  "label": "Demande ↓",
+                  "text": "Investissement, consommation à crédit, immobilier"
+                },
+                {
+                  "label": "Inflation ↓",
+                  "text": "Avec des délais longs et variables"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "**Canal du crédit** : les banques prêtent moins et plus cher.",
+                "**Canal des prix d’actifs** : baisse de la valeur des actions et de l’immobilier, effet de richesse négatif.",
+                "**Canal du change** : appréciation de l’euro, importations moins chères.",
+                "**Canal des anticipations** : la crédibilité de la banque centrale ancre les anticipations d’inflation."
+              ]
+            },
+            {
+              "type": "author",
+              "name": "Milton Friedman",
+              "dates": "1912-2006",
+              "idea": "Monétariste : « l’inflation est toujours et partout un phénomène monétaire » ; plaide pour une règle de croissance de la masse monétaire et critique le réglage fin.",
+              "subjects": [
+                "economie",
+                "bdf"
+              ]
+            },
+            {
+              "type": "author",
+              "name": "Finn Kydland et Edward Prescott",
+              "idea": "Montrent l’**incohérence temporelle** des politiques discrétionnaires (1977) : un gouvernement est tenté de créer de l’inflation à court terme ; d’où l’intérêt de règles et d’une banque centrale indépendante et crédible.",
+              "subjects": [
+                "economie",
+                "bdf"
+              ]
+            },
+            {
+              "type": "author",
+              "name": "John B. Taylor",
+              "idea": "Propose en 1993 une **règle** décrivant le taux directeur en fonction de l’écart d’inflation à la cible et de l’écart de production.",
+              "subjects": [
+                "economie",
+                "bdf"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "exercices",
+          "title": "Exercices",
+          "kind": "exercises",
+          "durationMin": 13,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "bce-q1",
+                "notions": [
+                  "cf.monnaie"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "Qui crée l’essentiel de la monnaie en circulation ?",
+                "options": [
+                  "La banque centrale",
+                  "L’État",
+                  "Les banques commerciales, en accordant des crédits",
+                  "Les ménages en épargnant"
+                ],
+                "correct": [
+                  2
+                ],
+                "multiple": false,
+                "explanation": "La monnaie scripturale, créée par les crédits bancaires, représente l’essentiel de la masse monétaire."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "bce-q2",
+                "notions": [
+                  "cf.bce"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "mcq",
+                "question": "Le mandat principal de la BCE est :",
+                "options": [
+                  "Le plein emploi",
+                  "La stabilité des prix",
+                  "Un euro fort",
+                  "La croissance"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Art. 127 TFUE."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "bce-q3",
+                "notions": [
+                  "cf.taux"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "Une baisse des taux directeurs tend à :",
+                "options": [
+                  "Renchérir le crédit",
+                  "Apprécier l’euro",
+                  "Stimuler le crédit et la demande",
+                  "Réduire la masse monétaire"
+                ],
+                "correct": [
+                  2
+                ],
+                "multiple": false,
+                "explanation": "Inverse du mécanisme de hausse : crédit moins cher, soutien à l’activité."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "bce-o1",
+                "notions": [
+                  "cf.politique-monetaire"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "order",
+                "instructions": "Remettez dans l’ordre la transmission d’une hausse des taux directeurs.",
+                "items": [
+                  "Hausse des taux directeurs",
+                  "Hausse des taux interbancaires",
+                  "Hausse des taux des crédits",
+                  "Baisse de la demande",
+                  "Ralentissement de l’inflation"
+                ],
+                "explanation": "Canal du taux d’intérêt, avec des délais longs et variables."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "bce-m1",
+                "notions": [
+                  "cf.monnaie",
+                  "cf.banque-centrale"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "match",
+                "pairs": [
+                  {
+                    "left": "Unité de compte",
+                    "right": "Mesurer la valeur des biens"
+                  },
+                  {
+                    "left": "Intermédiaire des échanges",
+                    "right": "Régler les achats"
+                  },
+                  {
+                    "left": "Réserve de valeur",
+                    "right": "Transférer du pouvoir d’achat dans le temps"
+                  },
+                  {
+                    "left": "Monnaie centrale",
+                    "right": "Billets et réserves des banques à la banque centrale"
+                  }
+                ],
+                "explanation": "Les trois fonctions de la monnaie (Aristote) et la monnaie centrale."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "bce-tf1",
+                "notions": [
+                  "cf.bce"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "truefalse",
+                "statement": "Les traités européens interdisent à la BCE de financer directement les déficits publics des États.",
+                "answer": true,
+                "explanation": "Art. 123 TFUE : interdiction du financement monétaire."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "bce-o2",
+                "notions": [
+                  "cf.banque-centrale",
+                  "cf.politique-monetaire"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "Question de réflexion (15-20 lignes) : « L’indépendance des banques centrales est-elle démocratique ? »",
+                "modelAnswer": "Arguments pour l’indépendance : crédibilité, lutte contre l’incohérence temporelle (Kydland-Prescott), ancrage des anticipations ; mandat fixé par les traités (donc démocratiquement) ; obligation de rendre compte (auditions au Parlement européen). Critiques : décisions aux effets redistributifs majeurs prises par des non-élus ; extension du rôle des banques centrales depuis 2008 (achats d’actifs, climat). Conclusion : une indépendance légitime si le mandat est clair et la redevabilité réelle.",
+                "expectedMinutes": 12
+              }
+            }
+          ]
+        },
+        {
+          "id": "synthese",
+          "title": "Synthèse et échange avec ChatGPT",
+          "kind": "synthesis",
+          "durationMin": 13,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Monnaie : trois fonctions ; création par les crédits bancaires ; agrégats M1, M2, M3.",
+                "BCE : stabilité des prix (art. 127), indépendance (art. 130), cible de 2 % symétrique.",
+                "Instruments : taux directeurs, refinancement, réserves, achats d’actifs, forward guidance.",
+                "Transmission : taux, crédit, prix d’actifs, change, anticipations.",
+                "Auteurs : Friedman, Kydland-Prescott, Taylor."
+              ]
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "bce-c1",
+                "notions": [
+                  "cf.bce"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Article du TFUE sur l’indépendance de la BCE ?",
+                "back": "Article 130."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "bce-c2",
+                "notions": [
+                  "cf.politique-monetaire"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "APP et PEPP ?",
+                "back": "Programmes d’achats d’actifs de l’Eurosystème : APP (à partir de 2015), PEPP (programme d’urgence face à la pandémie, 2020)."
+              }
+            },
+            {
+              "type": "chatgpt",
+              "prompt": "« Donne-moi les décisions de politique monétaire de la BCE des douze derniers mois avec les liens vers les communiqués officiels, puis interroge-moi sur leurs justifications. »"
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "text": "Prolongez avec le dossier d’actualité « La politique monétaire de la zone euro face au retour de l’inflation »."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dar-01",
+      "week": 1,
+      "day": 6,
+      "order": 3,
+      "subject": "darija",
+      "title": "Darija 1 — Saluer, se présenter, les mots de politesse",
+      "summary": "Premiers échanges réels : salutations, « ça va ? », se présenter, remercier, prendre congé. Prononciation des lettres propres à l’arabe.",
+      "durationMin": 30,
+      "optional": true,
+      "goal": "darija",
+      "prerequisites": [],
+      "notions": [
+        "dar.salutations",
+        "dar.presentations",
+        "dar.prononciation",
+        "dar.expressions"
+      ],
+      "exams": [],
+      "status": "provisoire",
+      "version": 1,
+      "sources": [
+        {
+          "label": "Transcriptions courantes du darija (variables selon les régions) — à confronter à des locuteurs natifs",
+          "kind": "autre",
+          "verified": false
+        }
+      ],
+      "pages": [
+        {
+          "id": "intro",
+          "title": "Le darija, une langue de conversation",
+          "kind": "intro",
+          "durationMin": 2,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Le darija est l’arabe dialectal marocain, langue de la vie quotidienne. Il emprunte au berbère (amazigh), au français et à l’espagnol. Il s’écrit en caractères arabes ou, très souvent dans les messages, en lettres latines avec des chiffres pour certains sons."
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "text": "Les transcriptions varient selon les régions et les personnes : celles de ce cours sont des usages courants, pas une norme officielle. Privilégiez l’oral et faites-vous corriger par des locuteurs natifs."
+            }
+          ]
+        },
+        {
+          "id": "prononciation",
+          "title": "Prononciation : les sons à connaître",
+          "kind": "definitions",
+          "durationMin": 5,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "table",
+              "caption": "Chiffres et lettres de l’écriture latine du darija",
+              "headers": [
+                "Notation",
+                "Lettre",
+                "Son"
+              ],
+              "rows": [
+                [
+                  "3",
+                  "ع",
+                  "Son guttural du fond de la gorge (ʿayn), sans équivalent en français"
+                ],
+                [
+                  "7",
+                  "ح",
+                  "« h » soufflé et appuyé, fond de gorge"
+                ],
+                [
+                  "9 ou q",
+                  "ق",
+                  "« k » prononcé très en arrière"
+                ],
+                [
+                  "kh",
+                  "خ",
+                  "comme la « jota » espagnole ou le « ch » allemand de « Bach »"
+                ],
+                [
+                  "gh",
+                  "غ",
+                  "« r » grasseyé, proche du r parisien"
+                ],
+                [
+                  "ch",
+                  "ش",
+                  "comme « ch » dans « chat »"
+                ]
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "text": "Répétez chaque son à voix haute dix fois. Les voyelles sont souvent très brèves en darija : « mzyan » se prononce presque « mzyèn »."
+            }
+          ]
+        },
+        {
+          "id": "dialogue1",
+          "title": "Dialogue : la rencontre",
+          "kind": "lesson",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "dialogue",
+              "title": "Première rencontre",
+              "lang": "ar-MA",
+              "lines": [
+                {
+                  "speaker": "Yassine",
+                  "ar": "السلام عليكم",
+                  "latin": "Salam alikoum",
+                  "fr": "Bonjour (que la paix soit sur vous)"
+                },
+                {
+                  "speaker": "Vous",
+                  "ar": "وعليكم السلام",
+                  "latin": "Wa alikoum salam",
+                  "fr": "Et sur vous la paix (réponse)"
+                },
+                {
+                  "speaker": "Yassine",
+                  "ar": "لاباس؟ كيداير؟",
+                  "latin": "Labas ? Kidayr ?",
+                  "fr": "Ça va ? Comment vas-tu ? (à un homme)"
+                },
+                {
+                  "speaker": "Vous",
+                  "ar": "لاباس، الحمد لله. ونتا؟",
+                  "latin": "Labas, lhamdoulah. W nta ?",
+                  "fr": "Ça va, Dieu merci. Et toi ?"
+                },
+                {
+                  "speaker": "Yassine",
+                  "ar": "بخير. شنو سميتك؟",
+                  "latin": "Bikhir. Chno smitek ?",
+                  "fr": "Bien. Comment tu t’appelles ?"
+                },
+                {
+                  "speaker": "Vous",
+                  "ar": "سميتي ...، أنا من فرنسا",
+                  "latin": "Smiti …, ana mn Fransa",
+                  "fr": "Je m’appelle …, je suis de France"
+                },
+                {
+                  "speaker": "Yassine",
+                  "ar": "مرحبا بيك! متشرفين",
+                  "latin": "Merhba bik ! Mtcharfin",
+                  "fr": "Bienvenue ! Enchanté"
+                }
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "text": "À une femme : **kidayra ?** (comment vas-tu ?) et **nti** (toi). À un homme : **kidayr ?** et **nta**. Le masculin et le féminin changent souvent la fin des mots."
+            }
+          ]
+        },
+        {
+          "id": "politesse",
+          "title": "Les mots de tous les jours",
+          "kind": "examples",
+          "durationMin": 6,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "table",
+              "headers": [
+                "Darija",
+                "Arabe",
+                "Français"
+              ],
+              "rows": [
+                [
+                  "Choukran (bezzaf)",
+                  "شكرا (بزاف)",
+                  "Merci (beaucoup)"
+                ],
+                [
+                  "Bla jmil / l3afw",
+                  "بلا جميل / العفو",
+                  "De rien"
+                ],
+                [
+                  "3afak",
+                  "عافاك",
+                  "S’il te plaît"
+                ],
+                [
+                  "Smeh liya",
+                  "سمح ليا",
+                  "Pardon, excuse-moi"
+                ],
+                [
+                  "Iyeh / La",
+                  "إيه / لا",
+                  "Oui / Non"
+                ],
+                [
+                  "Wakha",
+                  "واخا",
+                  "D’accord"
+                ],
+                [
+                  "Mzyan",
+                  "مزيان",
+                  "Bien, bon"
+                ],
+                [
+                  "Ma fhemtch",
+                  "ما فهمتش",
+                  "Je n’ai pas compris"
+                ],
+                [
+                  "3awd 3afak",
+                  "عاود عافاك",
+                  "Répète, s’il te plaît"
+                ],
+                [
+                  "Bslama",
+                  "بسلامة",
+                  "Au revoir"
+                ]
+              ]
+            },
+            {
+              "type": "dialogue",
+              "title": "Survivre dans une conversation",
+              "lang": "ar-MA",
+              "lines": [
+                {
+                  "speaker": "Vous",
+                  "ar": "سمح ليا، ما فهمتش. عاود عافاك",
+                  "latin": "Smeh liya, ma fhemtch. 3awd 3afak",
+                  "fr": "Pardon, je n’ai pas compris. Répète, s’il te plaît"
+                },
+                {
+                  "speaker": "Amina",
+                  "ar": "واخا، شوية بشوية",
+                  "latin": "Wakha, chwiya b chwiya",
+                  "fr": "D’accord, doucement (petit à petit)"
+                },
+                {
+                  "speaker": "Vous",
+                  "ar": "شكرا بزاف! بسلامة",
+                  "latin": "Choukran bezzaf ! Bslama",
+                  "fr": "Merci beaucoup ! Au revoir"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "exercices",
+          "title": "Exercices",
+          "kind": "exercises",
+          "durationMin": 6,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "dar1-m1",
+                "notions": [
+                  "dar.salutations",
+                  "dar.expressions"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "match",
+                "pairs": [
+                  {
+                    "left": "Salam alikoum",
+                    "right": "Bonjour"
+                  },
+                  {
+                    "left": "Choukran",
+                    "right": "Merci"
+                  },
+                  {
+                    "left": "Bslama",
+                    "right": "Au revoir"
+                  },
+                  {
+                    "left": "3afak",
+                    "right": "S’il te plaît"
+                  },
+                  {
+                    "left": "Wakha",
+                    "right": "D’accord"
+                  }
+                ],
+                "explanation": "Les cinq mots les plus utiles pour commencer."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "dar1-q1",
+                "notions": [
+                  "dar.salutations"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "mcq",
+                "question": "On vous dit « Salam alikoum ». Vous répondez :",
+                "options": [
+                  "Bslama",
+                  "Wa alikoum salam",
+                  "Choukran",
+                  "Labas"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "La réponse consacrée est « Wa alikoum salam »."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "dar1-q2",
+                "notions": [
+                  "dar.presentations"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "mcq",
+                "question": "Comment dire « Je m’appelle Karim » ?",
+                "options": [
+                  "Chno smitek Karim",
+                  "Smiti Karim",
+                  "Ana mn Karim",
+                  "Karim labas"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "« Smiti » = mon nom ; « chno smitek ? » = comment tu t’appelles ?"
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "dar1-q3",
+                "notions": [
+                  "dar.prononciation"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "Dans l’écriture latine du darija, le chiffre « 3 » note :",
+                "options": [
+                  "le son ع (ʿayn)",
+                  "le chiffre trois",
+                  "le son « ch »",
+                  "une voyelle longue"
+                ],
+                "correct": [
+                  0
+                ],
+                "multiple": false,
+                "explanation": "3 = ع, 7 = ح, 9 = ق."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "dar1-o1",
+                "notions": [
+                  "dar.salutations"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "order",
+                "instructions": "Remettez le dialogue dans l’ordre.",
+                "items": [
+                  "Salam alikoum",
+                  "Wa alikoum salam",
+                  "Labas ?",
+                  "Labas, lhamdoulah",
+                  "Bslama"
+                ],
+                "explanation": "Salutation, réponse, prise de nouvelles, réponse, au revoir."
+              }
+            }
+          ]
+        },
+        {
+          "id": "synthese",
+          "title": "Mémoriser et pratiquer",
+          "kind": "synthesis",
+          "durationMin": 3,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "dar1-c1",
+                "notions": [
+                  "dar.salutations"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Comment demander « ça va ? » ?",
+                "back": "Labas ? (لاباس؟) — réponse : Labas, lhamdoulah."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "dar1-c2",
+                "notions": [
+                  "dar.presentations"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "« D’où viens-tu ? » (à un homme)",
+                "back": "Mnin nta ? (منين نتا؟) — à une femme : Mnin nti ?"
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "dar1-c3",
+                "notions": [
+                  "dar.expressions"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "« Je n’ai pas compris »",
+                "back": "Ma fhemtch (ما فهمتش)"
+              }
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Dites chaque phrase du dialogue à voix haute, en jouant les deux rôles.",
+                "Enregistrez-vous avec le dictaphone de l’iPad et comparez avec un locuteur natif."
+              ]
+            },
+            {
+              "type": "chatgpt",
+              "prompt": "« Joue le rôle d’un commerçant marocain qui parle darija (en écriture latine avec chiffres, et en arabe). Fais une conversation de salutation très simple avec moi, corrige mes erreurs avec bienveillance et donne la traduction en français. »"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dar-02",
+      "week": 1,
+      "day": 7,
+      "order": 1,
+      "subject": "darija",
+      "title": "Darija 2 — Au café, au marché : commander et payer",
+      "summary": "Commander à boire et à manger, demander un prix, négocier, compter jusqu’à dix, demander l’addition.",
+      "durationMin": 30,
+      "optional": true,
+      "goal": "darija",
+      "prerequisites": [
+        "dar-01"
+      ],
+      "notions": [
+        "dar.nourriture",
+        "dar.achats",
+        "dar.expressions"
+      ],
+      "exams": [],
+      "status": "provisoire",
+      "version": 1,
+      "sources": [
+        {
+          "label": "Transcriptions courantes du darija (variables selon les régions) — à confronter à des locuteurs natifs",
+          "kind": "autre",
+          "verified": false
+        }
+      ],
+      "pages": [
+        {
+          "id": "intro",
+          "title": "Objectif : se débrouiller seul",
+          "kind": "intro",
+          "durationMin": 2,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Au café, au restaurant ou au marché, quelques structures suffisent : **bghit** (je veux), **kayn ?** (il y a ?), **bchhal ?** (combien ?). On les combine avec le vocabulaire de la nourriture."
+            }
+          ]
+        },
+        {
+          "id": "vocabulaire",
+          "title": "Vocabulaire : manger et boire",
+          "kind": "definitions",
+          "durationMin": 6,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "table",
+              "headers": [
+                "Darija",
+                "Arabe",
+                "Français"
+              ],
+              "rows": [
+                [
+                  "atay",
+                  "أتاي",
+                  "thé (à la menthe)"
+                ],
+                [
+                  "qahwa",
+                  "قهوة",
+                  "café"
+                ],
+                [
+                  "lma",
+                  "الما",
+                  "eau"
+                ],
+                [
+                  "lhlib",
+                  "الحليب",
+                  "lait"
+                ],
+                [
+                  "lkhobz",
+                  "الخبز",
+                  "pain"
+                ],
+                [
+                  "ttajin",
+                  "الطاجين",
+                  "tajine"
+                ],
+                [
+                  "seksou",
+                  "كسكسو",
+                  "couscous"
+                ],
+                [
+                  "djaj",
+                  "دجاج",
+                  "poulet"
+                ],
+                [
+                  "lhout",
+                  "الحوت",
+                  "poisson"
+                ],
+                [
+                  "lkhodra",
+                  "الخضرة",
+                  "légumes"
+                ],
+                [
+                  "bnin",
+                  "بنين",
+                  "délicieux"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "caption": "Compter de 1 à 10",
+              "headers": [
+                "Chiffre",
+                "Darija",
+                "Arabe"
+              ],
+              "rows": [
+                [
+                  "1",
+                  "wahed",
+                  "واحد"
+                ],
+                [
+                  "2",
+                  "jouj",
+                  "جوج"
+                ],
+                [
+                  "3",
+                  "tlata",
+                  "تلاتة"
+                ],
+                [
+                  "4",
+                  "rb3a",
+                  "ربعة"
+                ],
+                [
+                  "5",
+                  "khamsa",
+                  "خمسة"
+                ],
+                [
+                  "6",
+                  "stta",
+                  "ستة"
+                ],
+                [
+                  "7",
+                  "sb3a",
+                  "سبعة"
+                ],
+                [
+                  "8",
+                  "tmnya",
+                  "تمنية"
+                ],
+                [
+                  "9",
+                  "ts3oud",
+                  "تسعود"
+                ],
+                [
+                  "10",
+                  "3achra",
+                  "عشرة"
+                ]
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "text": "« Jouj » (deux) est propre au darija ; l’arabe standard dit « ithnan ». Les prix se disent en dirhams : « 3achra drahm » (dix dirhams)."
+            }
+          ]
+        },
+        {
+          "id": "cafe",
+          "title": "Dialogue : au café",
+          "kind": "lesson",
+          "durationMin": 6,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "dialogue",
+              "title": "Commander",
+              "lang": "ar-MA",
+              "lines": [
+                {
+                  "speaker": "Serveur",
+                  "ar": "مرحبا! شنو بغيتي؟",
+                  "latin": "Merhba ! Chno bghiti ?",
+                  "fr": "Bienvenue ! Qu’est-ce que tu veux ?"
+                },
+                {
+                  "speaker": "Vous",
+                  "ar": "بغيت أتاي عافاك",
+                  "latin": "Bghit atay 3afak",
+                  "fr": "Je voudrais un thé, s’il te plaît"
+                },
+                {
+                  "speaker": "Serveur",
+                  "ar": "واخا. شي حاجة أخرى؟",
+                  "latin": "Wakha. Chi haja khra ?",
+                  "fr": "D’accord. Autre chose ?"
+                },
+                {
+                  "speaker": "Vous",
+                  "ar": "كاين الخبز؟",
+                  "latin": "Kayn lkhobz ?",
+                  "fr": "Il y a du pain ?"
+                },
+                {
+                  "speaker": "Serveur",
+                  "ar": "إيه، كاين",
+                  "latin": "Iyeh, kayn",
+                  "fr": "Oui, il y en a"
+                },
+                {
+                  "speaker": "Vous",
+                  "ar": "الحساب عافاك",
+                  "latin": "Lhsab 3afak",
+                  "fr": "L’addition, s’il te plaît"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "marche",
+          "title": "Dialogue : au marché",
+          "kind": "examples",
+          "durationMin": 7,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "dialogue",
+              "title": "Négocier",
+              "lang": "ar-MA",
+              "lines": [
+                {
+                  "speaker": "Vous",
+                  "ar": "بشحال هادي؟",
+                  "latin": "Bchhal hadi ?",
+                  "fr": "Combien coûte celle-ci ?"
+                },
+                {
+                  "speaker": "Vendeur",
+                  "ar": "عشرين درهم",
+                  "latin": "3achrin drahm",
+                  "fr": "Vingt dirhams"
+                },
+                {
+                  "speaker": "Vous",
+                  "ar": "غالي بزاف! نقص شوية",
+                  "latin": "Ghali bezzaf ! Nqes chwiya",
+                  "fr": "C’est trop cher ! Baisse un peu"
+                },
+                {
+                  "speaker": "Vendeur",
+                  "ar": "خمستاش درهم، آخر ثمن",
+                  "latin": "Khmstach drahm, akhir taman",
+                  "fr": "Quinze dirhams, dernier prix"
+                },
+                {
+                  "speaker": "Vous",
+                  "ar": "واخا، مزيان. شكرا",
+                  "latin": "Wakha, mzyan. Choukran",
+                  "fr": "D’accord, c’est bon. Merci"
+                }
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "text": "La négociation est courante au souk, beaucoup moins dans les magasins à prix affichés. Restez souriant : c’est un échange social autant que commercial."
+            }
+          ]
+        },
+        {
+          "id": "exercices",
+          "title": "Exercices",
+          "kind": "exercises",
+          "durationMin": 6,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "dar2-m1",
+                "notions": [
+                  "dar.nourriture"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "match",
+                "pairs": [
+                  {
+                    "left": "atay",
+                    "right": "thé"
+                  },
+                  {
+                    "left": "lkhobz",
+                    "right": "pain"
+                  },
+                  {
+                    "left": "lma",
+                    "right": "eau"
+                  },
+                  {
+                    "left": "djaj",
+                    "right": "poulet"
+                  },
+                  {
+                    "left": "qahwa",
+                    "right": "café"
+                  }
+                ],
+                "explanation": "Vocabulaire de base du café et du repas."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "dar2-q1",
+                "notions": [
+                  "dar.achats"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "mcq",
+                "question": "Comment demander un prix ?",
+                "options": [
+                  "Fin ?",
+                  "Bchhal ?",
+                  "Chno smitek ?",
+                  "Kidayr ?"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "« Bchhal ? » = combien ?"
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "dar2-q2",
+                "notions": [
+                  "dar.achats"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "« Ghali bezzaf » signifie :",
+                "options": [
+                  "Très bon",
+                  "Trop cher",
+                  "Beaucoup de pain",
+                  "Merci beaucoup"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Ghali = cher ; bezzaf = beaucoup, trop."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "dar2-q3",
+                "notions": [
+                  "dar.achats"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "mcq",
+                "question": "Quel mot signifie « deux » en darija ?",
+                "options": [
+                  "Tlata",
+                  "Jouj",
+                  "Wahed",
+                  "Khamsa"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Wahed (1), jouj (2), tlata (3), khamsa (5)."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "dar2-f1",
+                "notions": [
+                  "dar.nourriture",
+                  "dar.expressions"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "fill",
+                "instructions": "Complétez en darija (écriture latine)",
+                "text": "[[Bghit]] atay 3afak. — Je voudrais un thé, s’il te plaît. / [[Kayn]] lkhobz ? — Il y a du pain ? / [[Lhsab]] 3afak. — L’addition, s’il te plaît.",
+                "explanation": "Bghit (je veux), kayn (il y a), lhsab (l’addition)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "synthese",
+          "title": "Mémoriser et pratiquer",
+          "kind": "synthesis",
+          "durationMin": 3,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "dar2-c1",
+                "notions": [
+                  "dar.achats"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "« Combien ? » / « Trop cher ! »",
+                "back": "Bchhal ? (بشحال؟) / Ghali bezzaf ! (غالي بزاف)"
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "dar2-c2",
+                "notions": [
+                  "dar.nourriture"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "« Je voudrais de l’eau, s’il te plaît »",
+                "back": "Bghit lma 3afak (بغيت الما عافاك)"
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "dar2-c3",
+                "notions": [
+                  "dar.achats"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Compter de 1 à 5",
+                "back": "wahed, jouj, tlata, rb3a, khamsa"
+              }
+            },
+            {
+              "type": "chatgpt",
+              "prompt": "« Simule un dialogue au marché de Marrakech en darija (arabe + transcription latine + français). Je joue le client : fais-moi négocier le prix d’un tajine et corrige mes phrases. »"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

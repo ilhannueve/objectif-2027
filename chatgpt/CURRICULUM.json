@@ -1,9 +1,26 @@
 {
   "type": "curriculum",
   "schemaVersion": "1.0",
-  "version": 1,
-  "updatedAt": "2026-11-28",
+  "version": 2,
+  "updatedAt": "2026-12-05",
   "exams": [
+    {
+      "id": "bdf",
+      "name": "Cadre de la Banque de France",
+      "sector": "public",
+      "priority": 1,
+      "officialUrl": "https://www.recrutement.banque-france.fr/",
+      "programStatus": "a-verifier",
+      "notes": "Objectif principal. Structure retenue selon les informations de l’utilisateur (tests d’aptitude, étude de dossier, anglais, économie et culture financière) : à confirmer sur l’avis de concours officiel. Date de travail de l’écrit : 20 mars 2027, non confirmée."
+    },
+    {
+      "id": "partiels",
+      "name": "Partiels universitaires de décembre 2026",
+      "sector": "public",
+      "priority": 1,
+      "programStatus": "a-verifier",
+      "notes": "Du 5 au 17 décembre 2026 : priorité absolue."
+    },
     {
       "id": "inet",
       "name": "Administrateur territorial (INET)",
@@ -19,30 +36,6 @@
       "sector": "public",
       "priority": 2,
       "officialUrl": "https://insp.gouv.fr/",
-      "programStatus": "a-verifier"
-    },
-    {
-      "id": "dh",
-      "name": "Directeur d’hôpital (EHESP)",
-      "sector": "public",
-      "priority": 2,
-      "officialUrl": "https://www.ehesp.fr/",
-      "programStatus": "a-verifier"
-    },
-    {
-      "id": "d3s",
-      "name": "Directeur d’établissement sanitaire, social et médico-social (D3S)",
-      "sector": "public",
-      "priority": 3,
-      "officialUrl": "https://www.ehesp.fr/",
-      "programStatus": "a-verifier"
-    },
-    {
-      "id": "it",
-      "name": "Inspecteur du travail",
-      "sector": "public",
-      "priority": 3,
-      "officialUrl": "https://travail-emploi.gouv.fr/",
       "programStatus": "a-verifier"
     },
     {
@@ -190,15 +183,16 @@
               "name": "Offre, demande et équilibre",
               "exams": [
                 "inet",
+                "bdf",
                 "insp",
-                "dh",
                 "crc",
                 "assemblees",
                 "score-iae",
                 "ast",
                 "master",
                 "attache",
-                "ira"
+                "ira",
+                "partiels"
               ]
             },
             {
@@ -206,15 +200,16 @@
               "name": "Élasticités",
               "exams": [
                 "inet",
+                "bdf",
                 "insp",
-                "dh",
                 "crc",
                 "assemblees",
                 "score-iae",
                 "ast",
                 "master",
                 "attache",
-                "ira"
+                "ira",
+                "partiels"
               ]
             },
             {
@@ -222,15 +217,16 @@
               "name": "Surplus et efficacité",
               "exams": [
                 "inet",
+                "bdf",
                 "insp",
-                "dh",
                 "crc",
                 "assemblees",
                 "score-iae",
                 "ast",
                 "master",
                 "attache",
-                "ira"
+                "ira",
+                "partiels"
               ]
             }
           ]
@@ -244,15 +240,16 @@
               "name": "Externalités",
               "exams": [
                 "inet",
+                "bdf",
                 "insp",
-                "dh",
                 "crc",
                 "assemblees",
                 "score-iae",
                 "ast",
                 "master",
                 "attache",
-                "ira"
+                "ira",
+                "partiels"
               ]
             },
             {
@@ -260,15 +257,16 @@
               "name": "Biens publics et biens communs",
               "exams": [
                 "inet",
+                "bdf",
                 "insp",
-                "dh",
                 "crc",
                 "assemblees",
                 "score-iae",
                 "ast",
                 "master",
                 "attache",
-                "ira"
+                "ira",
+                "partiels"
               ]
             },
             {
@@ -276,15 +274,16 @@
               "name": "Asymétries d’information",
               "exams": [
                 "inet",
+                "bdf",
                 "insp",
-                "dh",
                 "crc",
                 "assemblees",
                 "score-iae",
                 "ast",
                 "master",
                 "attache",
-                "ira"
+                "ira",
+                "partiels"
               ]
             },
             {
@@ -292,15 +291,16 @@
               "name": "Monopole et concurrence imparfaite",
               "exams": [
                 "inet",
+                "bdf",
                 "insp",
-                "dh",
                 "crc",
                 "assemblees",
                 "score-iae",
                 "ast",
                 "master",
                 "attache",
-                "ira"
+                "ira",
+                "partiels"
               ]
             }
           ]
@@ -322,72 +322,8 @@
               "name": "PIB et ses trois approches",
               "exams": [
                 "inet",
+                "bdf",
                 "insp",
-                "dh",
-                "crc",
-                "assemblees",
-                "score-iae",
-                "ast",
-                "master",
-                "attache",
-                "ira"
-              ]
-            },
-            {
-              "id": "eco.va",
-              "name": "Valeur ajoutée",
-              "exams": [
-                "inet",
-                "insp",
-                "dh",
-                "crc",
-                "assemblees",
-                "score-iae",
-                "ast",
-                "master",
-                "attache",
-                "ira"
-              ]
-            },
-            {
-              "id": "eco.nominal-reel",
-              "name": "PIB nominal, PIB réel et déflateur",
-              "exams": [
-                "inet",
-                "insp",
-                "dh",
-                "crc",
-                "assemblees",
-                "score-iae",
-                "ast",
-                "master",
-                "attache",
-                "ira"
-              ]
-            },
-            {
-              "id": "eco.pib-habitant-ppa",
-              "name": "PIB par habitant et parités de pouvoir d’achat",
-              "exams": [
-                "inet",
-                "insp",
-                "dh",
-                "crc",
-                "assemblees",
-                "score-iae",
-                "ast",
-                "master",
-                "attache",
-                "ira"
-              ]
-            },
-            {
-              "id": "eco.limites-pib",
-              "name": "Limites du PIB et indicateurs alternatifs",
-              "exams": [
-                "inet",
-                "insp",
-                "dh",
                 "crc",
                 "assemblees",
                 "score-iae",
@@ -395,11 +331,77 @@
                 "master",
                 "attache",
                 "ira",
+                "partiels"
+              ]
+            },
+            {
+              "id": "eco.va",
+              "name": "Valeur ajoutée",
+              "exams": [
+                "inet",
+                "bdf",
+                "insp",
+                "crc",
+                "assemblees",
+                "score-iae",
+                "ast",
+                "master",
+                "attache",
+                "ira",
+                "partiels"
+              ]
+            },
+            {
+              "id": "eco.nominal-reel",
+              "name": "PIB nominal, PIB réel et déflateur",
+              "exams": [
+                "inet",
+                "bdf",
+                "insp",
+                "crc",
+                "assemblees",
+                "score-iae",
+                "ast",
+                "master",
+                "attache",
+                "ira",
+                "partiels"
+              ]
+            },
+            {
+              "id": "eco.pib-habitant-ppa",
+              "name": "PIB par habitant et parités de pouvoir d’achat",
+              "exams": [
+                "inet",
+                "bdf",
+                "insp",
+                "crc",
+                "assemblees",
+                "score-iae",
+                "ast",
+                "master",
+                "attache",
+                "ira",
+                "partiels"
+              ]
+            },
+            {
+              "id": "eco.limites-pib",
+              "name": "Limites du PIB et indicateurs alternatifs",
+              "exams": [
+                "inet",
+                "bdf",
+                "insp",
+                "crc",
+                "assemblees",
+                "score-iae",
+                "ast",
+                "master",
+                "attache",
+                "ira",
+                "partiels",
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -424,15 +426,16 @@
               "name": "Croissance économique et taux de croissance",
               "exams": [
                 "inet",
+                "bdf",
                 "insp",
-                "dh",
                 "crc",
                 "assemblees",
                 "score-iae",
                 "ast",
                 "master",
                 "attache",
-                "ira"
+                "ira",
+                "partiels"
               ]
             },
             {
@@ -440,15 +443,16 @@
               "name": "Facteurs de production et productivité globale des facteurs",
               "exams": [
                 "inet",
+                "bdf",
                 "insp",
-                "dh",
                 "crc",
                 "assemblees",
                 "score-iae",
                 "ast",
                 "master",
                 "attache",
-                "ira"
+                "ira",
+                "partiels"
               ]
             },
             {
@@ -456,15 +460,16 @@
               "name": "Théories de la croissance (Solow, croissance endogène)",
               "exams": [
                 "inet",
+                "bdf",
                 "insp",
-                "dh",
                 "crc",
                 "assemblees",
                 "score-iae",
                 "ast",
                 "master",
                 "attache",
-                "ira"
+                "ira",
+                "partiels"
               ]
             }
           ]
@@ -478,15 +483,16 @@
               "name": "Inflation et politique monétaire",
               "exams": [
                 "inet",
+                "bdf",
                 "insp",
-                "dh",
                 "crc",
                 "assemblees",
                 "score-iae",
                 "ast",
                 "master",
                 "attache",
-                "ira"
+                "ira",
+                "partiels"
               ]
             },
             {
@@ -494,15 +500,16 @@
               "name": "Chômage",
               "exams": [
                 "inet",
+                "bdf",
                 "insp",
-                "dh",
                 "crc",
                 "assemblees",
                 "score-iae",
                 "ast",
                 "master",
                 "attache",
-                "ira"
+                "ira",
+                "partiels"
               ]
             },
             {
@@ -510,15 +517,16 @@
               "name": "Politique budgétaire et multiplicateur",
               "exams": [
                 "inet",
+                "bdf",
                 "insp",
-                "dh",
                 "crc",
                 "assemblees",
                 "score-iae",
                 "ast",
                 "master",
                 "attache",
-                "ira"
+                "ira",
+                "partiels"
               ]
             },
             {
@@ -526,15 +534,16 @@
               "name": "BCE et zone euro",
               "exams": [
                 "inet",
+                "bdf",
                 "insp",
-                "dh",
                 "crc",
                 "assemblees",
                 "score-iae",
                 "ast",
                 "master",
                 "attache",
-                "ira"
+                "ira",
+                "partiels"
               ]
             }
           ]
@@ -556,15 +565,16 @@
               "name": "Économistes classiques",
               "exams": [
                 "inet",
+                "bdf",
                 "insp",
-                "dh",
                 "crc",
                 "assemblees",
                 "score-iae",
                 "ast",
                 "master",
                 "attache",
-                "ira"
+                "ira",
+                "partiels"
               ]
             },
             {
@@ -572,15 +582,16 @@
               "name": "Keynes et le keynésianisme",
               "exams": [
                 "inet",
+                "bdf",
                 "insp",
-                "dh",
                 "crc",
                 "assemblees",
                 "score-iae",
                 "ast",
                 "master",
                 "attache",
-                "ira"
+                "ira",
+                "partiels"
               ]
             },
             {
@@ -588,15 +599,16 @@
               "name": "Néoclassiques et monétaristes",
               "exams": [
                 "inet",
+                "bdf",
                 "insp",
-                "dh",
                 "crc",
                 "assemblees",
                 "score-iae",
                 "ast",
                 "master",
                 "attache",
-                "ira"
+                "ira",
+                "partiels"
               ]
             },
             {
@@ -604,15 +616,16 @@
               "name": "Schumpeter et l’innovation",
               "exams": [
                 "inet",
+                "bdf",
                 "insp",
-                "dh",
                 "crc",
                 "assemblees",
                 "score-iae",
                 "ast",
                 "master",
                 "attache",
-                "ira"
+                "ira",
+                "partiels"
               ]
             }
           ]
@@ -638,11 +651,11 @@
                 "ta-caa",
                 "crc",
                 "assemblees",
-                "it",
                 "dsp",
                 "dpip",
                 "attache",
-                "ira"
+                "ira",
+                "partiels"
               ]
             },
             {
@@ -654,11 +667,11 @@
                 "ta-caa",
                 "crc",
                 "assemblees",
-                "it",
                 "dsp",
                 "dpip",
                 "attache",
-                "ira"
+                "ira",
+                "partiels"
               ]
             }
           ]
@@ -676,11 +689,11 @@
                 "ta-caa",
                 "crc",
                 "assemblees",
-                "it",
                 "dsp",
                 "dpip",
                 "attache",
-                "ira"
+                "ira",
+                "partiels"
               ]
             },
             {
@@ -692,11 +705,11 @@
                 "ta-caa",
                 "crc",
                 "assemblees",
-                "it",
                 "dsp",
                 "dpip",
                 "attache",
-                "ira"
+                "ira",
+                "partiels"
               ]
             },
             {
@@ -708,11 +721,11 @@
                 "ta-caa",
                 "crc",
                 "assemblees",
-                "it",
                 "dsp",
                 "dpip",
                 "attache",
-                "ira"
+                "ira",
+                "partiels"
               ]
             },
             {
@@ -724,11 +737,11 @@
                 "ta-caa",
                 "crc",
                 "assemblees",
-                "it",
                 "dsp",
                 "dpip",
                 "attache",
-                "ira"
+                "ira",
+                "partiels"
               ]
             },
             {
@@ -740,11 +753,11 @@
                 "ta-caa",
                 "crc",
                 "assemblees",
-                "it",
                 "dsp",
                 "dpip",
                 "attache",
-                "ira"
+                "ira",
+                "partiels"
               ]
             },
             {
@@ -756,11 +769,11 @@
                 "ta-caa",
                 "crc",
                 "assemblees",
-                "it",
                 "dsp",
                 "dpip",
                 "attache",
-                "ira"
+                "ira",
+                "partiels"
               ]
             }
           ]
@@ -778,11 +791,11 @@
                 "ta-caa",
                 "crc",
                 "assemblees",
-                "it",
                 "dsp",
                 "dpip",
                 "attache",
-                "ira"
+                "ira",
+                "partiels"
               ]
             },
             {
@@ -794,11 +807,11 @@
                 "ta-caa",
                 "crc",
                 "assemblees",
-                "it",
                 "dsp",
                 "dpip",
                 "attache",
-                "ira"
+                "ira",
+                "partiels"
               ]
             },
             {
@@ -810,11 +823,11 @@
                 "ta-caa",
                 "crc",
                 "assemblees",
-                "it",
                 "dsp",
                 "dpip",
                 "attache",
-                "ira"
+                "ira",
+                "partiels"
               ]
             }
           ]
@@ -840,11 +853,11 @@
                 "ta-caa",
                 "crc",
                 "assemblees",
-                "it",
                 "dsp",
                 "dpip",
                 "attache",
-                "ira"
+                "ira",
+                "partiels"
               ]
             },
             {
@@ -856,11 +869,11 @@
                 "ta-caa",
                 "crc",
                 "assemblees",
-                "it",
                 "dsp",
                 "dpip",
                 "attache",
-                "ira"
+                "ira",
+                "partiels"
               ]
             },
             {
@@ -872,11 +885,11 @@
                 "ta-caa",
                 "crc",
                 "assemblees",
-                "it",
                 "dsp",
                 "dpip",
                 "attache",
-                "ira"
+                "ira",
+                "partiels"
               ]
             }
           ]
@@ -894,11 +907,11 @@
                 "ta-caa",
                 "crc",
                 "assemblees",
-                "it",
                 "dsp",
                 "dpip",
                 "attache",
-                "ira"
+                "ira",
+                "partiels"
               ]
             },
             {
@@ -910,11 +923,11 @@
                 "ta-caa",
                 "crc",
                 "assemblees",
-                "it",
                 "dsp",
                 "dpip",
                 "attache",
-                "ira"
+                "ira",
+                "partiels"
               ]
             },
             {
@@ -926,11 +939,11 @@
                 "ta-caa",
                 "crc",
                 "assemblees",
-                "it",
                 "dsp",
                 "dpip",
                 "attache",
-                "ira"
+                "ira",
+                "partiels"
               ]
             },
             {
@@ -942,11 +955,11 @@
                 "ta-caa",
                 "crc",
                 "assemblees",
-                "it",
                 "dsp",
                 "dpip",
                 "attache",
-                "ira"
+                "ira",
+                "partiels"
               ]
             }
           ]
@@ -969,9 +982,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -988,9 +998,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -1007,9 +1014,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -1173,9 +1177,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -1192,9 +1193,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -1211,9 +1209,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -1230,9 +1225,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -1249,9 +1241,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -1274,9 +1263,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -1293,9 +1279,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -1312,9 +1295,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -1331,9 +1311,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -1422,9 +1399,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -1444,9 +1418,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -1466,9 +1437,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -1488,9 +1456,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -1510,9 +1475,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -1538,9 +1500,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -1560,9 +1519,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -1582,9 +1538,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -1604,9 +1557,101 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira",
+                "score-iae",
+                "ast",
+                "entretien"
+              ]
+            },
+            {
+              "id": "cg.demographie",
+              "name": "Démographie",
+              "exams": [
+                "inet",
+                "insp",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira",
+                "score-iae",
+                "ast",
+                "entretien"
+              ]
+            },
+            {
+              "id": "cg.sante",
+              "name": "Santé",
+              "exams": [
+                "inet",
+                "insp",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira",
+                "score-iae",
+                "ast",
+                "entretien"
+              ]
+            },
+            {
+              "id": "cg.education",
+              "name": "Éducation",
+              "exams": [
+                "inet",
+                "insp",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira",
+                "score-iae",
+                "ast",
+                "entretien"
+              ]
+            },
+            {
+              "id": "cg.ia",
+              "name": "Intelligence artificielle",
+              "exams": [
+                "inet",
+                "insp",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira",
+                "score-iae",
+                "ast",
+                "entretien"
+              ]
+            },
+            {
+              "id": "cg.inegalites",
+              "name": "Inégalités",
+              "exams": [
+                "inet",
+                "insp",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -1640,9 +1685,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -1662,9 +1704,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -1684,9 +1723,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -1720,9 +1756,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -1742,9 +1775,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -1764,9 +1794,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -1800,9 +1827,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -1819,9 +1843,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -1849,9 +1870,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -1882,9 +1900,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -1901,9 +1916,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -1920,9 +1932,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -1939,9 +1948,38 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "mp.leadership",
+              "name": "Leadership",
+              "exams": [
+                "inet",
+                "insp",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "mp.crise",
+              "name": "Gestion de crise",
+              "exams": [
+                "inet",
+                "insp",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -1972,9 +2010,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -1994,11 +2029,11 @@
                 "ta-caa",
                 "crc",
                 "assemblees",
-                "it",
                 "dsp",
                 "dpip",
                 "attache",
-                "ira"
+                "ira",
+                "partiels"
               ]
             },
             {
@@ -2007,9 +2042,22 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "ue.elargissement",
+              "name": "Élargissement",
+              "exams": [
+                "inet",
+                "insp",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -2040,9 +2088,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -2062,9 +2107,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -2096,28 +2138,20 @@
               "id": "dt.contrat",
               "name": "Contrat de travail",
               "exams": [
-                "it",
-                "dpip",
-                "d3s"
+                "dpip"
               ]
             },
             {
               "id": "dt.dialogue-social",
               "name": "Dialogue social et négociation collective",
               "exams": [
-                "it",
-                "inet",
-                "dh"
+                "inet"
               ]
             },
             {
               "id": "dt.sante-securite",
               "name": "Santé et sécurité au travail",
-              "exams": [
-                "it",
-                "dh",
-                "d3s"
-              ]
+              "exams": []
             }
           ]
         }
@@ -2137,8 +2171,6 @@
               "id": "sps.securite-sociale",
               "name": "Organisation de la sécurité sociale",
               "exams": [
-                "dh",
-                "d3s",
                 "iass",
                 "inet",
                 "insp"
@@ -2147,16 +2179,12 @@
             {
               "id": "sps.hopital",
               "name": "Organisation hospitalière",
-              "exams": [
-                "dh",
-                "d3s"
-              ]
+              "exams": []
             },
             {
               "id": "sps.action-sociale",
               "name": "Action sociale et médico-sociale",
               "exams": [
-                "d3s",
                 "iass",
                 "inet"
               ]
@@ -2271,8 +2299,7 @@
               "exams": [
                 "ast",
                 "master",
-                "iae",
-                "dh"
+                "iae"
               ]
             }
           ]
@@ -2311,8 +2338,6 @@
                 "iae",
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
                 "iass",
                 "assemblees",
                 "attache",
@@ -2512,9 +2537,6 @@
                 "tage-mage",
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -2549,9 +2571,6 @@
                 "tage-mage",
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -2576,9 +2595,6 @@
                 "tage-mage",
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -2595,9 +2611,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -2671,6 +2684,21 @@
                 "toeic",
                 "score-iae"
               ]
+            },
+            {
+              "id": "en.vocab-banque",
+              "name": "Vocabulaire bancaire et financier",
+              "exams": [
+                "bdf"
+              ]
+            },
+            {
+              "id": "en.presse",
+              "name": "Lecture de la presse économique",
+              "exams": [
+                "bdf",
+                "inet"
+              ]
             }
           ]
         },
@@ -2727,9 +2755,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -2746,9 +2771,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -2765,9 +2787,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -2784,9 +2803,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -2810,9 +2826,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -2829,8 +2842,6 @@
               "exams": [
                 "inet",
                 "attache",
-                "dh",
-                "d3s",
                 "iass"
               ]
             }
@@ -2854,9 +2865,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -2878,9 +2886,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -2902,9 +2907,6 @@
               "exams": [
                 "inet",
                 "insp",
-                "dh",
-                "d3s",
-                "it",
                 "iass",
                 "ta-caa",
                 "crc",
@@ -2925,6 +2927,776 @@
       ]
     },
     {
+      "id": "institutions-politiques",
+      "name": "Institutions politiques",
+      "color": "#9673CE",
+      "group": "droit",
+      "chapters": [
+        {
+          "id": "ip.constitution",
+          "name": "Constitution et Ve République",
+          "notions": [
+            {
+              "id": "ip.ve",
+              "name": "Genèse et esprit de la Ve République",
+              "exams": [
+                "inet",
+                "partiels"
+              ]
+            },
+            {
+              "id": "ip.revision",
+              "name": "Révision de la Constitution",
+              "exams": [
+                "inet",
+                "partiels"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ip.executif",
+          "name": "Pouvoir exécutif",
+          "notions": [
+            {
+              "id": "ip.president",
+              "name": "Président de la République",
+              "exams": [
+                "inet",
+                "partiels"
+              ]
+            },
+            {
+              "id": "ip.premier-ministre",
+              "name": "Premier ministre et Gouvernement",
+              "exams": [
+                "inet",
+                "partiels"
+              ]
+            },
+            {
+              "id": "ip.cohabitation",
+              "name": "Cohabitation et fait majoritaire",
+              "exams": [
+                "inet",
+                "partiels"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ip.parlement",
+          "name": "Parlement",
+          "notions": [
+            {
+              "id": "ip.bicamerisme",
+              "name": "Assemblée nationale et Sénat",
+              "exams": [
+                "inet",
+                "partiels"
+              ]
+            },
+            {
+              "id": "ip.procedure",
+              "name": "Procédure législative",
+              "exams": [
+                "inet",
+                "partiels"
+              ]
+            },
+            {
+              "id": "ip.controle",
+              "name": "Contrôle du Gouvernement (49 al. 3, motion de censure)",
+              "exams": [
+                "inet",
+                "partiels"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ip.cc",
+          "name": "Conseil constitutionnel",
+          "notions": [
+            {
+              "id": "ip.cc-composition",
+              "name": "Composition et saisine",
+              "exams": [
+                "inet",
+                "partiels"
+              ]
+            },
+            {
+              "id": "ip.cc-role",
+              "name": "Rôle et jurisprudence",
+              "exams": [
+                "inet",
+                "partiels"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ip.vie-politique",
+          "name": "Vie politique",
+          "notions": [
+            {
+              "id": "ip.partis",
+              "name": "Partis politiques",
+              "exams": [
+                "inet",
+                "partiels"
+              ]
+            },
+            {
+              "id": "ip.elections",
+              "name": "Systèmes électoraux",
+              "exams": [
+                "inet",
+                "partiels"
+              ]
+            },
+            {
+              "id": "ip.comparaison",
+              "name": "Régimes politiques comparés",
+              "exams": [
+                "inet",
+                "partiels"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fonction-publique",
+      "name": "Fonction publique",
+      "color": "#9673CE",
+      "group": "droit",
+      "chapters": [
+        {
+          "id": "fpub.statut",
+          "name": "Statut général",
+          "notions": [
+            {
+              "id": "fpub.versants",
+              "name": "Les trois versants et le CGFP",
+              "exams": [
+                "inet",
+                "partiels"
+              ]
+            },
+            {
+              "id": "fpub.categories",
+              "name": "Catégories, corps et cadres d’emplois",
+              "exams": [
+                "inet",
+                "partiels"
+              ]
+            },
+            {
+              "id": "fpub.contractuels",
+              "name": "Titulaires et contractuels",
+              "exams": [
+                "inet",
+                "partiels"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fpub.droits",
+          "name": "Droits et obligations",
+          "notions": [
+            {
+              "id": "fpub.obligations",
+              "name": "Obligations déontologiques",
+              "exams": [
+                "inet",
+                "partiels"
+              ]
+            },
+            {
+              "id": "fpub.droits",
+              "name": "Droits et garanties",
+              "exams": [
+                "inet",
+                "partiels"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fpub.carriere",
+          "name": "Carrière",
+          "notions": [
+            {
+              "id": "fpub.recrutement",
+              "name": "Recrutement et concours",
+              "exams": [
+                "inet",
+                "partiels"
+              ]
+            },
+            {
+              "id": "fpub.carriere",
+              "name": "Carrière, mobilité, discipline",
+              "exams": [
+                "inet",
+                "partiels"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economie-internationale",
+      "name": "Économie internationale et européenne",
+      "color": "#5189D5",
+      "group": "economie",
+      "chapters": [
+        {
+          "id": "ei.developpement",
+          "name": "Développement",
+          "notions": [
+            {
+              "id": "ei.developpement",
+              "name": "Croissance et développement",
+              "exams": [
+                "inet",
+                "bdf"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ei.commerce",
+          "name": "Commerce international et mondialisation",
+          "notions": [
+            {
+              "id": "ei.commerce",
+              "name": "Théories du commerce international",
+              "exams": [
+                "inet",
+                "bdf"
+              ]
+            },
+            {
+              "id": "ei.mondialisation",
+              "name": "Mondialisation et ses limites",
+              "exams": [
+                "inet",
+                "bdf"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ei.europe",
+          "name": "Économie européenne",
+          "notions": [
+            {
+              "id": "ei.zone-euro",
+              "name": "Zone euro et union monétaire",
+              "exams": [
+                "inet",
+                "bdf"
+              ]
+            },
+            {
+              "id": "ei.marche-unique",
+              "name": "Marché unique",
+              "exams": [
+                "inet",
+                "bdf"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ei.travail",
+          "name": "Économie du travail",
+          "notions": [
+            {
+              "id": "ei.marche-travail",
+              "name": "Marché du travail et chômage",
+              "exams": [
+                "inet",
+                "bdf"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geopolitique",
+      "name": "Géopolitique",
+      "color": "#B5643C",
+      "group": "geopolitique",
+      "chapters": [
+        {
+          "id": "geo.histoire",
+          "name": "Histoire des relations internationales",
+          "notions": [
+            {
+              "id": "geo.1945",
+              "name": "Le monde depuis 1945",
+              "exams": [
+                "inet",
+                "bdf"
+              ]
+            },
+            {
+              "id": "geo.guerre-froide",
+              "name": "Guerre froide et après",
+              "exams": [
+                "inet",
+                "bdf"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geo.puissances",
+          "name": "Grandes puissances",
+          "notions": [
+            {
+              "id": "geo.etats-unis",
+              "name": "États-Unis",
+              "exams": [
+                "inet",
+                "bdf"
+              ]
+            },
+            {
+              "id": "geo.chine",
+              "name": "Chine",
+              "exams": [
+                "inet",
+                "bdf"
+              ]
+            },
+            {
+              "id": "geo.russie",
+              "name": "Russie",
+              "exams": [
+                "inet",
+                "bdf"
+              ]
+            },
+            {
+              "id": "geo.europe",
+              "name": "Europe",
+              "exams": [
+                "inet",
+                "bdf"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geo.regions",
+          "name": "Espaces régionaux",
+          "notions": [
+            {
+              "id": "geo.afrique",
+              "name": "Afrique",
+              "exams": [
+                "inet",
+                "bdf"
+              ]
+            },
+            {
+              "id": "geo.moyen-orient",
+              "name": "Moyen-Orient",
+              "exams": [
+                "inet",
+                "bdf"
+              ]
+            },
+            {
+              "id": "geo.asie",
+              "name": "Asie",
+              "exams": [
+                "inet",
+                "bdf"
+              ]
+            },
+            {
+              "id": "geo.amerique-latine",
+              "name": "Amérique latine",
+              "exams": [
+                "inet",
+                "bdf"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geo.enjeux",
+          "name": "Enjeux transversaux",
+          "notions": [
+            {
+              "id": "geo.mondialisation",
+              "name": "Mondialisation",
+              "exams": [
+                "inet",
+                "bdf"
+              ]
+            },
+            {
+              "id": "geo.ressources",
+              "name": "Ressources stratégiques et énergie",
+              "exams": [
+                "inet",
+                "bdf"
+              ]
+            },
+            {
+              "id": "geo.conflits",
+              "name": "Conflits et diplomatie",
+              "exams": [
+                "inet",
+                "bdf"
+              ]
+            },
+            {
+              "id": "geo.puissance",
+              "name": "Rapports de puissance",
+              "exams": [
+                "inet",
+                "bdf"
+              ]
+            },
+            {
+              "id": "geo.commerce",
+              "name": "Commerce international",
+              "exams": [
+                "inet",
+                "bdf"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture-financiere",
+      "name": "Économie et culture financière (Banque de France)",
+      "color": "#1F5FA8",
+      "group": "bdf",
+      "chapters": [
+        {
+          "id": "cf.banque-centrale",
+          "name": "Banque centrale et politique monétaire",
+          "notions": [
+            {
+              "id": "cf.banque-centrale",
+              "name": "Rôle d’une banque centrale",
+              "exams": [
+                "bdf"
+              ]
+            },
+            {
+              "id": "cf.bce",
+              "name": "BCE et Eurosystème",
+              "exams": [
+                "bdf"
+              ]
+            },
+            {
+              "id": "cf.politique-monetaire",
+              "name": "Instruments de politique monétaire",
+              "exams": [
+                "bdf"
+              ]
+            },
+            {
+              "id": "cf.inflation",
+              "name": "Inflation et stabilité des prix",
+              "exams": [
+                "bdf"
+              ]
+            },
+            {
+              "id": "cf.taux",
+              "name": "Taux d’intérêt et transmission",
+              "exams": [
+                "bdf"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cf.monnaie",
+          "name": "Monnaie et banques",
+          "notions": [
+            {
+              "id": "cf.monnaie",
+              "name": "Monnaie et création monétaire",
+              "exams": [
+                "bdf"
+              ]
+            },
+            {
+              "id": "cf.banques",
+              "name": "Système bancaire et supervision",
+              "exams": [
+                "bdf"
+              ]
+            },
+            {
+              "id": "cf.marches",
+              "name": "Marchés financiers",
+              "exams": [
+                "bdf"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cf.macro",
+          "name": "Macroéconomie appliquée",
+          "notions": [
+            {
+              "id": "cf.dette",
+              "name": "Dette publique et marchés",
+              "exams": [
+                "bdf"
+              ]
+            },
+            {
+              "id": "cf.international",
+              "name": "Économie internationale",
+              "exams": [
+                "bdf"
+              ]
+            },
+            {
+              "id": "cf.statistiques",
+              "name": "Statistiques économiques",
+              "exams": [
+                "bdf"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "etude-dossier",
+      "name": "Étude de dossier",
+      "color": "#1F5FA8",
+      "group": "bdf",
+      "chapters": [
+        {
+          "id": "ed.methode",
+          "name": "Méthode",
+          "notions": [
+            {
+              "id": "ed.epreuve",
+              "name": "Comprendre l’épreuve",
+              "exams": [
+                "bdf"
+              ]
+            },
+            {
+              "id": "ed.lecture",
+              "name": "Lecture rapide et sélection des documents",
+              "exams": [
+                "bdf"
+              ]
+            },
+            {
+              "id": "ed.plan",
+              "name": "Construire une réponse structurée",
+              "exams": [
+                "bdf"
+              ]
+            },
+            {
+              "id": "ed.redaction",
+              "name": "Rédaction et gestion du temps",
+              "exams": [
+                "bdf"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ed.donnees",
+          "name": "Données",
+          "notions": [
+            {
+              "id": "ed.tableaux",
+              "name": "Lire un tableau",
+              "exams": [
+                "bdf"
+              ]
+            },
+            {
+              "id": "ed.graphiques",
+              "name": "Interpréter un graphique",
+              "exams": [
+                "bdf"
+              ]
+            },
+            {
+              "id": "ed.statistiques",
+              "name": "Indicateurs statistiques (évolutions, indices, moyennes)",
+              "exams": [
+                "bdf"
+              ]
+            },
+            {
+              "id": "ed.comparaison",
+              "name": "Croiser plusieurs documents",
+              "exams": [
+                "bdf"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aptitude",
+      "name": "Tests d’aptitude",
+      "color": "#E6A14E",
+      "group": "logique",
+      "chapters": [
+        {
+          "id": "apt.numerique",
+          "name": "Raisonnement numérique",
+          "notions": [
+            {
+              "id": "apt.calcul",
+              "name": "Calcul mental",
+              "exams": [
+                "bdf"
+              ]
+            },
+            {
+              "id": "apt.proportions",
+              "name": "Pourcentages et proportions",
+              "exams": [
+                "bdf"
+              ]
+            },
+            {
+              "id": "apt.suites",
+              "name": "Suites numériques",
+              "exams": [
+                "bdf"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "apt.logique",
+          "name": "Raisonnement logique et verbal",
+          "notions": [
+            {
+              "id": "apt.deduction",
+              "name": "Déductions",
+              "exams": [
+                "bdf"
+              ]
+            },
+            {
+              "id": "apt.verbal",
+              "name": "Raisonnement verbal et compréhension",
+              "exams": [
+                "bdf"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "apt.abstrait",
+          "name": "Raisonnement abstrait",
+          "notions": [
+            {
+              "id": "apt.formes",
+              "name": "Suites de formes",
+              "exams": [
+                "bdf"
+              ]
+            },
+            {
+              "id": "apt.matrices",
+              "name": "Matrices",
+              "exams": [
+                "bdf"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "darija",
+      "name": "Darija marocain",
+      "color": "#C0392B",
+      "group": "darija",
+      "chapters": [
+        {
+          "id": "dar.bases",
+          "name": "Premiers échanges",
+          "notions": [
+            {
+              "id": "dar.salutations",
+              "name": "Salutations",
+              "exams": []
+            },
+            {
+              "id": "dar.presentations",
+              "name": "Se présenter",
+              "exams": []
+            },
+            {
+              "id": "dar.prononciation",
+              "name": "Prononciation et transcription",
+              "exams": []
+            },
+            {
+              "id": "dar.famille",
+              "name": "La famille",
+              "exams": []
+            }
+          ]
+        },
+        {
+          "id": "dar.quotidien",
+          "name": "Vie quotidienne",
+          "notions": [
+            {
+              "id": "dar.nourriture",
+              "name": "Nourriture et restaurant",
+              "exams": []
+            },
+            {
+              "id": "dar.achats",
+              "name": "Achats et prix",
+              "exams": []
+            },
+            {
+              "id": "dar.deplacements",
+              "name": "Déplacements",
+              "exams": []
+            },
+            {
+              "id": "dar.expressions",
+              "name": "Expressions courantes",
+              "exams": []
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "revision",
       "name": "Révisions",
       "color": "#8E7CC3",
@@ -2933,6 +3705,72 @@
     }
   ],
   "tracks": [
+    {
+      "id": "bdf",
+      "name": "Parcours Banque de France",
+      "exam": "bdf",
+      "categories": [
+        {
+          "id": "bdf-aptitude",
+          "name": "Tests d’aptitude (18 h)",
+          "subject": "aptitude",
+          "notions": [
+            "apt.calcul",
+            "apt.proportions",
+            "apt.suites",
+            "apt.deduction",
+            "apt.verbal",
+            "apt.formes",
+            "apt.matrices"
+          ]
+        },
+        {
+          "id": "bdf-dossier",
+          "name": "Étude de dossier (48 h)",
+          "subject": "etude-dossier",
+          "notions": [
+            "ed.epreuve",
+            "ed.lecture",
+            "ed.plan",
+            "ed.redaction",
+            "ed.tableaux",
+            "ed.graphiques",
+            "ed.statistiques",
+            "ed.comparaison"
+          ]
+        },
+        {
+          "id": "bdf-anglais",
+          "name": "Anglais (24 h)",
+          "subject": "anglais",
+          "notions": [
+            "en.present-tenses",
+            "en.past-tenses",
+            "en.vocab-pro",
+            "en.vocab-banque",
+            "en.presse",
+            "en.toeic-part7"
+          ]
+        },
+        {
+          "id": "bdf-eco",
+          "name": "Économie et culture financière (8 h)",
+          "subject": "culture-financiere",
+          "notions": [
+            "cf.banque-centrale",
+            "cf.bce",
+            "cf.politique-monetaire",
+            "cf.inflation",
+            "cf.taux",
+            "cf.monnaie",
+            "cf.banques",
+            "cf.marches",
+            "cf.dette",
+            "cf.statistiques"
+          ]
+        }
+      ]
+    },
     {
       "id": "tage-mage",
       "name": "Parcours TAGE MAGE",

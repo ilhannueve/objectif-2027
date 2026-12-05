@@ -229,6 +229,8 @@ function BlockView({ block: b, color, exIndex }: { block: Block; color: string; 
           {b.examples.length > 0 && <div className="mt-2 text-sm text-ink-soft dark:text-slate-400">Exemples : {b.examples.join(' ; ')}</div>}
         </div>
       );
+    case 'dialogue':
+      return <Dialogue title={b.title} lang={b.lang} lines={b.lines} color={color} />;
     case 'exercise':
       return <ExerciseCard key={b.exercise.id} exercise={b.exercise} index={exIndex} />;
     case 'chatgpt':
@@ -239,4 +241,46 @@ function BlockView({ block: b, color, exIndex }: { block: Block; color: string; 
         </div>
       );
   }
+}
+
+export function speak(text: string, lang = 'ar-MA') {
+  try {
+    const synth = window.speechSynthesis;
+    if (!synth) return false;
+    synth.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    const voices = synth.getVoices();
+    const v = voices.find((x) => x.lang === lang) || voices.find((x) => x.lang.startsWith(lang.split('-')[0]));
+    if (v) u.voice = v;
+    u.lang = v?.lang || lang;
+    u.rate = 0.8;
+    synth.speak(u);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+function Dialogue({ title, lang, lines, color }: { title?: string; lang: string; lines: { speaker?: string; ar?: string; latin: string; fr: string }[]; color: string }) {
+  return (
+    <div className="rounded-2xl bg-white p-4 shadow-card dark:bg-white/[.04]">
+      {title && <div className="mb-3 font-bold">💬 {title}</div>}
+      <div className="space-y-3">
+        {lines.map((l, i) => (
+          <div key={i} className="flex gap-3">
+            {l.speaker && <div className="w-16 shrink-0 pt-1 text-xs font-bold" style={{ color }}>{l.speaker}</div>}
+            <div className="flex-1 rounded-xl bg-slate-50 p-3 dark:bg-white/5">
+              {l.ar && <div dir="rtl" lang="ar" className="text-right text-xl leading-loose">{l.ar}</div>}
+              <div className="font-semibold">{l.latin}</div>
+              <div className="muted text-sm">{l.fr}</div>
+            </div>
+            {l.ar && (
+              <button className="h-10 w-10 shrink-0 self-center rounded-full bg-slate-100 dark:bg-white/10" aria-label="Écouter" onClick={() => speak(l.ar!, lang)}>🔊</button>
+            )}
+          </div>
+        ))}
+      </div>
+      <div className="muted mt-3 text-xs">🔊 Lecture par la voix arabe de l’appareil : prononciation de l’arabe standard, approximative pour le darija. Écoutez surtout des locuteurs natifs.</div>
+    </div>
+  );
 }

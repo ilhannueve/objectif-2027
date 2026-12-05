@@ -32,7 +32,6 @@
       "exams": [
         "inet",
         "insp",
-        "dh",
         "crc",
         "assemblees",
         "score-iae",
@@ -90,7 +89,7 @@
             {
               "type": "callout",
               "variant": "pro",
-              "text": "Un administrateur territorial lit la croissance pour anticiper l’évolution des recettes fiscales (DMTO, part de TVA affectée aux collectivités) et calibrer son budget. Un directeur d’hôpital ou un magistrat financier s’en sert pour apprécier la soutenabilité des comptes publics."
+              "text": "Un administrateur territorial lit la croissance pour anticiper l’évolution des recettes fiscales (DMTO, part de TVA affectée aux collectivités) et calibrer son budget. Un cadre de la Banque de France ou un magistrat financier s’en sert pour apprécier la conjoncture et la soutenabilité des comptes publics."
             }
           ]
         },
@@ -1461,7 +1460,6 @@
         "ta-caa",
         "crc",
         "assemblees",
-        "it",
         "dsp",
         "dpip"
       ],
@@ -2843,8 +2841,6 @@
         "insp",
         "crc",
         "assemblees",
-        "dh",
-        "d3s",
         "attache",
         "ira"
       ],
@@ -5586,9 +5582,6 @@
       "exams": [
         "inet",
         "insp",
-        "dh",
-        "d3s",
-        "it",
         "iass",
         "ta-caa",
         "crc",
@@ -6790,9 +6783,6 @@
       "exams": [
         "inet",
         "insp",
-        "dh",
-        "d3s",
-        "it",
         "iass",
         "ta-caa",
         "crc",
