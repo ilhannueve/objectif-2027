@@ -380,12 +380,37 @@ describe('Vérifications demandées avant la fusion', () => {
     v2.writings.push({ id: 'w1', type: 'qrc', title: 'QRC', subject: null, goal: null, prompt: '', text: 'texte', createdAt: 1, updatedAt: 1, seconds: 0, limitMin: null, versions: [], correction: null });
     const { progress, changed, notes } = migrateProgress(v2);
     expect(changed).toBe(true);
-    expect(progress.dataVersion).toBe(3);
+    expect(progress.dataVersion).toBe(4);
     expect(progress.goals.find((g) => g.id === 'partiel-fp')!.hours).toBe(2.25); // recalculé
     expect(progress.goals.find((g) => g.id === 'partiel-gp')!.hours).toBe(6); // choix de l'utilisateur conservé
     expect(progress.timeEntries).toHaveLength(1);
     expect(progress.writings).toHaveLength(1);
     expect(progress.uniExams.every((u) => Array.isArray(u.chapters))).toBe(true);
     expect(notes.join(' ')).toMatch(/matière par matière/);
+  });
+
+  it('migration v3 → v4 : chapitres du cours de finances publiques ajoutés seulement si la liste est vide', () => {
+    const a = fresh();
+    a.dataVersion = 3;
+    a.uniExams = a.uniExams.map((u) => ({ ...u, chapters: [] }));
+    const r1 = migrateProgress(a);
+    const fp = r1.progress.uniExams.find((u) => u.id === 'ue-fp')!;
+    expect(fp.chapters).toHaveLength(6);
+    expect(fp.chapters[0]).toMatch(/consentement/);
+    expect(r1.progress.uniExams.filter((u) => u.id !== 'ue-fp').every((u) => u.chapters.length === 0)).toBe(true);
+    const b = fresh();
+    b.dataVersion = 3;
+    b.uniExams = b.uniExams.map((u) => (u.id === 'ue-fp' ? { ...u, chapters: ['Mon chapitre'] } : u));
+    expect(migrateProgress(b).progress.uniExams.find((u) => u.id === 'ue-fp')!.chapters).toEqual(['Mon chapitre']);
+  });
+
+  it('les séances de finances publiques suivent les 6 thèmes du cours, jusqu’au 9 décembre', () => {
+    const p = fresh();
+    p.availability.exceptions = [{ date: '2026-12-05', minutes: 180 }, { date: '2026-12-06', minutes: 180 }]; // week-end activé
+    const plan = planPartiels(p, [], T(5, 8));
+    const fp = plan.subjects.find((s) => s.exam.id === 'ue-fp')!;
+    expect(fp.sessions.length).toBeGreaterThan(0);
+    expect(fp.sessions.every((s) => s.date <= '2026-12-09')).toBe(true);
+    expect(fp.sessions.some((s) => /Thème/.test(s.chapter))).toBe(true);
   });
 });

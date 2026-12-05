@@ -25,7 +25,7 @@ export function usePlan(): PlanResult {
 export interface Suggestion { label: string; to: string }
 
 const PARTIEL_LINKS: Record<string, { label: string; to: string }> = {
-  'partiel-fp': { label: 'Cours : recettes, dépenses, déficit et dette', to: '/seance/s01-mer-fp' },
+  'partiel-fp': { label: 'Cours du partiel : les 6 thèmes (cahier M1)', to: '/seance/p-fp-m1' },
   'partiel-eco': { label: 'Cours : PIB et croissance', to: '/seance/s01-lun-eco' },
   'partiel-ns': { label: 'Méthode de la note de synthèse', to: '/seance/p-ns-methode' },
   'partiel-sfp': { label: 'Cours : statut de la fonction publique', to: '/seance/p-sfp-statut' },

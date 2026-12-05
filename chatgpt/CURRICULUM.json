@@ -1322,6 +1322,92 @@
               ]
             }
           ]
+        },
+        {
+          "id": "fp.m1",
+          "name": "Programme du partiel M1",
+          "notions": [
+            {
+              "id": "fp.consentement",
+              "name": "Le consentement à l’impôt",
+              "exams": [
+                "inet",
+                "insp",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "fp.procedure",
+              "name": "La procédure budgétaire",
+              "exams": [
+                "inet",
+                "insp",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "fp.pilotage",
+              "name": "Le pilotage des finances publiques",
+              "exams": [
+                "inet",
+                "insp",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "fp.impact",
+              "name": "L’impact du budget sur les politiques publiques",
+              "exams": [
+                "inet",
+                "insp",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            },
+            {
+              "id": "fp.evaluation",
+              "name": "L’évaluation des politiques publiques",
+              "exams": [
+                "inet",
+                "insp",
+                "iass",
+                "ta-caa",
+                "crc",
+                "assemblees",
+                "dsp",
+                "dpip",
+                "attache",
+                "ira"
+              ]
+            }
+          ]
         }
       ]
     },

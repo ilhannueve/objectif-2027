@@ -467,7 +467,14 @@
       "kind": "ecrit",
       "goalId": "partiel-fp",
       "checklist": {},
-      "chapters": []
+      "chapters": [
+        "Thème 1 — Le consentement à l’impôt",
+        "Thème 2 — La procédure budgétaire",
+        "Thème 3 — Le pilotage des finances publiques",
+        "Thème 4 — La contrainte budgétaire européenne",
+        "Thème 5 — L’impact du budget sur les politiques publiques",
+        "Thème 6 — L’évaluation des politiques publiques"
+      ]
     },
     {
       "id": "ue-oral1",

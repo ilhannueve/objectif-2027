@@ -3,11 +3,1622 @@
   "schemaVersion": "1.0",
   "packId": "socle-2027",
   "title": "Socle 2027 — partiels, Banque de France, darija",
-  "version": 1,
+  "version": 2,
   "createdAt": "2026-12-05",
   "author": "Claude (développement) — à vérifier et enrichir par ChatGPT",
   "notes": "Contenus provisoires : références et chiffres à vérifier sur les sources officielles.",
   "sessions": [
+    {
+      "id": "p-fp-m1",
+      "week": 1,
+      "day": 3,
+      "order": 1,
+      "subject": "finances-publiques",
+      "title": "Partiel Finances publiques — cahier complet de révision (M1)",
+      "summary": "Votre cours en six thèmes : consentement à l’impôt, procédure budgétaire, pilotage, contrainte européenne, impact du budget, évaluation. Avec fiche de synthèse, 15 questions de contrôle, QCM et sujets rédigés.",
+      "durationMin": 120,
+      "optional": true,
+      "goal": "partiel-fp",
+      "prerequisites": [],
+      "notions": [
+        "fp.consentement",
+        "fp.procedure",
+        "fp.pilotage",
+        "fp.regles-ue",
+        "fp.impact",
+        "fp.evaluation",
+        "fp.lolf",
+        "fp.principes",
+        "fp.deficit",
+        "fp.dette",
+        "fp.recettes"
+      ],
+      "exams": [
+        "partiels",
+        "inet"
+      ],
+      "status": "verifie",
+      "version": 1,
+      "sources": [
+        {
+          "label": "Cahier complet de révision — Finances publiques, M1 Administration publique (cours fourni)",
+          "kind": "manuel",
+          "verified": true
+        },
+        {
+          "label": "Direction du Budget — préparation et examen du PLF, comprendre le budget, performance et LOLF, RAP",
+          "url": "https://www.budget.gouv.fr/",
+          "kind": "officiel",
+          "verified": false
+        },
+        {
+          "label": "Cour des comptes — rapport 2026 sur la situation et les perspectives des finances publiques",
+          "url": "https://www.ccomptes.fr/",
+          "kind": "officiel",
+          "verified": false
+        },
+        {
+          "label": "Conseil de l’Union européenne — cadre de gouvernance économique",
+          "url": "https://www.consilium.europa.eu/",
+          "kind": "officiel",
+          "verified": false
+        }
+      ],
+      "pages": [
+        {
+          "id": "methode",
+          "title": "Le programme et la méthode du partiel",
+          "kind": "intro",
+          "durationMin": 6,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**Objectif** : maîtriser les six thèmes du programme, comprendre les mécanismes budgétaires français et européens, et savoir construire des réponses argumentées au partiel."
+            },
+            {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                "Le consentement à l’impôt",
+                "La procédure budgétaire",
+                "Le pilotage des finances publiques",
+                "La contrainte budgétaire européenne",
+                "L’impact du budget sur les politiques publiques",
+                "L’évaluation des politiques publiques"
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "method",
+              "title": "Comment réussir une question de finances publiques",
+              "text": "**Réponse de 20 à 25 lignes** : définir les termes, expliquer le mécanisme, donner un fondement juridique ou institutionnel, développer deux ou trois arguments, illustrer par un exemple, terminer par une réponse claire à la question.\n\n**Réponse de 35 à 40 lignes** : ajouter une vraie problématique et organiser le développement en deux parties. Éviter les listes de mots-clés sans explication."
+            },
+            {
+              "type": "table",
+              "caption": "Plan simple et efficace",
+              "headers": [
+                "Partie",
+                "Contenu"
+              ],
+              "rows": [
+                [
+                  "Introduction",
+                  "Contexte + définition + problématique + annonce du raisonnement"
+                ],
+                [
+                  "Développement",
+                  "I. Principe / fonctionnement ; II. Limites / enjeux / évolutions"
+                ],
+                [
+                  "Conclusion",
+                  "Réponse directe + ouverture courte"
+                ]
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "Fiabilité des données",
+              "text": "Les données chiffrées sont datées et doivent être replacées dans leur année. Ce cahier ne remplace pas les consignes particulières de votre enseignant."
+            }
+          ]
+        },
+        {
+          "id": "notions",
+          "title": "Notions à ne jamais confondre et principes budgétaires",
+          "kind": "definitions",
+          "durationMin": 6,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "definition",
+              "term": "Budget",
+              "text": "Document qui prévoit et autorise recettes et dépenses sur une période, généralement l’année."
+            },
+            {
+              "type": "definition",
+              "term": "Déficit",
+              "text": "Sur une période, dépenses supérieures aux recettes.",
+              "notion": "fp.deficit"
+            },
+            {
+              "type": "definition",
+              "term": "Dette",
+              "text": "Stock d’engagements financiers accumulés à une date donnée.",
+              "notion": "fp.dette"
+            },
+            {
+              "type": "definition",
+              "term": "Déficit public",
+              "text": "Solde de l’ensemble des administrations publiques (État, administrations publiques locales et administrations de sécurité sociale), et non du seul budget de l’État.",
+              "notion": "fp.deficit"
+            },
+            {
+              "type": "definition",
+              "term": "Prélèvements obligatoires",
+              "text": "Impôts et cotisations sociales effectives reçus par les administrations publiques et les institutions de l’Union européenne, sans contrepartie directe équivalente.",
+              "notion": "fp.recettes"
+            },
+            {
+              "type": "table",
+              "caption": "Les grands principes budgétaires",
+              "headers": [
+                "Principe",
+                "Contenu"
+              ],
+              "rows": [
+                [
+                  "Annualité",
+                  "Autorisation budgétaire donnée pour une année"
+                ],
+                [
+                  "Unité",
+                  "Présenter les recettes et dépenses dans un document d’ensemble, sous réserve d’exceptions"
+                ],
+                [
+                  "Universalité",
+                  "Non-compensation entre recettes et dépenses et non-affectation de principe des recettes"
+                ],
+                [
+                  "Spécialité",
+                  "Crédits votés selon une destination déterminée"
+                ],
+                [
+                  "Sincérité",
+                  "Prévisions établies de façon sincère, sans volonté de fausser les grandes lignes de l’équilibre"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "theme1",
+          "title": "Thème 1 — Le consentement à l’impôt",
+          "kind": "lesson",
+          "durationMin": 12,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "definition",
+              "term": "Consentement à l’impôt",
+              "text": "Principe selon lequel la contribution publique est autorisée par les citoyens eux-mêmes ou par leurs représentants. Dans une démocratie représentative, il s’exerce principalement par le **vote de la loi**, et notamment de la loi de finances. Il ne signifie pas que chaque contribuable choisit individuellement ses impôts : l’impôt demeure obligatoire dès lors qu’il est légalement institué.",
+              "notion": "fp.consentement"
+            },
+            {
+              "type": "table",
+              "caption": "Les fondements juridiques",
+              "headers": [
+                "Texte",
+                "Contenu"
+              ],
+              "rows": [
+                [
+                  "Article 13 de la DDHC (1789)",
+                  "La contribution commune est nécessaire pour l’entretien de la force publique et les dépenses d’administration ; elle doit être répartie entre les citoyens selon leurs facultés."
+                ],
+                [
+                  "Article 14 de la DDHC",
+                  "Les citoyens ont le droit de constater, par eux-mêmes ou leurs représentants, la nécessité de la contribution publique, de la consentir, d’en suivre l’emploi et d’en déterminer les modalités."
+                ],
+                [
+                  "Article 34 de la Constitution",
+                  "La loi fixe les règles concernant l’assiette, le taux et les modalités de recouvrement des impositions de toutes natures."
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "**Pourquoi l’impôt est-il nécessaire ?** Il finance les fonctions régaliennes (police, justice, défense), les services collectifs (éducation, santé, infrastructures), les prestations de solidarité et les investissements publics. Il permet aussi une **redistribution** des revenus : les prélèvements et les transferts modifient la répartition des ressources entre ménages."
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Le niveau des prélèvements peut être ressenti comme excessif et réduire le revenu disponible.",
+                "Le sentiment d’injustice apparaît lorsque les citoyens estiment que la charge est mal répartie ou que certains échappent à l’effort commun.",
+                "La complexité fiscale rend le système difficile à comprendre.",
+                "Le manque de visibilité sur l’utilisation des recettes peut alimenter la défiance.",
+                "La fraude et l’évasion fiscales perçues comme insuffisamment combattues peuvent affaiblir le civisme fiscal."
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "title": "Comment renforcer l’acceptation de l’impôt ?",
+              "text": "Leviers pour renforcer l’acceptation : justice fiscale, simplicité des règles, lutte contre la fraude, transparence sur l’usage des fonds publics, qualité des services financés. L’efficacité de la dépense publique compte autant que le prélèvement lui-même : les citoyens acceptent plus facilement l’impôt lorsqu’ils comprennent son utilité collective."
+            },
+            {
+              "type": "callout",
+              "variant": "exam",
+              "title": "À retenir pour le partiel",
+              "text": "Le consentement à l’impôt conserve un fondement juridique fort (DDHC, Constitution, vote parlementaire), mais l’adhésion sociale dépend aussi de la justice ressentie, de la transparence et de la confiance dans l’action publique."
+            },
+            {
+              "type": "example",
+              "title": "Question probable et réponse construite",
+              "text": "**Sujet : Le consentement à l’impôt a-t-il encore un sens aujourd’hui ?**\n\nL’impôt est indispensable au financement des services publics et à la solidarité nationale. Le consentement à l’impôt, consacré par les articles 13 et 14 de la DDHC de 1789, signifie que la contribution publique est autorisée par les citoyens ou leurs représentants. Aujourd’hui, ce principe demeure essentiel : le Parlement vote la loi de finances et autorise les recettes nécessaires à l’action de l’État. L’impôt permet de financer l’éducation, la santé, la sécurité, la justice et les politiques de redistribution. Il traduit donc un choix collectif.\n\nToutefois, son acceptation peut être fragilisée. Certains contribuables jugent les prélèvements trop élevés, d’autres dénoncent une répartition injuste de l’effort fiscal. La complexité des règles et le manque de compréhension de l’utilisation des recettes peuvent également nourrir la défiance. Le consentement juridique ne garantit donc pas automatiquement l’adhésion de tous.\n\nEn conclusion, le consentement à l’impôt conserve tout son sens démocratique, mais il doit être entretenu par une fiscalité perçue comme équitable, une dépense publique efficace et une information transparente."
+            }
+          ]
+        },
+        {
+          "id": "theme2",
+          "title": "Thème 2 — La procédure budgétaire",
+          "kind": "lesson",
+          "durationMin": 15,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**Qui prépare et qui vote ?** Le **Gouvernement** prépare le projet de loi de finances (PLF), sous la coordination du ministère chargé des Finances et de la **Direction du Budget**, avec les ministères dépensiers. Le **Parlement** examine et vote la loi de finances. Le **Conseil d’État** rend un avis juridique sur le projet ; le **Haut Conseil des finances publiques (HCFP)** rend un avis public sur les hypothèses macroéconomiques et la cohérence des prévisions."
+            },
+            {
+              "type": "paragraph",
+              "text": "**Préparation** : elle commence plusieurs mois avant l’année budgétaire — échanges avec les ministères, estimation des recettes et dépenses, conférences budgétaires, arbitrages gouvernementaux, finalisation du texte et de ses annexes. Le PLF est présenté au Conseil des ministres puis transmis au Parlement **au plus tard le premier mardi d’octobre**, conformément au cadre organique."
+            },
+            {
+              "type": "paragraph",
+              "text": "**Examen parlementaire** : l’Assemblée nationale est saisie en premier, le Sénat examine ensuite le texte. En cas de désaccord, une commission mixte paritaire peut rechercher un compromis. L’**article 47 de la Constitution** prévoit un délai global de **70 jours** pour l’examen du PLF. Le Parlement se prononce notamment sur les recettes puis les dépenses. Le droit d’amendement existe mais est encadré, en particulier par l’**article 40 de la Constitution**, qui limite les amendements parlementaires diminuant les ressources publiques ou aggravant les charges publiques dans les conditions prévues par cet article."
+            },
+            {
+              "type": "definition",
+              "term": "LOLF",
+              "text": "Loi organique relative aux lois de finances du **1er août 2001**, entrée pleinement en application pour le **budget 2006**. Elle a renforcé la logique de **performance** et la lisibilité du budget. Le budget de l’État est structuré par **missions, programmes et actions**.",
+              "notion": "fp.lolf"
+            },
+            {
+              "type": "table",
+              "caption": "Mission, programme, action",
+              "headers": [
+                "Niveau",
+                "Rôle"
+              ],
+              "rows": [
+                [
+                  "Mission",
+                  "Grande politique publique ; unité de vote des crédits"
+                ],
+                [
+                  "Programme",
+                  "Regroupe les crédits autour d’objectifs et d’un responsable"
+                ],
+                [
+                  "Action",
+                  "Précise la destination des moyens"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "caption": "Les principales catégories de lois de finances",
+              "headers": [
+                "Catégorie",
+                "Objet"
+              ],
+              "rows": [
+                [
+                  "Loi de finances initiale (LFI)",
+                  "Prévoit et autorise les ressources et les charges de l’État pour l’année"
+                ],
+                [
+                  "Loi de finances rectificative (LFR)",
+                  "Modifie en cours d’année les prévisions de recettes et les autorisations de dépenses"
+                ],
+                [
+                  "Loi relative aux résultats de la gestion et portant approbation des comptes (anciennement loi de règlement)",
+                  "Intervient après l’exécution pour constater les résultats et approuver les comptes"
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "**Exécution et contrôle** : après promulgation, le budget est exécuté par les administrations. Les **ordonnateurs** décident et prescrivent les opérations de recettes et de dépenses ; les **comptables publics** exécutent les opérations qui leur sont confiées et assurent les contrôles relevant de leurs fonctions. Le Parlement contrôle l’exécution, notamment avec les **rapports annuels de performances (RAP)**, et la **Cour des comptes** assiste le Parlement et le Gouvernement dans le contrôle de l’exécution des lois de finances."
+            },
+            {
+              "type": "flow",
+              "title": "Schéma à mémoriser",
+              "steps": [
+                {
+                  "label": "Préparation",
+                  "text": "Gouvernement"
+                },
+                {
+                  "label": "Avis",
+                  "text": "HCFP et Conseil d’État"
+                },
+                {
+                  "label": "Dépôt du PLF",
+                  "text": "Au Parlement"
+                },
+                {
+                  "label": "Examen",
+                  "text": "Assemblée nationale puis Sénat"
+                },
+                {
+                  "label": "Adoption",
+                  "text": "Et contrôle constitutionnel éventuel"
+                },
+                {
+                  "label": "Promulgation"
+                },
+                {
+                  "label": "Exécution"
+                },
+                {
+                  "label": "Contrôle et évaluation"
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "title": "Question probable",
+              "text": "**Présentez les grandes étapes de la procédure budgétaire.**\n\nLe budget de l’État est préparé par le Gouvernement, qui évalue les ressources et les besoins des ministères et arbitre entre les priorités. Le projet de loi de finances est finalisé, accompagné de documents explicatifs et soumis notamment à l’avis du HCFP et du Conseil d’État. Il est ensuite déposé au Parlement au plus tard le premier mardi d’octobre. L’Assemblée nationale est saisie en premier, puis le Sénat. Les assemblées examinent les recettes et les dépenses et peuvent amender le texte dans les limites constitutionnelles. L’article 47 de la Constitution encadre cet examen dans un délai de 70 jours. Après adoption, le Conseil constitutionnel peut être saisi, puis la loi est promulguée. Le budget est exécuté par les administrations et fait l’objet d’un contrôle parlementaire et juridictionnel, notamment par la Cour des comptes."
+            }
+          ]
+        },
+        {
+          "id": "theme3",
+          "title": "Thème 3 — Le pilotage des finances publiques",
+          "kind": "lesson",
+          "durationMin": 12,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "definition",
+              "term": "Pilotage des finances publiques",
+              "text": "Prévoir, suivre et maîtriser les recettes, les dépenses, le déficit et la dette des administrations publiques, tout en finançant les politiques publiques. Il suppose des objectifs pluriannuels, des outils de suivi, des arbitrages et une responsabilité des gestionnaires.",
+              "notion": "fp.pilotage"
+            },
+            {
+              "type": "table",
+              "caption": "Les principaux acteurs",
+              "headers": [
+                "Acteur",
+                "Rôle"
+              ],
+              "rows": [
+                [
+                  "Gouvernement et ministère chargé des Finances",
+                  "Définissent la stratégie budgétaire et préparent les textes financiers"
+                ],
+                [
+                  "Direction du Budget",
+                  "Prépare le budget de l’État, suit son exécution et conseille les arbitrages"
+                ],
+                [
+                  "Parlement",
+                  "Autorise les recettes et dépenses, contrôle et évalue"
+                ],
+                [
+                  "Haut Conseil des finances publiques",
+                  "Apprécie notamment le réalisme des prévisions et la cohérence des trajectoires"
+                ],
+                [
+                  "Cour des comptes",
+                  "Contrôle, certifie les comptes de l’État, évalue des politiques et informe le Parlement et les citoyens"
+                ],
+                [
+                  "Responsables de programme et gestionnaires",
+                  "Mettent en œuvre les crédits et rendent compte des résultats"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "caption": "Les outils de pilotage",
+              "headers": [
+                "Outil",
+                "Fonction"
+              ],
+              "rows": [
+                [
+                  "Programmation pluriannuelle",
+                  "Fixe une trajectoire sur plusieurs années, notamment par les lois de programmation des finances publiques"
+                ],
+                [
+                  "Prévision budgétaire",
+                  "Estime recettes, dépenses, croissance, inflation et taux d’intérêt"
+                ],
+                [
+                  "Suivi de l’exécution",
+                  "Compare régulièrement les dépenses et recettes réalisées aux prévisions"
+                ],
+                [
+                  "Contrôle de gestion",
+                  "Suit les coûts, les activités et les résultats"
+                ],
+                [
+                  "Indicateurs de performance",
+                  "Mesurent l’atteinte des objectifs"
+                ],
+                [
+                  "Revues de dépenses",
+                  "Examinent les politiques et dispositifs pour identifier les économies ou améliorations possibles"
+                ]
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "Déficit et dette : deux notions différentes",
+              "text": "Le **déficit** est un **flux** mesuré sur une période : lorsque les dépenses dépassent les recettes, le solde est négatif. La **dette** est un **stock** accumulé à une date donnée, résultant des emprunts passés et d’autres ajustements. Des déficits répétés contribuent généralement à augmenter la dette, mais l’évolution de la dette dépend aussi d’autres facteurs, dont les **ajustements stock-flux**."
+            },
+            {
+              "type": "keyfigure",
+              "label": "Déficit public 2025 (administrations publiques)",
+              "value": "152,5 Md€, soit 5,1 % du PIB",
+              "year": "2025",
+              "source": "Cour des comptes, rapport publié en 2026 sur la situation et les perspectives des finances publiques (chiffre repris du cours)",
+              "verified": false
+            },
+            {
+              "type": "keyfigure",
+              "label": "Dette publique fin 2025",
+              "value": "115,7 % du PIB, soit environ 3 460 Md€",
+              "year": "2025",
+              "source": "Cour des comptes, rapport publié en 2026 (chiffre repris du cours)",
+              "verified": false
+            },
+            {
+              "type": "keyfigure",
+              "label": "Charge d’intérêts de la dette",
+              "value": "65,7 Md€",
+              "year": "2025",
+              "source": "Cour des comptes, rapport publié en 2026 (chiffre repris du cours)",
+              "verified": false
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "Attention à la date",
+              "text": "Ces données concernent les administrations publiques et **l’année 2025** : elles ne doivent pas être présentées comme des chiffres 2026 définitifs."
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "title": "Ce qu’il faut savoir expliquer",
+              "text": "Un bon pilotage ne consiste pas seulement à couper les dépenses. Il faut assurer la soutenabilité de la dette, préserver les investissements utiles, anticiper les risques économiques et mesurer si l’argent public produit les résultats attendus."
+            },
+            {
+              "type": "example",
+              "title": "Question probable",
+              "text": "**Pourquoi le pilotage des finances publiques est-il devenu essentiel ?**\n\nLe pilotage des finances publiques est essentiel car l’État doit financer des besoins collectifs tout en maîtrisant son déficit et sa dette. Il repose sur la programmation pluriannuelle, la prévision des recettes et des dépenses, le suivi de l’exécution et l’évaluation des résultats. Plusieurs acteurs interviennent : le Gouvernement et la Direction du Budget préparent et suivent le budget, le Parlement autorise et contrôle, le HCFP apprécie les hypothèses et la Cour des comptes contrôle et informe. Le pilotage doit éviter les dérapages, anticiper les chocs économiques et garantir la soutenabilité à moyen terme. Il doit toutefois préserver les dépenses qui soutiennent la croissance, la cohésion sociale et les transitions. L’enjeu est donc de concilier discipline budgétaire et efficacité de l’action publique."
+            }
+          ]
+        },
+        {
+          "id": "theme4",
+          "title": "Thème 4 — La contrainte budgétaire européenne",
+          "kind": "lesson",
+          "durationMin": 12,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**Pourquoi des règles européennes ?** Les États de la zone euro partagent une monnaie et une politique monétaire, mais conservent des politiques budgétaires nationales. Les règles européennes visent à **coordonner** ces politiques, **prévenir les déficits excessifs** et limiter les risques qu’une situation budgétaire nationale déstabilise l’ensemble de l’Union économique et monétaire."
+            },
+            {
+              "type": "definition",
+              "term": "Valeurs de référence",
+              "text": "Un **déficit public de 3 % du PIB** et une **dette publique de 60 % du PIB**. Elles figurent dans le **protocole n° 12** annexé aux traités. Ce sont des références de surveillance, et non une règle selon laquelle chaque budget national devrait être exactement équilibré chaque année.",
+              "notion": "fp.regles-ue"
+            },
+            {
+              "type": "definition",
+              "term": "Pacte de stabilité et de croissance (PSC)",
+              "text": "Organise la surveillance des politiques budgétaires : un **volet préventif** (surveillance des trajectoires) et un **volet correctif** lorsqu’un déficit ou une dette sont jugés excessifs. Les États transmettent des documents de programmation et font l’objet d’une surveillance par la Commission européenne et le Conseil.",
+              "notion": "fp.regles-ue"
+            },
+            {
+              "type": "definition",
+              "term": "Réforme de la gouvernance économique (2024)",
+              "text": "Elle conserve les références de 3 % et 60 %, mais met davantage l’accent sur des **trajectoires budgétaires pluriannuelles propres à chaque pays**. Pour les États dont le déficit ou la dette dépassent les valeurs de référence, la Commission propose une **trajectoire de dépenses nettes** tenant compte de la situation nationale. Les **plans budgétaires et structurels à moyen terme** articulent ajustement budgétaire, réformes et investissements.",
+              "notion": "fp.regles-ue"
+            },
+            {
+              "type": "definition",
+              "term": "Procédure de déficit excessif",
+              "text": "Lorsqu’un État ne respecte pas les critères, elle peut être engagée. Le Conseil adresse des recommandations et fixe une trajectoire de correction. Le non-respect des recommandations peut conduire à des mesures renforcées et, dans certains cas, à des sanctions. La procédure tient compte de la situation économique, de la soutenabilité de la dette et des facteurs pertinents prévus par le cadre européen.",
+              "notion": "fp.regles-ue"
+            },
+            {
+              "type": "table",
+              "caption": "Avantages et limites de la contrainte européenne",
+              "headers": [
+                "Avantages",
+                "Limites"
+              ],
+              "rows": [
+                [
+                  "Discipline commune",
+                  "Risque de politiques trop restrictives en période de faible croissance"
+                ],
+                [
+                  "Prévention des déséquilibres",
+                  "Marge de manœuvre nationale réduite"
+                ],
+                [
+                  "Confiance dans la monnaie commune",
+                  "Difficulté à distinguer dépenses courantes et investissements utiles"
+                ],
+                [
+                  "Soutenabilité de la dette et coordination des politiques économiques",
+                  "Arbitrages politiques complexes"
+                ]
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "exam",
+              "title": "À retenir",
+              "text": "Les repères de 3 % de déficit et 60 % de dette restent centraux. Depuis la réforme de 2024, le cadre repose davantage sur des trajectoires nationales pluriannuelles de dépenses nettes, avec une surveillance européenne renforcée."
+            },
+            {
+              "type": "example",
+              "title": "Question probable",
+              "text": "**La contrainte budgétaire européenne limite-t-elle la souveraineté des États ?**\n\nLes règles européennes encadrent les politiques budgétaires nationales afin de préserver la stabilité de l’Union économique et monétaire. Les références de 3 % du PIB pour le déficit et de 60 % pour la dette constituent des repères communs. La réforme de 2024 a renforcé une approche pluriannuelle et différenciée, fondée sur des trajectoires de dépenses nettes adaptées à la situation de chaque État. Cette surveillance peut limiter les choix budgétaires nationaux, car les gouvernements doivent tenir compte des recommandations et procédures européennes. Toutefois, elle vise aussi à prévenir les crises de dette et à protéger la stabilité économique commune. La contrainte européenne réduit donc certaines marges de manœuvre, mais elle n’abolit pas la souveraineté budgétaire : elle l’inscrit dans des engagements collectifs négociés."
+            }
+          ]
+        },
+        {
+          "id": "theme5",
+          "title": "Thème 5 — L’impact du budget sur les politiques publiques",
+          "kind": "lesson",
+          "durationMin": 10,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**Le budget est un instrument politique.** Ce n’est pas seulement un tableau comptable : il traduit les priorités d’un gouvernement. En décidant de financer davantage l’éducation, la défense, la santé, la transition écologique ou les transports, les pouvoirs publics orientent l’action collective. Les choix budgétaires traduisent des **arbitrages** entre des besoins nombreux et des ressources limitées."
+            },
+            {
+              "type": "table",
+              "caption": "Les trois grandes fonctions économiques des finances publiques",
+              "headers": [
+                "Fonction",
+                "Contenu"
+              ],
+              "rows": [
+                [
+                  "Allocation",
+                  "Financer les biens et services collectifs et corriger certaines défaillances du marché (sécurité, éclairage public, recherche)"
+                ],
+                [
+                  "Redistribution",
+                  "Réduire les inégalités de revenus et de conditions de vie par les impôts, prestations et services publics"
+                ],
+                [
+                  "Stabilisation",
+                  "Soutenir l’activité et l’emploi en période de ralentissement, ou contribuer à maîtriser les tensions inflationnistes selon la situation économique"
+                ]
+              ]
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "**Dépenses de fonctionnement** : fonctionnement quotidien des administrations et services.",
+                "**Dépenses de personnel** : rémunérations et charges des agents publics.",
+                "**Dépenses d’intervention** : subventions, aides, prestations et transferts.",
+                "**Dépenses d’investissement** : infrastructures, équipements, bâtiments, recherche et projets de long terme.",
+                "**Recettes fiscales** : impôts et taxes, qui peuvent financer l’action publique mais aussi modifier les comportements."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "**Effets économiques et sociaux** : une dépense publique peut soutenir la demande, l’emploi et l’activité, notamment en période de crise. Un investissement dans les transports ou l’éducation peut améliorer la productivité à long terme. Les transferts sociaux réduisent la pauvreté et amortissent les chocs. À l’inverse, une dépense mal ciblée ou inefficace peut produire peu de résultats, et un financement par endettement augmente les charges futures. Une hausse d’impôt peut financer des services mais aussi peser sur la consommation ou l’investissement selon son assiette et son niveau."
+            },
+            {
+              "type": "paragraph",
+              "text": "**Arbitrages et contraintes** : les décideurs arbitrent entre dépenses immédiates et investissements de long terme, entre efficacité économique et équité sociale, entre réduction du déficit et soutien à l’activité. Il faut aussi tenir compte des engagements européens, de la conjoncture, du vieillissement démographique, des transitions écologiques et du coût de la dette."
+            },
+            {
+              "type": "example",
+              "title": "Exemple à mobiliser",
+              "text": "Un investissement dans la **rénovation énergétique des bâtiments publics** représente une dépense aujourd’hui. Il peut cependant réduire les factures d’énergie à long terme, améliorer le confort des usagers et contribuer aux objectifs climatiques. Son intérêt doit être apprécié en comparant son coût, ses effets attendus et les résultats réellement obtenus."
+            },
+            {
+              "type": "example",
+              "title": "Question probable",
+              "text": "**En quoi le budget constitue-t-il un instrument de politique publique ?**\n\nLe budget traduit les priorités du gouvernement et donne aux administrations les moyens d’agir. Par les dépenses et les recettes, il remplit trois fonctions économiques : allocation des ressources, redistribution des revenus et stabilisation de l’activité. Il finance les services publics, les investissements, les aides et les politiques sociales. Il peut soutenir l’emploi et la croissance, réduire les inégalités ou accompagner les transitions. Toutefois, les ressources étant limitées, les pouvoirs publics doivent effectuer des choix entre priorités concurrentes et tenir compte du déficit, de la dette et des engagements européens. L’efficacité d’une politique ne dépend donc pas uniquement du montant dépensé, mais aussi de la qualité de sa conception, de son ciblage et de son évaluation."
+            }
+          ]
+        },
+        {
+          "id": "theme6",
+          "title": "Thème 6 — L’évaluation des politiques publiques",
+          "kind": "lesson",
+          "durationMin": 12,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "definition",
+              "term": "Évaluation des politiques publiques",
+              "text": "Porter un jugement argumenté sur la conception, la mise en œuvre et les effets d’une intervention publique, au regard de ses objectifs, de ses moyens et des besoins auxquels elle répond. Elle cherche à savoir si une politique est pertinente, efficace, efficiente et cohérente, et si ses effets sont équitables et durables.",
+              "notion": "fp.evaluation"
+            },
+            {
+              "type": "table",
+              "caption": "Les notions à distinguer",
+              "headers": [
+                "Notion",
+                "Ce qu’elle fait"
+              ],
+              "rows": [
+                [
+                  "Contrôle",
+                  "Vérifie la régularité et le respect des règles"
+                ],
+                [
+                  "Audit",
+                  "Examine les procédures, l’organisation, les risques et les dispositifs de maîtrise"
+                ],
+                [
+                  "Suivi",
+                  "Observe régulièrement l’avancement d’une action à partir d’indicateurs"
+                ],
+                [
+                  "Évaluation",
+                  "Analyse les résultats et les effets d’une politique, et cherche à expliquer dans quelle mesure ils sont liés à l’intervention publique"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "caption": "Les principaux critères d’évaluation",
+              "headers": [
+                "Critère",
+                "Question posée"
+              ],
+              "rows": [
+                [
+                  "Pertinence",
+                  "Les objectifs répondent-ils au problème identifié ?"
+                ],
+                [
+                  "Cohérence",
+                  "Les objectifs et les moyens sont-ils compatibles entre eux et avec les autres politiques ?"
+                ],
+                [
+                  "Efficacité",
+                  "Les objectifs ont-ils été atteints ?"
+                ],
+                [
+                  "Efficience",
+                  "Les résultats sont-ils obtenus au meilleur coût raisonnable ?"
+                ],
+                [
+                  "Impact",
+                  "Quels changements durables, voulus ou non, sont observés ?"
+                ],
+                [
+                  "Durabilité",
+                  "Les effets peuvent-ils se maintenir dans le temps ?"
+                ]
+              ]
+            },
+            {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                "Définir la politique, le problème public et les questions évaluatives.",
+                "Reconstituer la logique d’intervention : besoins, objectifs, moyens, activités, résultats attendus.",
+                "Choisir des critères, indicateurs et méthodes de collecte.",
+                "Recueillir et analyser les données quantitatives et qualitatives.",
+                "Comparer les résultats aux objectifs et, lorsque c’est possible, établir ce qui peut être attribué à la politique.",
+                "Formuler des conclusions et recommandations.",
+                "Diffuser les résultats et suivre la mise en œuvre des recommandations."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "**Méthodes et acteurs** : les méthodes **quantitatives** utilisent notamment statistiques, enquêtes, comparaisons et indicateurs ; les méthodes **qualitatives** mobilisent entretiens, observations, études de cas et retours d’expérience. Les évaluations peuvent être conduites par des administrations, des organismes indépendants, des chercheurs ou des institutions de contrôle. En France, la **Cour des comptes**, les **inspections générales** et le **Parlement** contribuent à l’évaluation, selon leurs compétences."
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "Les limites de l’évaluation",
+              "text": "Il est parfois difficile d’isoler l’effet propre d’une politique, car de nombreux facteurs extérieurs influencent les résultats. Les données peuvent être incomplètes, les indicateurs mal choisis ou les objectifs trop généraux. Les effets à long terme sont difficiles à mesurer et les résultats peuvent être instrumentalisés politiquement. L’évaluation doit donc être transparente sur ses méthodes et ses limites."
+            },
+            {
+              "type": "example",
+              "title": "Exemple simple",
+              "text": "Pour évaluer un dispositif de **formation des demandeurs d’emploi**, on ne compte pas seulement le nombre de personnes formées. On examine aussi le taux de retour à l’emploi, la qualité et la durée des emplois obtenus, les différences selon les publics, le coût par retour à l’emploi et la situation qui aurait existé sans le dispositif."
+            },
+            {
+              "type": "example",
+              "title": "Question probable",
+              "text": "**Pourquoi faut-il évaluer les politiques publiques ?**\n\nL’évaluation permet de savoir si une politique répond réellement au problème pour lequel elle a été créée et si les moyens publics sont utilisés efficacement. Elle examine la pertinence des objectifs, la cohérence des moyens, l’efficacité des résultats, l’efficience des dépenses et les impacts à long terme. Elle repose sur des données quantitatives et qualitatives et peut conduire à maintenir, modifier ou abandonner un dispositif. Elle renforce la transparence et la responsabilité des décideurs devant les citoyens et le Parlement. Toutefois, elle présente des limites : les effets d’une politique sont parfois difficiles à isoler, les données peuvent être insuffisantes et les résultats dépendent des méthodes choisies. Malgré ces difficultés, l’évaluation est indispensable pour améliorer la qualité de l’action publique et mieux utiliser l’argent des contribuables."
+            }
+          ]
+        },
+        {
+          "id": "synthese",
+          "title": "Fiche de synthèse et 15 questions de contrôle",
+          "kind": "synthesis",
+          "durationMin": 10,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "table",
+              "caption": "Les 6 thèmes en un coup d’œil",
+              "headers": [
+                "Thème",
+                "Idée centrale",
+                "Mots-clés / références"
+              ],
+              "rows": [
+                [
+                  "Consentement à l’impôt",
+                  "L’impôt est autorisé démocratiquement et finance les besoins collectifs.",
+                  "DDHC art. 13 et 14 ; Constitution art. 34 ; justice fiscale ; civisme fiscal"
+                ],
+                [
+                  "Procédure budgétaire",
+                  "Le Gouvernement prépare, le Parlement autorise, les administrations exécutent, les institutions contrôlent.",
+                  "PLF ; LFI ; LOLF ; 70 jours ; missions/programmes/actions ; RAP"
+                ],
+                [
+                  "Pilotage",
+                  "Prévoir, suivre et maîtriser les finances publiques dans la durée.",
+                  "Déficit ; dette ; programmation ; HCFP ; Direction du Budget ; Cour des comptes"
+                ],
+                [
+                  "Contrainte européenne",
+                  "Coordonner les budgets et prévenir les déséquilibres excessifs.",
+                  "3 % du PIB ; 60 % du PIB ; PSC ; réforme 2024 ; dépenses nettes"
+                ],
+                [
+                  "Impact du budget",
+                  "Le budget oriente l’action publique et remplit des fonctions économiques.",
+                  "Allocation ; redistribution ; stabilisation ; arbitrages ; investissement"
+                ],
+                [
+                  "Évaluation",
+                  "Mesurer les résultats et les effets pour améliorer l’action publique.",
+                  "Pertinence ; cohérence ; efficacité ; efficience ; impact ; durabilité"
+                ]
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "title": "15 questions pour vérifier que vous maîtrisez le cours",
+              "text": "Retournez chaque carte : répondez à voix haute **avant** de regarder la réponse. Les cartes sont ensuite reprises dans vos révisions espacées."
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm1-c01",
+                "notions": [
+                  "fp.deficit",
+                  "fp.dette"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Quelle différence entre déficit et dette publique ?",
+                "back": "Le déficit est un flux annuel ; la dette est un stock à une date donnée."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm1-c02",
+                "notions": [
+                  "fp.consentement"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Que prévoient les articles 13 et 14 de la DDHC ?",
+                "back": "Article 13 : nécessité et répartition selon les facultés ; article 14 : consentement et contrôle de l’emploi."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm1-c03",
+                "notions": [
+                  "fp.consentement"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Quel rôle l’article 34 de la Constitution attribue-t-il à la loi en matière fiscale ?",
+                "back": "La loi fixe l’assiette, le taux et les modalités de recouvrement des impositions."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm1-c04",
+                "notions": [
+                  "fp.procedure"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Qui prépare le PLF et qui le vote ?",
+                "back": "Le Gouvernement prépare ; le Parlement examine et vote."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm1-c05",
+                "notions": [
+                  "fp.procedure"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Que prévoit le délai de 70 jours de l’article 47 de la Constitution ?",
+                "back": "Le Parlement dispose d’un délai constitutionnel global de 70 jours pour examiner le PLF."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm1-c06",
+                "notions": [
+                  "fp.lolf"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Que signifie LOLF et quel changement majeur introduit-elle ?",
+                "back": "Loi organique relative aux lois de finances ; elle renforce la logique de performance et la présentation par missions/programmes/actions."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm1-c07",
+                "notions": [
+                  "fp.lolf"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Quelle différence entre mission, programme et action ?",
+                "back": "Mission : grande politique et unité de vote ; programme : objectifs et responsable ; action : destination plus précise des crédits."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm1-c08",
+                "notions": [
+                  "fp.pilotage",
+                  "fp.procedure"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Quel est le rôle du HCFP ?",
+                "back": "Il rend des avis sur les prévisions macroéconomiques et la cohérence des trajectoires de finances publiques."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm1-c09",
+                "notions": [
+                  "fp.deficit"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Quelle différence entre déficit public et déficit budgétaire de l’État ?",
+                "back": "Le déficit public couvre l’ensemble des administrations publiques ; le déficit budgétaire de l’État ne concerne que le budget de l’État."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm1-c10",
+                "notions": [
+                  "fp.regles-ue"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Quelles sont les références européennes de déficit et de dette ?",
+                "back": "3 % du PIB pour le déficit et 60 % pour la dette."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm1-c11",
+                "notions": [
+                  "fp.regles-ue"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Qu’a changé la réforme européenne de gouvernance de 2024 ?",
+                "back": "Elle renforce les trajectoires pluriannuelles différenciées de dépenses nettes et la surveillance."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm1-c12",
+                "notions": [
+                  "fp.impact"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Quelles sont les trois fonctions économiques des finances publiques ?",
+                "back": "Allocation, redistribution, stabilisation."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm1-c13",
+                "notions": [
+                  "fp.impact"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Comment le budget peut-il réduire les inégalités ?",
+                "back": "Par les impôts, prestations et services publics."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm1-c14",
+                "notions": [
+                  "fp.evaluation"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Quelle différence entre efficacité et efficience ?",
+                "back": "Efficacité : atteindre les objectifs ; efficience : obtenir les résultats au meilleur coût raisonnable."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm1-c15",
+                "notions": [
+                  "fp.evaluation"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "flashcard",
+                "front": "Pourquoi une évaluation ne se limite-t-elle pas à compter les dépenses ?",
+                "back": "Il faut mesurer les résultats et impacts, pas seulement les moyens consommés."
+              }
+            }
+          ]
+        },
+        {
+          "id": "exercices",
+          "title": "Exercices : QCM, vrai/faux, associations",
+          "kind": "exercises",
+          "durationMin": 13,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm1-q01",
+                "notions": [
+                  "fp.consentement"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "mcq",
+                "question": "Le consentement à l’impôt signifie que :",
+                "options": [
+                  "Chaque contribuable choisit individuellement ses impôts",
+                  "La contribution publique est autorisée par les citoyens ou leurs représentants, notamment par le vote de la loi de finances",
+                  "L’impôt n’est obligatoire qu’après accord du contribuable",
+                  "Seul le Gouvernement fixe l’impôt"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "L’impôt demeure obligatoire dès lors qu’il est légalement institué : le consentement s’exerce par la représentation."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm1-q02",
+                "notions": [
+                  "fp.consentement"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "Quel texte fixe que la loi détermine l’assiette, le taux et les modalités de recouvrement des impositions de toutes natures ?",
+                "options": [
+                  "Article 13 de la DDHC",
+                  "Article 47 de la Constitution",
+                  "Article 34 de la Constitution",
+                  "Article 40 de la Constitution"
+                ],
+                "correct": [
+                  2
+                ],
+                "multiple": false,
+                "explanation": "Article 34 de la Constitution."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm1-q03",
+                "notions": [
+                  "fp.procedure"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "Le PLF doit être transmis au Parlement au plus tard :",
+                "options": [
+                  "Le 1er janvier",
+                  "Le premier mardi d’octobre",
+                  "Le 31 décembre",
+                  "Le premier lundi de septembre"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Conformément au cadre organique."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm1-q04",
+                "notions": [
+                  "fp.procedure"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "mcq",
+                "question": "Quelle assemblée est saisie en premier du PLF ?",
+                "options": [
+                  "Le Sénat",
+                  "L’Assemblée nationale",
+                  "Le Conseil constitutionnel",
+                  "La commission mixte paritaire"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "L’Assemblée nationale est saisie en premier, puis le Sénat."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm1-q05",
+                "notions": [
+                  "fp.procedure"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "Quel article de la Constitution limite les amendements parlementaires diminuant les ressources publiques ou aggravant les charges publiques ?",
+                "options": [
+                  "Article 34",
+                  "Article 39",
+                  "Article 40",
+                  "Article 47"
+                ],
+                "correct": [
+                  2
+                ],
+                "multiple": false,
+                "explanation": "L’article 40 encadre le droit d’amendement en matière financière."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm1-q06",
+                "notions": [
+                  "fp.lolf"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "Dans la LOLF, l’unité de vote des crédits est :",
+                "options": [
+                  "L’action",
+                  "Le programme",
+                  "La mission",
+                  "Le ministère"
+                ],
+                "correct": [
+                  2
+                ],
+                "multiple": false,
+                "explanation": "La mission correspond à une grande politique publique et constitue l’unité de vote."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm1-q07",
+                "notions": [
+                  "fp.procedure"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "Quelle loi intervient après l’exécution pour constater les résultats et approuver les comptes ?",
+                "options": [
+                  "La loi de finances initiale",
+                  "La loi de finances rectificative",
+                  "La loi relative aux résultats de la gestion et portant approbation des comptes",
+                  "La loi de programmation des finances publiques"
+                ],
+                "correct": [
+                  2
+                ],
+                "multiple": false,
+                "explanation": "Anciennement appelée loi de règlement."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm1-q08",
+                "notions": [
+                  "fp.procedure"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "Qui décide et prescrit les opérations de recettes et de dépenses ?",
+                "options": [
+                  "Les comptables publics",
+                  "Les ordonnateurs",
+                  "La Cour des comptes",
+                  "Le HCFP"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Les ordonnateurs décident et prescrivent ; les comptables publics exécutent et contrôlent."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm1-q09",
+                "notions": [
+                  "fp.regles-ue"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "Où figurent les valeurs de référence de 3 % et 60 % du PIB ?",
+                "options": [
+                  "Dans la LOLF",
+                  "Dans le protocole n° 12 annexé aux traités",
+                  "Dans l’article 47 de la Constitution",
+                  "Dans la DDHC"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Ce sont des références de surveillance, pas une obligation d’équilibre annuel exact."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm1-q10",
+                "notions": [
+                  "fp.regles-ue"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "mcq",
+                "question": "Depuis la réforme de 2024, le cadre européen met l’accent sur :",
+                "options": [
+                  "La suppression des références de 3 % et 60 %",
+                  "Des trajectoires pluriannuelles de dépenses nettes propres à chaque pays",
+                  "L’équilibre budgétaire exact chaque année",
+                  "Un budget unique de la zone euro"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Les références sont conservées ; l’approche devient pluriannuelle et différenciée."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm1-q11",
+                "notions": [
+                  "fp.impact"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "mcq",
+                "question": "Soutenir l’activité et l’emploi en période de ralentissement relève de la fonction :",
+                "options": [
+                  "D’allocation",
+                  "De redistribution",
+                  "De stabilisation",
+                  "D’évaluation"
+                ],
+                "correct": [
+                  2
+                ],
+                "multiple": false,
+                "explanation": "Stabilisation."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm1-q12",
+                "notions": [
+                  "fp.evaluation"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "mcq",
+                "question": "« Les objectifs répondent-ils au problème identifié ? » correspond au critère de :",
+                "options": [
+                  "Pertinence",
+                  "Cohérence",
+                  "Efficience",
+                  "Durabilité"
+                ],
+                "correct": [
+                  0
+                ],
+                "multiple": false,
+                "explanation": "Pertinence."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm1-tf1",
+                "notions": [
+                  "fp.deficit"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "truefalse",
+                "statement": "Le déficit public correspond au solde du seul budget de l’État.",
+                "answer": false,
+                "explanation": "Il couvre l’ensemble des administrations publiques : État, administrations publiques locales et de sécurité sociale."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm1-tf2",
+                "notions": [
+                  "fp.regles-ue"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "truefalse",
+                "statement": "Les références de 3 % et 60 % imposent que chaque budget national soit exactement équilibré chaque année.",
+                "answer": false,
+                "explanation": "Ce sont des références de surveillance."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm1-tf3",
+                "notions": [
+                  "fp.dette"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "truefalse",
+                "statement": "L’évolution de la dette dépend uniquement des déficits.",
+                "answer": false,
+                "explanation": "Elle dépend aussi d’autres facteurs, dont les ajustements stock-flux."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm1-tf4",
+                "notions": [
+                  "fp.lolf"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "truefalse",
+                "statement": "La LOLF du 1er août 2001 est entrée pleinement en application pour le budget 2006.",
+                "answer": true,
+                "explanation": "Elle a renforcé la logique de performance et la lisibilité du budget."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm1-tf5",
+                "notions": [
+                  "fp.pilotage"
+                ],
+                "difficulty": 1,
+                "points": 1,
+                "type": "truefalse",
+                "statement": "Le déficit public de 2025 (152,5 Md€, 5,1 % du PIB) peut être présenté comme le chiffre 2026 définitif.",
+                "answer": false,
+                "explanation": "Ces données concernent l’année 2025 : toujours associer un chiffre à son année et à sa source."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm1-m1",
+                "notions": [
+                  "fp.principes"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "match",
+                "pairs": [
+                  {
+                    "left": "Annualité",
+                    "right": "Autorisation donnée pour une année"
+                  },
+                  {
+                    "left": "Universalité",
+                    "right": "Non-compensation et non-affectation de principe des recettes"
+                  },
+                  {
+                    "left": "Spécialité",
+                    "right": "Crédits votés selon une destination déterminée"
+                  },
+                  {
+                    "left": "Sincérité",
+                    "right": "Prévisions sans volonté de fausser l’équilibre"
+                  }
+                ],
+                "explanation": "Les grands principes budgétaires."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm1-m2",
+                "notions": [
+                  "fp.evaluation"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "match",
+                "pairs": [
+                  {
+                    "left": "Contrôle",
+                    "right": "Vérifie la régularité et le respect des règles"
+                  },
+                  {
+                    "left": "Audit",
+                    "right": "Examine procédures, organisation, risques"
+                  },
+                  {
+                    "left": "Suivi",
+                    "right": "Observe l’avancement à partir d’indicateurs"
+                  },
+                  {
+                    "left": "Évaluation",
+                    "right": "Analyse résultats et effets attribuables à la politique"
+                  }
+                ],
+                "explanation": "Quatre notions à ne pas confondre."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm1-m3",
+                "notions": [
+                  "fp.pilotage"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "match",
+                "pairs": [
+                  {
+                    "left": "Direction du Budget",
+                    "right": "Prépare le budget de l’État et suit son exécution"
+                  },
+                  {
+                    "left": "HCFP",
+                    "right": "Apprécie le réalisme des prévisions"
+                  },
+                  {
+                    "left": "Cour des comptes",
+                    "right": "Certifie les comptes de l’État et évalue"
+                  },
+                  {
+                    "left": "Responsables de programme",
+                    "right": "Mettent en œuvre les crédits et rendent compte"
+                  }
+                ],
+                "explanation": "Les acteurs du pilotage."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm1-o1",
+                "notions": [
+                  "fp.procedure"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "order",
+                "instructions": "Remettez dans l’ordre les étapes de la procédure budgétaire.",
+                "items": [
+                  "Préparation par le Gouvernement",
+                  "Avis du HCFP et du Conseil d’État",
+                  "Dépôt du PLF au Parlement",
+                  "Examen par l’Assemblée nationale puis le Sénat",
+                  "Adoption et contrôle constitutionnel éventuel",
+                  "Promulgation",
+                  "Exécution",
+                  "Contrôle et évaluation"
+                ],
+                "explanation": "C’est le schéma à mémoriser du thème 2."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm1-o2",
+                "notions": [
+                  "fp.evaluation"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "order",
+                "instructions": "Remettez dans l’ordre les étapes d’une évaluation.",
+                "items": [
+                  "Définir la politique, le problème et les questions évaluatives",
+                  "Reconstituer la logique d’intervention",
+                  "Choisir critères, indicateurs et méthodes",
+                  "Recueillir et analyser les données",
+                  "Comparer résultats et objectifs",
+                  "Formuler conclusions et recommandations",
+                  "Diffuser et suivre les recommandations"
+                ],
+                "explanation": "Les sept étapes du thème 6."
+              }
+            }
+          ]
+        },
+        {
+          "id": "redaction",
+          "title": "Entraînement rédigé (20 à 25 lignes)",
+          "kind": "open",
+          "durationMin": 12,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "callout",
+              "variant": "method",
+              "text": "Choisissez un sujet, lancez le chronomètre (12 minutes environ), rédigez 20 à 25 lignes : définition → mécanisme → fondement → 2 ou 3 arguments → exemple → réponse claire. Comparez ensuite avec la réponse construite du thème correspondant, ou collez votre copie dans « Rédactions » pour la faire corriger par ChatGPT."
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm1-r1",
+                "notions": [
+                  "fp.consentement"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "Le consentement à l’impôt a-t-il encore un sens aujourd’hui ?",
+                "guidance": "DDHC art. 13 et 14, art. 34 de la Constitution, vote de la loi de finances ; fragilités (niveau, injustice, complexité, visibilité, fraude) ; leviers de l’acceptation.",
+                "modelAnswer": "Voir la réponse construite du thème 1 : fondement juridique fort, mais adhésion sociale dépendante de la justice ressentie, de la transparence et de l’efficacité de la dépense.",
+                "expectedMinutes": 12
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm1-r2",
+                "notions": [
+                  "fp.procedure",
+                  "fp.lolf"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "Présentez les grandes étapes de la procédure budgétaire.",
+                "guidance": "Préparation, avis HCFP/Conseil d’État, dépôt au plus tard le premier mardi d’octobre, AN puis Sénat, 70 jours (art. 47), art. 40, Conseil constitutionnel, promulgation, exécution (ordonnateurs/comptables), contrôle (RAP, Cour des comptes).",
+                "expectedMinutes": 12
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm1-r3",
+                "notions": [
+                  "fp.regles-ue"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "La contrainte budgétaire européenne limite-t-elle la souveraineté des États ?",
+                "guidance": "3 % / 60 % (protocole n° 12), PSC (préventif/correctif), réforme 2024 (dépenses nettes, plans à moyen terme), procédure de déficit excessif ; avantages/limites ; conclusion : souveraineté inscrite dans des engagements collectifs négociés.",
+                "expectedMinutes": 12
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm1-r4",
+                "notions": [
+                  "fp.evaluation"
+                ],
+                "difficulty": 2,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "Pourquoi faut-il évaluer les politiques publiques ? (version longue 35-40 lignes : problématique + plan en deux parties)",
+                "guidance": "I. Ce que l’évaluation apporte (critères, méthodes, acteurs, transparence et responsabilité) ; II. Ses limites (isoler l’effet propre, données, indicateurs, long terme, instrumentalisation) et comment les dépasser.",
+                "expectedMinutes": 20
+              }
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "text": "Conseil final : apprenez d’abord les définitions, les textes et les mécanismes. Entraînez-vous ensuite à expliquer chaque thème en 20 à 25 lignes. Les chiffres doivent toujours être associés à leur année et à leur source."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "p-sfp-statut",
       "week": 1,
