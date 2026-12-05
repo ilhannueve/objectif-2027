@@ -85,7 +85,8 @@ const ok = (c, m) => { if (!c) throw new Error('ÉCHEC : ' + m); console.log('�
   ok(/15 questions pour vérifier/.test(await p.locator('body').innerText()), 'Fiche de synthèse et 15 questions du cours');
 
   // 5. Entraînement QCM avec points
-  await p.goto(BASE + '#/entrainement');
+  await p.goto(BASE + '#/entrainement?tab=qcm');
+  await p.locator('label:has-text("Type") select').selectOption('truefalse');
   await p.click('text=▶ Lancer');
   await p.waitForSelector('text=Score :');
   const tf = p.locator('button:has-text("Vrai")').first();
@@ -94,6 +95,39 @@ const ok = (c, m) => { if (!c) throw new Error('ÉCHEC : ' + m); console.log('�
   await p.waitForTimeout(400);
   ok(/Score : [\d,.]+ \/ \d+ pt · \d\/1 justes/.test(await p.locator('text=Score :').innerText()), 'Session de QCM : score et points mis à jour');
   await p.click('text=Terminer');
+
+  // 5 bis. Révision par chapitre : QCM, textes à trous (banque de mots), flashcards à relier
+  await p.goto(BASE + '#/entrainement');
+  await p.waitForSelector('text=Thème 1 — Le consentement à l’impôt');
+  const chapCount = await p.locator('text=/^Thème \\d — /').count();
+  ok(chapCount >= 6, `Révision par chapitre : ${chapCount} chapitres de finances publiques`);
+  const t1 = p.locator('div.card', { hasText: 'Thème 1 — Le consentement à l’impôt' }).first();
+  await t1.locator('button:has-text("Textes à trous")').click();
+  await p.waitForSelector('text=Banque de mots');
+  for (let k = 0; k < 6; k++) { const w = p.locator('button.rounded-full:not([disabled])').first(); if (await w.count()) await w.click(); }
+  await p.locator('button:has-text("Valider")').first().click();
+  await p.waitForTimeout(300);
+  ok(/Score : [\d,.]+ \/ \d+ pt · \d\/1 justes/.test(await p.locator('text=Score :').innerText()), 'Texte à trous rempli avec la banque de mots et corrigé');
+  await p.click('text=Terminer');
+  const t2 = p.locator('div.card', { hasText: 'Thème 2 — La procédure budgétaire' }).first();
+  await t2.locator('button:has-text("À relier")').click();
+  await p.waitForSelector('text=Touchez un élément à gauche');
+  const board = p.locator('div.grid.grid-cols-2').first();
+  const lefts = board.locator('> div').nth(0).locator('button');
+  const rights = board.locator('> div').nth(1).locator('button');
+  const nPairs = await lefts.count();
+  for (let k = 0; k < nPairs; k++) { await lefts.nth(k).click(); await rights.nth(k).click(); }
+  ok(new RegExp(`${nPairs}/${nPairs} reliés`).test(await p.locator('body').innerText()), `Flashcards à relier : ${nPairs} liens tracés au doigt`);
+  await p.locator('button:has-text("Valider")').first().click();
+  await p.waitForTimeout(300);
+  ok(/Score :/.test(await p.locator('text=Score :').innerText()), 'Association corrigée');
+  await p.click('text=Terminer');
+  await t1.locator('button:has-text("QCM")').click();
+  await p.waitForSelector('text=Score :');
+  ok((await p.locator('text=Thème 1 — Le consentement à l’impôt — QCM').count()) > 0 && (await p.locator('text=/· Thème 1 — Le consentement/').count()) >= 3, 'QCM du chapitre (thème 1 uniquement)');
+  await p.click('text=Terminer');
+  const bg = await p.evaluate(() => getComputedStyle(document.body).backgroundColor);
+  ok(bg === 'rgb(255, 255, 255)', `Fond blanc (${bg})`);
 
   // 6. Flashcards
   await p.click('text=🃏 Flashcards');

@@ -42,7 +42,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
     const apply = () => {
       const dark = progress.settings.theme === 'sombre' || (progress.settings.theme === 'systeme' && window.matchMedia('(prefers-color-scheme: dark)').matches);
       root.classList.toggle('dark', dark);
-      document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#14161d' : '#faf8f4');
+      document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#14161d' : '#ffffff');
     };
     apply();
     root.style.setProperty('--font-scale', String(progress.settings.fontScale));
@@ -54,7 +54,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
   return (
     <div className="min-h-screen bg-paper text-ink dark:bg-paper-dark dark:text-slate-100">
       {/* Barre latérale (iPad paysage / grand écran) */}
-      <aside className="fixed inset-y-0 left-0 z-30 hidden w-60 flex-col border-r border-slate-200/70 bg-white/70 px-3 pb-4 pt-[max(env(safe-area-inset-top),1rem)] backdrop-blur dark:border-white/5 dark:bg-white/[.02] lg:flex">
+      <aside className="fixed inset-y-0 left-0 z-30 hidden w-60 flex-col border-r border-line bg-white px-3 pb-4 pt-[max(env(safe-area-inset-top),1rem)] backdrop-blur dark:border-white/5 dark:bg-white/[.02] lg:flex">
         <div className="mb-6 flex items-center gap-2.5 px-3">
           <Logo />
           <div>
@@ -70,7 +70,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
               key={n.to}
               to={n.to}
               end={n.to === '/'}
-              className={({ isActive }) => cx('flex min-h-[38px] items-center gap-3 rounded-xl px-3 text-[14px] font-medium transition', isActive ? 'bg-eco/12 font-semibold text-[#3d6fb5] dark:bg-eco/20 dark:text-[#9cc0f0]' : 'text-ink-soft hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-white/5')}
+              className={({ isActive }) => cx('flex min-h-[38px] items-center gap-3 rounded-xl px-3 text-[14px] font-medium transition', isActive ? 'bg-brand-soft font-semibold text-brand-deep dark:bg-eco/20 dark:text-[#9cc0f0]' : 'text-ink-soft hover:bg-paper-soft dark:text-slate-300 dark:hover:bg-white/5')}
             >
               <span className="text-base" aria-hidden>{n.icon}</span>
               {n.label}
@@ -92,10 +92,10 @@ export function Layout({ children }: { children: React.ReactNode }) {
           <div className="fixed bottom-[calc(env(safe-area-inset-bottom)+4.6rem)] right-3 z-30 lg:hidden">
             <TimerPill floating />
           </div>
-          <nav className="fixed inset-x-0 bottom-0 z-40 border-t border-slate-200/80 bg-white/90 pb-[env(safe-area-inset-bottom)] backdrop-blur dark:border-white/10 dark:bg-[#171a22]/90 lg:hidden">
+          <nav className="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-white/95 pb-[env(safe-area-inset-bottom)] backdrop-blur dark:border-white/10 dark:bg-[#171a22]/90 lg:hidden">
             <div className="mx-auto flex max-w-2xl justify-around">
               {NAV.filter((n) => n.main).map((n) => (
-                <NavLink key={n.to} to={n.to} end={n.to === '/'} className={({ isActive }) => cx('flex min-h-[58px] flex-1 flex-col items-center justify-center gap-0.5 text-[11px] font-semibold', isActive ? 'text-[#3d6fb5] dark:text-[#9cc0f0]' : 'text-ink-soft dark:text-slate-400')}>
+                <NavLink key={n.to} to={n.to} end={n.to === '/'} className={({ isActive }) => cx('flex min-h-[58px] flex-1 flex-col items-center justify-center gap-0.5 text-[11px] font-semibold', isActive ? 'text-brand dark:text-[#9cc0f0]' : 'text-ink-soft dark:text-slate-400')}>
                   <span className="text-xl" aria-hidden>{n.icon}</span>
                   {n.label}
                 </NavLink>
@@ -127,7 +127,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
 export function Logo({ size = 36 }: { size?: number }) {
   return (
     <svg width={size} height={size} viewBox="0 0 64 64" aria-hidden>
-      <rect width="64" height="64" rx="16" fill="#5189D5" />
+      <rect width="64" height="64" rx="16" fill="#2F5BEA" />
       <rect x="10" y="40" width="9" height="14" rx="3" fill="#E6A14E" />
       <rect x="22" y="32" width="9" height="22" rx="3" fill="#4CAAA8" />
       <rect x="34" y="24" width="9" height="30" rx="3" fill="#D77878" />

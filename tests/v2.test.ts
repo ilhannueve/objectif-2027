@@ -264,4 +264,24 @@ describe('Cours de finances publiques M1', () => {
     expect(ex.filter((e) => e.type === 'flashcard')).toHaveLength(15);
     expect(ex.filter((e) => e.type === 'mcq').length).toBeGreaterThanOrEqual(10);
   });
+  it('chaque exercice a un chapitre de révision ; QCM, textes à trous et flashcards à relier par thème', async () => {
+    const { buildBank, buildCards, chapterSummaries, relierFromCards } = await import('../src/core/practice');
+    const pack = ContentPackSchema.parse(socle);
+    const s = pack.sessions.find((x) => x.id === 'p-fp-m1')!;
+    const ex = s.pages.flatMap((p) => p.blocks).filter((b) => b.type === 'exercise').map((b) => (b as { exercise: { id: string; chapter?: string | null } }).exercise);
+    expect(ex.every((e) => !!e.chapter)).toBe(true);
+    const empty = { questions: [], cards: [], courses: [], resources: [], subjects: [], dossiers: [], files: [] };
+    const sums = chapterSummaries(buildBank([s], empty as never), buildCards([s], empty as never));
+    const themes = sums.filter((c) => /^Thème \d/.test(c.chapter));
+    expect(themes).toHaveLength(6);
+    for (const t of themes) {
+      expect(t.qcm.length).toBeGreaterThanOrEqual(3);
+      expect(t.fill.length).toBeGreaterThanOrEqual(1);
+    }
+    const t2 = themes.find((t) => t.chapter.startsWith('Thème 2'))!;
+    const rel = relierFromCards(t2.cards, () => 0.3);
+    expect(rel.every((r) => r.ex.type === 'match' && (r.ex as { pairs: unknown[] }).pairs.length >= 2)).toBe(true);
+    expect(rel.flatMap((r) => (r.ex as { pairs: unknown[] }).pairs)).toHaveLength(t2.cards.length);
+  });
 });
+

@@ -91,6 +91,7 @@ Attendu du professeur : corriger les réponses ouvertes (note indicative et cons
 
 En plus des séances (`type: "content"`), l’élève peut importer :
 - **un CSV de QCM** : en-tête exact `matiere;chapitre;question;A;B;C;D;bonne;explication;difficulte;points;mots_cles`. Colonne `bonne` : lettre(s) séparées par `|`, ou `vrai`/`faux` sans choix pour un vrai/faux. La colonne `matiere` contient un identifiant de matière du référentiel ou d’objectif (ex. `partiel-sfp`) ;
+- **chapitre de révision** : dans un pack de contenu, chaque exercice peut porter un champ facultatif `"chapter": "Thème 2 — La procédure budgétaire"`. L’application propose alors, dans Entraînement → Par chapitre, les QCM, les textes à trous, les flashcards à relier et les cartes de ce chapitre. Dans un CSV, c’est la colonne `chapitre`.
 - **un CSV de flashcards** : `matiere;chapitre;recto;verso;type;difficulte;mots_cles` (type : definition, comparaison, application, raisonnement, vocabulaire) ;
 - **un CSV de ressources** : `matiere;chapitre;titre;auteur;organisme;type;duree;niveau;interet;lien;date;categorie`. Ne jamais inventer de lien ;
 - **un JSON `library`** conforme à `LIBRARY_SCHEMA.json` : `{"type":"library","schemaVersion":"1.1","items":{"courses":[…],"questions":[…],"cards":[…],"resources":[…],"dossiers":[…]}}`. Exemple complet dans `LIBRARY_BASE.json`.

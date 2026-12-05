@@ -380,7 +380,7 @@ describe('Vérifications demandées avant la fusion', () => {
     v2.writings.push({ id: 'w1', type: 'qrc', title: 'QRC', subject: null, goal: null, prompt: '', text: 'texte', createdAt: 1, updatedAt: 1, seconds: 0, limitMin: null, versions: [], correction: null });
     const { progress, changed, notes } = migrateProgress(v2);
     expect(changed).toBe(true);
-    expect(progress.dataVersion).toBe(4);
+    expect(progress.dataVersion).toBe(5);
     expect(progress.goals.find((g) => g.id === 'partiel-fp')!.hours).toBe(2.25); // recalculé
     expect(progress.goals.find((g) => g.id === 'partiel-gp')!.hours).toBe(6); // choix de l'utilisateur conservé
     expect(progress.timeEntries).toHaveLength(1);

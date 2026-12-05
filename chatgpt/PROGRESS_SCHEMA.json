@@ -24,7 +24,7 @@
                 "sombre",
                 "systeme"
               ],
-              "default": "systeme"
+              "default": "clair"
             },
             "fontScale": {
               "type": "number",

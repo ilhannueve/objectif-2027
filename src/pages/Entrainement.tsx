@@ -1,27 +1,30 @@
-import { useEffect, useMemo, useState } from 'react';
-import { useSearchParams } from 'react-router-dom';
+import React, { useEffect, useMemo, useState } from 'react';
+import { useNavigate, useSearchParams } from 'react-router-dom';
 import { useStore } from '../state/store';
 import { Badge, Button, Card, Empty, SectionTitle, Segmented, Stat, cx } from '../components/ui';
 import { ExerciseCard } from '../exercises/Exercise';
 import { ExerciseHostCtx } from '../exercises/context';
-import { buildBank, buildCards, cardSession, cardStats, drawSession, filterBank, gradeCard, type BankItem, type CardItem, type PracticeFilter } from '../core/practice';
+import { buildBank, buildCards, cardSession, cardStats, chapterSummaries, drawSession, filterBank, gradeCard, lastAttempts, relierFromCards, type BankItem, type CardItem, type ChapterSummary, type PracticeFilter } from '../core/practice';
 import { subjectName } from '../core/subjects';
 import { formatDuration } from '../core/dates';
 import { Rich } from '../components/Rich';
 
 export function Entrainement() {
   const [params] = useSearchParams();
-  const [tab, setTab] = useState<'qcm' | 'cartes'>(params.get('tab') === 'cartes' ? 'cartes' : 'qcm');
+  type Tab = 'chapitres' | 'qcm' | 'cartes';
+  const toTab = (t: string | null): Tab => (t === 'cartes' ? 'cartes' : t === 'chapitres' ? 'chapitres' : t === 'qcm' || params.get('subject') || params.get('keyword') || params.get('chapter') ? 'qcm' : 'chapitres');
+  const [tab, setTab] = useState<Tab>(toTab(params.get('tab')));
   const tabParam = params.get('tab');
-  useEffect(() => { setTab(tabParam === 'cartes' ? 'cartes' : 'qcm'); }, [tabParam]);
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  useEffect(() => { setTab(toTab(tabParam)); }, [tabParam]);
   return (
     <div className="space-y-6 pb-8 pt-2">
       <header>
         <h1 className="h1">Entraînement</h1>
         <p className="muted mt-1">Sessions différentes à chaque fois, tirées de toute la bibliothèque (cours intégrés et contenus importés). Les questions ratées reviennent plus souvent.</p>
       </header>
-      <Segmented value={tab} onChange={setTab} options={[{ value: 'qcm', label: '✅ QCM et exercices' }, { value: 'cartes', label: '🃏 Flashcards' }]} />
-      {tab === 'qcm' ? <Qcm /> : <Cartes />}
+      <Segmented value={tab} onChange={setTab} options={[{ value: 'chapitres', label: '📚 Par chapitre' }, { value: 'qcm', label: '✅ QCM et exercices' }, { value: 'cartes', label: '🃏 Flashcards' }]} />
+      {tab === 'chapitres' ? <ParChapitre /> : tab === 'qcm' ? <Qcm /> : <Cartes />}
     </div>
   );
 }
@@ -43,45 +46,13 @@ function Qcm() {
   const chapters = [...new Set(bank.filter((b) => !f.subject || b.subject === f.subject).map((b) => b.chapter).filter(Boolean))] as string[];
   const keywords = [...new Set(bank.filter((b) => (!f.subject || b.subject === f.subject) && (!f.chapter || b.chapter === f.chapter)).flatMap((b) => b.keywords))].sort();
 
-  if (run) {
-    const ids = new Set(run.items.map((i) => i.ex.id));
-    const latest = new Map<string, { score: number | null; correct: boolean | null }>();
-    for (const a of progress.attempts) if (a.at >= run.startedAt && ids.has(a.exerciseId) && a.context === (mode === 'examen' ? 'examen' : 'revision')) latest.set(a.exerciseId, a);
-    const pts = run.items.reduce((s, i) => s + (latest.get(i.ex.id)?.score ?? 0) * i.ex.points, 0);
-    const max = run.items.reduce((s, i) => s + i.ex.points, 0);
-    const answered = latest.size;
-    const correct = [...latest.values()].filter((a) => a.correct).length;
-    const finished = answered === run.items.length;
+  if (run)
     return (
-      <div className="space-y-4">
-        <div className="sticky top-2 z-10 flex flex-wrap items-center gap-3 rounded-2xl bg-ink p-3 text-white shadow-lg dark:bg-white dark:text-ink">
-          <span className="font-bold">{mode === 'examen' && !run.revealed ? `Répondu : ${answered}/${run.items.length}` : `Score : ${Math.round(pts * 100) / 100} / ${max} pt · ${correct}/${answered} justes`}</span>
-          {mode === 'examen' && !run.revealed && <span className="text-sm opacity-80">Temps : {formatDuration((Date.now() - run.startedAt) / 1000)}</span>}
-          <span className="flex-1" />
-          {mode === 'examen' && !run.revealed && <button className="rounded-xl bg-white/20 px-3 py-1.5 text-sm font-semibold" onClick={() => setRun({ ...run, revealed: true })}>Remettre ma copie</button>}
-          <button className="rounded-xl bg-white/20 px-3 py-1.5 text-sm font-semibold" onClick={() => setRun(null)}>Terminer</button>
-        </div>
-        <ExerciseHostCtx.Provider value={{ context: mode === 'examen' ? 'examen' : 'revision', deferred: mode === 'examen', revealed: run.revealed, fresh: true }}>
-          {run.items.map((it, i) => (
-            <div key={it.ex.id + run.startedAt}>
-              <div className="muted -mb-3 mt-4 text-xs">{labelOf(it.subject, progress.goals)}{it.chapter ? ` · ${it.chapter}` : ''} · {it.origin}</div>
-              <ExerciseCard exercise={it.ex} index={i + 1} />
-            </div>
-          ))}
-        </ExerciseHostCtx.Provider>
-        {(finished || run.revealed) && (
-          <Card>
-            <div className="text-lg font-bold">Bilan : {Math.round(pts * 100) / 100} / {max} points ({max ? Math.round((pts / max) * 100) : 0} %)</div>
-            <p className="muted text-sm">Les erreurs alimentent l’analyse des lacunes (Progression) et reviendront plus souvent dans les prochaines sessions.</p>
-            <div className="mt-3 flex gap-2">
-              <Button onClick={() => setRun({ items: drawSession(pool, n, progress), startedAt: Date.now(), revealed: mode !== 'examen' })}>Nouvelle session</Button>
-              <Button variant="soft" onClick={() => { setF({ ...f, onlyFailed: true }); setRun(null); }}>Refaire mes erreurs</Button>
-            </div>
-          </Card>
-        )}
-      </div>
+      <Runner items={run.items} startedAt={run.startedAt} mode={mode} revealed={run.revealed} onReveal={() => setRun({ ...run, revealed: true })} onExit={() => setRun(null)}>
+        <Button onClick={() => setRun({ items: drawSession(pool, n, progress), startedAt: Date.now(), revealed: mode !== 'examen' })}>Nouvelle session</Button>
+        <Button variant="soft" onClick={() => { setF({ ...f, onlyFailed: true }); setRun(null); }}>Refaire mes erreurs</Button>
+      </Runner>
     );
-  }
 
   return (
     <div className="space-y-4">
@@ -112,7 +83,7 @@ function Qcm() {
           </label>
           <label className="text-sm font-semibold">Type
             <select className="input mt-1" value={f.type || ''} onChange={(e) => setF({ ...f, type: (e.target.value || undefined) as PracticeFilter['type'] })}>
-              <option value="">Tous</option><option value="mcq">QCM</option><option value="truefalse">Vrai/faux</option><option value="fill">Textes à trous</option><option value="match">Associations</option><option value="order">Classements</option><option value="numeric">Calcul</option>
+              <option value="">Tous</option><option value="mcq">QCM</option><option value="truefalse">Vrai/faux</option><option value="fill">Textes à trous</option><option value="match">À relier</option><option value="order">Classements</option><option value="numeric">Calcul</option>
             </select>
           </label>
           <label className="text-sm font-semibold">Nombre de questions
@@ -136,16 +107,133 @@ function Qcm() {
   );
 }
 
+/** Déroulé d'une session (QCM, textes à trous, associations) avec score en direct. */
+function Runner({ items, startedAt, mode, revealed, onReveal, onExit, title, children }: { items: BankItem[]; startedAt: number; mode: 'entrainement' | 'examen'; revealed: boolean; onReveal: () => void; onExit: () => void; title?: string; children?: React.ReactNode }) {
+  const { progress } = useStore();
+  const ids = new Set(items.map((i) => i.ex.id));
+  const latest = new Map<string, { score: number | null; correct: boolean | null }>();
+  for (const a of progress.attempts) if (a.at >= startedAt && ids.has(a.exerciseId) && a.context === (mode === 'examen' ? 'examen' : 'revision')) latest.set(a.exerciseId, a);
+  const pts = items.reduce((s, i) => s + (latest.get(i.ex.id)?.score ?? 0) * i.ex.points, 0);
+  const max = items.reduce((s, i) => s + i.ex.points, 0);
+  const answered = latest.size;
+  const correct = [...latest.values()].filter((a) => a.correct).length;
+  const finished = answered === items.length;
+  return (
+    <div className="space-y-4">
+      {title && <div className="text-lg font-bold text-ink dark:text-white">{title}</div>}
+      <div className="sticky top-2 z-10 flex flex-wrap items-center gap-3 rounded-2xl bg-brand p-3 text-white shadow-lg">
+        <span className="font-bold">{mode === 'examen' && !revealed ? `Répondu : ${answered}/${items.length}` : `Score : ${Math.round(pts * 100) / 100} / ${max} pt · ${correct}/${answered} justes`}</span>
+        {mode === 'examen' && !revealed && <span className="text-sm opacity-80">Temps : {formatDuration((Date.now() - startedAt) / 1000)}</span>}
+        <span className="flex-1" />
+        {mode === 'examen' && !revealed && <button className="rounded-xl bg-white/20 px-3 py-1.5 text-sm font-semibold" onClick={onReveal}>Remettre ma copie</button>}
+        <button className="rounded-xl bg-white/20 px-3 py-1.5 text-sm font-semibold" onClick={onExit}>Terminer</button>
+      </div>
+      <ExerciseHostCtx.Provider value={{ context: mode === 'examen' ? 'examen' : 'revision', deferred: mode === 'examen', revealed, fresh: true }}>
+        {items.map((it, i) => (
+          <div key={it.ex.id + startedAt}>
+            <div className="muted -mb-3 mt-4 text-xs">{labelOf(it.subject, progress.goals)}{it.chapter ? ` · ${it.chapter}` : ''} · {it.origin}</div>
+            <ExerciseCard exercise={it.ex} index={i + 1} />
+          </div>
+        ))}
+      </ExerciseHostCtx.Provider>
+      {(finished || revealed) && (
+        <Card>
+          <div className="text-lg font-bold">Bilan : {Math.round(pts * 100) / 100} / {max} points ({max ? Math.round((pts / max) * 100) : 0} %)</div>
+          <p className="muted text-sm">Les erreurs alimentent l’analyse des lacunes (Progression) et reviendront plus souvent dans les prochaines sessions.</p>
+          <div className="mt-3 flex flex-wrap gap-2">{children}</div>
+        </Card>
+      )}
+    </div>
+  );
+}
+
+/** Les chapitres de révision du cours (« Méthode… », « Thème 1… ») passent avant les autres. */
+const chapRank = (c: string) => (/^Méthode/.test(c) ? 0 : /^(Thème|Chapitre)\s*\d/i.test(c) ? 1 : 2);
+
+type ChapterMode = 'qcm' | 'relier' | 'trous' | 'tout';
+const CH_MODE_LABEL: Record<ChapterMode, string> = { qcm: 'QCM', relier: 'Flashcards à relier', trous: 'Textes à trous', tout: 'Tout le chapitre' };
+
+/** Révision par chapitre : QCM, flashcards à relier, textes à trous et flashcards de chaque chapitre. */
+function ParChapitre() {
+  const { sessions, library, progress, timerStart, timer } = useStore();
+  const navigate = useNavigate();
+  const bank = useMemo(() => buildBank(sessions, library), [sessions, library]);
+  const cards = useMemo(() => buildCards(sessions, library), [sessions, library]);
+  const all = useMemo(() => chapterSummaries(bank, cards), [bank, cards]);
+  const subjects = [...new Set(all.map((c) => c.subject))];
+  const preferred = subjects.includes('finances-publiques') ? 'finances-publiques' : subjects[0] || '';
+  const [subject, setSubject] = useState(preferred);
+  const [run, setRun] = useState<{ items: BankItem[]; startedAt: number; title: string; summary: ChapterSummary; mode: ChapterMode } | null>(null);
+  const list = all.filter((c) => c.subject === subject).sort((a, b) => chapRank(a.chapter) - chapRank(b.chapter) || a.chapter.localeCompare(b.chapter, 'fr', { numeric: true }));
+  const last = lastAttempts(progress);
+  const mastery = (c: ChapterSummary) => {
+    const items = [...c.qcm, ...c.fill, ...c.match];
+    const seen = items.filter((i) => last.has(i.ex.id));
+    return { seen: seen.length, total: items.length, ok: seen.filter((i) => last.get(i.ex.id)!.correct).length };
+  };
+  const start = (c: ChapterSummary, m: ChapterMode) => {
+    const pick = m === 'qcm' ? drawSession(c.qcm, c.qcm.length, progress) : m === 'trous' ? drawSession(c.fill, c.fill.length, progress) : m === 'relier' ? [...relierFromCards(c.cards), ...c.match] : [...drawSession(c.qcm, c.qcm.length, progress), ...c.fill, ...relierFromCards(c.cards), ...c.match, ...c.other];
+    if (!pick.length) return;
+    if (timer.status === 'arrete') timerStart(null, null, c.subject, null, 'exercices');
+    setRun({ items: pick, startedAt: Date.now(), title: `${c.chapter} — ${CH_MODE_LABEL[m]}`, summary: c, mode: m });
+    window.scrollTo({ top: 0 });
+  };
+  if (run)
+    return (
+      <Runner items={run.items} startedAt={run.startedAt} mode="entrainement" revealed onReveal={() => undefined} onExit={() => setRun(null)} title={run.title}>
+        <Button onClick={() => start(run.summary, run.mode)}>Recommencer (nouvel ordre)</Button>
+        <Button variant="soft" onClick={() => setRun(null)}>Choisir un autre chapitre</Button>
+      </Runner>
+    );
+  if (!all.length) return <Empty>Aucun exercice classé par chapitre pour l’instant.</Empty>;
+  return (
+    <div className="space-y-4">
+      <div className="flex flex-wrap items-center gap-3">
+        <label className="text-sm font-semibold">Matière
+          <select className="input mt-1 !w-auto min-w-[16rem]" value={subject} onChange={(e) => setSubject(e.target.value)}>
+            {subjects.map((s) => <option key={s} value={s}>{labelOf(s, progress.goals)}</option>)}
+          </select>
+        </label>
+        <p className="muted max-w-xl text-sm">Choisissez un chapitre de révision : QCM, flashcards à relier, textes à trous ou cartes à retourner. Les questions ratées reviennent en priorité.</p>
+      </div>
+      <div className="grid gap-4 md:grid-cols-2">
+        {list.map((c) => {
+          const m = mastery(c);
+          const pct = m.seen ? Math.round((m.ok / m.seen) * 100) : null;
+          return (
+            <Card key={c.chapter} className="flex flex-col">
+              <div className="flex items-start justify-between gap-3">
+                <div className="font-bold leading-snug text-ink dark:text-white">{c.chapter}</div>
+                {pct !== null && <Badge color={pct >= 80 ? '#16a34a' : pct >= 50 ? '#D9822B' : '#C2417A'}>{pct} %</Badge>}
+              </div>
+              <div className="muted mt-1 text-xs">{m.seen}/{m.total} exercices déjà faits{c.cards.length ? ` · ${c.cards.length} flashcard(s)` : ''}</div>
+              <div className="mt-4 grid flex-1 grid-cols-2 gap-2">
+                <Button variant="soft" disabled={!c.qcm.length} onClick={() => start(c, 'qcm')}>✅ QCM ({c.qcm.length})</Button>
+                <Button variant="soft" disabled={c.cards.length < 2 && !c.match.length} onClick={() => start(c, 'relier')}>🔗 À relier ({relierFromCards(c.cards, () => 0.5).length + c.match.length})</Button>
+                <Button variant="soft" disabled={!c.fill.length} onClick={() => start(c, 'trous')}>✍️ Textes à trous ({c.fill.length})</Button>
+                <Button variant="soft" disabled={!c.cards.length} onClick={() => navigate(`/entrainement?tab=cartes&subject=${encodeURIComponent(c.subject)}&chapter=${encodeURIComponent(c.chapter)}`)}>🃏 Flashcards ({c.cards.length})</Button>
+              </div>
+              <Button className="mt-2" onClick={() => start(c, 'tout')}>▶ Tout le chapitre</Button>
+            </Card>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
+
 function Cartes() {
   const { sessions, library, progress, update, now } = useStore();
   const cards = useMemo(() => buildCards(sessions, library), [sessions, library]);
-  const [subject, setSubject] = useState('');
+  const [params] = useSearchParams();
+  const [subject, setSubject] = useState(params.get('subject') || '');
+  const [chapter, setChapter] = useState(params.get('chapter') || '');
   const [kind, setKind] = useState('');
   const [difficulty, setDifficulty] = useState(0);
   const [n, setN] = useState(20);
   const [run, setRun] = useState<{ queue: CardItem[]; done: number; results: Record<string, number> } | null>(null);
   const [flipped, setFlipped] = useState(false);
-  const pool = cards.filter((c) => (!subject || c.subject === subject) && (!kind || c.kind === kind) && (!difficulty || c.difficulty === difficulty));
+  const pool = cards.filter((c) => (!subject || c.subject === subject) && (!chapter || c.chapter === chapter) && (!kind || c.kind === kind) && (!difficulty || c.difficulty === difficulty));
   const st = cardStats(pool, progress.cardStates, now);
   const subjects = [...new Set(cards.map((c) => c.subject))];
 
@@ -206,7 +294,8 @@ function Cartes() {
       </div>
       <Card>
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-          <label className="text-sm font-semibold">Matière<select className="input mt-1" value={subject} onChange={(e) => setSubject(e.target.value)}><option value="">Toutes</option>{subjects.map((s) => <option key={s} value={s}>{labelOf(s, progress.goals)}</option>)}</select></label>
+          <label className="text-sm font-semibold">Matière<select className="input mt-1" value={subject} onChange={(e) => { setSubject(e.target.value); setChapter(''); }}><option value="">Toutes</option>{subjects.map((s) => <option key={s} value={s}>{labelOf(s, progress.goals)}</option>)}</select></label>
+          <label className="text-sm font-semibold">Chapitre<select className="input mt-1" value={chapter} onChange={(e) => setChapter(e.target.value)}><option value="">Tous</option>{[...new Set(cards.filter((c) => !subject || c.subject === subject).map((c) => c.chapter).filter(Boolean))].sort((a, b) => String(a).localeCompare(String(b), 'fr', { numeric: true })).map((c) => <option key={c!} value={c!}>{c}</option>)}</select></label>
           <label className="text-sm font-semibold">Type<select className="input mt-1" value={kind} onChange={(e) => setKind(e.target.value)}><option value="">Tous</option><option value="definition">Définition</option><option value="comparaison">Comparaison</option><option value="application">Application</option><option value="raisonnement">Raisonnement</option><option value="vocabulaire">Vocabulaire</option></select></label>
           <label className="text-sm font-semibold">Difficulté<select className="input mt-1" value={difficulty} onChange={(e) => setDifficulty(Number(e.target.value))}><option value={0}>Toutes</option><option value={1}>Facile</option><option value={2}>Moyenne</option><option value={3}>Difficile</option></select></label>
           <label className="text-sm font-semibold">Cartes par session<select className="input mt-1" value={n} onChange={(e) => setN(Number(e.target.value))}>{[10, 20, 30, 50].map((x) => <option key={x}>{x}</option>)}</select></label>

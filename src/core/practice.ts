@@ -29,7 +29,7 @@ export function buildBank(sessions: Session[], lib: LibraryItems): BankItem[] {
       for (const b of p.blocks)
         if (b.type === 'exercise' && b.exercise.type !== 'open' && b.exercise.type !== 'flashcard') {
           const n0 = NOTION_INDEX.get(b.exercise.notions[0] || '');
-          out.push({ ex: b.exercise, subject: s.subject, chapter: chapterName(n0?.chapter) ?? null, keywords: b.exercise.notions.map(notionName), origin: s.title, sessionId: s.id });
+          out.push({ ex: b.exercise, subject: s.subject, chapter: b.exercise.chapter || (chapterName(n0?.chapter) ?? null), keywords: b.exercise.notions.map(notionName), origin: s.title, sessionId: s.id });
         }
   for (const q of lib.questions) {
     if (q.type === 'open' || q.type === 'flashcard') continue;
@@ -189,7 +189,7 @@ export function buildCards(sessions: Session[], lib: LibraryItems): CardItem[] {
       for (const b of p.blocks)
         if (b.type === 'exercise' && b.exercise.type === 'flashcard') {
           const n0 = NOTION_INDEX.get(b.exercise.notions[0] || '');
-          out.push({ id: b.exercise.id, subject: s.subject, chapter: chapterName(n0?.chapter) ?? null, front: b.exercise.front, back: b.exercise.back, kind: 'definition', difficulty: b.exercise.difficulty, keywords: b.exercise.notions.map(notionName), origin: s.title });
+          out.push({ id: b.exercise.id, subject: s.subject, chapter: b.exercise.chapter || (chapterName(n0?.chapter) ?? null), front: b.exercise.front, back: b.exercise.back, kind: 'definition', difficulty: b.exercise.difficulty, keywords: b.exercise.notions.map(notionName), origin: s.title });
         }
   return out;
 }
@@ -238,4 +238,53 @@ export function cardStats(cards: CardItem[], states: Record<string, CardState>, 
     }
   }
   return { total: cards.length, due, fresh, mastered, difficult };
+}
+
+/* ---------------- Révision par chapitre ---------------- */
+
+/** « Flashcards à relier » : regroupe les cartes d'un chapitre par 4 en exercices d'association. */
+export function relierFromCards(cards: CardItem[], rnd: () => number = Math.random, size = 4): BankItem[] {
+  const shuffled = cards.map((c) => ({ c, k: rnd() })).sort((a, b) => a.k - b.k).map((x) => x.c);
+  const groups: CardItem[][] = [];
+  for (let i = 0; i < shuffled.length; i += size) groups.push(shuffled.slice(i, i + size));
+  if (groups.length > 1 && groups[groups.length - 1].length < 2) groups[groups.length - 2].push(...groups.pop()!);
+  return groups
+    .filter((g) => g.length >= 2)
+    .map((g) => {
+      const ids = g.map((c) => c.id).sort();
+      const ex: Exercise = {
+        id: `relier:${ids.join('+')}`,
+        type: 'match',
+        notions: [],
+        difficulty: 1,
+        points: 1,
+        chapter: g[0].chapter,
+        instructions: 'Reliez chaque question à sa réponse.',
+        pairs: g.map((c) => ({ left: c.front, right: c.back })),
+        explanation: 'Associations tirées des flashcards du chapitre.',
+      };
+      return { ex, subject: g[0].subject, chapter: g[0].chapter, keywords: [], origin: 'Flashcards à relier', sessionId: null };
+    });
+}
+
+export interface ChapterSummary { subject: string; chapter: string; qcm: BankItem[]; fill: BankItem[]; match: BankItem[]; other: BankItem[]; cards: CardItem[] }
+
+/** Contenus d'entraînement regroupés par matière et chapitre de révision (dans l'ordre d'apparition). */
+export function chapterSummaries(bank: BankItem[], cards: CardItem[]): ChapterSummary[] {
+  const map = new Map<string, ChapterSummary>();
+  const get = (subject: string, chapter: string) => {
+    const k = subject + '|' + chapter;
+    if (!map.has(k)) map.set(k, { subject, chapter, qcm: [], fill: [], match: [], other: [], cards: [] });
+    return map.get(k)!;
+  };
+  for (const b of bank) {
+    if (!b.chapter) continue;
+    const c = get(b.subject, b.chapter);
+    if (b.ex.type === 'mcq' || b.ex.type === 'truefalse') c.qcm.push(b);
+    else if (b.ex.type === 'fill') c.fill.push(b);
+    else if (b.ex.type === 'match') c.match.push(b);
+    else c.other.push(b);
+  }
+  for (const card of cards) if (card.chapter) get(card.subject, card.chapter).cards.push(card);
+  return [...map.values()];
 }

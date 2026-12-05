@@ -202,6 +202,13 @@
                             "exclusiveMinimum": 0,
                             "default": 1
                           },
+                          "chapter": {
+                            "type": [
+                              "string",
+                              "null"
+                            ],
+                            "description": "Chapitre de révision (ex. « Thème 2 — La procédure budgétaire ») : permet les QCM par chapitre"
+                          },
                           "type": {
                             "type": "string",
                             "const": "mcq"
@@ -275,6 +282,13 @@
                             "exclusiveMinimum": 0,
                             "default": 1
                           },
+                          "chapter": {
+                            "type": [
+                              "string",
+                              "null"
+                            ],
+                            "description": "Chapitre de révision (ex. « Thème 2 — La procédure budgétaire ») : permet les QCM par chapitre"
+                          },
                           "type": {
                             "type": "string",
                             "const": "truefalse"
@@ -329,6 +343,13 @@
                             "exclusiveMinimum": 0,
                             "default": 1
                           },
+                          "chapter": {
+                            "type": [
+                              "string",
+                              "null"
+                            ],
+                            "description": "Chapitre de révision (ex. « Thème 2 — La procédure budgétaire ») : permet les QCM par chapitre"
+                          },
                           "type": {
                             "type": "string",
                             "const": "fill"
@@ -382,6 +403,13 @@
                             "type": "number",
                             "exclusiveMinimum": 0,
                             "default": 1
+                          },
+                          "chapter": {
+                            "type": [
+                              "string",
+                              "null"
+                            ],
+                            "description": "Chapitre de révision (ex. « Thème 2 — La procédure budgétaire ») : permet les QCM par chapitre"
                           },
                           "type": {
                             "type": "string",
@@ -454,6 +482,13 @@
                             "exclusiveMinimum": 0,
                             "default": 1
                           },
+                          "chapter": {
+                            "type": [
+                              "string",
+                              "null"
+                            ],
+                            "description": "Chapitre de révision (ex. « Thème 2 — La procédure budgétaire ») : permet les QCM par chapitre"
+                          },
                           "type": {
                             "type": "string",
                             "const": "order"
@@ -513,6 +548,13 @@
                             "type": "number",
                             "exclusiveMinimum": 0,
                             "default": 1
+                          },
+                          "chapter": {
+                            "type": [
+                              "string",
+                              "null"
+                            ],
+                            "description": "Chapitre de révision (ex. « Thème 2 — La procédure budgétaire ») : permet les QCM par chapitre"
                           },
                           "type": {
                             "type": "string",
@@ -575,6 +617,13 @@
                             "type": "number",
                             "exclusiveMinimum": 0,
                             "default": 1
+                          },
+                          "chapter": {
+                            "type": [
+                              "string",
+                              "null"
+                            ],
+                            "description": "Chapitre de révision (ex. « Thème 2 — La procédure budgétaire ») : permet les QCM par chapitre"
                           },
                           "type": {
                             "type": "string",
@@ -649,6 +698,13 @@
                             "type": "number",
                             "exclusiveMinimum": 0,
                             "default": 1
+                          },
+                          "chapter": {
+                            "type": [
+                              "string",
+                              "null"
+                            ],
+                            "description": "Chapitre de révision (ex. « Thème 2 — La procédure budgétaire ») : permet les QCM par chapitre"
                           },
                           "type": {
                             "type": "string",
@@ -963,6 +1019,13 @@
                               "exclusiveMinimum": 0,
                               "default": 1
                             },
+                            "chapter": {
+                              "type": [
+                                "string",
+                                "null"
+                              ],
+                              "description": "Chapitre de révision (ex. « Thème 2 — La procédure budgétaire ») : permet les QCM par chapitre"
+                            },
                             "type": {
                               "type": "string",
                               "const": "mcq"
@@ -1036,6 +1099,13 @@
                               "exclusiveMinimum": 0,
                               "default": 1
                             },
+                            "chapter": {
+                              "type": [
+                                "string",
+                                "null"
+                              ],
+                              "description": "Chapitre de révision (ex. « Thème 2 — La procédure budgétaire ») : permet les QCM par chapitre"
+                            },
                             "type": {
                               "type": "string",
                               "const": "truefalse"
@@ -1090,6 +1160,13 @@
                               "exclusiveMinimum": 0,
                               "default": 1
                             },
+                            "chapter": {
+                              "type": [
+                                "string",
+                                "null"
+                              ],
+                              "description": "Chapitre de révision (ex. « Thème 2 — La procédure budgétaire ») : permet les QCM par chapitre"
+                            },
                             "type": {
                               "type": "string",
                               "const": "fill"
@@ -1143,6 +1220,13 @@
                               "type": "number",
                               "exclusiveMinimum": 0,
                               "default": 1
+                            },
+                            "chapter": {
+                              "type": [
+                                "string",
+                                "null"
+                              ],
+                              "description": "Chapitre de révision (ex. « Thème 2 — La procédure budgétaire ») : permet les QCM par chapitre"
                             },
                             "type": {
                               "type": "string",
@@ -1215,6 +1299,13 @@
                               "exclusiveMinimum": 0,
                               "default": 1
                             },
+                            "chapter": {
+                              "type": [
+                                "string",
+                                "null"
+                              ],
+                              "description": "Chapitre de révision (ex. « Thème 2 — La procédure budgétaire ») : permet les QCM par chapitre"
+                            },
                             "type": {
                               "type": "string",
                               "const": "order"
@@ -1274,6 +1365,13 @@
                               "type": "number",
                               "exclusiveMinimum": 0,
                               "default": 1
+                            },
+                            "chapter": {
+                              "type": [
+                                "string",
+                                "null"
+                              ],
+                              "description": "Chapitre de révision (ex. « Thème 2 — La procédure budgétaire ») : permet les QCM par chapitre"
                             },
                             "type": {
                               "type": "string",
@@ -1336,6 +1434,13 @@
                               "type": "number",
                               "exclusiveMinimum": 0,
                               "default": 1
+                            },
+                            "chapter": {
+                              "type": [
+                                "string",
+                                "null"
+                              ],
+                              "description": "Chapitre de révision (ex. « Thème 2 — La procédure budgétaire ») : permet les QCM par chapitre"
                             },
                             "type": {
                               "type": "string",
@@ -1410,6 +1515,13 @@
                               "type": "number",
                               "exclusiveMinimum": 0,
                               "default": 1
+                            },
+                            "chapter": {
+                              "type": [
+                                "string",
+                                "null"
+                              ],
+                              "description": "Chapitre de révision (ex. « Thème 2 — La procédure budgétaire ») : permet les QCM par chapitre"
                             },
                             "type": {
                               "type": "string",

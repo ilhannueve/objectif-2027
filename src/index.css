@@ -11,18 +11,18 @@ html {
   -webkit-text-size-adjust: 100%;
 }
 body {
-  @apply bg-paper font-sans antialiased dark:bg-paper-dark;
+  @apply bg-paper font-sans text-ink antialiased dark:bg-paper-dark;
   overscroll-behavior-y: none;
 }
 @layer components {
   .card {
-    @apply rounded-[1.25rem] bg-white p-5 shadow-card dark:bg-white/[.04] dark:shadow-none dark:ring-1 dark:ring-white/5;
+    @apply rounded-[1.25rem] border border-line bg-white p-5 shadow-card dark:border-transparent dark:bg-white/[.04] dark:shadow-none dark:ring-1 dark:ring-white/5;
   }
   .input {
-    @apply w-full rounded-xl border border-slate-300 bg-white px-3 py-2.5 text-[16px] outline-none transition focus:border-eco focus:ring-2 focus:ring-eco/20 disabled:opacity-80 dark:border-white/15 dark:bg-white/5;
+    @apply w-full rounded-xl border border-line bg-white px-3 py-2.5 text-[16px] outline-none transition focus:border-brand focus:ring-2 focus:ring-brand/20 disabled:opacity-80 dark:border-white/15 dark:bg-white/5;
   }
   .h1 {
-    @apply text-2xl font-extrabold tracking-tight sm:text-3xl;
+    @apply text-2xl font-extrabold tracking-tight text-ink sm:text-3xl dark:text-slate-50;
   }
   .muted {
     @apply text-ink-soft dark:text-slate-400;
