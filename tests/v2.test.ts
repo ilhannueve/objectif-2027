@@ -289,7 +289,7 @@ describe('Cours du pack de partiels (décembre 2026)', () => {
   const cases: [string, string, number][] = [
     ['p-ppse', 'partiel-ppse', 7],
     ['p-gp', 'partiel-gp', 4],
-    ['p-sfp-m1', 'partiel-sfp', 3],
+    ['p-sfp-m1', 'partiel-sfp', 4],
     ['p-eco', 'partiel-eco', 14],
     ['p-cn', 'partiel-cn', 12],
     ['p-cmcag', 'partiel-cmcag', 6],
@@ -343,7 +343,7 @@ describe('Master de préparation (6 décembre 2026)', () => {
 });
 
 describe('Cours des enseignants (gestion publique, statut de la fonction publique)', () => {
-  it('remplacent les anciens cours du pack sous les mêmes identifiants de séance', () => {
+  it('remplacent les anciens cours sous les mêmes identifiants, complétés par leur contenu', () => {
     const pack = ContentPackSchema.parse(socle);
     const gp = pack.sessions.find((x) => x.id === 'p-gp')!;
     const sfp = pack.sessions.find((x) => x.id === 'p-sfp-m1')!;
@@ -351,6 +351,11 @@ describe('Cours des enseignants (gestion publique, statut de la fonction publiqu
     expect(sfp.title).toContain('enseignant');
     expect(pack.sessions.filter((x) => x.goal === 'partiel-gp')).toHaveLength(1);
     const ids = [gp, sfp].flatMap((s) => s.pages.flatMap((p) => p.blocks)).filter((b) => b.type === 'exercise').map((b) => (b as { exercise: { id: string } }).exercise.id);
-    expect(ids.every((id) => /^(gpc|dfp|gpm|sfpx)-/.test(id))).toBe(true);
+    expect(ids.some((id) => id.startsWith('gpc-')) && ids.some((id) => id.startsWith('dfp-'))).toBe(true);
+    // complétés par l’ancien cours du pack : rien ne manque
+    for (const id of ['gp-q11', 'sfpm-q41', 'sfpm-r4']) expect(ids, id).toContain(id);
+    expect(sfp.pages.map((p) => p.title)).toContain('Thème 4 — L’encadrement juridique nuit-il à l’attractivité ?');
+    expect(sfp.pages[0].id).toBe('prep');
+    expect(gp.pages[0].id).toBe('prep');
   });
 });

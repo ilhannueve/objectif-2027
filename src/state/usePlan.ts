@@ -27,8 +27,8 @@ export interface Suggestion { label: string; to: string }
 const PARTIEL_LINKS: Record<string, { label: string; to: string }> = {
   'partiel-fp': { label: 'Cours du partiel : les 6 thèmes (cahier M1)', to: '/seance/p-fp-m1' },
   'partiel-ppse': { label: 'Cours du partiel : les 7 thèmes + dissertation', to: '/seance/p-ppse' },
-  'partiel-gp': { label: 'Cours de l’enseignant : les 4 thèmes + QRC', to: '/seance/p-gp' },
-  'partiel-sfp': { label: 'Cours de l’enseignant : 3 thèmes + actualité', to: '/seance/p-sfp-m1' },
+  'partiel-gp': { label: 'Cours de l’enseignant complété : 4 thèmes + QRC', to: '/seance/p-gp' },
+  'partiel-sfp': { label: 'Cours de l’enseignant complété : 4 thèmes + actualité + QRC', to: '/seance/p-sfp-m1' },
   'partiel-eco': { label: 'Cours du partiel : les 14 fiches', to: '/seance/p-eco' },
   'partiel-ns': { label: 'Note de synthèse : méthode complète en 3 h', to: '/seance/p-ns-complete' },
   'partiel-gpac': { label: 'Socle transversal : 6 axes + sujets', to: '/seance/p-gpac' },
