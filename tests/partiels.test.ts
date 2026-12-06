@@ -174,7 +174,7 @@ describe('Respect des horaires des épreuves', () => {
       expect(s.minutes).toBeGreaterThan(0);
       expect(s.moment.length).toBeGreaterThan(3);
     }
-    const noCh = plan.subjects.find((s) => s.exam.goalId === 'partiel-eco')!;
+    const noCh = plan.subjects.find((s) => s.exam.goalId === 'partiel-gpac')!;
     expect(noCh.sessions[0].chapter).toMatch(/À renseigner/); // aucun chapitre inventé
   });
 });
@@ -380,13 +380,29 @@ describe('Vérifications demandées avant la fusion', () => {
     v2.writings.push({ id: 'w1', type: 'qrc', title: 'QRC', subject: null, goal: null, prompt: '', text: 'texte', createdAt: 1, updatedAt: 1, seconds: 0, limitMin: null, versions: [], correction: null });
     const { progress, changed, notes } = migrateProgress(v2);
     expect(changed).toBe(true);
-    expect(progress.dataVersion).toBe(5);
+    expect(progress.dataVersion).toBe(6);
     expect(progress.goals.find((g) => g.id === 'partiel-fp')!.hours).toBe(2.25); // recalculé
     expect(progress.goals.find((g) => g.id === 'partiel-gp')!.hours).toBe(6); // choix de l'utilisateur conservé
     expect(progress.timeEntries).toHaveLength(1);
     expect(progress.writings).toHaveLength(1);
     expect(progress.uniExams.every((u) => Array.isArray(u.chapters))).toBe(true);
     expect(notes.join(' ')).toMatch(/matière par matière/);
+  });
+
+  it('migration v5 → v6 : chapitres des cours du pack ajoutés sans écraser une saisie', () => {
+    const a = fresh();
+    a.dataVersion = 5;
+    a.uniExams = a.uniExams.map((u) => (u.id === 'ue-gp' ? { ...u, chapters: ['Mon chapitre GP'] } : u.id === 'ue-fp' ? u : { ...u, chapters: [] }));
+    const { progress, notes } = migrateProgress(a);
+    const ch = (id: string) => progress.uniExams.find((u) => u.id === id)!.chapters;
+    expect(ch('ue-ppse')).toHaveLength(8);
+    expect(ch('ue-sfp')).toHaveLength(4);
+    expect(ch('ue-eco')).toHaveLength(14);
+    expect(ch('ue-cn')).toHaveLength(12);
+    expect(ch('ue-gp')).toEqual(['Mon chapitre GP']);
+    expect(ch('ue-gpac')).toEqual([]);
+    expect(notes.join(' ')).toMatch(/Chapitres de vos cours/);
+    expect(fresh().uniExams.find((u) => u.id === 'ue-eco')!.chapters).toHaveLength(14);
   });
 
   it('migration v3 → v4 : chapitres du cours de finances publiques ajoutés seulement si la liste est vide', () => {
@@ -397,7 +413,8 @@ describe('Vérifications demandées avant la fusion', () => {
     const fp = r1.progress.uniExams.find((u) => u.id === 'ue-fp')!;
     expect(fp.chapters).toHaveLength(6);
     expect(fp.chapters[0]).toMatch(/consentement/);
-    expect(r1.progress.uniExams.filter((u) => u.id !== 'ue-fp').every((u) => u.chapters.length === 0)).toBe(true);
+    // matières sans cours fourni (GPAC, note de synthèse, oraux, CMCAG) : rien n'est inventé
+    expect(r1.progress.uniExams.filter((u) => ['ue-gpac', 'ue-ns', 'ue-oral1', 'ue-oral2', 'ue-cmcag'].includes(u.id)).every((u) => u.chapters.length === 0)).toBe(true);
     const b = fresh();
     b.dataVersion = 3;
     b.uniExams = b.uniExams.map((u) => (u.id === 'ue-fp' ? { ...u, chapters: ['Mon chapitre'] } : u));

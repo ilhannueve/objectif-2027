@@ -26,9 +26,12 @@ export interface Suggestion { label: string; to: string }
 
 const PARTIEL_LINKS: Record<string, { label: string; to: string }> = {
   'partiel-fp': { label: 'Cours du partiel : les 6 thèmes (cahier M1)', to: '/seance/p-fp-m1' },
-  'partiel-eco': { label: 'Cours : PIB et croissance', to: '/seance/s01-lun-eco' },
+  'partiel-ppse': { label: 'Cours du partiel : les 7 thèmes + dissertation', to: '/seance/p-ppse' },
+  'partiel-gp': { label: 'Cours du partiel : les 4 thèmes + QRC', to: '/seance/p-gp' },
+  'partiel-sfp': { label: 'Cours du partiel : les 4 thèmes + QRC', to: '/seance/p-sfp-m1' },
+  'partiel-eco': { label: 'Cours du partiel : les 14 fiches', to: '/seance/p-eco' },
   'partiel-ns': { label: 'Méthode de la note de synthèse', to: '/seance/p-ns-methode' },
-  'partiel-sfp': { label: 'Cours : statut de la fonction publique', to: '/seance/p-sfp-statut' },
+  'partiel-cn': { label: 'Cours du partiel : les 12 fiches', to: '/seance/p-cn' },
 };
 
 export function suggestionFor(goalId: string, sessions: Session[], isDone: (id: string) => boolean): Suggestion {

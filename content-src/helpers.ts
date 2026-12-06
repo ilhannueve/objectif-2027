@@ -87,3 +87,18 @@ export function session(s: SessionIn): Session {
 }
 
 export type _In<T> = In<T>;
+
+/**
+ * Rattache chaque exercice au chapitre de révision de sa page : par défaut le titre de la page
+ * pour les pages dont l'identifiant commence par « ch », sinon le chapitre indiqué dans `extra`.
+ */
+export function withPageChapters(s: Session, extra: Record<string, string> = {}): Session {
+  return {
+    ...s,
+    pages: s.pages.map((pg) => {
+      const chapter = extra[pg.id] ?? (pg.id.startsWith('ch') ? pg.title : undefined);
+      if (!chapter) return pg;
+      return { ...pg, blocks: pg.blocks.map((b) => (b.type === 'exercise' && !b.exercise.chapter ? { ...b, exercise: { ...b.exercise, chapter } } : b)) };
+    }),
+  };
+}

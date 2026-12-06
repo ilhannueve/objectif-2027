@@ -58,6 +58,25 @@ const fpM1Raw = session({
         ['Conclusion', 'Réponse directe + ouverture courte'],
       ], 'Plan simple et efficace'),
       warn(`Les données chiffrées sont datées et doivent être replacées dans leur année. Ce cahier ne remplace pas les consignes particulières de votre enseignant.`, 'Fiabilité des données'),
+      h('Les indispensables à maîtriser'),
+      ul(
+        'DDHC, articles 13 et 14 ; Constitution, articles 34, 40 et 47 ; LOLF du 1er août 2001.',
+        'Procédure : Gouvernement prépare, Parlement autorise, administrations exécutent, institutions contrôlent.',
+        'Mission / programme / action ; LFI / LFR / loi relative aux résultats de la gestion et portant approbation des comptes.',
+        'Déficit = flux sur une période ; dette = stock à une date ; déficit public = ensemble des administrations publiques.',
+        'Références européennes : 3 % du PIB pour le déficit et 60 % pour la dette ; réforme de gouvernance 2024.',
+        'Trois fonctions économiques : allocation, redistribution, stabilisation ; efficacité ≠ efficience.',
+      ),
+      h('Questions d’entraînement prioritaires'),
+      ol(
+        'Expliquez le consentement à l’impôt et la portée des articles 13 et 14 de la DDHC.',
+        'Présentez les étapes de la procédure budgétaire et le rôle du Parlement.',
+        'Pourquoi le pilotage des finances publiques est-il indispensable ?',
+        'La contrainte européenne limite-t-elle la souveraineté budgétaire ?',
+        'En quoi le budget est-il un instrument de politique publique ?',
+        'Pourquoi évaluer les politiques publiques ?',
+      ),
+      tip(`Je peux définir chaque notion sans regarder le cours · je sais citer les références et expliquer leur utilité · je peux donner un exemple concret et une limite · je sais rédiger dans le format demandé · j’ai refait les questions où je m’étais trompé.`, 'Auto-évaluation avant l’épreuve'),
     ]),
 
     page('notions', 'Notions à ne jamais confondre et principes budgétaires', 'definitions', 9, [

@@ -101,6 +101,16 @@ const ok = (c, m) => { if (!c) throw new Error('ÉCHEC : ' + m); console.log('�
   await p.waitForSelector('text=Thème 1 — Le consentement à l’impôt');
   const chapCount = await p.locator('text=/^Thème \\d — /').count();
   ok(chapCount >= 6, `Révision par chapitre : ${chapCount} chapitres de finances publiques`);
+  const matiere = p.locator('label:has-text("Matière") select').first();
+  const opts = await matiere.locator('option').allInnerTexts();
+  await matiere.selectOption('economie-politique');
+  const ecoCh = await p.locator('text=/^Fiche \\d+ — /').count();
+  await matiere.selectOption('culture-numerique');
+  const cnCh = await p.locator('text=/^Fiche \\d+ — /').count();
+  await matiere.selectOption('gestion-publique');
+  const gpOk = (await p.locator('text=Thème 1 — Le millefeuille territorial').count()) > 0;
+  ok(ecoCh === 14 && cnCh === 12 && gpOk && opts.length >= 6, `Cours du pack par chapitre : économie ${ecoCh} fiches, culture numérique ${cnCh} fiches, gestion publique, ${opts.length} matières`);
+  await matiere.selectOption('finances-publiques');
   const t1 = p.locator('div.card', { hasText: 'Thème 1 — Le consentement à l’impôt' }).first();
   await t1.locator('button:has-text("Textes à trous")').click();
   await p.waitForSelector('text=Banque de mots');

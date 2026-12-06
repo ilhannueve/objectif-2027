@@ -73,10 +73,67 @@ export const FP_M1_CHAPTERS = [
   'Thème 6 — L’évaluation des politiques publiques',
 ];
 
+/** Chapitres des cours fournis (pack partiels de décembre 2026). */
+export const COURSE_CHAPTERS: Record<string, string[]> = {
+  'ue-ppse': [
+    'Thème 1 — Frontières : contrôler sans isoler',
+    'Thème 2 — Limites des organisations administratives',
+    'Thème 3 — L’État, l’argent et les grandes fortunes',
+    'Thème 4 — L’argent et le pouvoir',
+    'Thème 5 — Géopolitique mondiale en 2026',
+    'Thème 6 — Progrès technique et place de l’homme au travail',
+    'Thème 7 — Les inégalités',
+    'Méthode de la dissertation',
+  ],
+  'ue-gp': [
+    'Thème 1 — Le millefeuille territorial',
+    'Thème 2 — Les cycles budgétaires',
+    'Thème 3 — Les ratios financiers',
+    'Thème 4 — Le PPI : plan pluriannuel d’investissement',
+    'Méthode de la QRC',
+  ],
+  'ue-sfp': [
+    'Thème 1 — Retraites, pénibilité et usure professionnelle',
+    'Thème 2 — La fonction publique de carrière après la loi du 6 août 2019',
+    'Thème 3 — Les enjeux de la rémunération des agents publics',
+    'Thème 4 — L’encadrement juridique nuit-il à l’attractivité ?',
+  ],
+  'ue-eco': [
+    'Fiche 1 — Rareté, choix et méthodes économiques',
+    'Fiche 2 — Les ménages et leurs arbitrages',
+    'Fiche 3 — Les entreprises, la production et le circuit',
+    'Fiche 4 — Le marché et la formation des prix',
+    'Fiche 5 — Main invisible, concurrence et défaillances',
+    'Fiche 6 — Les fonctions économiques de l’État',
+    'Fiche 7 — La monnaie : fonctions, formes et confiance',
+    'Fiche 8 — Création monétaire et financement',
+    'Fiche 9 — Commerce international : mesurer et expliquer',
+    'Fiche 10 — Mondialisation, nouvelles théories et protection',
+    'Fiche 11 — Politiques budgétaire et fiscale (complément)',
+    'Fiche 12 — Politique monétaire et change (complément)',
+    'Fiche 13 — Croissance et fluctuations (complément)',
+    'Fiche 14 — Chômage et inflation (complément)',
+  ],
+  'ue-cn': [
+    'Fiche 1 — Le socle des compétences numériques',
+    'Fiche 2 — Chercher, vérifier et organiser l’information',
+    'Fiche 3 — Partager, collaborer et produire un document',
+    'Fiche 4 — Dématérialisation et qualité du service public',
+    'Fiche 5 — Données ouvertes, big data et réutilisation',
+    'Fiche 6 — Cloud, souveraineté et dépendances',
+    'Fiche 7 — Les acteurs et les règles de l’administration numérique',
+    'Fiche 8 — RGPD : données, bases légales et principes',
+    'Fiche 9 — Droits, sécurité et gestion des risques',
+    'Fiche 10 — IA, algorithmes et IA générative',
+    'Fiche 11 — IA et droits : les garanties à connaître',
+    'Fiche 12 — Utiliser l’IA pour réviser et répondre au partiel',
+  ],
+};
+
 const U = (id: string, subject: string, date: string, start: string | null, end: string | null, goalId: string, kind: 'ecrit' | 'oral' = 'ecrit'): UniExam => ({ id, subject, date, start, end, kind, goalId, checklist: {}, chapters: [] });
 
 export function defaultUniExams(): UniExam[] {
-  return [
+  return withCourseChapters([
     { ...U('ue-fp', 'Finances publiques', '2026-12-09', '15:00', '16:00', 'partiel-fp'), chapters: [...FP_M1_CHAPTERS] },
     U('ue-oral1', 'Exposé-discussion oral', '2026-12-09', null, null, 'partiel-oral1', 'oral'),
     U('ue-ppse', 'Problèmes politiques, sociaux et environnementaux', '2026-12-10', '14:00', '17:00', 'partiel-ppse'),
@@ -88,7 +145,11 @@ export function defaultUniExams(): UniExam[] {
     U('ue-cn', 'Culture numérique', '2026-12-16', '14:00', '15:00', 'partiel-cn'),
     U('ue-cmcag', 'Conférences de méthodes en culture administrative générale', '2026-12-17', '14:00', '16:00', 'partiel-cmcag'),
     U('ue-oral2', 'Exposé-discussion oral', '2026-12-17', null, null, 'partiel-oral2', 'oral'),
-  ];
+  ]);
+}
+
+function withCourseChapters(list: UniExam[]): UniExam[] {
+  return list.map((u) => (COURSE_CHAPTERS[u.id] && !u.chapters.length ? { ...u, chapters: [...COURSE_CHAPTERS[u.id]] } : u));
 }
 
 export const REVISION_STEPS: [string, string][] = [
@@ -104,7 +165,7 @@ export const REVISION_STEPS: [string, string][] = [
 
 /* ---------------- Migration ---------------- */
 
-export const DATA_VERSION = 5;
+export const DATA_VERSION = 6;
 
 /** Migre une progression ancienne : ajoute les nouveautés sans rien supprimer. */
 export function migrateProgress(p: Progress): { progress: Progress; changed: boolean; notes: string[] } {
@@ -148,6 +209,14 @@ export function migrateProgress(p: Progress): { progress: Progress; changed: boo
     next.settings.theme = 'clair';
     notes.push('Nouvel affichage clair : fond blanc et texte bleu marine (modifiable dans Réglages).');
   }
+  // v6 : chapitres des cours du pack de partiels (uniquement pour les matières sans chapitre saisi)
+  const filled: string[] = [];
+  next.uniExams = next.uniExams.map((u) => {
+    if (!COURSE_CHAPTERS[u.id] || (u.chapters?.length ?? 0) > 0) return u;
+    filled.push(u.subject);
+    return { ...u, chapters: [...COURSE_CHAPTERS[u.id]] };
+  });
+  if (filled.length) notes.push(`Chapitres de vos cours ajoutés : ${filled.join(', ')}.`);
   next.dataVersion = DATA_VERSION;
   return { progress: next, changed: true, notes };
 }
