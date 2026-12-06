@@ -163,7 +163,7 @@ describe('Respect des horaires des épreuves', () => {
 
   it('chaque séance indique matière, chapitre, type d’exercice, durée et moment', () => {
     const p = fresh();
-    p.uniExams = p.uniExams.map((u) => (u.goalId === 'partiel-gp' ? { ...u, chapters: ['Ch. 1 Budget', 'Ch. 2 Performance', 'Ch. 3 RH'] } : u));
+    p.uniExams = p.uniExams.map((u) => (u.goalId === 'partiel-gp' ? { ...u, chapters: ['Ch. 1 Budget', 'Ch. 2 Performance', 'Ch. 3 RH'] } : u.goalId === 'partiel-gpac' ? { ...u, chapters: [] } : u));
     const plan = planPartiels(p, [], T(5, 11));
     const gp = plan.subjects.find((s) => s.exam.goalId === 'partiel-gp')!;
     expect(gp.sessions.length).toBeGreaterThan(0);
@@ -380,7 +380,7 @@ describe('Vérifications demandées avant la fusion', () => {
     v2.writings.push({ id: 'w1', type: 'qrc', title: 'QRC', subject: null, goal: null, prompt: '', text: 'texte', createdAt: 1, updatedAt: 1, seconds: 0, limitMin: null, versions: [], correction: null });
     const { progress, changed, notes } = migrateProgress(v2);
     expect(changed).toBe(true);
-    expect(progress.dataVersion).toBe(6);
+    expect(progress.dataVersion).toBe(7);
     expect(progress.goals.find((g) => g.id === 'partiel-fp')!.hours).toBe(2.25); // recalculé
     expect(progress.goals.find((g) => g.id === 'partiel-gp')!.hours).toBe(6); // choix de l'utilisateur conservé
     expect(progress.timeEntries).toHaveLength(1);
@@ -389,7 +389,7 @@ describe('Vérifications demandées avant la fusion', () => {
     expect(notes.join(' ')).toMatch(/matière par matière/);
   });
 
-  it('migration v5 → v6 : chapitres des cours du pack ajoutés sans écraser une saisie', () => {
+  it('migration v5 → v7 : chapitres des cours du pack et du master ajoutés sans écraser une saisie', () => {
     const a = fresh();
     a.dataVersion = 5;
     a.uniExams = a.uniExams.map((u) => (u.id === 'ue-gp' ? { ...u, chapters: ['Mon chapitre GP'] } : u.id === 'ue-fp' ? u : { ...u, chapters: [] }));
@@ -400,7 +400,10 @@ describe('Vérifications demandées avant la fusion', () => {
     expect(ch('ue-eco')).toHaveLength(14);
     expect(ch('ue-cn')).toHaveLength(12);
     expect(ch('ue-gp')).toEqual(['Mon chapitre GP']);
-    expect(ch('ue-gpac')).toEqual([]);
+    expect(ch('ue-gpac')).toHaveLength(6); // master : socle transversal (programme détaillé non retrouvé)
+    expect(ch('ue-cmcag')).toHaveLength(6);
+    expect(ch('ue-ns')).toHaveLength(4);
+    expect(ch('ue-oral1')).toEqual([]);
     expect(notes.join(' ')).toMatch(/Chapitres de vos cours/);
     expect(fresh().uniExams.find((u) => u.id === 'ue-eco')!.chapters).toHaveLength(14);
   });
@@ -413,8 +416,8 @@ describe('Vérifications demandées avant la fusion', () => {
     const fp = r1.progress.uniExams.find((u) => u.id === 'ue-fp')!;
     expect(fp.chapters).toHaveLength(6);
     expect(fp.chapters[0]).toMatch(/consentement/);
-    // matières sans cours fourni (GPAC, note de synthèse, oraux, CMCAG) : rien n'est inventé
-    expect(r1.progress.uniExams.filter((u) => ['ue-gpac', 'ue-ns', 'ue-oral1', 'ue-oral2', 'ue-cmcag'].includes(u.id)).every((u) => u.chapters.length === 0)).toBe(true);
+    // oraux : sujet non communiqué, rien n'est inventé
+    expect(r1.progress.uniExams.filter((u) => ['ue-oral1', 'ue-oral2'].includes(u.id)).every((u) => u.chapters.length === 0)).toBe(true);
     const b = fresh();
     b.dataVersion = 3;
     b.uniExams = b.uniExams.map((u) => (u.id === 'ue-fp' ? { ...u, chapters: ['Mon chapitre'] } : u));

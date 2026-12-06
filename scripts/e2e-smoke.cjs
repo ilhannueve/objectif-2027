@@ -110,6 +110,13 @@ const ok = (c, m) => { if (!c) throw new Error('ÉCHEC : ' + m); console.log('�
   await matiere.selectOption('gestion-publique');
   const gpOk = (await p.locator('text=Thème 1 — Le millefeuille territorial').count()) > 0;
   ok(ecoCh === 14 && cnCh === 12 && gpOk && opts.length >= 6, `Cours du pack par chapitre : économie ${ecoCh} fiches, culture numérique ${cnCh} fiches, gestion publique, ${opts.length} matières`);
+  await matiere.selectOption('culture-administrative');
+  const cagCh = await p.locator('text=/^Thème \\d — /').count();
+  await matiere.selectOption('gpac');
+  const gpacCh = await p.locator('text=/^Axe \\d — /').count();
+  await matiere.selectOption('economie-politique');
+  const annale = await p.locator('text=/^Annale — /').count();
+  ok(cagCh === 6 && gpacCh === 6 && annale >= 8, `Master : culture administrative ${cagCh} thèmes, GPAC ${gpacCh} axes, annale d’économie ${annale} chapitres`);
   await matiere.selectOption('finances-publiques');
   const t1 = p.locator('div.card', { hasText: 'Thème 1 — Le consentement à l’impôt' }).first();
   await t1.locator('button:has-text("Textes à trous")').click();

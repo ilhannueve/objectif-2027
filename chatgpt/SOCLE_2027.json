@@ -3,7 +3,7 @@
   "schemaVersion": "1.0",
   "packId": "socle-2027",
   "title": "Socle 2027 — partiels, Banque de France, darija",
-  "version": 3,
+  "version": 4,
   "createdAt": "2026-12-06",
   "author": "Claude (développement) — à vérifier et enrichir par ChatGPT",
   "notes": "Contenus provisoires : références et chiffres à vérifier sur les sources officielles.",
@@ -16,7 +16,7 @@
       "subject": "finances-publiques",
       "title": "Partiel Finances publiques — cahier complet de révision (M1)",
       "summary": "Votre cours en six thèmes : consentement à l’impôt, procédure budgétaire, pilotage, contrainte européenne, impact du budget, évaluation. Avec fiche de synthèse, 15 questions de contrôle, QCM et sujets rédigés.",
-      "durationMin": 144,
+      "durationMin": 158,
       "optional": true,
       "goal": "partiel-fp",
       "prerequisites": [],
@@ -62,6 +62,11 @@
           "url": "https://www.consilium.europa.eu/",
           "kind": "officiel",
           "verified": false
+        },
+        {
+          "label": "Master de préparation aux partiels IPAG L3 SEM (6 décembre 2026) — document fourni",
+          "kind": "manuel",
+          "verified": true
         }
       ],
       "pages": [
@@ -2237,6 +2242,138 @@
               "text": "Conseil final : apprenez d’abord les définitions, les textes et les mécanismes. Entraînez-vous ensuite à expliquer chaque thème en 20 à 25 lignes. Les chiffres doivent toujours être associés à leur année et à leur source."
             }
           ]
+        },
+        {
+          "id": "master",
+          "title": "Questions corrigées du master",
+          "kind": "open",
+          "durationMin": 14,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Corrigés issus du **master de préparation aux partiels** (version du 6 décembre 2026). Rédige d’abord ta réponse, puis compare au corrigé."
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm-r1",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Pourquoi le consentement à l’impôt est-il un principe démocratique ?",
+                "modelAnswer": "L’article 14 de la DDHC reconnaît aux citoyens, directement ou par leurs représentants, le droit de constater la nécessité de l’impôt, d’en suivre l’emploi et d’en déterminer les éléments essentiels. L’article 34 de la Constitution confie à la loi la fixation de l’assiette, du taux et des modalités de recouvrement. L’article 13 ajoute une exigence de justice : la contribution est répartie selon les facultés contributives. Le consentement ne se limite donc pas au vote initial ; il suppose transparence budgétaire, contrôle parlementaire et information des citoyens. La fraude et le sentiment d’injustice peuvent réduire le civisme fiscal. Le consentement concilie financement de l’intérêt général, représentation démocratique et égalité devant les charges publiques.",
+                "expectedMinutes": 10
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm-r2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Expliquez le rôle de l’article 47 de la Constitution.",
+                "modelAnswer": "L’article 47 organise un calendrier spécifique afin que le vote du budget intervienne dans des délais compatibles avec la continuité de l’action publique. Le Parlement vote les projets de loi de finances selon les conditions prévues par une loi organique. L’Assemblée nationale dispose de quarante jours en première lecture ; à défaut, le Gouvernement saisit le Sénat, qui dispose de quinze jours. Si le Parlement ne s’est pas prononcé dans un délai total de soixante-dix jours, les dispositions du projet peuvent être mises en vigueur par ordonnance. L’article prévoit aussi une procédure de continuité si la loi de finances ne peut être promulguée avant le début de l’exercice : autorisation de percevoir les impôts et ouverture des crédits correspondant aux services votés. Le délai de 70 jours ne signifie donc pas que le budget est automatiquement adopté par le Parlement.",
+                "expectedMinutes": 10
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm-n1",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "numeric",
+                "question": "Article 47 : délai global (en jours) au-delà duquel le projet de loi de finances peut être mis en vigueur par ordonnance ?",
+                "answer": 70,
+                "tolerance": 0,
+                "explanation": "40 jours pour l’Assemblée en première lecture, 15 pour le Sénat, 70 au total."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm-r3",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "open",
+                "kind": "question",
+                "prompt": "La contrainte européenne supprime-t-elle la souveraineté budgétaire ?",
+                "modelAnswer": "Les États continuent de voter leurs recettes et dépenses, mais ont accepté des règles communes afin de limiter les déséquilibres susceptibles d’affecter l’Union économique et monétaire. Les références de 3 % et 60 % sont maintenues. La réforme de 2024 privilégie des plans nationaux à moyen terme et des trajectoires de dépenses nettes adaptées. Ce cadre cherche à concilier soutenabilité de la dette et marge de choix. Il peut néanmoins imposer des arbitrages difficiles entre réduction du déficit et investissements sociaux ou écologiques. La souveraineté budgétaire est donc coordonnée et encadrée, plutôt qu’abolie.",
+                "expectedMinutes": 10
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm-r4",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Quelle différence entre efficacité et efficience ?",
+                "modelAnswer": "L’efficacité mesure l’atteinte des objectifs : une formation est efficace si elle améliore effectivement le retour à l’emploi. L’efficience rapporte les résultats aux moyens mobilisés : elle examine le coût et les ressources nécessaires. Une politique peut être efficace mais peu efficiente si elle atteint ses objectifs à un coût excessif. Une dépense peu coûteuse n’est pas efficiente si elle ne produit pas de résultats utiles. L’évaluation doit associer ces critères à une analyse qualitative des effets sur les bénéficiaires.",
+                "expectedMinutes": 10
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm-r5",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Quelle différence entre budget, déficit et dette ?",
+                "modelAnswer": "Le budget est un document de prévision et d’autorisation des recettes et dépenses. Le déficit est un flux mesuré sur une période lorsque les dépenses dépassent les recettes. La dette est un stock d’engagements à une date donnée, accumulés notamment par emprunts. Un déficit annuel peut contribuer à augmenter la dette, mais les deux notions ne sont pas identiques.",
+                "expectedMinutes": 6
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm-r6",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Quel est le rôle de la Cour des comptes ?",
+                "modelAnswer": "Elle assiste le Parlement et le Gouvernement dans le contrôle de l’exécution des lois de finances et des lois de financement de la sécurité sociale, contribue à l’évaluation des politiques publiques et informe les citoyens. Elle contrôle la régularité et la qualité de la gestion dans son champ.",
+                "expectedMinutes": 6
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "fpm-tf1",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "truefalse",
+                "statement": "L’article 49 al. 3 est l’article qui règle les délais du vote budgétaire.",
+                "answer": false,
+                "explanation": "C’est l’article 47 ; le 49 al. 3 engage la responsabilité du Gouvernement sur un texte."
+              }
+            }
+          ]
         }
       ]
     },
@@ -2248,7 +2385,7 @@
       "subject": "ppse",
       "title": "Partiel PPSE — Problèmes politiques et sociaux contemporains (7 thèmes)",
       "summary": "Frontières, limites des organisations administratives, État et grandes fortunes, argent et pouvoir, géopolitique 2026, progrès technique et travail, inégalités, dissertation transversale corrigée.",
-      "durationMin": 118,
+      "durationMin": 128,
       "optional": true,
       "goal": "partiel-ppse",
       "prerequisites": [],
@@ -2282,6 +2419,11 @@
           "url": "https://www.insee.fr/fr/statistiques/9032268",
           "kind": "officiel",
           "verified": false
+        },
+        {
+          "label": "Master de préparation aux partiels IPAG L3 SEM (6 décembre 2026) — document fourni",
+          "kind": "manuel",
+          "verified": true
         }
       ],
       "pages": [
@@ -3603,6 +3745,89 @@
               }
             }
           ]
+        },
+        {
+          "id": "master",
+          "title": "Questions corrigées du master",
+          "kind": "open",
+          "durationMin": 10,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Corrigés issus du **master de préparation aux partiels** (version du 6 décembre 2026). Rédige d’abord ta réponse, puis compare au corrigé."
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ppsem-r1",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "open",
+                "kind": "question",
+                "prompt": "L’égalité juridique suffit-elle à garantir l’égalité réelle ?",
+                "modelAnswer": "L’égalité juridique impose que les personnes placées dans une situation comparable soient traitées selon les mêmes règles, sauf différence objective en rapport avec l’objet de la norme. Elle ne supprime pas les inégalités de ressources et de conditions. Les individus ne disposent pas des mêmes revenus, santé, capital culturel ou accès aux services publics. Bourdieu montre le rôle des capitaux dans la reproduction sociale ; Sen insiste sur les capacités réelles à transformer les ressources en libertés. Les politiques de redistribution, l’éducation, le logement et l’accès aux soins cherchent donc à rendre l’égalité effective. Elles doivent cependant être évaluées pour éviter effets de seuil, non-recours et disparités territoriales.",
+                "expectedMinutes": 15
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ppsem-m1",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "match",
+                "pairs": [
+                  {
+                    "left": "Rawls",
+                    "right": "Inégalités bénéficiant aux plus défavorisés"
+                  },
+                  {
+                    "left": "Sen",
+                    "right": "Capabilités"
+                  },
+                  {
+                    "left": "Bourdieu",
+                    "right": "Reproduction par les capitaux"
+                  }
+                ],
+                "explanation": "Les auteurs des inégalités."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ppsem-r2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Plan : « L’administration peut-elle être à la fois proche des citoyens et égale pour tous ? »",
+                "modelAnswer": "Problématique : comment adapter le service aux spécificités locales sans créer de disparités dans l’accès aux droits ? I. La proximité permet une meilleure connaissance des besoins et une adaptation des réponses. II. L’égalité nationale exige des garanties communes, des moyens équilibrés et une coordination de l’État. Références : Tocqueville, Weber, Constitution art. 72, principe d’égalité devant le service public.",
+                "expectedMinutes": 20
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ppsem-r3",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "open",
+                "kind": "dissertation",
+                "prompt": "Sujets à préparer : les frontières sont-elles devenues des instruments de contrôle plutôt que des limites territoriales ? · La concentration des richesses menace-t-elle la cohésion démocratique ? · La mondialisation affaiblit-elle nécessairement l’État ?",
+                "expectedMinutes": 180
+              }
+            }
+          ]
         }
       ]
     },
@@ -3614,7 +3839,7 @@
       "subject": "gestion-publique",
       "title": "Partiel Gestion publique — millefeuille, cycle budgétaire, ratios, PPI",
       "summary": "Quatre thèmes expliqués simplement : le millefeuille territorial, les cycles budgétaires, les ratios financiers (épargne brute, épargne nette, capacité de désendettement) et le PPI, avec QRC et exercices de calcul.",
-      "durationMin": 90,
+      "durationMin": 100,
       "optional": true,
       "goal": "partiel-gp",
       "prerequisites": [],
@@ -3642,6 +3867,11 @@
           "url": "https://www.economie.gouv.fr/dgfip",
           "kind": "officiel",
           "verified": false
+        },
+        {
+          "label": "Master de préparation aux partiels IPAG L3 SEM (6 décembre 2026) — document fourni",
+          "kind": "manuel",
+          "verified": true
         }
       ],
       "pages": [
@@ -4485,6 +4715,114 @@
               }
             }
           ]
+        },
+        {
+          "id": "master",
+          "title": "Questions et calculs corrigés du master",
+          "kind": "exercises",
+          "durationMin": 10,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Corrigés issus du **master de préparation aux partiels** (version du 6 décembre 2026). Rédige d’abord ta réponse, puis compare au corrigé."
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gpm-n1",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "numeric",
+                "question": "Recettes de fonctionnement 18 M€, dépenses de fonctionnement 15,3 M€. Épargne brute (M€) ?",
+                "answer": 2.7,
+                "tolerance": 0.01,
+                "unit": "M€",
+                "explanation": "18 − 15,3 = 2,7 M€."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gpm-n2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "numeric",
+                "question": "Même collectivité : taux d’épargne brute (en %) ?",
+                "answer": 15,
+                "tolerance": 0,
+                "unit": "%",
+                "explanation": "2,7 / 18 × 100 = 15 % des recettes de fonctionnement."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gpm-n3",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "numeric",
+                "question": "Dette 32 M€, épargne brute 4 M€. Capacité de désendettement (années) ?",
+                "answer": 8,
+                "tolerance": 0,
+                "unit": "ans",
+                "explanation": "32 / 4 = 8 ans ; indicateur théorique supposant une épargne constante."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gpm-n4",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "numeric",
+                "question": "Épargne brute 1,6 M€ ; remboursement du capital 0,7 M€. Épargne nette (M€) ?",
+                "answer": 0.9,
+                "tolerance": 0.01,
+                "unit": "M€",
+                "explanation": "1,6 − 0,7 = 0,9 M€."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gpm-n5",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "numeric",
+                "question": "Dette 45 M€ ; épargne brute 5 M€. Capacité de désendettement (années) ?",
+                "answer": 9,
+                "tolerance": 0,
+                "unit": "ans",
+                "explanation": "45 / 5 = 9 ans ; compléter par l’évolution de l’épargne, les taux, les échéances et les investissements."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gpm-r1",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Pourquoi le PPI est-il stratégique ?",
+                "modelAnswer": "Le PPI permet de programmer les équipements sur plusieurs années au lieu de décider projet par projet sans vision d’ensemble. Il recense les besoins, hiérarchise les priorités, fixe un calendrier et identifie les financements. Il relie les choix politiques à la capacité financière réelle. L’analyse doit intégrer le coût initial mais aussi les dépenses futures de fonctionnement, d’entretien et de renouvellement. Il facilite l’arbitrage et la recherche de subventions. Il doit rester actualisable car inflation, recettes, taux et subventions évoluent.",
+                "expectedMinutes": 10
+              }
+            }
+          ]
         }
       ]
     },
@@ -4496,7 +4834,7 @@
       "subject": "fonction-publique",
       "title": "Partiel Statut de la fonction publique — 4 thèmes et 4 QRC types",
       "summary": "Retraites, pénibilité et usure professionnelle ; fonction publique de carrière après la loi du 6 août 2019 ; rémunération des agents publics ; encadrement juridique et attractivité. Avec une QRC type corrigée par thème.",
-      "durationMin": 100,
+      "durationMin": 112,
       "optional": true,
       "goal": "partiel-sfp",
       "prerequisites": [],
@@ -4518,6 +4856,11 @@
           "url": "https://www.legifrance.gouv.fr/",
           "kind": "officiel",
           "verified": false
+        },
+        {
+          "label": "Master de préparation aux partiels IPAG L3 SEM (6 décembre 2026) — document fourni",
+          "kind": "manuel",
+          "verified": true
         }
       ],
       "pages": [
@@ -5318,6 +5661,138 @@
                 "kind": "question",
                 "prompt": "L’encadrement juridique actuellement applicable à la fonction publique nuit-il à son attractivité ?",
                 "expectedMinutes": 15
+              }
+            }
+          ]
+        },
+        {
+          "id": "master",
+          "title": "Questions corrigées du master",
+          "kind": "open",
+          "durationMin": 12,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Corrigés issus du **master de préparation aux partiels** (version du 6 décembre 2026). Rédige d’abord ta réponse, puis compare au corrigé."
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "sfpx-r1",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Quels sont les principaux apports de la loi du 6 août 2019 ?",
+                "modelAnswer": "La loi n° 2019-828 du 6 août 2019 modernise la gestion des ressources humaines publiques. Elle élargit les possibilités de recrutement de contractuels sans supprimer le principe du recrutement statutaire. Elle réforme le dialogue social en regroupant plusieurs instances au sein de comités sociaux. Elle facilite certaines mobilités et prévoit des dispositifs d’accompagnement des restructurations. Elle renforce aussi les politiques d’égalité professionnelle et les règles de déontologie. Ces évolutions peuvent favoriser l’adaptation des services et le recrutement de compétences spécifiques. Elles soulèvent toutefois la question de l’équilibre entre souplesse managériale et garanties du statut, notamment stabilité, indépendance et égalité de traitement.",
+                "expectedMinutes": 10
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "sfpx-r2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Quels sont les objectifs et les limites de la réforme des retraites ?",
+                "modelAnswer": "La réforme vise à assurer la pérennité financière du système par répartition dans un contexte de vieillissement démographique. La loi du 14 avril 2023 a initialement prévu un relèvement progressif de l’âge légal et une accélération de la durée d’assurance nécessaire au taux plein. Elle comporte aussi des dispositifs concernant les carrières longues, la pénibilité et les petites pensions. L’âge légal ne doit pas être confondu avec la durée d’assurance ni avec le taux plein. Les règles ont évolué en 2026 et doivent être vérifiées selon la génération. La réforme soulève des enjeux de justice sociale, car tous les métiers n’exposent pas les agents aux mêmes contraintes. La soutenabilité financière doit être conciliée avec la prévention de l’usure professionnelle et la prise en compte des carrières longues ou pénibles.",
+                "expectedMinutes": 10
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "sfpx-r3",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Comment est composée la rémunération d’un fonctionnaire ?",
+                "modelAnswer": "L’article L.712-1 du CGFP prévoit qu’après service fait, la rémunération comprend le traitement, l’indemnité de résidence, le supplément familial de traitement et les primes et indemnités instituées par un texte. Le traitement indiciaire dépend du grade et de l’échelon, auxquels correspond un indice majoré utilisé pour le calcul. L’indemnité de résidence tient compte de la zone géographique, tandis que le SFT dépend de la situation familiale. Des primes peuvent compléter la rémunération, notamment dans le cadre du RIFSEEP lorsqu’il est applicable. Les contractuels relèvent d’un régime distinct : l’article L.713-1 prévoit une rémunération fixée selon les fonctions, la qualification et l’expérience. La rémunération est un enjeu d’attractivité et de reconnaissance, mais aussi de maîtrise de la masse salariale.",
+                "expectedMinutes": 10
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "sfpx-m1",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "match",
+                "pairs": [
+                  {
+                    "left": "CGFP L.712-1",
+                    "right": "Rémunération des fonctionnaires"
+                  },
+                  {
+                    "left": "CGFP L.713-1",
+                    "right": "Rémunération des contractuels"
+                  },
+                  {
+                    "left": "Loi n° 2019-828",
+                    "right": "Transformation de la fonction publique"
+                  },
+                  {
+                    "left": "Loi du 14 avril 2023",
+                    "right": "Réforme des retraites"
+                  }
+                ],
+                "explanation": "Les références."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "sfpx-r4",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Le recours aux contractuels a-t-il supprimé le modèle de carrière ?",
+                "modelAnswer": "Non. La loi de 2019 a élargi les possibilités de recrutement de contractuels, mais les fonctionnaires titulaires restent recrutés et gérés dans un cadre statutaire. Le système combine modèle de carrière et logique d’emploi.",
+                "expectedMinutes": 6
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "sfpx-r5",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Différence entre grade et emploi ?",
+                "modelAnswer": "Le grade est un élément du statut du fonctionnaire et lui donne vocation à occuper certains emplois. L’emploi est le poste effectivement occupé. Le grade est conservé dans les conditions statutaires, alors que l’emploi peut évoluer selon les besoins du service.",
+                "expectedMinutes": 6
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "sfpx-tf1",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "truefalse",
+                "statement": "Le taux plein signifie nécessairement la pension maximale.",
+                "answer": false,
+                "explanation": "Il signifie l’absence de décote selon les conditions légales."
               }
             }
           ]
@@ -7173,6 +7648,1450 @@
       ]
     },
     {
+      "id": "p-eco-annale",
+      "week": 2,
+      "day": 1,
+      "order": 2,
+      "subject": "economie-politique",
+      "title": "Partiel Économie — programme communiqué et annale (Triffin, monnaie-confiance, cryptoactifs…)",
+      "summary": "Les notions que l’annale 2025-2026 demande en dix lignes, le paradoxe de Triffin, « monnaie et confiance » et l’analyse de dossier sur les crypto-monnaies.",
+      "durationMin": 71,
+      "optional": true,
+      "goal": "partiel-eco",
+      "prerequisites": [],
+      "notions": [],
+      "exams": [
+        "partiels"
+      ],
+      "status": "verifie",
+      "version": 1,
+      "sources": [
+        {
+          "label": "Master de préparation aux partiels IPAG L3 SEM (6 décembre 2026), partie V — document fourni",
+          "kind": "manuel",
+          "verified": true
+        },
+        {
+          "label": "Annale IPAG MAP Économie politique 2025-2026 (citée par le master)",
+          "kind": "manuel",
+          "verified": true
+        }
+      ],
+      "pages": [
+        {
+          "id": "intro",
+          "title": "Ce que l’épreuve demande (lundi 14 décembre, 9 h–12 h)",
+          "kind": "intro",
+          "durationMin": 4,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**Programme communiqué** : rappel introductif ; monnaie – système monétaire international ; inégalités ; environnement. **Format connu** : notions courtes, réflexion, analyse de dossier."
+            },
+            {
+              "type": "table",
+              "caption": "Annale 2025-2026",
+              "headers": [
+                "L’annale demande en dix lignes"
+              ],
+              "rows": [
+                [
+                  "Externalité et coût social"
+                ],
+                [
+                  "Développement durable"
+                ],
+                [
+                  "Les fonctions de la monnaie"
+                ],
+                [
+                  "Système monétaire international"
+                ],
+                [
+                  "Pauvreté"
+                ],
+                [
+                  "La malédiction des richesses"
+                ],
+                [
+                  "Institutions"
+                ],
+                [
+                  "Paradoxe de Triffin"
+                ],
+                [
+                  "Monnaie et confiance"
+                ],
+                [
+                  "Analyse de dossier : les crypto-monnaies, quels enjeux ?"
+                ]
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "method",
+              "title": "Méthode",
+              "text": "Pour une notion en dix lignes : **définition précise → mécanisme → exemple → limite**. Pour l’analyse de dossier : distinguer les notions, organiser en deux parties, conclure en nuançant."
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "text": "Révise ces notions **en plus** des 14 fiches : elles correspondent au programme communiqué et à l’annale."
+            }
+          ]
+        },
+        {
+          "id": "ch-a1",
+          "title": "Annale — Rareté, institutions et PIB",
+          "kind": "lesson",
+          "durationMin": 6,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "L’économie étudie les choix des agents face à des ressources limitées ; le **coût d’opportunité** est la meilleure possibilité à laquelle on renonce. Microéconomie : comportements et marchés ; macroéconomie : production, inflation, chômage, croissance."
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Agents : ménages, entreprises, administrations publiques, institutions financières, reste du monde.",
+                "Production : travail, capital, ressources naturelles et technologie.",
+                "PIB : production réalisée sur un territoire pendant une période ; il ne mesure pas à lui seul le bien-être."
+              ]
+            },
+            {
+              "type": "definition",
+              "term": "Institutions",
+              "text": "Règles formelles et informelles qui structurent les comportements et réduisent l’incertitude."
+            },
+            {
+              "type": "heading",
+              "text": "Testez-vous"
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ecoa-q1",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Annale — Rareté, institutions et PIB",
+                "type": "mcq",
+                "question": "Les institutions, au sens économique, sont :",
+                "options": [
+                  "Uniquement les administrations publiques",
+                  "Des règles formelles et informelles qui structurent les comportements et réduisent l’incertitude",
+                  "Les banques centrales",
+                  "Les entreprises publiques"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Notion de l’annale."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ecoa-c1",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Annale — Rareté, institutions et PIB",
+                "type": "flashcard",
+                "front": "Le PIB mesure-t-il le bien-être ?",
+                "back": "Non : il mesure la production sur un territoire pendant une période, pas à lui seul le bien-être."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch-a2",
+          "title": "Annale — Monnaie : fonctions et création",
+          "kind": "lesson",
+          "durationMin": 7,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "La monnaie est un actif généralement accepté pour régler les échanges. **Trois fonctions** : intermédiaire des échanges (évite le troc), unité de compte (prix dans une unité commune), réserve de valeur (si sa valeur est suffisamment stable). Formes : fiduciaire, scripturale ; un moyen de paiement n’est pas nécessairement une monnaie distincte."
+            },
+            {
+              "type": "paragraph",
+              "text": "Les **banques commerciales** créent la monnaie scripturale en accordant des crédits (dépôt au compte, créance à l’actif) ; le remboursement du principal la détruit. Limites : demande de crédit, solvabilité, exigences prudentielles, liquidité, coût de refinancement, politique monétaire. La **banque centrale** émet la monnaie centrale (billets et réserves des banques) et pilote les conditions monétaires (taux directeurs, refinancement, achats d’actifs selon les périodes)."
+            },
+            {
+              "type": "example",
+              "title": "Corrigé en dix lignes — Les fonctions de la monnaie",
+              "text": "La monnaie remplit trois fonctions : intermédiaire des échanges, unité de compte et réserve de valeur. Elle réduit les coûts du troc, permet de comparer les prix et de transférer du pouvoir d’achat dans le temps. Sa stabilité dépend de la confiance dans l’émetteur, les institutions monétaires et le système financier."
+            },
+            {
+              "type": "heading",
+              "text": "Testez-vous"
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ecoa-f2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Annale — Monnaie : fonctions et création",
+                "type": "fill",
+                "instructions": "Complétez",
+                "text": "Les banques créent de la monnaie scripturale en accordant des [[crédits|credits]] ; le remboursement du [[principal]] la détruit. La banque centrale émet la monnaie [[centrale]].",
+                "explanation": "Partie V.2."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ecoa-tf2",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Annale — Monnaie : fonctions et création",
+                "type": "truefalse",
+                "statement": "Le remboursement d’un crédit détruit de la monnaie scripturale.",
+                "answer": true,
+                "explanation": "Le remboursement du principal détruit la monnaie créée."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch-a3",
+          "title": "Annale — Système monétaire international et paradoxe de Triffin",
+          "kind": "lesson",
+          "durationMin": 9,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "definition",
+              "term": "Système monétaire international (SMI)",
+              "text": "Règles, institutions et pratiques qui organisent paiements internationaux, taux de change, réserves et mouvements de capitaux."
+            },
+            {
+              "type": "table",
+              "caption": "Les repères",
+              "headers": [
+                "Repère",
+                "Contenu"
+              ],
+              "rows": [
+                [
+                  "Bretton Woods (1944)",
+                  "Changes fixes mais ajustables ; dollar convertible en or pour les autorités monétaires étrangères ; création du FMI et de la Banque mondiale"
+                ],
+                [
+                  "Rupture 1971–1973",
+                  "Fin de la convertibilité du dollar en or, puis changes flottants pour les grandes monnaies"
+                ],
+                [
+                  "FMI",
+                  "Surveillance, assistance financière, soutien aux États en difficulté de balance des paiements"
+                ],
+                [
+                  "Réserves de change",
+                  "Actifs des banques centrales pour intervenir sur le marché des changes et assurer les paiements extérieurs"
+                ],
+                [
+                  "Régimes de change",
+                  "Fixe (parité défendue), flottant (offre et demande), intermédiaire (gestion encadrée)"
+                ]
+              ]
+            },
+            {
+              "type": "example",
+              "title": "Corrigé — Expliquez le paradoxe de Triffin",
+              "text": "Le paradoxe décrit la contradiction d’un système monétaire international reposant sur une monnaie nationale utilisée comme principale monnaie de réserve. Le monde a besoin de liquidités pour financer échanges et réserves ; le pays émetteur doit fournir cette monnaie, souvent par des déficits extérieurs. Mais l’accumulation de créances sur ce pays peut affaiblir la confiance dans sa monnaie et dans sa capacité à respecter ses engagements. Le système a donc besoin de déficits pour fournir des liquidités, alors que ces déficits peuvent fragiliser la confiance. Le paradoxe révèle la difficulté de faire reposer un bien public monétaire mondial sur la politique d’un seul État."
+            },
+            {
+              "type": "heading",
+              "text": "Testez-vous"
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ecoa-q3",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Annale — Système monétaire international et paradoxe de Triffin",
+                "type": "mcq",
+                "question": "Le paradoxe de Triffin montre que :",
+                "options": [
+                  "Les changes flottants sont toujours instables",
+                  "Le pays émetteur de la monnaie de réserve doit fournir des liquidités par des déficits qui peuvent miner la confiance dans sa monnaie",
+                  "L’or ne peut pas servir de réserve",
+                  "Le FMI crée la monnaie mondiale"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Besoin de liquidités ↔ confiance dans l’émetteur."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ecoa-o3",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Annale — Système monétaire international et paradoxe de Triffin",
+                "type": "order",
+                "instructions": "Remettez dans l’ordre chronologique.",
+                "items": [
+                  "Accords de Bretton Woods",
+                  "Fin de la convertibilité du dollar en or",
+                  "Généralisation des changes flottants"
+                ],
+                "explanation": "1944, puis 1971, puis 1973."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ecoa-m3",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Annale — Système monétaire international et paradoxe de Triffin",
+                "type": "match",
+                "pairs": [
+                  {
+                    "left": "Bretton Woods",
+                    "right": "1944"
+                  },
+                  {
+                    "left": "Fin de la convertibilité or du dollar",
+                    "right": "1971"
+                  },
+                  {
+                    "left": "Changes flottants généralisés",
+                    "right": "1973"
+                  }
+                ],
+                "explanation": "Les dates du SMI."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch-a4",
+          "title": "Annale — Monnaie et confiance",
+          "kind": "lesson",
+          "durationMin": 6,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "La monnaie fonctionne parce que les agents l’acceptent et **anticipent que les autres l’accepteront**. La confiance repose sur la stabilité de la valeur, la capacité de paiement, la crédibilité de la banque centrale, le cadre juridique et la solidité du système bancaire."
+            },
+            {
+              "type": "table",
+              "caption": "Ce qui fonde ou détruit la confiance",
+              "headers": [
+                "Dimension",
+                "Contenu"
+              ],
+              "rows": [
+                [
+                  "Confiance institutionnelle",
+                  "Banque centrale, État, règles de paiement, garantie des dépôts dans les limites légales"
+                ],
+                [
+                  "Confiance collective",
+                  "Acceptation sociale et réseau d’utilisateurs"
+                ],
+                [
+                  "Inflation",
+                  "Perte de pouvoir d’achat ; instable, elle fragilise la réserve de valeur"
+                ],
+                [
+                  "Crise bancaire",
+                  "Retraits, tensions de liquidité, contraction du crédit"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Testez-vous"
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ecoa-q4",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Annale — Monnaie et confiance",
+                "type": "mcq",
+                "question": "Une inflation instable fragilise surtout :",
+                "options": [
+                  "La fonction d’unité de compte uniquement",
+                  "La fonction de réserve de valeur",
+                  "La création monétaire",
+                  "Le commerce international"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Perte de pouvoir d’achat dans le temps."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ecoa-c4",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Annale — Monnaie et confiance",
+                "type": "flashcard",
+                "front": "Pourquoi accepte-t-on une monnaie ?",
+                "back": "Parce qu’on anticipe que les autres l’accepteront à leur tour ; la confiance repose sur la stabilité, la banque centrale, le droit et le système bancaire."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch-a5",
+          "title": "Annale — Inégalités et pauvreté",
+          "kind": "lesson",
+          "durationMin": 7,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "table",
+              "caption": "Définitions",
+              "headers": [
+                "Notion",
+                "Sens"
+              ],
+              "rows": [
+                [
+                  "Pauvreté absolue",
+                  "Incapacité à satisfaire des besoins essentiels"
+                ],
+                [
+                  "Pauvreté relative",
+                  "Niveau de vie inférieur à un seuil défini par rapport au niveau de vie médian ; souvent 60 % du médian en France et en Europe"
+                ],
+                [
+                  "Inégalités de revenus",
+                  "Salaires, revenus du patrimoine, transferts"
+                ],
+                [
+                  "Inégalités de patrimoine",
+                  "Logements, actifs financiers, héritages"
+                ],
+                [
+                  "Inégalités de chances",
+                  "Accès inégal à l’éducation, la santé, le logement, l’emploi, les réseaux"
+                ],
+                [
+                  "Indice de Gini",
+                  "0 = égalité parfaite ; 1 = concentration maximale (convention usuelle)"
+                ]
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "text": "Impôts progressifs, transferts, services publics, éducation et santé réduisent les inégalités ; mais la redistribution ne remplace pas les politiques agissant sur les causes structurelles : qualité de l’emploi, logement, ségrégation territoriale, transmission du patrimoine."
+            },
+            {
+              "type": "heading",
+              "text": "Testez-vous"
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ecoa-q5",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Annale — Inégalités et pauvreté",
+                "type": "mcq",
+                "question": "Un indice de Gini égal à 0 correspond :",
+                "options": [
+                  "À la concentration maximale",
+                  "À l’égalité parfaite",
+                  "À la pauvreté absolue",
+                  "À un revenu médian nul"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Convention usuelle : 0 = égalité, 1 = concentration maximale."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ecoa-f5",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Annale — Inégalités et pauvreté",
+                "type": "fill",
+                "instructions": "Complétez",
+                "text": "La pauvreté monétaire relative est souvent mesurée à [[60]] % du niveau de vie [[médian|median]].",
+                "explanation": "Partie V.5."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch-a6",
+          "title": "Annale — Externalités et développement durable",
+          "kind": "lesson",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "formula",
+              "expr": "Coût social = coût privé + dommage externe",
+              "explanation": "Externalité négative : coût social > coût privé (pollution industrielle). Externalité positive : bénéfice social > bénéfice privé (vaccination, rénovation énergétique)."
+            },
+            {
+              "type": "table",
+              "caption": "Corriger une externalité",
+              "headers": [
+                "Instrument",
+                "Principe"
+              ],
+              "rows": [
+                [
+                  "Taxe pigouvienne",
+                  "Renchérit l’activité polluante pour rapprocher coût privé et coût social"
+                ],
+                [
+                  "Normes",
+                  "Limites techniques ou obligations"
+                ],
+                [
+                  "Marché de quotas",
+                  "Plafond global et échange de droits d’émission"
+                ],
+                [
+                  "Subventions",
+                  "Soutien aux comportements à externalité positive"
+                ],
+                [
+                  "Information",
+                  "Labels, affichage, transparence, sensibilisation"
+                ]
+              ]
+            },
+            {
+              "type": "definition",
+              "term": "Développement durable",
+              "text": "Répondre aux besoins du présent sans compromettre la capacité des générations futures à répondre aux leurs ; articule dimensions économique, sociale et environnementale."
+            },
+            {
+              "type": "example",
+              "title": "Corrigé — Externalité et coût social",
+              "text": "Une externalité apparaît lorsqu’une décision de production ou de consommation affecte un tiers sans que cet effet soit entièrement pris en compte dans le prix. Une externalité négative, comme la pollution, impose un dommage à la collectivité. Le coût social est alors égal au coût privé augmenté du coût externe. Le marché tend à produire une quantité trop importante du bien polluant, car le prix ne reflète pas tous les dommages. L’État peut corriger cette défaillance par une taxe, une norme, un système de quotas ou une subvention à des solutions moins polluantes. L’instrument doit être choisi selon la capacité à mesurer le dommage, le contrôle possible et les effets distributifs."
+            },
+            {
+              "type": "heading",
+              "text": "Testez-vous"
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ecoa-m6",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Annale — Externalités et développement durable",
+                "type": "match",
+                "pairs": [
+                  {
+                    "left": "Taxe pigouvienne",
+                    "right": "Renchérir l’activité polluante"
+                  },
+                  {
+                    "left": "Marché de quotas",
+                    "right": "Plafond global et droits échangeables"
+                  },
+                  {
+                    "left": "Norme",
+                    "right": "Limite technique obligatoire"
+                  },
+                  {
+                    "left": "Subvention",
+                    "right": "Soutenir une externalité positive"
+                  }
+                ],
+                "explanation": "Les instruments."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ecoa-q6",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Annale — Externalités et développement durable",
+                "type": "mcq",
+                "question": "En présence d’une externalité négative, le marché tend à produire :",
+                "options": [
+                  "Trop peu du bien",
+                  "Trop du bien",
+                  "La quantité optimale",
+                  "Rien"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Le prix ne reflète pas tous les dommages."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch-a7",
+          "title": "Annale — Crypto-monnaies : quels enjeux ? (analyse de dossier)",
+          "kind": "lesson",
+          "durationMin": 9,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "callout",
+              "variant": "warning",
+              "text": "Distinguer **cryptoactif** et **monnaie** : un cryptoactif comme le bitcoin repose sur un registre distribué et un protocole informatique ; il n’est pas automatiquement une monnaie stable, un moyen de paiement largement accepté ou une créance sur un émetteur."
+            },
+            {
+              "type": "table",
+              "caption": "Vocabulaire",
+              "headers": [
+                "Notion",
+                "Sens"
+              ],
+              "rows": [
+                [
+                  "Blockchain",
+                  "Registre partagé et distribué ; opérations regroupées et validées selon un protocole"
+                ],
+                [
+                  "Volatilité",
+                  "Fluctuations du prix qui fragilisent la réserve de valeur"
+                ],
+                [
+                  "Décentralisation",
+                  "Pas d’émetteur central unique pour certains protocoles — pas pour autant absence de gouvernance ou de concentration technique"
+                ],
+                [
+                  "Monnaie numérique de banque centrale",
+                  "Forme numérique de monnaie de banque centrale, distincte d’un cryptoactif privé"
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "**Risques** : spéculation, escroqueries, cybersécurité, protection des consommateurs, blanchiment, stabilité financière, coût environnemental selon le mécanisme de validation. **Opportunités** : innovation, paiements transfrontaliers, traçabilité, programmabilité, accès à certains services financiers."
+            },
+            {
+              "type": "callout",
+              "variant": "method",
+              "title": "Plan de l’analyse de dossier",
+              "text": "I. Les cryptoactifs portent une innovation technologique et financière susceptible de transformer les paiements et certains services. II. Leur volatilité, les risques de fraude, les enjeux de stabilité et la souveraineté monétaire justifient un encadrement public. **Conclusion** : ni interdire toute innovation, ni considérer tout cryptoactif comme une monnaie ; distinguer usages, risques et régimes juridiques."
+            },
+            {
+              "type": "heading",
+              "text": "Testez-vous"
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ecoa-tf7",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Annale — Crypto-monnaies : quels enjeux ? (analyse de dossier)",
+                "type": "truefalse",
+                "statement": "Un cryptoactif privé et une monnaie numérique de banque centrale sont la même chose.",
+                "answer": false,
+                "explanation": "La MNBC est une monnaie de banque centrale ; le cryptoactif privé n’en est pas une."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ecoa-q7",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Annale — Crypto-monnaies : quels enjeux ? (analyse de dossier)",
+                "type": "mcq",
+                "question": "La volatilité d’un cryptoactif fragilise surtout :",
+                "options": [
+                  "Sa fonction de réserve de valeur",
+                  "Sa blockchain",
+                  "Sa décentralisation",
+                  "Sa traçabilité"
+                ],
+                "correct": [
+                  0
+                ],
+                "multiple": false,
+                "explanation": "Fluctuations fortes du prix."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ecoa-c7",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Annale — Crypto-monnaies : quels enjeux ? (analyse de dossier)",
+                "type": "flashcard",
+                "front": "Décentralisé veut-il dire sans gouvernance ?",
+                "back": "Non : absence d’émetteur central unique pour certains protocoles, mais gouvernance et concentration technique peuvent exister."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch-a8",
+          "title": "Annale — La malédiction des ressources naturelles",
+          "kind": "lesson",
+          "durationMin": 5,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "example",
+              "title": "Corrigé en dix lignes",
+              "text": "La malédiction des ressources désigne le paradoxe selon lequel certains pays riches en ressources naturelles connaissent croissance faible, diversification limitée ou institutions fragiles. La dépendance à une ressource peut provoquer volatilité des recettes, corruption, conflits pour la rente et appréciation du taux de change qui pénalise les autres secteurs (maladie hollandaise). Les institutions, la transparence, la diversification et la gestion de long terme des revenus déterminent si la richesse naturelle devient un levier de développement."
+            },
+            {
+              "type": "heading",
+              "text": "Testez-vous"
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ecoa-q8",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Annale — La malédiction des ressources naturelles",
+                "type": "mcq",
+                "question": "La « maladie hollandaise » désigne :",
+                "options": [
+                  "Une crise bancaire",
+                  "L’appréciation du taux de change liée à une ressource, qui pénalise les autres secteurs",
+                  "Une inflation importée",
+                  "Un déficit public excessif"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Mécanisme de la malédiction des ressources."
+              }
+            }
+          ]
+        },
+        {
+          "id": "redaction",
+          "title": "Entraînement : les notions en dix lignes",
+          "kind": "open",
+          "durationMin": 10,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ecoa-r1",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Annale — méthode et notions en dix lignes",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Expliquez le paradoxe de Triffin (dix lignes).",
+                "expectedMinutes": 8
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ecoa-r2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Annale — méthode et notions en dix lignes",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Monnaie et confiance (dix lignes).",
+                "expectedMinutes": 8
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ecoa-r3",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Annale — méthode et notions en dix lignes",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Pauvreté (dix lignes).",
+                "expectedMinutes": 8
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ecoa-r4",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Annale — méthode et notions en dix lignes",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Développement durable (dix lignes).",
+                "modelAnswer": "Le développement durable répond aux besoins du présent sans compromettre la capacité des générations futures à répondre aux leurs. Il articule dimensions économique, sociale et environnementale. Il implique de prendre en compte externalités, ressources limitées, justice entre générations et résilience.",
+                "expectedMinutes": 8
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ecoa-r5",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Annale — méthode et notions en dix lignes",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Analyse de dossier : les crypto-monnaies, quels enjeux ?",
+                "expectedMinutes": 45
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-gpac",
+      "week": 2,
+      "day": 2,
+      "order": 1,
+      "subject": "gpac",
+      "title": "Partiel Grands problèmes administratifs contemporains — socle transversal",
+      "summary": "Transformation de l’État, transition écologique, santé, numérique, crises et résilience, évaluation : six axes et cinq sujets transversaux.",
+      "durationMin": 50,
+      "optional": true,
+      "goal": "partiel-gpac",
+      "prerequisites": [],
+      "notions": [],
+      "exams": [
+        "partiels"
+      ],
+      "status": "provisoire",
+      "version": 1,
+      "sources": [
+        {
+          "label": "Master de préparation aux partiels IPAG L3 SEM (6 décembre 2026), partie XIII — document fourni",
+          "kind": "manuel",
+          "verified": true
+        }
+      ],
+      "pages": [
+        {
+          "id": "prep",
+          "title": "Avertissement : programme détaillé non retrouvé",
+          "kind": "intro",
+          "durationMin": 4,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "callout",
+              "variant": "warning",
+              "text": "Le programme détaillé de cette matière n’a pas été retrouvé. Cette séance est un **socle transversal**, pas une restitution certifiée du plan de l’enseignant : complète-la avec Moodle et les consignes exactes."
+            },
+            {
+              "type": "paragraph",
+              "text": "Épreuve : mardi 15 décembre, 14 h–16 h."
+            }
+          ]
+        },
+        {
+          "id": "ch1",
+          "title": "Axe 1 — Transformation de l’État et qualité du service",
+          "kind": "lesson",
+          "durationMin": 6,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "L’État concilie continuité, égalité, proximité, efficacité et soutenabilité. Déconcentration, mutualisation, agences et dématérialisation peuvent améliorer la coordination **mais fragmenter les responsabilités**. Une copie solide évalue les résultats **du point de vue de l’usager**."
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gpac-c1",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Axe 1 — Transformation de l’État et qualité du service",
+                "type": "flashcard",
+                "front": "Comment juger une réforme de l’État ?",
+                "back": "Évaluer ses résultats du point de vue de l’usager : coordination améliorée ou responsabilités fragmentées ?"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch2",
+          "title": "Axe 2 — Transition écologique et action publique",
+          "kind": "lesson",
+          "durationMin": 6,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Politiques climatiques **transversales** : énergie, transport, logement, agriculture, industrie, fiscalité, aménagement. Difficultés : coordination, acceptabilité sociale, coûts, inégalités territoriales, mesure des effets."
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gpac-m2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Axe 2 — Transition écologique et action publique",
+                "type": "match",
+                "pairs": [
+                  {
+                    "left": "Atténuation",
+                    "right": "Réduire les causes (émissions)"
+                  },
+                  {
+                    "left": "Adaptation",
+                    "right": "S’ajuster aux effets"
+                  },
+                  {
+                    "left": "Résilience",
+                    "right": "Capacité à absorber un choc et à se rétablir"
+                  }
+                ],
+                "explanation": "Trois notions à distinguer (définitions usuelles)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch3",
+          "title": "Axe 3 — Santé et protection sociale",
+          "kind": "lesson",
+          "durationMin": 6,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "L’administration organise prévention, soins, financement et accès territorial. Enjeux : déserts médicaux, hôpital, coordination ville-hôpital, ressources humaines, prévention, inégalités sociales de santé."
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gpac-c3",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Axe 3 — Santé et protection sociale",
+                "type": "flashcard",
+                "front": "Citez quatre enjeux de l’administration de la santé.",
+                "back": "Déserts médicaux, hôpital, coordination ville-hôpital, ressources humaines, prévention, inégalités sociales de santé."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch4",
+          "title": "Axe 4 — Numérisation et confiance",
+          "kind": "lesson",
+          "durationMin": 6,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "La transformation numérique doit améliorer l’accès **sans exclure**. Données, IA et plateformes exigent sécurité, transparence, responsabilité, contrôle humain et voies de recours."
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gpac-tf4",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Axe 4 — Numérisation et confiance",
+                "type": "truefalse",
+                "statement": "La modernisation administrative passe nécessairement et uniquement par la numérisation.",
+                "answer": false,
+                "explanation": "C’est un sujet de réflexion : le numérique doit améliorer l’accès sans exclure."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch5",
+          "title": "Axe 5 — Crises et résilience de l’État",
+          "kind": "lesson",
+          "durationMin": 6,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Crises sanitaires, climatiques, énergétiques ou sécuritaires révèlent les dépendances. **Outils** : planification, stocks stratégiques, continuité d’activité, coopération locale et européenne, information fiable, retour d’expérience."
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gpac-c5",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Axe 5 — Crises et résilience de l’État",
+                "type": "flashcard",
+                "front": "Outils de résilience de l’État ?",
+                "back": "Planification, stocks stratégiques, continuité d’activité, coopération locale et européenne, information fiable, retour d’expérience."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch6",
+          "title": "Axe 6 — Évaluation et responsabilité",
+          "kind": "lesson",
+          "durationMin": 6,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Évaluer selon **pertinence, cohérence, efficacité, efficience et impact**. La transparence renforce la responsabilité démocratique, mais les indicateurs ne remplacent pas l’analyse qualitative."
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gpac-q6",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Axe 6 — Évaluation et responsabilité",
+                "type": "mcq",
+                "question": "L’efficience mesure :",
+                "options": [
+                  "L’atteinte des objectifs",
+                  "Les résultats rapportés aux moyens",
+                  "L’adéquation au problème",
+                  "La durée des effets"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Efficacité = objectifs ; pertinence = problème."
+              }
+            }
+          ]
+        },
+        {
+          "id": "redaction",
+          "title": "Questions transversales",
+          "kind": "open",
+          "durationMin": 10,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gpac-r1",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions transversales",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Comment rapprocher l’administration des usagers sans accroître les inégalités territoriales ?",
+                "expectedMinutes": 20
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gpac-r2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions transversales",
+                "type": "open",
+                "kind": "question",
+                "prompt": "La modernisation administrative doit-elle nécessairement passer par la numérisation ?",
+                "expectedMinutes": 20
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gpac-r3",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions transversales",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Comment concilier transition écologique et justice sociale ?",
+                "expectedMinutes": 20
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gpac-r4",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions transversales",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Les agences publiques renforcent-elles ou fragmentent-elles l’État ?",
+                "expectedMinutes": 20
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gpac-r5",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions transversales",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Comment garantir la continuité des services publics en période de crise ?",
+                "expectedMinutes": 20
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-ns-complete",
+      "week": 2,
+      "day": 3,
+      "order": 2,
+      "subject": "methodologie",
+      "title": "Partiel Note de synthèse — méthode complète en 3 heures",
+      "summary": "Lire la commande, dépouiller, construire le plan, rédiger, gérer les 3 heures et éviter les erreurs coûteuses.",
+      "durationMin": 40,
+      "optional": true,
+      "goal": "partiel-ns",
+      "prerequisites": [],
+      "notions": [],
+      "exams": [
+        "partiels"
+      ],
+      "status": "verifie",
+      "version": 1,
+      "sources": [
+        {
+          "label": "Master de préparation aux partiels IPAG L3 SEM (6 décembre 2026), partie XII — document fourni",
+          "kind": "manuel",
+          "verified": true
+        },
+        {
+          "label": "Vie publique — extrait sur la note de synthèse",
+          "url": "https://www.vie-publique.fr/files/2022-02/9782111575363_Extrait.pdf",
+          "kind": "institutionnel",
+          "verified": false
+        }
+      ],
+      "pages": [
+        {
+          "id": "ch1",
+          "title": "Étape 1 — Lire la commande et dépouiller le dossier",
+          "kind": "lesson",
+          "durationMin": 10,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "La note de synthèse repose **exclusivement sur les documents du dossier**, sauf consigne contraire. Ce n’est ni une dissertation de connaissances personnelles ni un résumé document par document : elle extrait les idées principales, les confronte et les réorganise pour répondre à la commande."
+            },
+            {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                "Lire la commande : destinataire, objet, périmètre et format.",
+                "Parcourir titres, dates, auteurs, nature et sources des documents.",
+                "Classer les pièces par idées et non dans l’ordre matériel.",
+                "Lire activement : thèse, arguments, données, exemples, limites, convergences.",
+                "Construire un tableau de dépouillement : document, idée, données, apport, limites, partie du plan.",
+                "Repérer les contradictions apparentes et les expliquer par date, périmètre ou méthode.",
+                "Élaborer problématique et plan avant de rédiger."
+              ]
+            },
+            {
+              "type": "table",
+              "caption": "Tableau de dépouillement (exemple)",
+              "headers": [
+                "Pièce",
+                "Idée principale",
+                "Éléments utiles",
+                "Partie"
+              ],
+              "rows": [
+                [
+                  "Doc. 1",
+                  "Diagnostic / contexte",
+                  "Définitions, chiffres, causes",
+                  "I"
+                ],
+                [
+                  "Doc. 2",
+                  "Cadre juridique",
+                  "Textes, obligations, acteurs",
+                  "I ou II"
+                ],
+                [
+                  "Doc. 3",
+                  "Mise en œuvre",
+                  "Limites, obstacles, données",
+                  "II"
+                ],
+                [
+                  "Doc. 4",
+                  "Solutions",
+                  "Réformes, recommandations",
+                  "II ou III"
+                ]
+              ]
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "nsc-o1",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Étape 1 — Lire la commande et dépouiller le dossier",
+                "type": "order",
+                "instructions": "Remettez les étapes de travail dans l’ordre.",
+                "items": [
+                  "Lire la commande",
+                  "Parcourir titres, dates et sources",
+                  "Classer les pièces par idées",
+                  "Construire le tableau de dépouillement",
+                  "Élaborer problématique et plan",
+                  "Rédiger"
+                ],
+                "explanation": "Le plan se construit avant la rédaction."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch2",
+          "title": "Étape 2 — Construire le plan",
+          "kind": "lesson",
+          "durationMin": 6,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Plan fréquent : **I. Cadre, objectifs et diagnostic ; II. Mise en œuvre, limites et enjeux** ; éventuellement III. Réponses, conditions de réussite et perspectives. Deux parties suffisent si elles sont bien articulées."
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "nsc-tf2",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Étape 2 — Construire le plan",
+                "type": "truefalse",
+                "statement": "Une note de synthèse doit obligatoirement comporter trois parties.",
+                "answer": false,
+                "explanation": "Deux parties bien articulées suffisent."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch3",
+          "title": "Étape 3 — Rédiger et gérer les 3 heures",
+          "kind": "lesson",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Style neutre, administratif, précis et impersonnel.",
+                "Aucune opinion personnelle ; pas de connaissances extérieures si la commande ne les autorise pas.",
+                "Synthétiser et confronter, sans résumer les pièces les unes après les autres.",
+                "Citer les sources du dossier selon les consignes ; développer les sigles à leur première occurrence.",
+                "Introduction courte : objet, périmètre, enjeux, annonce du plan."
+              ]
+            },
+            {
+              "type": "table",
+              "caption": "Gestion du temps sur 3 heures",
+              "headers": [
+                "Temps indicatif",
+                "Tâche"
+              ],
+              "rows": [
+                [
+                  "10 min",
+                  "Lire commande et contraintes"
+                ],
+                [
+                  "50–60 min",
+                  "Lire et dépouiller les pièces"
+                ],
+                [
+                  "20 min",
+                  "Regrouper les idées et construire le plan"
+                ],
+                [
+                  "80–90 min",
+                  "Rédiger"
+                ],
+                [
+                  "10–15 min",
+                  "Relire fond, cohérence, neutralité, orthographe"
+                ]
+              ]
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "nsc-m3",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Étape 3 — Rédiger et gérer les 3 heures",
+                "type": "match",
+                "pairs": [
+                  {
+                    "left": "10 min",
+                    "right": "Lire la commande"
+                  },
+                  {
+                    "left": "50–60 min",
+                    "right": "Dépouiller les pièces"
+                  },
+                  {
+                    "left": "20 min",
+                    "right": "Construire le plan"
+                  },
+                  {
+                    "left": "80–90 min",
+                    "right": "Rédiger"
+                  }
+                ],
+                "explanation": "Le minutage indicatif."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch4",
+          "title": "Erreurs coûteuses et auto-correction",
+          "kind": "synthesis",
+          "durationMin": 6,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Rédiger une dissertation personnelle au lieu de synthétiser.",
+                "Résumer les documents les uns après les autres.",
+                "Oublier une pièce ou privilégier un seul document.",
+                "Introduire des chiffres extérieurs non présents dans le dossier.",
+                "Faire un plan descriptif sans logique.",
+                "Ne pas répondre à la commande ou dépasser les limites formelles."
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "title": "Auto-correction",
+              "text": "J’ai répondu exactement à la commande · j’ai utilisé le dossier sans ajouter mes connaissances · j’ai regroupé les idées par thèmes · mon plan est logique et équilibré · mon style est neutre et administratif · j’ai vérifié chiffres, dates, sigles et orthographe."
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "nsc-q4",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Erreurs coûteuses et auto-correction",
+                "type": "mcq",
+                "question": "Dans une note de synthèse pure, ajouter un chiffre connu mais absent du dossier est :",
+                "options": [
+                  "Recommandé",
+                  "Une erreur",
+                  "Obligatoire en introduction",
+                  "Possible en conclusion"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Pas de données extérieures sauf consigne contraire."
+              }
+            }
+          ]
+        },
+        {
+          "id": "sujet",
+          "title": "Sujet d’entraînement",
+          "kind": "open",
+          "durationMin": 10,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "nsc-r1",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Sujet d’entraînement",
+                "type": "open",
+                "kind": "question",
+                "prompt": "« Vous êtes chargé de préparer une note à l’attention d’un directeur territorial sur les conditions d’amélioration de l’accès des usagers aux services publics dans un contexte de dématérialisation. » (à partir d’un dossier de 8 à 12 pièces)",
+                "guidance": "Définir l’accès au service public à partir des pièces ; confronter gains de rapidité et risques d’exclusion ; analyser accompagnement et responsabilités ; organiser les éléments du dossier. Pour une note de synthèse pure, ne pas ajouter de propositions extérieures.",
+                "expectedMinutes": 180
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "p-cn",
       "week": 2,
       "day": 3,
@@ -7180,7 +9099,7 @@
       "subject": "culture-numerique",
       "title": "Partiel Culture numérique — les 12 fiches",
       "summary": "CRCN, information, partage, dématérialisation, open data, cloud, acteurs, RGPD, sécurité, IA et droits, IA pour réviser.",
-      "durationMin": 116,
+      "durationMin": 124,
       "optional": true,
       "goal": "partiel-cn",
       "prerequisites": [],
@@ -7213,6 +9132,11 @@
           "url": "https://www.cnil.fr/fr/entree-en-vigueur-du-reglement-europeen-sur-lia-les-premieres-questions-reponses-de-la-cnil",
           "kind": "officiel",
           "verified": false
+        },
+        {
+          "label": "Master de préparation aux partiels IPAG L3 SEM (6 décembre 2026) — document fourni",
+          "kind": "manuel",
+          "verified": true
         }
       ],
       "pages": [
@@ -8624,6 +10548,2419 @@
                 "kind": "question",
                 "prompt": "Quels risques l’IA fait-elle peser sur les droits des usagers ?",
                 "expectedMinutes": 15
+              }
+            }
+          ]
+        },
+        {
+          "id": "master",
+          "title": "Questions corrigées du master",
+          "kind": "open",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Corrigés issus du **master de préparation aux partiels** (version du 6 décembre 2026). Rédige d’abord ta réponse, puis compare au corrigé."
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "cnm-r1",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Pourquoi la pseudonymisation n’est-elle pas une anonymisation ?",
+                "modelAnswer": "La pseudonymisation remplace les identifiants directs par un code ou identifiant indirect, mais une réidentification reste possible avec des informations complémentaires. Les données restent personnelles et soumises au RGPD. L’anonymisation vise à rendre l’identification impossible selon les moyens raisonnablement susceptibles d’être utilisés, compte tenu du contexte. Supprimer le nom ne suffit pas si une combinaison de date, commune et profession permet de reconnaître une personne.",
+                "expectedMinutes": 8
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "cnm-r2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Quel est le rôle de la CNIL ?",
+                "modelAnswer": "La CNIL est l’autorité française de protection des données personnelles. Elle informe, conseille, accompagne la conformité, contrôle les traitements et peut prononcer des mesures correctrices ou sanctions. Elle ne remplace ni le RSSI, chargé de la sécurité des systèmes, ni la DINUM, chargée de la coordination numérique de l’État.",
+                "expectedMinutes": 6
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "cnm-q1",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "mcq",
+                "question": "Le règlement européen sur l’IA est le :",
+                "options": [
+                  "Règlement (UE) 2016/679",
+                  "Règlement (UE) 2024/1689",
+                  "Règlement (UE) 2016/399",
+                  "Règlement (UE) 2022/2065"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Le 2016/679 est le RGPD."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-cmcag",
+      "week": 2,
+      "day": 4,
+      "order": 1,
+      "subject": "culture-administrative",
+      "title": "Partiel Culture administrative générale — les 6 thèmes du programme",
+      "summary": "Sanctions disciplinaires, administrations déconcentrées, agriculture, habitat et rénovation urbaine, agences publiques, sécurité intérieure.",
+      "durationMin": 65,
+      "optional": true,
+      "goal": "partiel-cmcag",
+      "prerequisites": [],
+      "notions": [],
+      "exams": [
+        "partiels"
+      ],
+      "status": "verifie",
+      "version": 1,
+      "sources": [
+        {
+          "label": "Master de préparation aux partiels IPAG L3 SEM (6 décembre 2026), partie VII — document fourni",
+          "kind": "manuel",
+          "verified": true
+        },
+        {
+          "label": "Ministère de l’Agriculture — la PAC 2023-2027",
+          "url": "https://agriculture.gouv.fr/la-nouvelle-pac-2023-2027",
+          "kind": "officiel",
+          "verified": false
+        },
+        {
+          "label": "Vie publique — Loi pour une sécurité globale préservant les libertés",
+          "url": "https://vie-publique.fr/loi/277157-loi-pour-une-securite-globale-preservant-les-libertes",
+          "kind": "institutionnel",
+          "verified": false
+        }
+      ],
+      "pages": [
+        {
+          "id": "prep",
+          "title": "Le programme exact et le format (jeudi 17 décembre, 14 h–16 h)",
+          "kind": "intro",
+          "durationMin": 4,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**Programme communiqué** : sanctions disciplinaires ; administrations déconcentrées ; agriculture ; politique publique de l’habitat et rénovation urbaine ; agences publiques ; politique de sécurité intérieure. Format : conférence de méthodes, oral mentionné."
+            },
+            {
+              "type": "callout",
+              "variant": "method",
+              "title": "Méthode",
+              "text": "Pour chaque thème : définition, acteurs, références, enjeux et arbitrages, exemple, limite. Questions clés : qui décide ? qui met en œuvre ? qui rend compte ?"
+            }
+          ]
+        },
+        {
+          "id": "ch1",
+          "title": "Thème 1 — Les sanctions disciplinaires des agents publics",
+          "kind": "lesson",
+          "durationMin": 10,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "definition",
+              "term": "Sanction disciplinaire",
+              "text": "Mesure prise par l’autorité investie du pouvoir disciplinaire lorsqu’un agent commet une faute dans l’exercice ou à l’occasion de ses fonctions. Distincte d’une mesure d’organisation du service et d’une sanction pénale ; un même fait peut entraîner des suites disciplinaires et pénales."
+            },
+            {
+              "type": "paragraph",
+              "text": "**Principes** : légalité des sanctions, droits de la défense, accès au dossier, impartialité, motivation lorsque les textes l’exigent, proportionnalité, contrôle du juge administratif."
+            },
+            {
+              "type": "table",
+              "caption": "Les quatre groupes pour les fonctionnaires",
+              "headers": [
+                "Groupe",
+                "Sanctions (selon le régime applicable)"
+              ],
+              "rows": [
+                [
+                  "1er groupe",
+                  "Avertissement, blâme, exclusion temporaire de courte durée"
+                ],
+                [
+                  "2e groupe",
+                  "Radiation du tableau d’avancement, abaissement d’échelon, exclusion temporaire plus longue"
+                ],
+                [
+                  "3e groupe",
+                  "Rétrogradation, exclusion temporaire de durée supérieure"
+                ],
+                [
+                  "4e groupe",
+                  "Mise à la retraite d’office, révocation"
+                ]
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "text": "Ne pas transposer sans vérification une ancienne présentation de la loi de 1983 ou de la fonction publique territoriale : vérifier le versant et les textes applicables (CGFP)."
+            },
+            {
+              "type": "paragraph",
+              "text": "Le **conseil de discipline** intervient pour les sanctions pour lesquelles sa consultation est prévue. Le juge contrôle matérialité des faits, qualification fautive, procédure et proportionnalité."
+            },
+            {
+              "type": "heading",
+              "text": "Testez-vous"
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "cmc-m1",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Thème 1 — Les sanctions disciplinaires des agents publics",
+                "type": "match",
+                "instructions": "Reliez chaque sanction à son groupe",
+                "pairs": [
+                  {
+                    "left": "Avertissement",
+                    "right": "1er groupe"
+                  },
+                  {
+                    "left": "Abaissement d’échelon",
+                    "right": "2e groupe"
+                  },
+                  {
+                    "left": "Rétrogradation",
+                    "right": "3e groupe"
+                  },
+                  {
+                    "left": "Révocation",
+                    "right": "4e groupe"
+                  }
+                ],
+                "explanation": "Les groupes de sanctions."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "cmc-tf1",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Thème 1 — Les sanctions disciplinaires des agents publics",
+                "type": "truefalse",
+                "statement": "Un même fait ne peut jamais entraîner à la fois des poursuites disciplinaires et pénales.",
+                "answer": false,
+                "explanation": "Les deux suites sont possibles."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "cmc-r1",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Thème 1 — Les sanctions disciplinaires des agents publics",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Pourquoi le principe de proportionnalité est-il essentiel en matière disciplinaire ?",
+                "modelAnswer": "La sanction doit être adaptée à la gravité de la faute. L’autorité tient compte des faits, fonctions exercées, responsabilités, comportement antérieur et circonstances. La sanction ne peut être arbitraire. Le juge administratif contrôle la réalité des faits, leur caractère fautif et l’adéquation de la sanction. Les droits de la défense et l’accès au dossier garantissent une procédure équitable. Le pouvoir disciplinaire protège le fonctionnement du service public, mais doit respecter les garanties statutaires et les libertés de l’agent.",
+                "expectedMinutes": 12
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch2",
+          "title": "Thème 2 — Les administrations déconcentrées",
+          "kind": "lesson",
+          "durationMin": 9,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "La **déconcentration** confie des pouvoirs de décision et des moyens aux représentants territoriaux de l’État, qui reste une seule personne morale. Elle rapproche la décision des usagers sans transférer le pouvoir à une collectivité autonome."
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Préfet de région : représente l’État et coordonne ses politiques à l’échelle régionale.",
+                "Préfet de département : représente l’État, assure l’ordre public, coordonne les services déconcentrés.",
+                "Sous-préfet : assiste le préfet et représente l’État dans l’arrondissement.",
+                "Services déconcentrés : directions régionales ou départementales, rectorats, services territoriaux."
+              ]
+            },
+            {
+              "type": "definition",
+              "term": "Décret n° 2015-510 du 7 mai 2015",
+              "text": "Charte de la déconcentration : répartit attributions et moyens entre administrations centrales et services territoriaux."
+            },
+            {
+              "type": "table",
+              "caption": "Ne pas confondre",
+              "headers": [
+                "Déconcentration",
+                "Décentralisation"
+              ],
+              "rows": [
+                [
+                  "Au sein de l’État : une seule personne morale",
+                  "Transfert à une personne morale distincte (collectivité, établissement public)"
+                ],
+                [
+                  "Autorités nommées, soumises à hiérarchie",
+                  "Organes élus pour les collectivités ; autonomie administrative"
+                ],
+                [
+                  "Pouvoir hiérarchique sur les décisions",
+                  "Pas de tutelle générale ; contrôle de légalité"
+                ],
+                [
+                  "Exemple : préfet",
+                  "Exemple : conseil régional ou municipal"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Testez-vous"
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "cmc-q2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Thème 2 — Les administrations déconcentrées",
+                "type": "mcq",
+                "question": "La charte de la déconcentration résulte :",
+                "options": [
+                  "De la loi du 2 mars 1982",
+                  "Du décret n° 2015-510 du 7 mai 2015",
+                  "De la loi NOTRe",
+                  "De l’article 72 de la Constitution"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Décret du 7 mai 2015."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "cmc-tf2",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Thème 2 — Les administrations déconcentrées",
+                "type": "truefalse",
+                "statement": "Le préfet agit au nom d’une collectivité territoriale.",
+                "answer": false,
+                "explanation": "Il représente l’État (déconcentration)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch3",
+          "title": "Thème 3 — Agriculture et politique agricole",
+          "kind": "lesson",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "L’agriculture est une activité économique, un enjeu d’aménagement du territoire, de **souveraineté alimentaire** et de gestion des ressources naturelles. Objectifs : revenus, compétitivité, emploi rural, sécurité alimentaire, transition écologique."
+            },
+            {
+              "type": "paragraph",
+              "text": "La **PAC 2023-2027** est mise en œuvre en France par un **plan stratégique national** approuvé par la Commission européenne : aides au revenu, soutiens couplés, développement rural, conditionnalité environnementale, accompagnement des transitions."
+            },
+            {
+              "type": "table",
+              "caption": "Les deux piliers",
+              "headers": [
+                "Pilier",
+                "Contenu"
+              ],
+              "rows": [
+                [
+                  "Pilier I",
+                  "Paiements directs et mesures de marché, place centrale des aides au revenu"
+                ],
+                [
+                  "Pilier II",
+                  "Développement rural, investissements, installation, mesures agroenvironnementales, soutien aux territoires"
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "**Enjeux** : revenu agricole, volatilité des prix, compétitivité, renouvellement des générations, eau, biodiversité, climat, bien-être animal. **Arbitrages** : prix abordables, revenu des producteurs, exigences environnementales, contraintes budgétaires."
+            },
+            {
+              "type": "heading",
+              "text": "Testez-vous"
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "cmc-m3",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Thème 3 — Agriculture et politique agricole",
+                "type": "match",
+                "pairs": [
+                  {
+                    "left": "Pilier I",
+                    "right": "Paiements directs et mesures de marché"
+                  },
+                  {
+                    "left": "Pilier II",
+                    "right": "Développement rural et mesures agroenvironnementales"
+                  }
+                ],
+                "explanation": "Les piliers de la PAC."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "cmc-c3",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Thème 3 — Agriculture et politique agricole",
+                "type": "flashcard",
+                "front": "Comment la PAC 2023-2027 est-elle mise en œuvre en France ?",
+                "back": "Par un plan stratégique national approuvé par la Commission européenne."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch4",
+          "title": "Thème 4 — Habitat, logement et rénovation urbaine",
+          "kind": "lesson",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Objectifs : accès au logement, qualité du parc, mixité sociale, lutte contre l’habitat indigne, rénovation énergétique, équilibre territorial. Acteurs : État, collectivités, bailleurs sociaux, établissements publics, promoteurs, associations."
+            },
+            {
+              "type": "table",
+              "caption": "Repères",
+              "headers": [
+                "Notion",
+                "Contenu"
+              ],
+              "rows": [
+                [
+                  "Logement social",
+                  "Attribution selon des critères légaux ; objectifs de mixité et de réponse aux besoins"
+                ],
+                [
+                  "Politique de la ville",
+                  "Réduction des écarts territoriaux, notamment dans les quartiers prioritaires"
+                ],
+                [
+                  "ANRU",
+                  "Pilote et finance les programmes de renouvellement urbain (PNRU, NPNRU)"
+                ],
+                [
+                  "NPNRU",
+                  "Cadre de vie, réhabilitation ou démolition-reconstruction, diversification de l’habitat, équipements, désenclavement, mixité"
+                ]
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "text": "L’évaluation ne se limite pas au nombre de logements réhabilités : conditions de vie, déplacements, accès aux services, mixité, relogement, effets sur les habitants."
+            },
+            {
+              "type": "heading",
+              "text": "Testez-vous"
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "cmc-c4",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Thème 4 — Habitat, logement et rénovation urbaine",
+                "type": "flashcard",
+                "front": "Comment évaluer une politique de rénovation urbaine ?",
+                "back": "Pas seulement par le nombre de logements réhabilités : conditions de vie, déplacements, accès aux services, mixité, relogement, effets sur les habitants."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "cmc-q4",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Thème 4 — Habitat, logement et rénovation urbaine",
+                "type": "mcq",
+                "question": "L’ANRU :",
+                "options": [
+                  "Attribue les logements sociaux",
+                  "Pilote et finance les programmes de renouvellement urbain",
+                  "Contrôle les bailleurs privés",
+                  "Fixe les loyers"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "PNRU et NPNRU."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch5",
+          "title": "Thème 5 — Agences publiques et opérateurs",
+          "kind": "lesson",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "table",
+              "caption": "Formes juridiques",
+              "headers": [
+                "Forme",
+                "Caractéristiques"
+              ],
+              "rows": [
+                [
+                  "EPA",
+                  "Activité principalement administrative ; régime majoritairement de droit public"
+                ],
+                [
+                  "EPIC",
+                  "Activité industrielle ou commerciale ; régime souvent marqué par le droit privé, avec exceptions"
+                ],
+                [
+                  "GIP",
+                  "Coopération entre personnes publiques et, selon les cas, privées autour d’une mission d’intérêt général"
+                ],
+                [
+                  "Autorité administrative indépendante",
+                  "Régulation ou protection avec garanties d’indépendance prévues par la loi"
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "**Avantages** : expertise, spécialisation, autonomie, réactivité. **Risques** : multiplication des structures, coût, chevauchements, dilution de responsabilité, contrôle démocratique insuffisant."
+            },
+            {
+              "type": "heading",
+              "text": "Testez-vous"
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "cmc-m5",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Thème 5 — Agences publiques et opérateurs",
+                "type": "match",
+                "pairs": [
+                  {
+                    "left": "EPA",
+                    "right": "Activité administrative, droit public"
+                  },
+                  {
+                    "left": "EPIC",
+                    "right": "Activité industrielle ou commerciale"
+                  },
+                  {
+                    "left": "GIP",
+                    "right": "Coopération autour d’une mission d’intérêt général"
+                  },
+                  {
+                    "left": "AAI",
+                    "right": "Régulation avec garanties d’indépendance"
+                  }
+                ],
+                "explanation": "Les formes d’agences."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "cmc-q5",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Thème 5 — Agences publiques et opérateurs",
+                "type": "mcq",
+                "question": "Une activité industrielle ou commerciale confiée à un établissement public relève en principe :",
+                "options": [
+                  "D’un EPA",
+                  "D’un EPIC",
+                  "D’une AAI",
+                  "D’un service déconcentré"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "EPIC : régime souvent marqué par le droit privé, avec exceptions."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "cmc-r5",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Thème 5 — Agences publiques et opérateurs",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Pourquoi les agences publiques sont-elles critiquées ?",
+                "modelAnswer": "Elles permettent de spécialiser l’expertise, autonomiser des missions et améliorer la réactivité. Leur multiplication peut fragmenter l’action publique, multiplier les coûts, rendre les responsabilités difficiles à identifier et éloigner la décision du contrôle démocratique. Il faut clarifier mandat, tutelle, objectifs et reddition des comptes.",
+                "expectedMinutes": 10
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch6",
+          "title": "Thème 6 — La politique de sécurité intérieure",
+          "kind": "lesson",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Prévention et lutte contre les atteintes aux personnes et aux biens, maintien de l’ordre, criminalité organisée, terrorisme, cybercriminalité, protection civile. Acteurs : police et gendarmerie nationales, polices municipales, renseignement, douanes, sécurité civile."
+            },
+            {
+              "type": "table",
+              "caption": "Qui fait quoi ?",
+              "headers": [
+                "Acteur / notion",
+                "Contenu"
+              ],
+              "rows": [
+                [
+                  "Police administrative",
+                  "Prévenir les troubles à l’ordre public"
+                ],
+                [
+                  "Police judiciaire",
+                  "Constater les infractions, rechercher les auteurs, rassembler les preuves"
+                ],
+                [
+                  "Police nationale",
+                  "Force civile relevant du ministère de l’Intérieur"
+                ],
+                [
+                  "Gendarmerie nationale",
+                  "Force armée à statut militaire, relevant du ministère de l’Intérieur pour la sécurité intérieure"
+                ],
+                [
+                  "Polices municipales",
+                  "Compétences définies par la loi, sous l’autorité du maire"
+                ]
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "text": "La sécurité doit être conciliée avec les libertés, le contrôle juridictionnel, la nécessité et la proportionnalité. Vidéoprotection, fichiers et surveillance soulèvent des enjeux de protection des données. Référence : loi du 25 mai 2021 pour une sécurité globale."
+            },
+            {
+              "type": "heading",
+              "text": "Testez-vous"
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "cmc-q6",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Thème 6 — La politique de sécurité intérieure",
+                "type": "mcq",
+                "question": "La gendarmerie nationale est :",
+                "options": [
+                  "Une force civile",
+                  "Une force armée à statut militaire relevant du ministère de l’Intérieur pour la sécurité intérieure",
+                  "Une police municipale",
+                  "Un service du ministère de la Justice"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Statut militaire."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "cmc-tf6",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Thème 6 — La politique de sécurité intérieure",
+                "type": "truefalse",
+                "statement": "La police judiciaire a pour objet de prévenir les troubles à l’ordre public.",
+                "answer": false,
+                "explanation": "C’est la police administrative ; la police judiciaire constate les infractions."
+              }
+            }
+          ]
+        },
+        {
+          "id": "redaction",
+          "title": "Entraînement oral et écrit",
+          "kind": "open",
+          "durationMin": 10,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "cmc-r2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Méthode",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Quelle différence entre déconcentration et décentralisation ? Illustrez.",
+                "expectedMinutes": 10
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "cmc-r3",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Méthode",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Quels arbitrages la politique agricole doit-elle opérer ?",
+                "expectedMinutes": 10
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "cmc-r4",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Méthode",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Comment évaluer une politique de rénovation urbaine ?",
+                "expectedMinutes": 10
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "cmc-r6",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Méthode",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Comment concilier sécurité intérieure et libertés ?",
+                "expectedMinutes": 10
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-oraux",
+      "week": 1,
+      "day": 3,
+      "order": 2,
+      "subject": "oraux",
+      "title": "Exposé-discussion oral — structure et questions de relance",
+      "summary": "Une prise de parole de 5 à 8 minutes, puis répondre aux relances du jury.",
+      "durationMin": 14,
+      "optional": true,
+      "goal": "partiel-oral1",
+      "prerequisites": [],
+      "notions": [],
+      "exams": [
+        "partiels"
+      ],
+      "status": "verifie",
+      "version": 1,
+      "sources": [
+        {
+          "label": "Master de préparation aux partiels IPAG L3 SEM (6 décembre 2026), partie XIV — document fourni",
+          "kind": "manuel",
+          "verified": true
+        }
+      ],
+      "pages": [
+        {
+          "id": "ch1",
+          "title": "Structure d’une prise de parole de 5 à 8 minutes",
+          "kind": "lesson",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                "Introduction : présenter le sujet, définir les termes, annoncer la question centrale.",
+                "Développement : deux ou trois idées organisées, chacune illustrée par un exemple et une référence.",
+                "Nuance : une limite, un risque ou une objection.",
+                "Conclusion : répondre clairement à la question et ouvrir sur une conséquence pour l’action publique."
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "text": "Ne pas réciter un paragraphe appris par cœur : expliquer la notion avec ses propres mots, citer une référence exacte, répondre à une objection. Le sujet exact est à reprendre des consignes."
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "oral-o1",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Structure d’une prise de parole de 5 à 8 minutes",
+                "type": "order",
+                "instructions": "Remettez la prise de parole dans l’ordre.",
+                "items": [
+                  "Introduction et question centrale",
+                  "Deux ou trois idées illustrées",
+                  "Nuance : limite ou objection",
+                  "Conclusion et ouverture"
+                ],
+                "explanation": "Structure du master."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch2",
+          "title": "Les questions de relance à préparer",
+          "kind": "exercises",
+          "durationMin": 6,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Quelle est la référence juridique exacte ?",
+                "Quel acteur est compétent et pourquoi ?",
+                "Quel est l’avantage de cette réforme ?",
+                "Quelle est sa principale limite ?",
+                "Quel exemple concret l’illustre ?",
+                "Comment évaluer si la politique a réussi ?"
+              ]
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "oral-r1",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Les questions de relance à préparer",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Choisissez une notion de vos cours et préparez une prise de parole de 5 minutes, puis répondez à voix haute aux six relances.",
+                "expectedMinutes": 15
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-instit-admin",
+      "week": 2,
+      "day": 4,
+      "order": 2,
+      "subject": "institutions-administratives",
+      "title": "Institutions administratives — organisation administrative française",
+      "summary": "Centralisation, déconcentration, décentralisation ; administrations centrales ; conseil et contrôle ; préfet ; collectivités ; établissements publics.",
+      "durationMin": 34,
+      "optional": true,
+      "prerequisites": [],
+      "notions": [],
+      "exams": [
+        "partiels",
+        "inet"
+      ],
+      "status": "verifie",
+      "version": 1,
+      "sources": [
+        {
+          "label": "Master de préparation aux partiels IPAG L3 SEM (6 décembre 2026), partie VIII (support « LAP - Institutions administratives ») — document fourni",
+          "kind": "manuel",
+          "verified": true
+        },
+        {
+          "label": "Vie publique — Les collectivités territoriales et la décentralisation",
+          "url": "https://www.vie-publique.fr/catalogue/23094-les-collectivites-territoriales-et-la-decentralisation",
+          "kind": "institutionnel",
+          "verified": false
+        }
+      ],
+      "pages": [
+        {
+          "id": "ch1",
+          "title": "Chapitre 1 — Centralisation, déconcentration, décentralisation",
+          "kind": "lesson",
+          "durationMin": 10,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "table",
+              "caption": "Trois modes d’organisation",
+              "headers": [
+                "Mode",
+                "Principe",
+                "Atout / limite"
+              ],
+              "rows": [
+                [
+                  "Centralisation",
+                  "Décisions essentielles au niveau des autorités centrales",
+                  "Unité, égalité, cohérence / décision éloignée du terrain, engorgement"
+                ],
+                [
+                  "Déconcentration",
+                  "Décisions réparties au sein de l’État (préfets, services déconcentrés), sous hiérarchie",
+                  "Rapproche de l’usager / pas d’autonomie juridique locale"
+                ],
+                [
+                  "Décentralisation",
+                  "Compétences transférées à des personnes morales distinctes, organes élus, libre administration",
+                  "Autonomie / respect de la loi, contrôle de légalité"
+                ]
+              ]
+            },
+            {
+              "type": "timeline",
+              "title": "Repères historiques",
+              "events": [
+                {
+                  "date": "17 février 1800",
+                  "label": "Loi du 28 pluviôse an VIII : création des préfets"
+                },
+                {
+                  "date": "5 avril 1884",
+                  "label": "Loi municipale : élection du maire par le conseil municipal"
+                },
+                {
+                  "date": "1982",
+                  "label": "Lois Defferre : acte I, fin de la tutelle a priori, région collectivité territoriale"
+                },
+                {
+                  "date": "28 mars 2003",
+                  "label": "Révision constitutionnelle : République décentralisée, autonomie financière"
+                },
+                {
+                  "date": "13 août 2004",
+                  "label": "Nouveaux transferts de compétences"
+                },
+                {
+                  "date": "7 août 2015",
+                  "label": "Loi NOTRe : réorganisation territoriale, intercommunalité"
+                },
+                {
+                  "date": "21 février 2022",
+                  "label": "Loi 3DS : différenciation, décentralisation, déconcentration, simplification"
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Testez-vous"
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "inst-m1",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Chapitre 1 — Centralisation, déconcentration, décentralisation",
+                "type": "match",
+                "pairs": [
+                  {
+                    "left": "An VIII (1800)",
+                    "right": "Création des préfets"
+                  },
+                  {
+                    "left": "1884",
+                    "right": "Loi municipale"
+                  },
+                  {
+                    "left": "1982",
+                    "right": "Lois Defferre"
+                  },
+                  {
+                    "left": "2015",
+                    "right": "Loi NOTRe"
+                  },
+                  {
+                    "left": "2022",
+                    "right": "Loi 3DS"
+                  }
+                ],
+                "explanation": "Les grandes dates."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "inst-o1",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Chapitre 1 — Centralisation, déconcentration, décentralisation",
+                "type": "order",
+                "instructions": "Classez ces textes chronologiquement.",
+                "items": [
+                  "Loi du 28 pluviôse an VIII",
+                  "Loi du 5 avril 1884",
+                  "Lois Defferre",
+                  "Révision constitutionnelle du 28 mars 2003",
+                  "Loi NOTRe",
+                  "Loi 3DS"
+                ],
+                "explanation": "1800, 1884, 1982, 2003, 2015, 2022."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "inst-r1",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Chapitre 1 — Centralisation, déconcentration, décentralisation",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Quelle différence entre déconcentration et décentralisation ?",
+                "modelAnswer": "La déconcentration est une organisation interne de l’État : les préfets et services territoriaux agissent au nom de l’État, personne morale unique, dans une relation hiérarchique avec les autorités centrales. La décentralisation transfère des compétences à des personnes morales distinctes, notamment les collectivités territoriales, dirigées par des organes élus et bénéficiant du principe de libre administration consacré par l’article 72 de la Constitution. Dans le premier cas, l’autorité locale représente l’État ; dans le second, elle exerce une compétence propre au nom de la collectivité. Le contrôle de légalité du préfet ne constitue pas une tutelle générale.",
+                "expectedMinutes": 10
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch2",
+          "title": "Chapitre 2 — Administrations centrales, conseil et contrôle",
+          "kind": "lesson",
+          "durationMin": 9,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Président : pouvoirs administratifs et de nomination ; article 13 (décrets délibérés en Conseil des ministres, certaines nominations).",
+                "Premier ministre : article 21, direction de l’action du Gouvernement et pouvoir réglementaire sous réserve de l’article 13.",
+                "Ministres : dirigent leur administration ; pouvoir réglementaire d’organisation du service (CE, Jamart, 7 février 1936).",
+                "Secrétariat général du Gouvernement : coordination de la procédure normative et des relations entre ministères."
+              ]
+            },
+            {
+              "type": "table",
+              "caption": "Conseil et contrôle",
+              "headers": [
+                "Organisme",
+                "Rôle"
+              ],
+              "rows": [
+                [
+                  "Conseil d’État",
+                  "Conseiller du Gouvernement sur les projets de textes et juge suprême de l’ordre administratif"
+                ],
+                [
+                  "CESE",
+                  "Assemblée consultative représentant la société civile organisée"
+                ],
+                [
+                  "Cour des comptes",
+                  "Contrôle des comptes et de la gestion, certification des comptes de l’État, évaluation, information"
+                ],
+                [
+                  "IGF, IGA, IGAS",
+                  "Inspections générales : finances, administration, affaires sociales"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Testez-vous"
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "inst-q2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Chapitre 2 — Administrations centrales, conseil et contrôle",
+                "type": "mcq",
+                "question": "Le pouvoir réglementaire des ministres pour organiser leur service a été reconnu par :",
+                "options": [
+                  "CE, Blanco",
+                  "CE, Jamart, 7 février 1936",
+                  "CE, Benjamin",
+                  "TC, Bac d’Eloka"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Jamart, 1936."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "inst-m2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Chapitre 2 — Administrations centrales, conseil et contrôle",
+                "type": "match",
+                "pairs": [
+                  {
+                    "left": "Conseil d’État",
+                    "right": "Conseiller du Gouvernement et juge administratif suprême"
+                  },
+                  {
+                    "left": "CESE",
+                    "right": "Assemblée consultative de la société civile"
+                  },
+                  {
+                    "left": "Cour des comptes",
+                    "right": "Contrôle des comptes et évaluation"
+                  },
+                  {
+                    "left": "IGF",
+                    "right": "Inspection générale des finances"
+                  }
+                ],
+                "explanation": "Les organismes."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch3",
+          "title": "Chapitre 3 — Préfet, collectivités et établissements publics",
+          "kind": "lesson",
+          "durationMin": 9,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Le **préfet** représente l’État et le Gouvernement : application des lois, ordre public, coordination des services. Réformes successives (RGPP, modernisation de l’action publique, plan Préfectures nouvelle génération, Action publique 2022…) : expliquer objectifs et effets plutôt que réciter des sigles."
+            },
+            {
+              "type": "definition",
+              "term": "Article 72 de la Constitution",
+              "text": "Les collectivités s’administrent librement par des conseils élus, dans les conditions prévues par la loi ; pouvoir réglementaire pour leurs compétences ; le représentant de l’État est chargé des intérêts nationaux, du contrôle administratif et du respect des lois."
+            },
+            {
+              "type": "definition",
+              "term": "Établissement public",
+              "text": "Personne morale de droit public spécialisée, rattachée à l’État ou à une collectivité ; autonomie administrative et financière dans les limites du principe de spécialité ; distinction EPA/EPIC selon l’activité et le régime."
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "text": "La libre administration n’est pas une souveraineté locale : le préfet exerce un contrôle de légalité et peut déférer un acte au juge administratif."
+            },
+            {
+              "type": "heading",
+              "text": "Testez-vous"
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "inst-tf3",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Chapitre 3 — Préfet, collectivités et établissements publics",
+                "type": "truefalse",
+                "statement": "Depuis 1982, le préfet peut annuler lui-même un acte d’une collectivité qu’il juge inopportun.",
+                "answer": false,
+                "explanation": "Il exerce un contrôle de légalité et saisit le juge (déféré) ; c’est le juge qui annule."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "inst-r3",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Chapitre 3 — Préfet, collectivités et établissements publics",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Le préfet exerce-t-il une tutelle sur les collectivités ?",
+                "modelAnswer": "Depuis les lois de décentralisation de 1982, le préfet n’exerce plus une tutelle d’opportunité. Il représente l’État et exerce un contrôle de légalité : il vérifie que les actes locaux respectent les normes et compétences. S’il estime un acte illégal, il peut saisir le juge administratif par un déféré préfectoral. Le juge décide de l’annulation éventuelle. Cette organisation concilie libre administration, garantie par l’article 72, et respect de l’État de droit.",
+                "expectedMinutes": 8
+              }
+            }
+          ]
+        },
+        {
+          "id": "redaction",
+          "title": "À retenir",
+          "kind": "synthesis",
+          "durationMin": 6,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "inst-c1",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "À retenir — institutions administratives",
+                "type": "flashcard",
+                "front": "Libre administration = souveraineté locale ?",
+                "back": "Non : les collectivités s’administrent librement dans les conditions prévues par la loi, sous contrôle de légalité."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "inst-c2",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "À retenir — institutions administratives",
+                "type": "flashcard",
+                "front": "Principe de spécialité ?",
+                "back": "Un établissement public n’agit que dans le champ de la mission qui lui est confiée."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "inst-c3",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "À retenir — institutions administratives",
+                "type": "flashcard",
+                "front": "Article 21 de la Constitution ?",
+                "back": "Le Premier ministre dirige l’action du Gouvernement et exerce le pouvoir réglementaire sous réserve de l’article 13."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-ve-republique",
+      "week": 2,
+      "day": 4,
+      "order": 3,
+      "subject": "institutions-politiques",
+      "title": "Institutions politiques — la Ve République (articles clés)",
+      "summary": "Président, Gouvernement, Parlement, Conseil constitutionnel : les articles à connaître et les pièges.",
+      "durationMin": 23,
+      "optional": true,
+      "prerequisites": [],
+      "notions": [],
+      "exams": [
+        "partiels",
+        "inet"
+      ],
+      "status": "verifie",
+      "version": 1,
+      "sources": [
+        {
+          "label": "Master de préparation aux partiels IPAG L3 SEM (6 décembre 2026), partie IX (complément fondé sur la Constitution) — document fourni",
+          "kind": "manuel",
+          "verified": true
+        },
+        {
+          "label": "Constitution du 4 octobre 1958 — Légifrance",
+          "url": "https://www.legifrance.gouv.fr/loda/texte_lc/LEGITEXT000006071194/",
+          "kind": "officiel",
+          "verified": false
+        }
+      ],
+      "pages": [
+        {
+          "id": "ch1",
+          "title": "Chapitre 1 — Constitution et Président de la République",
+          "kind": "lesson",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "La Constitution du **4 octobre 1958** : régime parlementaire rationalisé, exécutif fort, mécanismes de stabilisation ; la pratique varie selon le fait majoritaire et les cohabitations. Complément de révision : le plan exact du cours n’a pas été retrouvé."
+            },
+            {
+              "type": "table",
+              "caption": "Le Président",
+              "headers": [
+                "Article",
+                "Contenu"
+              ],
+              "rows": [
+                [
+                  "Art. 5",
+                  "Respect de la Constitution, fonctionnement régulier des pouvoirs publics, continuité de l’État"
+                ],
+                [
+                  "Art. 8",
+                  "Nomme le Premier ministre ; fin de fonctions sur présentation de la démission du Gouvernement"
+                ],
+                [
+                  "Art. 11",
+                  "Référendum dans les domaines prévus"
+                ],
+                [
+                  "Art. 12",
+                  "Dissolution de l’Assemblée nationale après consultations"
+                ],
+                [
+                  "Art. 13",
+                  "Signe ordonnances et décrets délibérés en Conseil des ministres ; nominations"
+                ],
+                [
+                  "Art. 16",
+                  "Pouvoirs exceptionnels soumis à conditions"
+                ]
+              ]
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "verep-m1",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Chapitre 1 — Constitution et Président de la République",
+                "type": "match",
+                "pairs": [
+                  {
+                    "left": "Art. 8",
+                    "right": "Nomination du Premier ministre"
+                  },
+                  {
+                    "left": "Art. 11",
+                    "right": "Référendum"
+                  },
+                  {
+                    "left": "Art. 12",
+                    "right": "Dissolution"
+                  },
+                  {
+                    "left": "Art. 16",
+                    "right": "Pouvoirs exceptionnels"
+                  }
+                ],
+                "explanation": "Les articles présidentiels."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch2",
+          "title": "Chapitre 2 — Gouvernement et Parlement",
+          "kind": "lesson",
+          "durationMin": 9,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "table",
+              "caption": "Gouvernement et Parlement",
+              "headers": [
+                "Article",
+                "Contenu"
+              ],
+              "rows": [
+                [
+                  "Art. 20",
+                  "Le Gouvernement détermine et conduit la politique de la Nation ; dispose de l’administration et de la force armée"
+                ],
+                [
+                  "Art. 21",
+                  "Le Premier ministre dirige l’action du Gouvernement, exécute les lois, pouvoir réglementaire sous réserve de l’art. 13"
+                ],
+                [
+                  "Art. 22",
+                  "Contreseing des actes du Premier ministre par les ministres chargés de leur exécution"
+                ],
+                [
+                  "Art. 24",
+                  "Le Parlement vote la loi, contrôle le Gouvernement, évalue les politiques publiques"
+                ],
+                [
+                  "Art. 34 / 37",
+                  "Domaine de la loi / domaine réglementaire"
+                ],
+                [
+                  "Art. 38",
+                  "Ordonnances sur habilitation du Parlement"
+                ],
+                [
+                  "Art. 39 / 44",
+                  "Initiative des lois / droit d’amendement"
+                ],
+                [
+                  "Art. 49",
+                  "Responsabilité du Gouvernement : question de confiance, motion de censure, engagement sur un texte"
+                ],
+                [
+                  "Art. 50",
+                  "Démission du Gouvernement après censure ou désapprobation"
+                ]
+              ]
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "verep-q2",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Chapitre 2 — Gouvernement et Parlement",
+                "type": "mcq",
+                "question": "Le domaine réglementaire est défini par :",
+                "options": [
+                  "L’article 34",
+                  "L’article 37",
+                  "L’article 38",
+                  "L’article 49"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Art. 34 : loi ; art. 37 : règlement."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "verep-f2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Chapitre 2 — Gouvernement et Parlement",
+                "type": "fill",
+                "instructions": "Complétez",
+                "text": "Le Gouvernement détermine et conduit la politique de la Nation (art. [[20]]) ; le Premier ministre dirige son action (art. [[21]]) ; les ordonnances sur habilitation relèvent de l’art. [[38]].",
+                "explanation": "Partie IX."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch3",
+          "title": "Chapitre 3 — Conseil constitutionnel et pièges",
+          "kind": "lesson",
+          "durationMin": 6,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Le **Conseil constitutionnel** contrôle la conformité des lois à la Constitution (articles 61 et 61-1). La **QPC** permet à un justiciable de soutenir qu’une disposition législative porte atteinte aux droits et libertés garantis par la Constitution, selon les conditions de filtrage."
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "text": "Ne pas confondre pouvoir réglementaire du Premier ministre (art. 21) et décrets délibérés en Conseil des ministres (art. 13). Le Gouvernement est responsable devant l’Assemblée nationale. L’article 49 al. 3 n’est pas un pouvoir général de légiférer sans Parlement : il engage la responsabilité du Gouvernement sur un texte."
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "verep-tf3",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Chapitre 3 — Conseil constitutionnel et pièges",
+                "type": "truefalse",
+                "statement": "L’article 49 al. 3 permet au Gouvernement de légiférer sans aucun contrôle du Parlement.",
+                "answer": false,
+                "explanation": "Il engage sa responsabilité sur un texte ; une motion de censure reste possible."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "verep-c3",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Chapitre 3 — Conseil constitutionnel et pièges",
+                "type": "flashcard",
+                "front": "QPC (article 61-1) ?",
+                "back": "Un justiciable soutient qu’une disposition législative porte atteinte aux droits et libertés garantis par la Constitution, selon les conditions de filtrage."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-activite-admin",
+      "week": 2,
+      "day": 4,
+      "order": 4,
+      "subject": "droit-administratif",
+      "title": "Activité et fonctionnement des administrations — jusqu’aux actes unilatéraux",
+      "summary": "Pourquoi un droit administratif, sources de la légalité, circonstances exceptionnelles, service public, SPA/SPIC, police administrative, acte administratif unilatéral.",
+      "durationMin": 58,
+      "optional": true,
+      "prerequisites": [],
+      "notions": [],
+      "exams": [
+        "partiels",
+        "inet"
+      ],
+      "status": "verifie",
+      "version": 1,
+      "sources": [
+        {
+          "label": "Master de préparation aux partiels IPAG L3 SEM (6 décembre 2026), partie X (support « 06_activite_fonctionnement_administrations ») — document fourni",
+          "kind": "manuel",
+          "verified": true
+        }
+      ],
+      "pages": [
+        {
+          "id": "ch1",
+          "title": "Chapitre 1 — Pourquoi un droit administratif ? Les sources de la légalité",
+          "kind": "lesson",
+          "durationMin": 9,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Le droit administratif organise l’action des administrations et le contrôle de leurs pouvoirs : intérêt général, mais respect de la légalité, des libertés et des droits ; prérogatives de puissance publique (décisions unilatérales). **Limite de programme : réviser jusqu’aux actes administratifs unilatéraux.**"
+            },
+            {
+              "type": "table",
+              "caption": "Les fondations",
+              "headers": [
+                "Repère",
+                "Apport"
+              ],
+              "rows": [
+                [
+                  "Loi du 24 mai 1872",
+                  "Justice déléguée : le Conseil d’État statue au nom du peuple français"
+                ],
+                [
+                  "TC, Blanco, 8 février 1873",
+                  "Autonomie de la responsabilité administrative, compétence du juge administratif"
+                ],
+                [
+                  "CE, Cadot, 13 décembre 1889",
+                  "Étape décisive dans l’abandon de la théorie du ministre-juge"
+                ]
+              ]
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Bloc de constitutionnalité : Constitution de 1958, DDHC 1789, Préambule de 1946, Charte de l’environnement 2004, principes reconnus par le Conseil constitutionnel.",
+                "Traités et droit de l’Union : art. 55 (supériorité des traités sur les lois sous conditions) ; art. 88-1.",
+                "Loi : domaine de l’article 34 ; règlement : article 37 ou application des lois.",
+                "Principes généraux du droit : droits de la défense (CE, Aramu, 1945), égalité."
+              ]
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "act-m1",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Chapitre 1 — Pourquoi un droit administratif ? Les sources de la légalité",
+                "type": "match",
+                "pairs": [
+                  {
+                    "left": "Blanco (1873)",
+                    "right": "Responsabilité administrative autonome"
+                  },
+                  {
+                    "left": "Cadot (1889)",
+                    "right": "Fin du ministre-juge"
+                  },
+                  {
+                    "left": "Aramu (1945)",
+                    "right": "Droits de la défense, principe général du droit"
+                  },
+                  {
+                    "left": "Loi du 24 mai 1872",
+                    "right": "Justice déléguée"
+                  }
+                ],
+                "explanation": "Les repères."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch2",
+          "title": "Chapitre 2 — La légalité en période de crise",
+          "kind": "lesson",
+          "durationMin": 5,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Les circonstances exceptionnelles peuvent adapter certaines règles sans faire disparaître l’État de droit ; le juge contrôle conditions, nécessité et proportionnalité. **CE, Heyriès, 1918** : théorie des circonstances exceptionnelles (continuité en temps de guerre). **CE, Dames Dol et Laurent, 1919** : adaptation des pouvoirs de police."
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "act-tf2",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Chapitre 2 — La légalité en période de crise",
+                "type": "truefalse",
+                "statement": "La théorie des circonstances exceptionnelles autorise une suspension générale et indéfinie de la légalité.",
+                "answer": false,
+                "explanation": "Le juge contrôle conditions, nécessité et proportionnalité."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch3",
+          "title": "Chapitre 3 — Le service public : identification, SPA/SPIC, principes",
+          "kind": "lesson",
+          "durationMin": 11,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "definition",
+              "term": "Service public",
+              "text": "Activité d’intérêt général assumée ou contrôlée par une personne publique ; une personne privée peut gérer un service public."
+            },
+            {
+              "type": "table",
+              "caption": "Jurisprudence",
+              "headers": [
+                "Arrêt",
+                "Apport"
+              ],
+              "rows": [
+                [
+                  "CE, Narcy, 1963",
+                  "Faisceau d’indices : intérêt général, contrôle de l’administration, prérogatives de puissance publique"
+                ],
+                [
+                  "CE, APREI, 2007",
+                  "Mission de service public reconnue même sans prérogatives, selon l’intention de l’administration"
+                ],
+                [
+                  "CE, Commune d’Aix-en-Provence, 2007",
+                  "Service public confié à une personne privée"
+                ],
+                [
+                  "TC, Bac d’Eloka, 1921",
+                  "Reconnaissance des SPIC"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "caption": "SPA / SPIC (critères : objet, ressources, modalités de fonctionnement)",
+              "headers": [
+                "Question",
+                "SPA",
+                "SPIC"
+              ],
+              "rows": [
+                [
+                  "Usagers",
+                  "En principe relations de droit public",
+                  "En principe relations de droit privé"
+                ],
+                [
+                  "Personnel",
+                  "Agents publics en principe",
+                  "Majoritairement de droit privé, avec exceptions"
+                ],
+                [
+                  "Juge",
+                  "Juge administratif",
+                  "Juge judiciaire pour de nombreux litiges, avec exceptions"
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "**Principes** : continuité ; égalité (différences possibles si situations différentes ou intérêt général en rapport avec l’objet) ; mutabilité / adaptabilité ; neutralité et laïcité. La **gratuité** n’est pas un principe général."
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "act-q3",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Chapitre 3 — Le service public : identification, SPA/SPIC, principes",
+                "type": "mcq",
+                "question": "La catégorie des SPIC a été reconnue par :",
+                "options": [
+                  "CE, Narcy",
+                  "TC, Bac d’Eloka, 1921",
+                  "CE, Benjamin",
+                  "TC, Blanco"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Bac d’Eloka."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "act-tf3",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Chapitre 3 — Le service public : identification, SPA/SPIC, principes",
+                "type": "truefalse",
+                "statement": "La gratuité est un principe général applicable à tous les services publics.",
+                "answer": false,
+                "explanation": "Certains services peuvent être payants."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch4",
+          "title": "Chapitre 4 — La police administrative",
+          "kind": "lesson",
+          "durationMin": 11,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "La police administrative **prévient** les troubles à l’ordre public ; la police judiciaire constate les infractions. La qualification dépend de la **finalité** de l’opération. Ordre public : sécurité, tranquillité, salubrité ; **dignité humaine** (CE, Commune de Morsang-sur-Orge, 27 octobre 1995)."
+            },
+            {
+              "type": "table",
+              "caption": "Jurisprudence",
+              "headers": [
+                "Arrêt",
+                "Apport"
+              ],
+              "rows": [
+                [
+                  "CE, Néris-les-Bains, 1902",
+                  "L’autorité locale peut aggraver une mesure nationale si des circonstances locales le justifient"
+                ],
+                [
+                  "CE, Labonne, 1919",
+                  "Pouvoir de police générale nationale (Premier ministre)"
+                ],
+                [
+                  "CE, Benjamin, 19 mai 1933",
+                  "Mesure de police nécessaire et proportionnée"
+                ],
+                [
+                  "CE, Morsang-sur-Orge, 1995",
+                  "Dignité humaine, composante de l’ordre public"
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "**Autorités** : Premier ministre (police générale nationale), préfet, maire (police municipale, CGCT), polices spéciales. **Contrôle** : compétence, réalité du risque, adaptation, nécessité, proportionnalité ; une interdiction générale et absolue est suspecte si des mesures moins restrictives suffisent."
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "act-m4",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Chapitre 4 — La police administrative",
+                "type": "match",
+                "pairs": [
+                  {
+                    "left": "Benjamin",
+                    "right": "Proportionnalité de la mesure de police"
+                  },
+                  {
+                    "left": "Labonne",
+                    "right": "Police générale nationale"
+                  },
+                  {
+                    "left": "Morsang-sur-Orge",
+                    "right": "Dignité humaine"
+                  },
+                  {
+                    "left": "Néris-les-Bains",
+                    "right": "Aggravation locale d’une mesure nationale"
+                  }
+                ],
+                "explanation": "Les arrêts de police."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "act-r4",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Chapitre 4 — La police administrative",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Une mesure de police interdit toute manifestation dans une ville pour éviter des incidents possibles. Quels contrôles effectuer ?",
+                "modelAnswer": "Identifier l’autorité compétente et vérifier la réalité du risque pour l’ordre public. Rechercher si des mesures moins restrictives (encadrement, itinéraire, horaires, effectifs) suffisent. Selon CE, Benjamin, la mesure doit être nécessaire et proportionnée. Une interdiction générale et absolue est en principe disproportionnée si une mesure moins restrictive permet de prévenir le trouble.",
+                "expectedMinutes": 12
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch5",
+          "title": "Chapitre 5 — L’acte administratif unilatéral",
+          "kind": "lesson",
+          "durationMin": 14,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "definition",
+              "term": "Acte administratif unilatéral (AAU)",
+              "text": "Manifestation de volonté d’une autorité administrative qui modifie l’ordonnancement juridique sans l’accord des destinataires ; réglementaire (général et impersonnel) ou individuel."
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Décision explicite ou implicite (silence de l’administration ; « silence vaut acceptation » connaît de nombreuses exceptions).",
+                "Acte décisoire (peut faire grief) / non décisoire (avis, mesures préparatoires, actes confirmatifs, mesures d’ordre intérieur).",
+                "Légalité : compétence, forme, procédure, motivation (CRPA L.211-2 et s.), contenu (normes supérieures, faits, qualification, détournement de pouvoir).",
+                "Entrée en vigueur : publicité pour un règlement ; notification pour une décision individuelle."
+              ]
+            },
+            {
+              "type": "table",
+              "caption": "Retrait et abrogation (CRPA L.240-1 et s. ; CE, Ternon, 2001 ; CE, Coulibaly, 2009)",
+              "headers": [
+                "Notion",
+                "Effet"
+              ],
+              "rows": [
+                [
+                  "Retrait",
+                  "Disparition rétroactive de l’acte"
+                ],
+                [
+                  "Abrogation",
+                  "Fin des effets pour l’avenir"
+                ],
+                [
+                  "CRPA L.242-1",
+                  "Décision créatrice de droits illégale : retrait ou abrogation dans les quatre mois suivant sa prise, sauf régimes particuliers"
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "**Exécution** : caractère exécutoire, mais exécution forcée matérielle strictement encadrée (TC, Société immobilière de Saint-Just, 1902). **TC, Bergoend, 2013** : définition resserrée de la voie de fait."
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "act-f5",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Chapitre 5 — L’acte administratif unilatéral",
+                "type": "fill",
+                "instructions": "Complétez",
+                "text": "Le retrait fait disparaître l’acte de manière [[rétroactive|retroactive]] ; l’abrogation met fin à ses effets pour l’[[avenir]]. Une décision créatrice de droits illégale peut être retirée dans un délai de [[quatre|4]] mois.",
+                "explanation": "Partie X.10."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "act-q5",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Chapitre 5 — L’acte administratif unilatéral",
+                "type": "mcq",
+                "question": "Le délai de retrait d’une décision créatrice de droits illégale est prévu par :",
+                "options": [
+                  "CRPA L.211-2",
+                  "CRPA L.242-1",
+                  "CGCT",
+                  "Constitution art. 37"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Quatre mois suivant la prise de décision."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "act-r5",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Chapitre 5 — L’acte administratif unilatéral",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Qu’est-ce qu’un acte administratif unilatéral ?",
+                "modelAnswer": "L’acte administratif unilatéral est une manifestation de volonté d’une autorité administrative qui modifie l’ordonnancement juridique sans recueillir l’accord de ses destinataires. Il peut être réglementaire ou individuel. Il est soumis à des conditions de légalité : compétence de l’auteur, respect des formes et procédures, conformité du contenu aux normes supérieures et absence de détournement de pouvoir. Son entrée en vigueur suppose les formalités de publicité ou de notification prévues. Il bénéficie en principe du caractère exécutoire, mais l’exécution forcée matérielle est strictement encadrée. Enfin, son retrait ou son abrogation dépend notamment de son caractère créateur de droits et de sa légalité, selon le CRPA.",
+                "expectedMinutes": 12
+              }
+            }
+          ]
+        },
+        {
+          "id": "redaction",
+          "title": "Entraînement",
+          "kind": "open",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "act-r6",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Entraînement — droit administratif",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Quelle différence entre retrait et abrogation ?",
+                "modelAnswer": "Le retrait fait disparaître un acte de manière rétroactive : il est réputé n’avoir jamais existé. L’abrogation met fin à ses effets uniquement pour l’avenir. Ces mécanismes sont encadrés par le CRPA. Pour une décision individuelle créatrice de droits illégale, l’article L.242-1 prévoit en principe un délai de quatre mois à compter de la prise de décision, sous réserve des exceptions. Les règlements illégaux ou devenus illégaux doivent être abrogés dans les conditions prévues.",
+                "expectedMinutes": 8
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "act-r7",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Entraînement — droit administratif",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Comment identifier un service public géré par une personne privée ?",
+                "expectedMinutes": 10
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-contrats",
+      "week": 2,
+      "day": 4,
+      "order": 5,
+      "subject": "droit-des-contrats",
+      "title": "Droit des contrats — cours, dissertations et cas pratique",
+      "summary": "Liberté contractuelle, force obligatoire, bonne foi, formation et validité, vices du consentement, clauses abusives, imprévision, inexécution et force majeure.",
+      "durationMin": 50,
+      "optional": true,
+      "prerequisites": [],
+      "notions": [],
+      "exams": [
+        "partiels"
+      ],
+      "status": "verifie",
+      "version": 1,
+      "sources": [
+        {
+          "label": "Master de préparation aux partiels IPAG L3 SEM (6 décembre 2026), partie XI — document fourni",
+          "kind": "manuel",
+          "verified": true
+        },
+        {
+          "label": "Code civil, le contrat — Légifrance",
+          "url": "https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032006712",
+          "kind": "officiel",
+          "verified": false
+        }
+      ],
+      "pages": [
+        {
+          "id": "ch1",
+          "title": "Chapitre 1 — Définition et principes",
+          "kind": "lesson",
+          "durationMin": 7,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "definition",
+              "term": "Contrat (art. 1101)",
+              "text": "Accord de volontés entre deux ou plusieurs personnes destiné à créer, modifier, transmettre ou éteindre des obligations."
+            },
+            {
+              "type": "table",
+              "caption": "Trois principes",
+              "headers": [
+                "Article",
+                "Principe"
+              ],
+              "rows": [
+                [
+                  "1102",
+                  "Liberté contractuelle : contracter ou non, choisir son partenaire, déterminer contenu et forme, dans les limites de la loi et de l’ordre public"
+                ],
+                [
+                  "1103",
+                  "Force obligatoire : les contrats légalement formés tiennent lieu de loi à ceux qui les ont faits"
+                ],
+                [
+                  "1104",
+                  "Bonne foi : négociation, formation et exécution ; disposition d’ordre public"
+                ]
+              ]
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ctr-m1",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Chapitre 1 — Définition et principes",
+                "type": "match",
+                "pairs": [
+                  {
+                    "left": "Art. 1102",
+                    "right": "Liberté contractuelle"
+                  },
+                  {
+                    "left": "Art. 1103",
+                    "right": "Force obligatoire"
+                  },
+                  {
+                    "left": "Art. 1104",
+                    "right": "Bonne foi"
+                  }
+                ],
+                "explanation": "Les principes du Code civil."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch2",
+          "title": "Chapitre 2 — Négociations et formation",
+          "kind": "lesson",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "table",
+              "caption": "Formation du contrat",
+              "headers": [
+                "Article",
+                "Contenu"
+              ],
+              "rows": [
+                [
+                  "1112",
+                  "Négociations libres, mais déroulement et rupture conformes à la bonne foi"
+                ],
+                [
+                  "1112-1",
+                  "Devoir d’information déterminante ; ne porte pas sur l’estimation de la valeur de la prestation"
+                ],
+                [
+                  "1112-2",
+                  "Confidentialité des informations obtenues pendant les négociations"
+                ],
+                [
+                  "1113 et s.",
+                  "Rencontre de l’offre et de l’acceptation"
+                ],
+                [
+                  "1123",
+                  "Pacte de préférence : priorité si le promettant décide de contracter"
+                ],
+                [
+                  "1124",
+                  "Promesse unilatérale : droit d’option sur un contrat dont les éléments essentiels sont déterminés"
+                ]
+              ]
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ctr-q2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Chapitre 2 — Négociations et formation",
+                "type": "mcq",
+                "question": "Le devoir d’information de l’article 1112-1 ne porte pas sur :",
+                "options": [
+                  "Une information déterminante",
+                  "L’estimation de la valeur de la prestation",
+                  "Les caractéristiques essentielles",
+                  "Une information que l’autre ignore légitimement"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Exclusion expresse."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ctr-c2",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Chapitre 2 — Négociations et formation",
+                "type": "flashcard",
+                "front": "Promesse unilatérale ou pacte de préférence ?",
+                "back": "Promesse : droit d’option sur un contrat déterminé. Pacte : priorité si le promettant décide de contracter."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch3",
+          "title": "Chapitre 3 — Validité et vices du consentement",
+          "kind": "lesson",
+          "durationMin": 9,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**Art. 1128** : consentement des parties, capacité de contracter, contenu licite et certain."
+            },
+            {
+              "type": "table",
+              "caption": "Vices du consentement (art. 1130 et s.) — sanction : nullité relative",
+              "headers": [
+                "Vice",
+                "Définition",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Erreur",
+                  "Représentation inexacte sur une qualité essentielle",
+                  "Acheter un objet en croyant qu’il est authentique"
+                ],
+                [
+                  "Dol",
+                  "Manœuvres, mensonges ou dissimulation intentionnelle d’une information déterminante",
+                  "Vendeur qui cache un défaut essentiel"
+                ],
+                [
+                  "Violence",
+                  "Contrainte inspirant la crainte d’un mal considérable ; violence économique selon les conditions légales",
+                  "Menace illégitime pour obtenir la signature"
+                ]
+              ]
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ctr-m3",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Chapitre 3 — Validité et vices du consentement",
+                "type": "match",
+                "pairs": [
+                  {
+                    "left": "Erreur",
+                    "right": "Représentation inexacte"
+                  },
+                  {
+                    "left": "Dol",
+                    "right": "Dissimulation intentionnelle"
+                  },
+                  {
+                    "left": "Violence",
+                    "right": "Contrainte et crainte d’un mal considérable"
+                  }
+                ],
+                "explanation": "Les vices."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ctr-f3",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Chapitre 3 — Validité et vices du consentement",
+                "type": "fill",
+                "instructions": "Complétez",
+                "text": "L’article 1128 exige le [[consentement]] des parties, leur [[capacité|capacite]] de contracter et un contenu licite et [[certain]].",
+                "explanation": "Partie XI.3."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch4",
+          "title": "Chapitre 4 — Clauses abusives et exécution",
+          "kind": "lesson",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**Art. 1171** : dans un contrat d’adhésion, une clause non négociable, déterminée à l’avance, créant un **déséquilibre significatif** est **réputée non écrite** ; le contrat subsiste sans elle. Pas de contrôle sur l’objet principal ni sur l’adéquation du prix. Distinguer du droit de la consommation."
+            },
+            {
+              "type": "table",
+              "caption": "Effets",
+              "headers": [
+                "Article",
+                "Contenu"
+              ],
+              "rows": [
+                [
+                  "1193",
+                  "Modification ou révocation par consentement mutuel ou causes légales"
+                ],
+                [
+                  "1194",
+                  "Le contrat oblige aux suites que lui donnent équité, usage ou loi"
+                ],
+                [
+                  "1195",
+                  "Imprévision : changement imprévisible rendant l’exécution excessivement onéreuse ; renégociation puis mécanismes prévus"
+                ]
+              ]
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ctr-tf4",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Chapitre 4 — Clauses abusives et exécution",
+                "type": "truefalse",
+                "statement": "Une clause abusive au sens de l’article 1171 entraîne la nullité de tout le contrat.",
+                "answer": false,
+                "explanation": "Elle est réputée non écrite ; le contrat subsiste en principe."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch5",
+          "title": "Chapitre 5 — Inexécution et sanctions",
+          "kind": "lesson",
+          "durationMin": 9,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**Art. 1217** : refuser ou suspendre sa prestation, exécution forcée, réduction du prix, résolution, réparation ; sanctions compatibles cumulables."
+            },
+            {
+              "type": "table",
+              "caption": "Les sanctions",
+              "headers": [
+                "Article",
+                "Contenu"
+              ],
+              "rows": [
+                [
+                  "1218",
+                  "Force majeure : événement hors contrôle, imprévisible, effets inévitables, empêchant l’exécution"
+                ],
+                [
+                  "1221",
+                  "Exécution forcée en nature, sauf impossibilité ou disproportion manifeste"
+                ],
+                [
+                  "1224",
+                  "Résolution : clause résolutoire, notification ou décision de justice"
+                ],
+                [
+                  "1231-1",
+                  "Dommages-intérêts pour inexécution ou retard, sauf force majeure"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "caption": "Distinctions à maîtriser",
+              "headers": [
+                "Notions",
+                "Différence"
+              ],
+              "rows": [
+                [
+                  "Imprévision / force majeure",
+                  "Exécution excessivement onéreuse mais possible / empêchement d’exécuter"
+                ],
+                [
+                  "Nullité / résolution",
+                  "Défaut de formation / sanction d’une inexécution"
+                ],
+                [
+                  "Réduction du prix / dommages-intérêts",
+                  "Ajuste le prix / répare un préjudice"
+                ]
+              ]
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ctr-m5",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Chapitre 5 — Inexécution et sanctions",
+                "type": "match",
+                "pairs": [
+                  {
+                    "left": "Imprévision",
+                    "right": "Art. 1195"
+                  },
+                  {
+                    "left": "Force majeure",
+                    "right": "Art. 1218"
+                  },
+                  {
+                    "left": "Résolution",
+                    "right": "Art. 1224"
+                  },
+                  {
+                    "left": "Dommages-intérêts",
+                    "right": "Art. 1231-1"
+                  }
+                ],
+                "explanation": "Les articles de l’inexécution."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ctr-r5",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Chapitre 5 — Inexécution et sanctions",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Une partie ne peut plus exécuter son obligation car le coût a fortement augmenté. Est-ce une force majeure ?",
+                "modelAnswer": "Pas nécessairement. Une hausse de coût rend éventuellement l’exécution plus onéreuse, mais ne l’empêche pas forcément. Examiner l’article 1195 sur l’imprévision si le changement était imprévisible, rend l’exécution excessivement onéreuse et si la partie n’avait pas accepté le risque. La force majeure de l’article 1218 suppose un empêchement d’exécuter.",
+                "expectedMinutes": 10
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch6",
+          "title": "Chapitre 6 — Dissertations et cas pratique",
+          "kind": "open",
+          "durationMin": 9,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "callout",
+              "variant": "method",
+              "title": "Trois plans de dissertation",
+              "text": "**La liberté contractuelle est-elle absolue ?** I. Elle fonde l’autonomie de la volonté (art. 1102). II. Elle est encadrée par l’ordre public et les protections (capacité, consentement, information, clauses abusives, bonne foi).\n\n**La force obligatoire connaît-elle des limites ?** I. Le contrat légalement formé s’impose (art. 1103). II. Correctifs : 1193, 1104, 1195, 1218, 1217.\n\n**La bonne foi est-elle un principe central ?** I. Elle irrigue négociation, formation et exécution (art. 1104). II. Elle ne permet pas de réécrire librement le contrat."
+            },
+            {
+              "type": "example",
+              "title": "Cas pratique",
+              "text": "Une entreprise signe un contrat d’adhésion contenant une clause imposée lui permettant de modifier seule les prestations et de limiter les recours du client ; une information déterminante a été dissimulée. **Méthode** : qualifier contrat d’adhésion ; art. 1171 et déséquilibre significatif ; caractère non négociable et prédéterminé ; devoir d’information (1112-1) ; caractère déterminant et conditions du vice ; distinguer clause réputée non écrite et nullité éventuelle."
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "ctr-r6",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Chapitre 6 — Dissertations et cas pratique",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Dissertation : la force obligatoire du contrat connaît-elle des limites ?",
+                "expectedMinutes": 60
               }
             }
           ]

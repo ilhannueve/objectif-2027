@@ -260,6 +260,25 @@ export const curriculum: Curriculum = {
         { id: 'cn.fiches', name: 'Les 12 fiches du cours', notions: [] },
       ],
     },
+    {
+      id: 'culture-administrative', name: 'Culture administrative générale', color: '#9673CE', group: 'droit',
+      chapters: [
+        { id: 'cag.discipline', name: 'Thème 1 — Sanctions disciplinaires', notions: [] },
+        { id: 'cag.deconcentration', name: 'Thème 2 — Administrations déconcentrées', notions: [] },
+        { id: 'cag.agriculture', name: 'Thème 3 — Agriculture', notions: [] },
+        { id: 'cag.habitat', name: 'Thème 4 — Habitat et rénovation urbaine', notions: [] },
+        { id: 'cag.agences', name: 'Thème 5 — Agences publiques', notions: [] },
+        { id: 'cag.securite', name: 'Thème 6 — Sécurité intérieure', notions: [] },
+      ],
+    },
+    {
+      id: 'gpac', name: 'Grands problèmes administratifs contemporains', color: '#DB2777', group: 'societe',
+      chapters: [{ id: 'gpac.axes', name: 'Six axes transversaux (programme détaillé non retrouvé)', notions: [] }],
+    },
+    {
+      id: 'droit-des-contrats', name: 'Droit des contrats', color: '#9673CE', group: 'droit',
+      chapters: [{ id: 'ctr.cours', name: 'Cours et dissertations', notions: [] }],
+    },
   ],
   tracks: [
     {

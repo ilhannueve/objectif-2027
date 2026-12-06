@@ -30,7 +30,11 @@ const PARTIEL_LINKS: Record<string, { label: string; to: string }> = {
   'partiel-gp': { label: 'Cours du partiel : les 4 thèmes + QRC', to: '/seance/p-gp' },
   'partiel-sfp': { label: 'Cours du partiel : les 4 thèmes + QRC', to: '/seance/p-sfp-m1' },
   'partiel-eco': { label: 'Cours du partiel : les 14 fiches', to: '/seance/p-eco' },
-  'partiel-ns': { label: 'Méthode de la note de synthèse', to: '/seance/p-ns-methode' },
+  'partiel-ns': { label: 'Note de synthèse : méthode complète en 3 h', to: '/seance/p-ns-complete' },
+  'partiel-gpac': { label: 'Socle transversal : 6 axes + sujets', to: '/seance/p-gpac' },
+  'partiel-cmcag': { label: 'Cours du partiel : les 6 thèmes du programme', to: '/seance/p-cmcag' },
+  'partiel-oral1': { label: 'Exposé-discussion : structure et relances', to: '/seance/p-oraux' },
+  'partiel-oral2': { label: 'Exposé-discussion : structure et relances', to: '/seance/p-oraux' },
   'partiel-cn': { label: 'Cours du partiel : les 12 fiches', to: '/seance/p-cn' },
 };
 
