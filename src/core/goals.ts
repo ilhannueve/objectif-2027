@@ -114,6 +114,28 @@ export const COURSE_CHAPTERS: Record<string, string[]> = {
     'Fiche 13 — Croissance et fluctuations (complément)',
     'Fiche 14 — Chômage et inflation (complément)',
   ],
+  'ue-cmcag': [
+    'Thème 1 — Les sanctions disciplinaires des agents publics',
+    'Thème 2 — Les administrations déconcentrées',
+    'Thème 3 — Agriculture et politique agricole',
+    'Thème 4 — Habitat, logement et rénovation urbaine',
+    'Thème 5 — Agences publiques et opérateurs',
+    'Thème 6 — La politique de sécurité intérieure',
+  ],
+  'ue-gpac': [
+    'Axe 1 — Transformation de l’État et qualité du service',
+    'Axe 2 — Transition écologique et action publique',
+    'Axe 3 — Santé et protection sociale',
+    'Axe 4 — Numérisation et confiance',
+    'Axe 5 — Crises et résilience de l’État',
+    'Axe 6 — Évaluation et responsabilité',
+  ],
+  'ue-ns': [
+    'Étape 1 — Lire la commande et dépouiller le dossier',
+    'Étape 2 — Construire le plan',
+    'Étape 3 — Rédiger et gérer les 3 heures',
+    'Erreurs coûteuses et auto-correction',
+  ],
   'ue-cn': [
     'Fiche 1 — Le socle des compétences numériques',
     'Fiche 2 — Chercher, vérifier et organiser l’information',
@@ -165,7 +187,7 @@ export const REVISION_STEPS: [string, string][] = [
 
 /* ---------------- Migration ---------------- */
 
-export const DATA_VERSION = 6;
+export const DATA_VERSION = 7;
 
 /** Migre une progression ancienne : ajoute les nouveautés sans rien supprimer. */
 export function migrateProgress(p: Progress): { progress: Progress; changed: boolean; notes: string[] } {
@@ -209,7 +231,7 @@ export function migrateProgress(p: Progress): { progress: Progress; changed: boo
     next.settings.theme = 'clair';
     notes.push('Nouvel affichage clair : fond blanc et texte bleu marine (modifiable dans Réglages).');
   }
-  // v6 : chapitres des cours du pack de partiels (uniquement pour les matières sans chapitre saisi)
+  // v6/v7 : chapitres des cours du pack de partiels et du master (uniquement pour les matières sans chapitre saisi)
   const filled: string[] = [];
   next.uniExams = next.uniExams.map((u) => {
     if (!COURSE_CHAPTERS[u.id] || (u.chapters?.length ?? 0) > 0) return u;

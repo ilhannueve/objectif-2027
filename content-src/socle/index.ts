@@ -9,6 +9,10 @@ import { pGp } from '../partiels/gp';
 import { pSfpM1 } from '../partiels/sfp';
 import { pEco } from '../partiels/eco';
 import { pCn } from '../partiels/cn';
+import { pEcoAnnale } from '../partiels/master-eco';
+import { pCmcag, pGpac, pNsComplete, pOraux } from '../partiels/master-admin';
+import { pInstit, pVeRep, pActivite, pContrats } from '../partiels/master-droit';
+import { withMasterPage, FP_MASTER, PPSE_MASTER, GP_MASTER, SFP_MASTER, CN_MASTER } from '../partiels/master-corriges';
 
 export function buildSocle(): ContentPack {
   return {
@@ -16,10 +20,19 @@ export function buildSocle(): ContentPack {
     schemaVersion: CONTENT_SCHEMA_VERSION,
     packId: 'socle-2027',
     title: 'Socle 2027 — partiels, Banque de France, darija',
-    version: 3,
+    version: 4,
     createdAt: '2026-12-06',
     author: 'Claude (développement) — à vérifier et enrichir par ChatGPT',
     notes: 'Contenus provisoires : références et chiffres à vérifier sur les sources officielles.',
-    sessions: [fpM1, pPpse, pGp, pSfpM1, pEco, pCn, pSfp, pNs, bdfDossier, bdfEco, darija1, darija2],
+    sessions: [
+      withMasterPage(fpM1, FP_MASTER, 'Questions corrigées (master)'),
+      withMasterPage(pPpse, PPSE_MASTER, 'Questions corrigées (master)'),
+      withMasterPage(pGp, GP_MASTER, 'Questions corrigées (master)'),
+      withMasterPage(pSfpM1, SFP_MASTER, 'Questions corrigées (master)'),
+      pEco, pEcoAnnale,
+      pGpac, pNsComplete,
+      withMasterPage(pCn, CN_MASTER, 'Questions corrigées (master)'),
+      pCmcag, pOraux, pInstit, pVeRep, pActivite, pContrats,
+      pSfp, pNs, bdfDossier, bdfEco, darija1, darija2],
   };
 }

@@ -575,7 +575,14 @@
       "kind": "ecrit",
       "goalId": "partiel-gpac",
       "checklist": {},
-      "chapters": []
+      "chapters": [
+        "Axe 1 — Transformation de l’État et qualité du service",
+        "Axe 2 — Transition écologique et action publique",
+        "Axe 3 — Santé et protection sociale",
+        "Axe 4 — Numérisation et confiance",
+        "Axe 5 — Crises et résilience de l’État",
+        "Axe 6 — Évaluation et responsabilité"
+      ]
     },
     {
       "id": "ue-ns",
@@ -586,7 +593,12 @@
       "kind": "ecrit",
       "goalId": "partiel-ns",
       "checklist": {},
-      "chapters": []
+      "chapters": [
+        "Étape 1 — Lire la commande et dépouiller le dossier",
+        "Étape 2 — Construire le plan",
+        "Étape 3 — Rédiger et gérer les 3 heures",
+        "Erreurs coûteuses et auto-correction"
+      ]
     },
     {
       "id": "ue-cn",
@@ -621,7 +633,14 @@
       "kind": "ecrit",
       "goalId": "partiel-cmcag",
       "checklist": {},
-      "chapters": []
+      "chapters": [
+        "Thème 1 — Les sanctions disciplinaires des agents publics",
+        "Thème 2 — Les administrations déconcentrées",
+        "Thème 3 — Agriculture et politique agricole",
+        "Thème 4 — Habitat, logement et rénovation urbaine",
+        "Thème 5 — Agences publiques et opérateurs",
+        "Thème 6 — La politique de sécurité intérieure"
+      ]
     },
     {
       "id": "ue-oral2",

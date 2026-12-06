@@ -148,9 +148,9 @@ function Runner({ items, startedAt, mode, revealed, onReveal, onExit, title, chi
 }
 
 /** Les chapitres de révision du cours (« Méthode… », « Thème 1… ») passent avant les autres. */
-const chapRank = (c: string) => (/^Méthode/.test(c) ? 0 : /^(Thème|Chapitre|Fiche)\s*\d/i.test(c) ? 1 : 2);
+const chapRank = (c: string) => (/^Méthode/.test(c) ? 0 : /^(Thème|Chapitre|Fiche|Axe|Étape)\s*\d/i.test(c) ? 1 : 2);
 /** Matières des partiels, dans l'ordre des épreuves de décembre. */
-const PARTIEL_SUBJECTS = ['finances-publiques', 'ppse', 'gestion-publique', 'fonction-publique', 'economie-politique', 'culture-numerique'];
+const PARTIEL_SUBJECTS = ['finances-publiques', 'oraux', 'ppse', 'gestion-publique', 'fonction-publique', 'economie-politique', 'gpac', 'methodologie', 'culture-numerique', 'culture-administrative', 'institutions-administratives', 'institutions-politiques', 'droit-administratif', 'droit-des-contrats'];
 const subjRank = (s: string) => (PARTIEL_SUBJECTS.includes(s) ? PARTIEL_SUBJECTS.indexOf(s) : PARTIEL_SUBJECTS.length);
 
 type ChapterMode = 'qcm' | 'relier' | 'trous' | 'tout';
