@@ -238,7 +238,7 @@ describe('Contenus v0.2', () => {
   it('le pack socle est valide et ses durées cohérentes', () => {
     const pack = ContentPackSchema.parse(socle);
     for (const s of pack.sessions) expect(s.pages.reduce((a, p) => a + p.durationMin, 0)).toBe(s.durationMin);
-    expect(pack.sessions.map((s) => s.goal)).toEqual(['partiel-fp', 'partiel-ppse', 'partiel-gp', 'partiel-gp', 'partiel-sfp', 'partiel-sfp', 'partiel-eco', 'partiel-eco', 'partiel-gpac', 'partiel-ns', 'partiel-cn', 'partiel-cmcag', 'partiel-oral1', undefined, undefined, undefined, undefined, 'partiel-sfp', 'partiel-ns', 'bdf-dossier', 'bdf-eco', 'darija', 'darija']);
+    expect(pack.sessions.map((s) => s.goal)).toEqual(['partiel-fp', 'partiel-ppse', 'partiel-gp', 'partiel-sfp', 'partiel-eco', 'partiel-eco', 'partiel-gpac', 'partiel-ns', 'partiel-cn', 'partiel-cmcag', 'partiel-oral1', undefined, undefined, undefined, undefined, 'partiel-sfp', 'partiel-ns', 'bdf-dossier', 'bdf-eco', 'darija', 'darija']);
   });
   it('le calendrier ne présente aucune date comme confirmée et garde le 20 mars comme date de travail', () => {
     for (const e of calendar.events) expect(e.dateStatus).not.toBe('confirmee');
@@ -289,13 +289,11 @@ describe('Cours du pack de partiels (décembre 2026)', () => {
   const cases: [string, string, number][] = [
     ['p-ppse', 'partiel-ppse', 7],
     ['p-gp', 'partiel-gp', 4],
-    ['p-sfp-m1', 'partiel-sfp', 4],
+    ['p-sfp-m1', 'partiel-sfp', 3],
     ['p-eco', 'partiel-eco', 14],
     ['p-cn', 'partiel-cn', 12],
     ['p-cmcag', 'partiel-cmcag', 6],
     ['p-gpac', 'partiel-gpac', 6],
-    ['p-gp-cours', 'partiel-gp', 4],
-    ['p-sfp-cours', 'partiel-sfp', 3],
   ];
   it.each(cases)('%s : durées cohérentes, chapitres, QCM et flashcards', async (id, goal, nChapters) => {
     const { buildBank, buildCards, chapterSummaries } = await import('../src/core/practice');
@@ -345,12 +343,14 @@ describe('Master de préparation (6 décembre 2026)', () => {
 });
 
 describe('Cours des enseignants (gestion publique, statut de la fonction publique)', () => {
-  it('leurs exercices rejoignent les chapitres des cours du pack', () => {
+  it('remplacent les anciens cours du pack sous les mêmes identifiants de séance', () => {
     const pack = ContentPackSchema.parse(socle);
-    const chaptersOf = (id: string) => new Set(pack.sessions.find((x) => x.id === id)!.pages.flatMap((p) => p.blocks).filter((b) => b.type === 'exercise').map((b) => (b as { exercise: { chapter?: string | null } }).exercise.chapter));
-    const gp = chaptersOf('p-gp');
-    for (const c of chaptersOf('p-gp-cours')) expect(gp.has(c), String(c)).toBe(true);
-    const sfp = chaptersOf('p-sfp-m1');
-    for (const c of chaptersOf('p-sfp-cours')) if (!String(c).startsWith('Actualité')) expect(sfp.has(c), String(c)).toBe(true);
+    const gp = pack.sessions.find((x) => x.id === 'p-gp')!;
+    const sfp = pack.sessions.find((x) => x.id === 'p-sfp-m1')!;
+    expect(gp.title).toContain('Charbonnier');
+    expect(sfp.title).toContain('enseignant');
+    expect(pack.sessions.filter((x) => x.goal === 'partiel-gp')).toHaveLength(1);
+    const ids = [gp, sfp].flatMap((s) => s.pages.flatMap((p) => p.blocks)).filter((b) => b.type === 'exercise').map((b) => (b as { exercise: { id: string } }).exercise.id);
+    expect(ids.every((id) => /^(gpc|dfp|gpm|sfpx)-/.test(id))).toBe(true);
   });
 });

@@ -1,7 +1,7 @@
 import { session, page, h, p, ul, def, info, tip, warn, table, timeline, X, withPageChapters } from '../helpers';
 import type { Session } from '../../src/core/schema';
 
-/** Droit de la fonction publique — notes du cours de l’enseignant (document fourni). Les exercices rejoignent les chapitres du cours p-sfp-m1. */
+/** Statut de la fonction publique — cours du partiel, d’après les notes du cours de l’enseignant (document fourni). Remplace l’ancien cours du pack. */
 const CH = {
   a: 'Actualité 2025-2026 et rappel du statut',
   t1: 'Thème 1 — Retraites, pénibilité et usure professionnelle',
@@ -10,14 +10,14 @@ const CH = {
 };
 
 const raw = session({
-  id: 'p-sfp-cours',
+  id: 'p-sfp-m1',
   week: 1,
   day: 5,
-  order: 3,
+  order: 2,
   optional: true,
   subject: 'fonction-publique',
   goal: 'partiel-sfp',
-  title: 'Statut de la fonction publique — le cours de l’enseignant',
+  title: 'Partiel Statut de la fonction publique — le cours de l’enseignant',
   summary: 'Rappel du statut, revue d’actualité 2025-2026, loi de transformation du 6 août 2019, réforme des retraites de 2023 et rémunération (traitement, accessoires, RIFSEEP), d’après les notes du cours.',
   durationMin: 80,
   status: 'verifie',
@@ -73,7 +73,7 @@ const raw = session({
       X.card('dfp-c2', [], 'Que change l’ordonnance du 17 février 2021 ?', 'Les accords négociés peuvent avoir une portée juridique dans les domaines listés par la loi (L.222-3 CGFP) ; avant, ils n’en avaient pas.'),
     ]),
 
-    page('ch2', 'La loi de transformation du 6 août 2019 (cours)', 'lesson', 20, [
+    page('ch2', CH.t2, 'lesson', 20, [
       table(['Mesure', 'Contenu'], [
         ['Contrat de projet', 'Contrat de droit public à durée déterminée, échéance = réalisation du projet ; 1 an minimum, 6 ans maximum ; ne peut pas devenir un CDI'],
         ['Dialogue social', 'CAP recentrées sur les décisions individuelles défavorables ; CT et CHSCT fusionnés en comités sociaux'],
@@ -100,7 +100,7 @@ const raw = session({
       X.card('dfp-c3', [], 'Qu’a fait la loi du 19 juillet 2023 pour les nominations ?', 'Quota porté de 40 % à 50 % pour les postes à responsabilité ; index de l’égalité professionnelle.'),
     ]),
 
-    page('ch1', 'La réforme des retraites de 2023 dans la fonction publique (cours)', 'lesson', 18, [
+    page('ch1', CH.t1, 'lesson', 18, [
       p(`Le **régime par répartition** (les actifs financent les pensions) s’oppose à la **capitalisation**. Le montant dépend des trimestres : à **taux plein**, la pension égale **75 % du traitement des 6 derniers mois**.`),
       table(['Catégorie', 'Avant', 'Après la réforme de 2023', 'Ce qui ne change pas'], [
         ['Sédentaires', '—', 'Âge d’ouverture porté à 64 ans', 'Annulation de la décote à 67 ans ; maintien possible jusqu’à 70 ans sur autorisation (L.556-1)'],
@@ -123,7 +123,7 @@ const raw = session({
       X.card('dfp-c4', [], 'Portabilité et clause d’achèvement ?', 'Les durées de services actifs s’additionnent entre métiers ; on n’est plus obligé de finir sa carrière sur un emploi actif.'),
     ]),
 
-    page('ch3', 'La rémunération des agents publics (cours)', 'lesson', 18, [
+    page('ch3', CH.t3, 'lesson', 18, [
       def('Traitement', `Pas un salaire contrepartie d’un travail, mais une somme destinée à garantir un train de vie conforme à la position sociale de l’agent. Fixé unilatéralement par les textes : **pas de droit acquis** à son montant. Versé après **service fait** (L.711-1) : pas de traitement les jours de grève.`),
       p(`**Traitement indiciaire brut = indice majoré × valeur du point d’indice** (valeur donnée en cours : 4,92). Il dépend du grade et de l’échelon (L.712-2). L’avancement d’échelon est un droit ; l’avancement de grade dépend du mérite.`),
       table(['Élément', 'Repère du cours'], [

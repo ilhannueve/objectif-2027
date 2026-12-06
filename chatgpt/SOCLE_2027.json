@@ -3,7 +3,7 @@
   "schemaVersion": "1.0",
   "packId": "socle-2027",
   "title": "Socle 2027 — partiels, Banque de France, darija",
-  "version": 5,
+  "version": 6,
   "createdAt": "2026-12-06",
   "author": "Claude (développement) — à vérifier et enrichir par ChatGPT",
   "notes": "Contenus provisoires : références et chiffres à vérifier sur les sources officielles.",
@@ -3837,9 +3837,9 @@
       "day": 5,
       "order": 1,
       "subject": "gestion-publique",
-      "title": "Partiel Gestion publique — millefeuille, cycle budgétaire, ratios, PPI",
-      "summary": "Quatre thèmes expliqués simplement : le millefeuille territorial, les cycles budgétaires, les ratios financiers (épargne brute, épargne nette, capacité de désendettement) et le PPI, avec QRC et exercices de calcul.",
-      "durationMin": 100,
+      "title": "Partiel Gestion publique — le cours de B. Charbonnier",
+      "summary": "Millefeuille territorial, cycle budgétaire (DOB, vote, compte administratif, règle d’or, M57), les 11 ratios de l’article R.2313-1 du CGCT et la PPI, avec deux cas pratiques.",
+      "durationMin": 73,
       "optional": true,
       "goal": "partiel-gp",
       "prerequisites": [],
@@ -3852,21 +3852,9 @@
       "version": 1,
       "sources": [
         {
-          "label": "Gestion publique — cours complet, 4 thèmes (pack partiels, décembre 2026) — cours fourni",
+          "label": "Cours de gestion publique, B. Charbonnier — notes de cours fournies",
           "kind": "manuel",
           "verified": true
-        },
-        {
-          "label": "Direction générale des collectivités locales — documents budgétaires",
-          "url": "https://www.collectivites-locales.gouv.fr/",
-          "kind": "officiel",
-          "verified": false
-        },
-        {
-          "label": "DGFiP — séparation ordonnateur / comptable",
-          "url": "https://www.economie.gouv.fr/dgfip",
-          "kind": "officiel",
-          "verified": false
         },
         {
           "label": "Master de préparation aux partiels IPAG L3 SEM (6 décembre 2026) — document fourni",
@@ -3876,985 +3864,8 @@
       ],
       "pages": [
         {
-          "id": "prep",
-          "title": "Préparer l’épreuve (vendredi 11 décembre, 9 h–12 h)",
-          "kind": "intro",
-          "durationMin": 6,
-          "timedExam": false,
-          "blocks": [
-            {
-              "type": "definition",
-              "term": "Gestion publique",
-              "text": "Organiser les moyens humains, matériels et financiers des administrations pour rendre un service à la population. Une commune doit décider quels services proposer, prévoir leur coût, voter un budget, payer les dépenses et vérifier si l’argent a été bien utilisé, en respectant les règles de droit public, la transparence et l’intérêt général."
-            },
-            {
-              "type": "callout",
-              "variant": "method",
-              "title": "Méthode d’épreuve",
-              "text": "**QRC d’environ 20 lignes** : définition, cadre institutionnel, mécanisme en étapes, exemple concret, avantage/limite et conclusion.\n\n**Pour un ratio** : écrire la formule, remplacer par les chiffres, calculer, donner l’unité puis interpréter."
-            },
-            {
-              "type": "table",
-              "caption": "QRC de 20 à 25 lignes",
-              "headers": [
-                "Partie de la QRC",
-                "Contenu"
-              ],
-              "rows": [
-                [
-                  "Introduction (2 à 3 lignes)",
-                  "Définir la notion et annoncer son intérêt"
-                ],
-                [
-                  "Développement (3 paragraphes)",
-                  "Étapes ou mécanismes, acteurs, exemple concret"
-                ],
-                [
-                  "Conclusion (2 lignes)",
-                  "Rappeler l’intérêt et éventuellement une limite"
-                ]
-              ]
-            },
-            {
-              "type": "callout",
-              "variant": "tip",
-              "text": "Un thème par jour : lis le cours, apprends les mots en gras, puis réponds à la question sans regarder. Tu dois comprendre et expliquer avec un exemple, pas réciter."
-            }
-          ]
-        },
-        {
-          "id": "ch1",
-          "title": "Thème 1 — Le millefeuille territorial",
-          "kind": "lesson",
-          "durationMin": 18,
-          "timedExam": false,
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "En France, plusieurs niveaux d’administration et de collectivités interviennent sur un même territoire. On parle de **« millefeuille territorial »** lorsque leurs compétences se superposent et rendent l’organisation difficile à comprendre."
-            },
-            {
-              "type": "table",
-              "caption": "Les trois collectivités territoriales (compétences fixées par la loi, pouvant évoluer)",
-              "headers": [
-                "Niveau",
-                "Exemples de compétences"
-              ],
-              "rows": [
-                [
-                  "Commune (proximité)",
-                  "État civil, écoles primaires (bâtiments et fonctionnement), voirie communale, urbanisme local, équipements et services de proximité"
-                ],
-                [
-                  "Département (solidarités)",
-                  "Aide sociale à l’enfance, personnes âgées, personnes handicapées, RSA, collèges, routes départementales"
-                ],
-                [
-                  "Région",
-                  "Développement économique, lycées, formation professionnelle, transports régionaux, aménagement du territoire"
-                ]
-              ]
-            },
-            {
-              "type": "definition",
-              "term": "L’État",
-              "text": "N’est pas une collectivité territoriale. Il conserve des missions nationales (justice, défense, sécurité nationale, diplomatie, grandes règles communes) et dispose de **services déconcentrés** dans les territoires, sous l’autorité notamment des préfets."
-            },
-            {
-              "type": "definition",
-              "term": "EPCI",
-              "text": "Établissement public de coopération intercommunale : regroupe plusieurs communes pour exercer certaines compétences ensemble (déchets, eau, assainissement, transports, développement économique selon le type d’EPCI et les transferts décidés). Ce n’est **pas une collectivité territoriale** de droit commun : c’est un établissement public."
-            },
-            {
-              "type": "paragraph",
-              "text": "**Critique** : un même projet peut impliquer plusieurs institutions : délais, réunions, financements croisés ; l’habitant ne sait plus qui décide. **Mais** plusieurs niveaux peuvent être utiles : la commune connaît les besoins locaux, le département organise les solidarités, la région planifie à plus large échelle."
-            },
-            {
-              "type": "callout",
-              "variant": "tip",
-              "title": "Comment simplifier ?",
-              "text": "Clarifier les compétences, désigner un chef de file lorsque la loi le prévoit, mutualiser des services, développer les guichets communs et mieux informer les citoyens. Supprimer un niveau ne suffit pas : il faut transférer ses compétences, ses agents, ses bâtiments, ses dettes éventuelles et ses financements."
-            },
-            {
-              "type": "callout",
-              "variant": "exam",
-              "title": "À retenir",
-              "text": "Commune, département et région = collectivités territoriales. EPCI = établissement public regroupant des communes. **Décentralisation** = transfert de compétences à des collectivités élues. **Déconcentration** = organisation locale de l’État."
-            },
-            {
-              "type": "example",
-              "title": "Question probable",
-              "text": "**Le millefeuille territorial est-il un obstacle à l’efficacité de l’action publique ?** I. La pluralité des acteurs peut rendre les responsabilités peu lisibles et ralentir les décisions. II. La diversité des échelons permet aussi d’adapter les politiques aux territoires. Conclusion : clarifier les compétences et renforcer la coordination est souvent plus pertinent qu’une suppression sans préparation."
-            },
-            {
-              "type": "heading",
-              "text": "Testez-vous"
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gp-q11",
-                "notions": [],
-                "difficulty": 1,
-                "points": 1,
-                "chapter": "Thème 1 — Le millefeuille territorial",
-                "type": "mcq",
-                "question": "Le RSA et l’aide sociale à l’enfance relèvent principalement :",
-                "options": [
-                  "De la commune",
-                  "Du département",
-                  "De la région",
-                  "De l’EPCI"
-                ],
-                "correct": [
-                  1
-                ],
-                "multiple": false,
-                "explanation": "Le département joue un rôle majeur dans les solidarités."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gp-q12",
-                "notions": [],
-                "difficulty": 1,
-                "points": 1,
-                "chapter": "Thème 1 — Le millefeuille territorial",
-                "type": "mcq",
-                "question": "Les lycées relèvent principalement :",
-                "options": [
-                  "De la commune",
-                  "Du département",
-                  "De la région",
-                  "De l’État déconcentré"
-                ],
-                "correct": [
-                  2
-                ],
-                "multiple": false,
-                "explanation": "Région : lycées (collèges = département ; écoles primaires = commune)."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gp-q13",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 1 — Le millefeuille territorial",
-                "type": "mcq",
-                "question": "Une communauté de communes est :",
-                "options": [
-                  "Une collectivité territoriale de droit commun",
-                  "Un établissement public de coopération intercommunale",
-                  "Un service déconcentré de l’État",
-                  "Une région"
-                ],
-                "correct": [
-                  1
-                ],
-                "multiple": false,
-                "explanation": "Elle regroupe des communes ; la région a une assemblée élue et des compétences propres."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gp-m1",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 1 — Le millefeuille territorial",
-                "type": "match",
-                "instructions": "Reliez chaque niveau à ses compétences",
-                "pairs": [
-                  {
-                    "left": "Commune",
-                    "right": "État civil, écoles primaires"
-                  },
-                  {
-                    "left": "Département",
-                    "right": "RSA, collèges"
-                  },
-                  {
-                    "left": "Région",
-                    "right": "Lycées, transports régionaux"
-                  },
-                  {
-                    "left": "État",
-                    "right": "Justice, défense, diplomatie"
-                  }
-                ],
-                "explanation": "Qui fait quoi."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gp-f1",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 1 — Le millefeuille territorial",
-                "type": "fill",
-                "instructions": "Complétez",
-                "text": "La [[décentralisation|decentralisation]] transfère des compétences à des collectivités élues ; la [[déconcentration|deconcentration]] est l’organisation locale de l’État, sous l’autorité notamment des [[préfets|prefets]].",
-                "explanation": "Décentralisation ≠ déconcentration."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gp-c1",
-                "notions": [],
-                "difficulty": 1,
-                "points": 1,
-                "chapter": "Thème 1 — Le millefeuille territorial",
-                "type": "flashcard",
-                "front": "Pourquoi supprimer un niveau ne suffit-il pas à simplifier ?",
-                "back": "Il faut transférer ses compétences, ses agents, ses bâtiments, ses dettes éventuelles et ses financements."
-              }
-            }
-          ]
-        },
-        {
-          "id": "ch2",
-          "title": "Thème 2 — Les cycles budgétaires",
-          "kind": "lesson",
-          "durationMin": 20,
-          "timedExam": false,
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Le **cycle budgétaire** est l’ensemble des étapes qui permettent à une collectivité de prévoir ses recettes et dépenses, de faire voter son budget, de l’exécuter puis de rendre compte de son utilisation."
-            },
-            {
-              "type": "flow",
-              "title": "Les étapes",
-              "steps": [
-                {
-                  "label": "Préparation",
-                  "text": "Besoins (salaires, bâtiments, énergie, subventions, investissements) et recettes (impôts locaux, dotations, tarifs, subventions, emprunts) ; priorités des élus"
-                },
-                {
-                  "label": "ROB / DOB",
-                  "text": "Rapport puis débat d’orientations budgétaires, avant le vote (collectivités concernées)"
-                },
-                {
-                  "label": "Budget primitif",
-                  "text": "Voté par l’assemblée délibérante ; sections de fonctionnement et d’investissement"
-                },
-                {
-                  "label": "Exécution",
-                  "text": "Ordonnateur et comptable public"
-                },
-                {
-                  "label": "Décision modificative",
-                  "text": "Ajustement des crédits en cours d’année"
-                },
-                {
-                  "label": "Clôture",
-                  "text": "Compte administratif (ou compte financier unique) et compte de gestion"
-                }
-              ]
-            },
-            {
-              "type": "definition",
-              "term": "Budget primitif (BP)",
-              "text": "Document voté par l’assemblée délibérante : il prévoit les recettes et autorise les dépenses pour l’année. En principe voté **avant le 15 avril**, ou **avant le 30 avril** l’année du renouvellement de l’assemblée, sous réserve des règles particulières."
-            },
-            {
-              "type": "table",
-              "caption": "L’exécution : qui fait quoi ? (séparation qui limite les erreurs et protège l’argent public)",
-              "headers": [
-                "Acteur",
-                "Rôle"
-              ],
-              "rows": [
-                [
-                  "Ordonnateur (maire, président du conseil départemental ou régional)",
-                  "Décide et prescrit : engage la dépense, vérifie le service fait, liquide la somme due et mandate le paiement"
-                ],
-                [
-                  "Comptable public",
-                  "Contrôle les éléments relevant de ses fonctions, prend en charge le mandat et effectue le paiement"
-                ]
-              ]
-            },
-            {
-              "type": "paragraph",
-              "text": "**Clôture** : l’ordonnateur rend compte des opérations exécutées dans le **compte administratif** (ou le cadre du **compte financier unique** selon le déploiement) ; le comptable établit le **compte de gestion**. Les comptes permettent de comparer prévisions et réalisations."
-            },
-            {
-              "type": "example",
-              "title": "Exemple concret",
-              "text": "Une commune vote 200 000 € pour rénover une école. Le maire lance la procédure et engage la dépense. Après les travaux et vérification du service fait, la dépense est liquidée puis mandatée. Le comptable public vérifie les pièces et paie l’entreprise. En fin d’année, les comptes retracent le montant réellement dépensé."
-            },
-            {
-              "type": "callout",
-              "variant": "exam",
-              "title": "À retenir",
-              "text": "ROB/DOB = débat avant le vote. BP = prévision et autorisation. Décision modificative = adaptation. Ordonnateur = décide et ordonne. Comptable public = contrôle et paie/encaisse. Compte de fin d’exercice = retrace les opérations réalisées."
-            },
-            {
-              "type": "heading",
-              "text": "Testez-vous"
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gp-q21",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 2 — Les cycles budgétaires",
-                "type": "mcq",
-                "question": "En principe, le budget primitif doit être voté avant :",
-                "options": [
-                  "Le 31 décembre",
-                  "Le 15 avril (30 avril l’année du renouvellement de l’assemblée)",
-                  "Le premier mardi d’octobre",
-                  "Le 30 juin"
-                ],
-                "correct": [
-                  1
-                ],
-                "multiple": false,
-                "explanation": "Sous réserve des règles particulières."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gp-q22",
-                "notions": [],
-                "difficulty": 1,
-                "points": 1,
-                "chapter": "Thème 2 — Les cycles budgétaires",
-                "type": "mcq",
-                "question": "Qui effectue le paiement ?",
-                "options": [
-                  "L’ordonnateur",
-                  "Le comptable public",
-                  "Le préfet",
-                  "L’assemblée délibérante"
-                ],
-                "correct": [
-                  1
-                ],
-                "multiple": false,
-                "explanation": "L’ordonnateur émet le mandat qui prescrit le paiement ; le comptable paie après ses contrôles."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gp-q23",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 2 — Les cycles budgétaires",
-                "type": "mcq",
-                "question": "Le compte de gestion est établi par :",
-                "options": [
-                  "L’ordonnateur",
-                  "Le comptable",
-                  "Le DOB",
-                  "La chambre régionale des comptes"
-                ],
-                "correct": [
-                  1
-                ],
-                "multiple": false,
-                "explanation": "L’ordonnateur établit le compte administratif ; le comptable, le compte de gestion."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gp-o2",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 2 — Les cycles budgétaires",
-                "type": "order",
-                "instructions": "Remettez dans l’ordre les opérations de dépense de l’ordonnateur puis du comptable.",
-                "items": [
-                  "Engager la dépense",
-                  "Vérifier le service fait",
-                  "Liquider la somme due",
-                  "Mandater le paiement",
-                  "Paiement par le comptable public"
-                ],
-                "explanation": "Engagement → service fait → liquidation → mandatement → paiement."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gp-f2",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 2 — Les cycles budgétaires",
-                "type": "fill",
-                "instructions": "Complétez",
-                "text": "Le [[DOB]] permet aux élus de discuter des orientations avant le vote. Le budget [[primitif]] prévoit les recettes et autorise les dépenses. Une décision [[modificative]] ajuste les crédits en cours d’année.",
-                "explanation": "Le vocabulaire du cycle."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gp-c2",
-                "notions": [],
-                "difficulty": 1,
-                "points": 1,
-                "chapter": "Thème 2 — Les cycles budgétaires",
-                "type": "flashcard",
-                "front": "Pourquoi séparer ordonnateur et comptable ?",
-                "back": "Cette séparation limite les erreurs et protège l’argent public."
-              }
-            }
-          ]
-        },
-        {
-          "id": "ch3",
-          "title": "Thème 3 — Les ratios financiers",
-          "kind": "lesson",
-          "durationMin": 22,
-          "timedExam": false,
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Un **ratio financier** est un calcul qui résume une information financière. Il aide élus et services à savoir si une collectivité peut financer ses dépenses courantes, investir et rembourser sa dette."
-            },
-            {
-              "type": "paragraph",
-              "text": "**Fonctionnement** : recettes régulières (fiscalité, dotations, tarifs, loyers, produits courants) et dépenses du quotidien (personnel, énergie, entretien, achats, subventions). **Investissement** : opérations durables (école, route, équipement important)."
-            },
-            {
-              "type": "formula",
-              "expr": "Épargne brute = recettes réelles de fonctionnement − dépenses réelles de fonctionnement",
-              "explanation": "Ce qu’il reste de la section de fonctionnement avant remboursement du capital de la dette. Ex. : 10 M€ − 8,5 M€ = 1,5 M€."
-            },
-            {
-              "type": "formula",
-              "expr": "Épargne nette = épargne brute − remboursement annuel du capital de la dette",
-              "explanation": "Autofinancement restant après remboursement du capital. Ex. : 1,5 M€ − 0,6 M€ = 0,9 M€."
-            },
-            {
-              "type": "formula",
-              "expr": "Capacité de désendettement = encours de dette ÷ épargne brute",
-              "explanation": "Ex. : 12 M€ ÷ 1,5 M€ = 8 ans. Indicateur théorique : ce n’est pas une prévision réelle, la collectivité doit aussi financer ses services et ses investissements."
-            },
-            {
-              "type": "paragraph",
-              "text": "**Autres indicateurs** : dépenses de personnel, charges d’intérêts, dette par habitant, poids des recettes fiscales, niveau des dotations, dépenses d’équipement. Aucun ratio ne suffit seul : comparer plusieurs années et des collectivités de taille et de compétences proches."
-            },
-            {
-              "type": "callout",
-              "variant": "warning",
-              "title": "Interpréter",
-              "text": "Une épargne brute élevée donne de la marge de manœuvre, mais il faut vérifier si elle est durable. Une capacité de désendettement qui augmente peut signaler une dette plus lourde ou une baisse de l’épargne. Un ratio n’est pas automatiquement bon ou mauvais sans contexte. Toujours préciser les unités."
-            },
-            {
-              "type": "example",
-              "title": "Petit exercice corrigé",
-              "text": "Une commune a 8 M€ de recettes de fonctionnement, 7 M€ de dépenses et 5 M€ de dette. Épargne brute = 8 − 7 = **1 M€**. Capacité de désendettement = 5 ÷ 1 = **5 ans** : indicateur théorique, pas une promesse de remboursement en cinq ans."
-            },
-            {
-              "type": "example",
-              "title": "Exemple de réponse courte — l’épargne brute",
-              "text": "L’épargne brute correspond à la différence entre les recettes réelles et les dépenses réelles de fonctionnement d’une collectivité. Elle mesure la ressource dégagée par son activité courante et peut contribuer au financement des investissements et au remboursement du capital de la dette. Par exemple, une commune qui perçoit 10 millions d’euros de recettes et dépense 8,5 millions dispose d’une épargne brute de 1,5 million. Cet indicateur permet d’apprécier sa marge de manœuvre ; il doit toutefois être analysé dans le temps et comparé à des collectivités similaires."
-            },
-            {
-              "type": "heading",
-              "text": "Testez-vous"
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gp-n1",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 3 — Les ratios financiers",
-                "type": "numeric",
-                "question": "Recettes réelles de fonctionnement : 12 M€ ; dépenses réelles de fonctionnement : 10 M€. Épargne brute (en M€) ?",
-                "answer": 2,
-                "tolerance": 0,
-                "unit": "M€",
-                "explanation": "12 − 10 = 2 M€."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gp-n2",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 3 — Les ratios financiers",
-                "type": "numeric",
-                "question": "Épargne brute : 2 M€ ; remboursement du capital : 0,8 M€. Épargne nette (en M€) ?",
-                "answer": 1.2,
-                "tolerance": 0.01,
-                "unit": "M€",
-                "explanation": "2 − 0,8 = 1,2 M€."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gp-n3",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 3 — Les ratios financiers",
-                "type": "numeric",
-                "question": "Encours de dette : 15 M€ ; épargne brute : 2 M€. Capacité de désendettement (en années) ?",
-                "answer": 7.5,
-                "tolerance": 0.01,
-                "unit": "ans",
-                "explanation": "15 ÷ 2 = 7,5 ans (indicateur théorique)."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gp-q31",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 3 — Les ratios financiers",
-                "type": "mcq",
-                "question": "La capacité de désendettement se calcule ainsi :",
-                "options": [
-                  "Épargne brute ÷ encours de dette",
-                  "Encours de dette ÷ épargne brute",
-                  "Recettes − dépenses de fonctionnement",
-                  "Épargne brute − remboursement du capital"
-                ],
-                "correct": [
-                  1
-                ],
-                "multiple": false,
-                "explanation": "Encours ÷ épargne brute, exprimé en années."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gp-tf3",
-                "notions": [],
-                "difficulty": 1,
-                "points": 1,
-                "chapter": "Thème 3 — Les ratios financiers",
-                "type": "truefalse",
-                "statement": "Une capacité de désendettement de 8 ans signifie que la dette sera remboursée dans 8 ans.",
-                "answer": false,
-                "explanation": "C’est un indicateur théorique : il faudrait consacrer toute l’épargne brute au remboursement."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gp-f3",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 3 — Les ratios financiers",
-                "type": "fill",
-                "instructions": "Complétez",
-                "text": "Épargne brute = recettes réelles de [[fonctionnement]] − dépenses réelles de fonctionnement. Épargne nette = épargne brute − remboursement du [[capital]]. Capacité de désendettement = encours de [[dette]] ÷ épargne [[brute]].",
-                "explanation": "Les trois formules à connaître par cœur."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gp-c3",
-                "notions": [],
-                "difficulty": 1,
-                "points": 1,
-                "chapter": "Thème 3 — Les ratios financiers",
-                "type": "flashcard",
-                "front": "Pourquoi un ratio seul ne suffit-il pas ?",
-                "back": "Il faut comparer plusieurs années et des collectivités de taille et de compétences proches ; un ratio n’est pas bon ou mauvais sans contexte."
-              }
-            }
-          ]
-        },
-        {
-          "id": "ch4",
-          "title": "Thème 4 — Le PPI : plan pluriannuel d’investissement",
-          "kind": "lesson",
-          "durationMin": 18,
-          "timedExam": false,
-          "blocks": [
-            {
-              "type": "definition",
-              "term": "PPI",
-              "text": "Outil qui permet à une collectivité de programmer ses grands projets sur plusieurs années, d’en prévoir le coût et d’anticiper leur financement."
-            },
-            {
-              "type": "paragraph",
-              "text": "**Pourquoi ?** Une école ou une médiathèque se prépare, se finance et se réalise sur plusieurs exercices. Le PPI donne une vision globale et aide à éviter de lancer trop de projets en même temps."
-            },
-            {
-              "type": "paragraph",
-              "text": "**Contenu, pour chaque opération** : nom, objectif, coût estimé, calendrier, dépenses prévues chaque année, subventions attendues, autofinancement, emprunt éventuel et **coûts futurs de fonctionnement** (personnel, énergie, entretien)."
-            },
-            {
-              "type": "paragraph",
-              "text": "**Choisir** : hiérarchiser selon la sécurité, l’état des bâtiments, la transition énergétique, les besoins de la population, les obligations réglementaires et la capacité financière. **Financer** : épargne, subventions de l’État ou d’autres collectivités, fonds européens, recettes propres, emprunts."
-            },
-            {
-              "type": "callout",
-              "variant": "warning",
-              "title": "Limites",
-              "text": "Les subventions espérées ne doivent pas être considérées comme certaines avant leur notification. Coûts en hausse, retards, subventions refusées, recettes en baisse : le PPI doit être **actualisé** régulièrement. Il ne remplace pas le **vote annuel des crédits** dans le budget."
-            },
-            {
-              "type": "table",
-              "caption": "Exemple : rénovation d’école de 3 M€ sur trois ans",
-              "headers": [
-                "Année",
-                "Dépenses",
-                "Financement global (3 M€)"
-              ],
-              "rows": [
-                [
-                  "Année 1",
-                  "0,5 M€ (études et début des travaux)",
-                  "1 M€ de subventions"
-                ],
-                [
-                  "Année 2",
-                  "1,5 M€",
-                  "1 M€ d’autofinancement"
-                ],
-                [
-                  "Année 3",
-                  "1 M€",
-                  "1 M€ d’emprunt"
-                ]
-              ]
-            },
-            {
-              "type": "callout",
-              "variant": "exam",
-              "title": "À retenir",
-              "text": "PPI = programmation des investissements sur plusieurs années : projets, coûts, calendrier, financements. Il doit être actualisé et ne vaut pas autorisation annuelle de dépense : les crédits doivent être votés dans les budgets."
-            },
-            {
-              "type": "heading",
-              "text": "Testez-vous"
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gp-q41",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 4 — Le PPI : plan pluriannuel d’investissement",
-                "type": "mcq",
-                "question": "Le PPI permet-il à lui seul de payer des travaux ?",
-                "options": [
-                  "Oui, dès son adoption",
-                  "Non : il faut des crédits ouverts et autorisés dans le budget de l’année",
-                  "Oui, si les subventions sont espérées",
-                  "Oui, avec l’accord du préfet"
-                ],
-                "correct": [
-                  1
-                ],
-                "multiple": false,
-                "explanation": "Le PPI est une programmation ; la dépense exige des crédits votés."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gp-q42",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 4 — Le PPI : plan pluriannuel d’investissement",
-                "type": "mcq",
-                "question": "Une subvention attendue mais non notifiée doit être :",
-                "options": [
-                  "Considérée comme certaine",
-                  "Considérée comme incertaine tant qu’elle n’est pas notifiée",
-                  "Inscrite comme emprunt",
-                  "Ignorée dans le PPI"
-                ],
-                "correct": [
-                  1
-                ],
-                "multiple": false,
-                "explanation": "Prudence : pas de certitude avant notification."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gp-q43",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 4 — Le PPI : plan pluriannuel d’investissement",
-                "type": "mcq",
-                "question": "Lequel de ces éléments doit figurer dans un PPI ?",
-                "options": [
-                  "Les coûts futurs de fonctionnement du projet",
-                  "Le résultat des élections",
-                  "Le compte de gestion",
-                  "Le budget de l’État"
-                ],
-                "correct": [
-                  0
-                ],
-                "multiple": false,
-                "explanation": "Personnel, énergie, entretien après la livraison."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gp-f4",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 4 — Le PPI : plan pluriannuel d’investissement",
-                "type": "fill",
-                "instructions": "Complétez",
-                "text": "Le PPI programme les investissements sur plusieurs [[années|annees|exercices]]. Il doit être [[actualisé|actualise]] régulièrement et ne remplace pas le vote [[annuel]] des crédits.",
-                "explanation": "Définition et limites du PPI."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gp-c4",
-                "notions": [],
-                "difficulty": 1,
-                "points": 1,
-                "chapter": "Thème 4 — Le PPI : plan pluriannuel d’investissement",
-                "type": "flashcard",
-                "front": "Que contient un PPI pour chaque opération ?",
-                "back": "Nom, objectif, coût estimé, calendrier, dépenses annuelles, subventions attendues, autofinancement, emprunt éventuel et coûts futurs de fonctionnement."
-              }
-            }
-          ]
-        },
-        {
-          "id": "redaction",
-          "title": "Entraînement : QRC",
-          "kind": "open",
-          "durationMin": 6,
-          "timedExam": false,
-          "blocks": [
-            {
-              "type": "list",
-              "ordered": true,
-              "items": [
-                "En quoi le millefeuille territorial peut-il compliquer l’action publique ?",
-                "Présentez les principales étapes du cycle budgétaire d’une collectivité.",
-                "Comment analyser les ratios financiers d’une collectivité ?",
-                "Quel est le rôle d’un plan pluriannuel d’investissement ?"
-              ]
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gp-r1",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Méthode de la QRC",
-                "type": "open",
-                "kind": "question",
-                "prompt": "Présentez les étapes du cycle budgétaire d’une collectivité territoriale (20 à 25 lignes).",
-                "modelAnswer": "Préparation des besoins et recettes ; ROB/DOB lorsque requis ; vote du budget primitif ; exécution par l’ordonnateur et le comptable ; ajustements éventuels (décision modificative) ; clôture et contrôle des comptes.",
-                "expectedMinutes": 15
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gp-r2",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Méthode de la QRC",
-                "type": "open",
-                "kind": "question",
-                "prompt": "Quels sont les principaux ratios permettant d’apprécier la santé financière d’une commune ?",
-                "modelAnswer": "Épargne brute (marge dégagée par le fonctionnement), épargne nette (autofinancement après remboursement du capital), capacité de désendettement (dette rapportée à l’épargne) ; analyser sur plusieurs années et comparer à des collectivités semblables.",
-                "expectedMinutes": 15
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gp-r3",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Méthode de la QRC",
-                "type": "open",
-                "kind": "question",
-                "prompt": "À quoi sert un PPI et quelles informations doit-il contenir ?",
-                "modelAnswer": "Définition ; contenu (projets, coûts, calendrier, financement) ; hiérarchiser et préserver la soutenabilité ; actualisation et vote annuel des crédits.",
-                "expectedMinutes": 15
-              }
-            }
-          ]
-        },
-        {
-          "id": "master",
-          "title": "Questions et calculs corrigés du master",
-          "kind": "exercises",
-          "durationMin": 10,
-          "timedExam": false,
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Corrigés issus du **master de préparation aux partiels** (version du 6 décembre 2026). Rédige d’abord ta réponse, puis compare au corrigé."
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gpm-n1",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Questions corrigées (master)",
-                "type": "numeric",
-                "question": "Recettes de fonctionnement 18 M€, dépenses de fonctionnement 15,3 M€. Épargne brute (M€) ?",
-                "answer": 2.7,
-                "tolerance": 0.01,
-                "unit": "M€",
-                "explanation": "18 − 15,3 = 2,7 M€."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gpm-n2",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Questions corrigées (master)",
-                "type": "numeric",
-                "question": "Même collectivité : taux d’épargne brute (en %) ?",
-                "answer": 15,
-                "tolerance": 0,
-                "unit": "%",
-                "explanation": "2,7 / 18 × 100 = 15 % des recettes de fonctionnement."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gpm-n3",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Questions corrigées (master)",
-                "type": "numeric",
-                "question": "Dette 32 M€, épargne brute 4 M€. Capacité de désendettement (années) ?",
-                "answer": 8,
-                "tolerance": 0,
-                "unit": "ans",
-                "explanation": "32 / 4 = 8 ans ; indicateur théorique supposant une épargne constante."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gpm-n4",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Questions corrigées (master)",
-                "type": "numeric",
-                "question": "Épargne brute 1,6 M€ ; remboursement du capital 0,7 M€. Épargne nette (M€) ?",
-                "answer": 0.9,
-                "tolerance": 0.01,
-                "unit": "M€",
-                "explanation": "1,6 − 0,7 = 0,9 M€."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gpm-n5",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Questions corrigées (master)",
-                "type": "numeric",
-                "question": "Dette 45 M€ ; épargne brute 5 M€. Capacité de désendettement (années) ?",
-                "answer": 9,
-                "tolerance": 0,
-                "unit": "ans",
-                "explanation": "45 / 5 = 9 ans ; compléter par l’évolution de l’épargne, les taux, les échéances et les investissements."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gpm-r1",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Questions corrigées (master)",
-                "type": "open",
-                "kind": "question",
-                "prompt": "Pourquoi le PPI est-il stratégique ?",
-                "modelAnswer": "Le PPI permet de programmer les équipements sur plusieurs années au lieu de décider projet par projet sans vision d’ensemble. Il recense les besoins, hiérarchise les priorités, fixe un calendrier et identifie les financements. Il relie les choix politiques à la capacité financière réelle. L’analyse doit intégrer le coût initial mais aussi les dépenses futures de fonctionnement, d’entretien et de renouvellement. Il facilite l’arbitrage et la recherche de subventions. Il doit rester actualisable car inflation, recettes, taux et subventions évoluent.",
-                "expectedMinutes": 10
-              }
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "p-gp-cours",
-      "week": 1,
-      "day": 5,
-      "order": 2,
-      "subject": "gestion-publique",
-      "title": "Gestion publique — le cours de l’enseignant (B. Charbonnier)",
-      "summary": "Millefeuille territorial, cycle budgétaire (DOB, vote, compte administratif, règle d’or, M57), les 11 ratios de l’article R.2313-1 du CGCT et la PPI, avec deux cas pratiques.",
-      "durationMin": 63,
-      "optional": true,
-      "goal": "partiel-gp",
-      "prerequisites": [],
-      "notions": [],
-      "exams": [
-        "partiels"
-      ],
-      "status": "verifie",
-      "version": 1,
-      "sources": [
-        {
-          "label": "Cours de gestion publique, B. Charbonnier — notes de cours fournies",
-          "kind": "manuel",
-          "verified": true
-        }
-      ],
-      "pages": [
-        {
           "id": "intro",
-          "title": "Le partiel et la méthode",
+          "title": "Le partiel et la méthode de la QRC",
           "kind": "intro",
           "durationMin": 5,
           "timedExam": false,
@@ -4910,7 +3921,7 @@
         },
         {
           "id": "ch1",
-          "title": "Le millefeuille territorial (cours)",
+          "title": "Thème 1 — Le millefeuille territorial",
           "kind": "lesson",
           "durationMin": 12,
           "timedExam": false,
@@ -5060,7 +4071,7 @@
         },
         {
           "id": "ch2",
-          "title": "Le cycle budgétaire (cours)",
+          "title": "Thème 2 — Les cycles budgétaires",
           "kind": "lesson",
           "durationMin": 14,
           "timedExam": false,
@@ -5178,7 +4189,7 @@
         },
         {
           "id": "ch3",
-          "title": "Les ratios de l’article R.2313-1 du CGCT (cours)",
+          "title": "Thème 3 — Les ratios financiers (article R.2313-1 du CGCT)",
           "kind": "lesson",
           "durationMin": 14,
           "timedExam": false,
@@ -5371,7 +4382,7 @@
         },
         {
           "id": "ch4",
-          "title": "La programmation pluriannuelle d’investissement (cours)",
+          "title": "Thème 4 — Le PPI : plan pluriannuel d’investissement",
           "kind": "lesson",
           "durationMin": 10,
           "timedExam": false,
@@ -5498,853 +4509,12 @@
               }
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "p-sfp-m1",
-      "week": 1,
-      "day": 5,
-      "order": 2,
-      "subject": "fonction-publique",
-      "title": "Partiel Statut de la fonction publique — 4 thèmes et 4 QRC types",
-      "summary": "Retraites, pénibilité et usure professionnelle ; fonction publique de carrière après la loi du 6 août 2019 ; rémunération des agents publics ; encadrement juridique et attractivité. Avec une QRC type corrigée par thème.",
-      "durationMin": 112,
-      "optional": true,
-      "goal": "partiel-sfp",
-      "prerequisites": [],
-      "notions": [],
-      "exams": [
-        "partiels",
-        "inet"
-      ],
-      "status": "verifie",
-      "version": 1,
-      "sources": [
-        {
-          "label": "Statut de la fonction publique — cours approfondi (pack partiels, décembre 2026) — cours fourni",
-          "kind": "manuel",
-          "verified": true
-        },
-        {
-          "label": "Code général de la fonction publique (Légifrance)",
-          "url": "https://www.legifrance.gouv.fr/",
-          "kind": "officiel",
-          "verified": false
-        },
-        {
-          "label": "Master de préparation aux partiels IPAG L3 SEM (6 décembre 2026) — document fourni",
-          "kind": "manuel",
-          "verified": true
-        }
-      ],
-      "pages": [
-        {
-          "id": "prep",
-          "title": "Préparer l’épreuve (vendredi 11 décembre, 14 h–16 h)",
-          "kind": "intro",
-          "durationMin": 8,
-          "timedExam": false,
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Cours construit à partir de la liste des thèmes et de l’annale de Mme Clouzot 2025-2026. Une référence juridique doit toujours être reliée à une idée : ne cite jamais une loi comme un simple décor."
-            },
-            {
-              "type": "callout",
-              "variant": "method",
-              "title": "Structure QRC",
-              "text": "Définition et contexte ; fondement juridique ; deux ou trois mesures ; effets pour les agents et l’administration ; limite ou débat ; conclusion. **Pour les retraites, ne jamais écrire « 64 ans pour tous »** sans préciser la génération et les règles applicables."
-            },
-            {
-              "type": "definition",
-              "term": "Trois versants",
-              "text": "Fonction publique de l’État (**FPE**), territoriale (**FPT**) et hospitalière (**FPH**). Le fonctionnaire titulaire est dans une **situation légale et réglementaire** : sa situation résulte de textes généraux et de statuts particuliers, non d’un contrat négocié. Les **contractuels** sont recrutés par contrat de droit public dans les cas prévus par les textes."
-            },
-            {
-              "type": "definition",
-              "term": "Code général de la fonction publique (CGFP)",
-              "text": "Entré en vigueur le **1er mars 2022** pour sa partie législative ; rassemble les principales dispositions applicables aux agents publics."
-            },
-            {
-              "type": "callout",
-              "variant": "info",
-              "title": "Distinction à maîtriser",
-              "text": "**Fonction publique de carrière** : l’agent est recruté dans un corps ou cadre d’emplois et progresse selon des règles statutaires. **Logique d’emploi** : l’organisation pourvoit un poste selon les besoins et compétences. Le système français combine statut de carrière et développement du recrutement contractuel."
-            },
-            {
-              "type": "heading",
-              "text": "Testez-vous"
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "sfpm-q01",
-                "notions": [],
-                "difficulty": 1,
-                "points": 1,
-                "chapter": "Cadre général et méthode",
-                "type": "mcq",
-                "question": "Le fonctionnaire titulaire est placé dans une situation :",
-                "options": [
-                  "Contractuelle",
-                  "Légale et réglementaire",
-                  "De droit privé",
-                  "Négociée individuellement"
-                ],
-                "correct": [
-                  1
-                ],
-                "multiple": false,
-                "explanation": "Sa situation résulte de textes généraux et de statuts particuliers."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "sfpm-q02",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Cadre général et méthode",
-                "type": "mcq",
-                "question": "La partie législative du CGFP est entrée en vigueur le :",
-                "options": [
-                  "1er janvier 2020",
-                  "6 août 2019",
-                  "1er mars 2022",
-                  "24 novembre 2021"
-                ],
-                "correct": [
-                  2
-                ],
-                "multiple": false,
-                "explanation": "L’ordonnance date du 24 novembre 2021 ; entrée en vigueur le 1er mars 2022."
-              }
-            }
-          ]
-        },
-        {
-          "id": "ch1",
-          "title": "Thème 1 — Retraites, pénibilité et usure professionnelle",
-          "kind": "lesson",
-          "durationMin": 22,
-          "timedExam": false,
-          "blocks": [
-            {
-              "type": "callout",
-              "variant": "info",
-              "title": "Idée directrice",
-              "text": "La réforme des retraites doit assurer la soutenabilité financière du système tout en tenant compte de l’inégalité des carrières, de l’exposition aux risques professionnels et de l’usure liée à certains métiers publics."
-            },
-            {
-              "type": "paragraph",
-              "text": "**Cadre général** : le système repose principalement sur la **répartition** : les cotisations des actifs et des employeurs financent les pensions des retraités. Les régimes des fonctionnaires ont des règles propres (État, territoriaux, hospitaliers, selon les catégories d’emplois). Distinguer **âge légal** de départ, **durée d’assurance** requise pour le taux plein et **âge d’annulation de la décote**."
-            },
-            {
-              "type": "definition",
-              "term": "Loi n° 2023-270 du 14 avril 2023",
-              "text": "Loi de financement rectificative de la sécurité sociale pour 2023 : relèvement progressif de l’âge légal de **62 à 64 ans** et accélération de la durée d’assurance requise pour le taux plein ; dispositions sur les carrières longues, la prévention de l’usure professionnelle, les petites pensions et certains régimes spéciaux. Les règles d’application dépendent de la génération et de la situation individuelle."
-            },
-            {
-              "type": "table",
-              "caption": "Pénibilité et usure : ne pas confondre",
-              "headers": [
-                "Notion",
-                "Définition"
-              ],
-              "rows": [
-                [
-                  "Pénibilité",
-                  "Exposition à des facteurs de risques professionnels susceptibles de laisser des traces durables, identifiables et irréversibles sur la santé"
-                ],
-                [
-                  "Usure professionnelle",
-                  "Processus cumulatif lié aux contraintes physiques, horaires ou psychosociales"
-                ]
-              ]
-            },
-            {
-              "type": "paragraph",
-              "text": "**Prévention** : évaluation des risques, **DUERP** (document unique d’évaluation des risques professionnels), aménagement des postes, formation, prévention des TMS, médecine de prévention, dialogue social. Les départs anticipés ou carrières longues ne remplacent pas la prévention au cours de la vie professionnelle."
-            },
-            {
-              "type": "paragraph",
-              "text": "**Enjeux** : relever l’âge peut contribuer à l’équilibre financier mais suppose que les seniors puissent rester en emploi ; or santé, conditions de travail, discriminations liées à l’âge et métiers physiquement exigeants rendent cette hypothèse inégale. Une politique de retraite doit être articulée à une politique d’emploi des seniors et de prévention."
-            },
-            {
-              "type": "example",
-              "title": "Exemple mobilisable",
-              "text": "Un agent hospitalier exerçant des fonctions de soins peut être exposé à des horaires atypiques, à la manutention de patients et à une charge émotionnelle élevée. Le seul report de l’âge de départ ne répond pas à ces contraintes : prévention des risques, équipements adaptés, effectifs suffisants, formation et accompagnement des parcours."
-            },
-            {
-              "type": "callout",
-              "variant": "tip",
-              "title": "Références à connaître",
-              "text": "Textes : loi n° 2023-270 du 14 avril 2023 ; Code de la sécurité sociale ; CGFP ; Code du travail, art. **L.4121-1** et **L.4121-3** (obligations générales de prévention, DUERP). Notions : répartition, âge légal, taux plein, durée d’assurance, carrière longue, pénibilité, usure, prévention primaire/secondaire/tertiaire."
-            },
-            {
-              "type": "example",
-              "title": "QRC type corrigée",
-              "text": "La réforme des retraites soulève un double enjeu de soutenabilité financière et de justice sociale. Le système français repose principalement sur la répartition : les cotisations des actifs financent les pensions versées aux retraités. La loi n° 2023-270 du 14 avril 2023 a notamment prévu le relèvement progressif de l’âge légal de départ et l’accélération de la durée d’assurance requise pour le taux plein. Toutefois, les effets de ces mesures diffèrent selon les générations, les carrières et les métiers. Dans la fonction publique, certains agents sont exposés à des contraintes physiques, horaires ou psychologiques susceptibles de provoquer une usure professionnelle. Il faut distinguer la pénibilité, liée à l’exposition à des facteurs de risques, de l’usure, qui résulte d’une accumulation au cours de la carrière. La réponse ne peut donc être uniquement financière : prévention des risques, adaptation des postes, formation, suivi médical et dialogue social. Les articles L.4121-1 et L.4121-3 du Code du travail posent des obligations générales de prévention applicables dans leur champ. Le maintien en emploi des seniors suppose également des conditions de travail adaptées. Ainsi, la soutenabilité du système de retraite doit être conciliée avec la protection de la santé et la reconnaissance des carrières particulièrement exigeantes."
-            },
-            {
-              "type": "heading",
-              "text": "Testez-vous"
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "sfpm-q11",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 1 — Retraites, pénibilité et usure professionnelle",
-                "type": "mcq",
-                "question": "La loi n° 2023-270 du 14 avril 2023 prévoit notamment :",
-                "options": [
-                  "Le passage immédiat à 64 ans pour tous",
-                  "Le relèvement progressif de l’âge légal de 62 à 64 ans et l’accélération de la durée d’assurance",
-                  "La suppression de la répartition",
-                  "La création du RIFSEEP"
-                ],
-                "correct": [
-                  1
-                ],
-                "multiple": false,
-                "explanation": "Ne jamais écrire « 64 ans pour tous » sans préciser la génération."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "sfpm-q12",
-                "notions": [],
-                "difficulty": 1,
-                "points": 1,
-                "chapter": "Thème 1 — Retraites, pénibilité et usure professionnelle",
-                "type": "mcq",
-                "question": "Le système de retraite français repose principalement sur :",
-                "options": [
-                  "La capitalisation",
-                  "La répartition",
-                  "L’épargne individuelle obligatoire",
-                  "Le budget de l’État seul"
-                ],
-                "correct": [
-                  1
-                ],
-                "multiple": false,
-                "explanation": "Les cotisations des actifs financent les pensions des retraités."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "sfpm-m1",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 1 — Retraites, pénibilité et usure professionnelle",
-                "type": "match",
-                "pairs": [
-                  {
-                    "left": "Pénibilité",
-                    "right": "Exposition à des facteurs de risques laissant des traces durables"
-                  },
-                  {
-                    "left": "Usure professionnelle",
-                    "right": "Processus cumulatif lié aux contraintes"
-                  },
-                  {
-                    "left": "DUERP",
-                    "right": "Document unique d’évaluation des risques"
-                  },
-                  {
-                    "left": "Répartition",
-                    "right": "Les actifs financent les pensions des retraités"
-                  }
-                ],
-                "explanation": "Les notions du thème 1."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "sfpm-f1",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 1 — Retraites, pénibilité et usure professionnelle",
-                "type": "fill",
-                "instructions": "Complétez",
-                "text": "Les obligations générales de prévention figurent aux articles [[L.4121-1|L4121-1|L. 4121-1]] et [[L.4121-3|L4121-3|L. 4121-3]] du Code du travail. Il faut distinguer l’âge [[légal|legal]], la durée d’[[assurance]] et l’âge d’annulation de la décote.",
-                "explanation": "Références et notions du thème 1."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "sfpm-c1",
-                "notions": [],
-                "difficulty": 1,
-                "points": 1,
-                "chapter": "Thème 1 — Retraites, pénibilité et usure professionnelle",
-                "type": "flashcard",
-                "front": "Pénibilité ou usure professionnelle ?",
-                "back": "Pénibilité : exposition à des facteurs de risques (traces durables, identifiables, irréversibles). Usure : accumulation au cours de la carrière."
-              }
-            }
-          ]
-        },
-        {
-          "id": "ch2",
-          "title": "Thème 2 — La fonction publique de carrière après la loi du 6 août 2019",
-          "kind": "lesson",
-          "durationMin": 22,
-          "timedExam": false,
-          "blocks": [
-            {
-              "type": "callout",
-              "variant": "info",
-              "title": "Idée directrice",
-              "text": "La loi du 6 août 2019 a assoupli plusieurs règles de gestion des ressources humaines publiques. Transforme-t-elle le modèle de carrière ou le fait-elle évoluer sans le supprimer ?"
-            },
-            {
-              "type": "paragraph",
-              "text": "**Le modèle de carrière** : le fonctionnaire est recruté dans un **corps** (FPE/FPH) ou **cadre d’emplois** (FPT), classé dans un **grade** et placé dans un **échelon** ; avancement d’échelon, de grade, mobilité, formation. Le **grade** distingue le fonctionnaire de l’**emploi** qu’il occupe."
-            },
-            {
-              "type": "definition",
-              "term": "Loi n° 2019-828 du 6 août 2019 (transformation de la fonction publique)",
-              "text": "Élargit le recours aux contractuels, réorganise les instances de dialogue social, développe l’accompagnement des restructurations, renforce égalité professionnelle et mobilité. Crée les **comités sociaux** dans les trois versants, qui remplacent les anciennes instances techniques et, selon les cas, les CHSCT."
-            },
-            {
-              "type": "table",
-              "caption": "Les comités sociaux",
-              "headers": [
-                "Versant",
-                "Instance"
-              ],
-              "rows": [
-                [
-                  "FPE",
-                  "Comité social d’administration"
-                ],
-                [
-                  "FPT",
-                  "Comité social territorial"
-                ],
-                [
-                  "FPH",
-                  "Comité social d’établissement"
-                ]
-              ]
-            },
-            {
-              "type": "paragraph",
-              "text": "**Le contrat** répond à des compétences spécifiques, des difficultés de recrutement ou des besoins temporaires et permanents prévus par la loi : souplesse, profils qui ne passent pas les concours. **Mais** risque de dualisation des équipes, de précarité et de moindre visibilité des parcours. Les questions individuelles de carrière ne sont plus examinées dans les mêmes conditions par les **CAP**."
-            },
-            {
-              "type": "definition",
-              "term": "Ordonnance n° 2021-1574 du 24 novembre 2021",
-              "text": "Crée la partie législative du CGFP, entrée en vigueur le 1er mars 2022 : codification pour rendre le droit plus lisible, sans faire disparaître les principes statutaires ni les statuts particuliers."
-            },
-            {
-              "type": "example",
-              "title": "Exemple mobilisable",
-              "text": "Une administration qui doit recruter un spécialiste en cybersécurité peut recourir à un contractuel lorsque les conditions légales sont réunies. Mais la fidélisation nécessite des perspectives, une rémunération adaptée et une intégration dans les collectifs de travail."
-            },
-            {
-              "type": "callout",
-              "variant": "warning",
-              "title": "Limites / discussion",
-              "text": "La loi de 2019 **n’a pas supprimé** le statut général ni le recrutement par concours. Elle a accru la place du contrat et transformé les outils de gestion. Enjeu : équilibre entre adaptation, égalité d’accès aux emplois publics, neutralité et continuité."
-            },
-            {
-              "type": "callout",
-              "variant": "tip",
-              "title": "Références à connaître",
-              "text": "Loi n° 83-634 du 13 juillet 1983 (droits et obligations, désormais codifiée) ; loi n° 2019-828 du 6 août 2019 ; ordonnance n° 2021-1574 du 24 novembre 2021 ; CGFP. Notions : corps, cadre d’emplois, grade, échelon, titularisation, contractuel, CAP, comité social, mobilité, déontologie."
-            },
-            {
-              "type": "example",
-              "title": "QRC type corrigée",
-              "text": "La fonction publique française repose historiquement sur un modèle de carrière : le fonctionnaire est recruté dans un corps ou cadre d’emplois, puis progresse dans un grade et un échelon selon des règles statutaires. Ce modèle garantit une certaine stabilité, protège l’agent contre les pressions politiques et assure la continuité du service public. La loi n° 2019-828 du 6 août 2019 a toutefois fait évoluer la gestion des ressources humaines : élargissement du recrutement de contractuels, dialogue social réorganisé autour des comités sociaux, accompagnement des mobilités et restructurations. Cette évolution répond à la nécessité de recruter des compétences nouvelles et de rendre les administrations plus réactives, sans faire disparaître le statut : concours, distinction du grade et de l’emploi, obligations déontologiques et garanties statutaires demeurent. L’ordonnance n° 2021-1574 du 24 novembre 2021, entrée en vigueur pour sa partie législative le 1er mars 2022, a codifié les principales règles dans le CGFP. La fonction publique combine donc logique de carrière et gestion plus souple des emplois ; l’enjeu est de moderniser sans fragiliser l’égalité, la neutralité et l’indépendance des agents."
-            },
-            {
-              "type": "heading",
-              "text": "Testez-vous"
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "sfpm-q21",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 2 — La fonction publique de carrière après la loi du 6 août 2019",
-                "type": "mcq",
-                "question": "La loi du 6 août 2019 a-t-elle supprimé le statut général ?",
-                "options": [
-                  "Oui",
-                  "Non : elle a accru la place du contrat et transformé les outils de gestion",
-                  "Oui, sauf dans la FPH",
-                  "Oui, au profit du Code du travail"
-                ],
-                "correct": [
-                  1
-                ],
-                "multiple": false,
-                "explanation": "Statut, concours et garanties demeurent."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "sfpm-q22",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 2 — La fonction publique de carrière après la loi du 6 août 2019",
-                "type": "mcq",
-                "question": "Dans la fonction publique territoriale, l’instance de dialogue social créée par la loi de 2019 est :",
-                "options": [
-                  "Le comité social d’administration",
-                  "Le comité social territorial",
-                  "Le comité social d’établissement",
-                  "Le CHSCT"
-                ],
-                "correct": [
-                  1
-                ],
-                "multiple": false,
-                "explanation": "CSA (FPE), CST (FPT), CSE (FPH)."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "sfpm-m2",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 2 — La fonction publique de carrière après la loi du 6 août 2019",
-                "type": "match",
-                "pairs": [
-                  {
-                    "left": "13 juillet 1983",
-                    "right": "Droits et obligations des fonctionnaires"
-                  },
-                  {
-                    "left": "6 août 2019",
-                    "right": "Transformation de la fonction publique"
-                  },
-                  {
-                    "left": "24 novembre 2021",
-                    "right": "Ordonnance créant la partie législative du CGFP"
-                  },
-                  {
-                    "left": "1er mars 2022",
-                    "right": "Entrée en vigueur du CGFP"
-                  }
-                ],
-                "explanation": "Les dates du statut."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "sfpm-f2",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 2 — La fonction publique de carrière après la loi du 6 août 2019",
-                "type": "fill",
-                "instructions": "Complétez",
-                "text": "Le fonctionnaire est recruté dans un [[corps]] (FPE/FPH) ou un cadre d’[[emplois]] (FPT), classé dans un [[grade]] et placé dans un [[échelon|echelon]].",
-                "explanation": "Le vocabulaire de la carrière."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "sfpm-c2",
-                "notions": [],
-                "difficulty": 1,
-                "points": 1,
-                "chapter": "Thème 2 — La fonction publique de carrière après la loi du 6 août 2019",
-                "type": "flashcard",
-                "front": "Risques du développement du contrat ?",
-                "back": "Dualisation des équipes entre titulaires et contractuels, précarité accrue et moindre visibilité des parcours."
-              }
-            }
-          ]
-        },
-        {
-          "id": "ch3",
-          "title": "Thème 3 — Les enjeux de la rémunération des agents publics",
-          "kind": "lesson",
-          "durationMin": 20,
-          "timedExam": false,
-          "blocks": [
-            {
-              "type": "callout",
-              "variant": "info",
-              "title": "Idée directrice",
-              "text": "La rémunération publique doit concilier attractivité, égalité de traitement, reconnaissance des qualifications et maîtrise des dépenses publiques. Elle ne se limite pas au traitement indiciaire."
-            },
-            {
-              "type": "paragraph",
-              "text": "**Traitement indiciaire** : dépend du grade, de l’échelon et de l’**indice majoré** ; le traitement brut mensuel est calculé à partir de l’indice majoré et de la **valeur du point d’indice**. Distinguer traitement indiciaire brut, rémunération brute totale et rémunération nette."
-            },
-            {
-              "type": "definition",
-              "term": "Article L.712-1 du CGFP",
-              "text": "Éléments de rémunération du fonctionnaire : **traitement**, **indemnité de résidence** (zone géographique d’affectation), **supplément familial de traitement** (situation familiale) et **primes et indemnités** instituées par un texte."
-            },
-            {
-              "type": "definition",
-              "term": "RIFSEEP",
-              "text": "Régime indemnitaire tenant compte des fonctions, des sujétions, de l’expertise et de l’engagement professionnel, institué dans la FPE par le **décret n° 2014-513 du 20 mai 2014**. Il comprend l’**IFSE** (fonctions, sujétions, expertise) et le **CIA** (complément indemnitaire annuel : engagement professionnel et manière de servir). Application selon les corps et textes de transposition, notamment en FPT."
-            },
-            {
-              "type": "paragraph",
-              "text": "**Attractivité et équité** : les grilles indiciaires garantissent des repères communs mais manquent parfois de réactivité face aux tensions de recrutement ; les primes permettent une différenciation mais peuvent produire des écarts entre administrations, métiers et territoires. **Maîtrise budgétaire** : la masse salariale est une dépense importante et durable."
-            },
-            {
-              "type": "example",
-              "title": "Exemple mobilisable",
-              "text": "Une collectivité qui peine à recruter des ingénieurs peut agir sur le régime indemnitaire dans le cadre juridique applicable, mais aussi sur la formation, les perspectives d’évolution, l’organisation du travail et les responsabilités confiées. Une prime ponctuelle ne compense pas nécessairement une faible attractivité globale."
-            },
-            {
-              "type": "callout",
-              "variant": "warning",
-              "title": "Limites / discussion",
-              "text": "Des primes aux critères opaques accroissent les écarts entre agents comparables ; une grille trop rigide freine le recrutement de compétences rares. La rémunération doit être transparente, soutenable et articulée à la qualité des conditions de travail."
-            },
-            {
-              "type": "example",
-              "title": "QRC type corrigée",
-              "text": "La rémunération des agents publics constitue un enjeu d’attractivité, d’équité et de soutenabilité budgétaire. Pour les fonctionnaires, le traitement indiciaire dépend du grade, de l’échelon et de l’indice majoré ; il constitue le socle de la rémunération et garantit des repères communs au sein des grilles statutaires. L’article L.712-1 du CGFP prévoit également l’indemnité de résidence, le supplément familial de traitement et les primes et indemnités instituées par les textes. Le RIFSEEP, créé par le décret n° 2014-513 du 20 mai 2014 pour la FPE, comprend l’IFSE, liée aux fonctions et sujétions, et le CIA, lié à l’engagement professionnel et à la manière de servir. Ces dispositifs reconnaissent responsabilités et contraintes, mais peuvent créer des différences entre administrations et métiers. La rémunération doit donc être attractive pour recruter et fidéliser, tout en respectant l’égalité de traitement et les capacités financières des employeurs publics, sans être isolée des autres facteurs d’attractivité : conditions de travail, mobilité, formation et perspectives de carrière."
-            },
-            {
-              "type": "heading",
-              "text": "Testez-vous"
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "sfpm-q31",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 3 — Les enjeux de la rémunération des agents publics",
-                "type": "mcq",
-                "question": "Le RIFSEEP a été institué par :",
-                "options": [
-                  "La loi du 6 août 2019",
-                  "Le décret n° 2014-513 du 20 mai 2014",
-                  "L’article L.712-1 du CGFP",
-                  "La loi du 13 juillet 1983"
-                ],
-                "correct": [
-                  1
-                ],
-                "multiple": false,
-                "explanation": "Décret du 20 mai 2014, pour la FPE."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "sfpm-q32",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 3 — Les enjeux de la rémunération des agents publics",
-                "type": "mcq",
-                "question": "Le CIA (complément indemnitaire annuel) est lié à :",
-                "options": [
-                  "La zone géographique",
-                  "La situation familiale",
-                  "L’engagement professionnel et la manière de servir",
-                  "L’indice majoré"
-                ],
-                "correct": [
-                  2
-                ],
-                "multiple": false,
-                "explanation": "L’IFSE est liée aux fonctions, sujétions et expertise."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "sfpm-m3",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 3 — Les enjeux de la rémunération des agents publics",
-                "type": "match",
-                "pairs": [
-                  {
-                    "left": "Indemnité de résidence",
-                    "right": "Zone géographique d’affectation"
-                  },
-                  {
-                    "left": "Supplément familial de traitement",
-                    "right": "Situation familiale"
-                  },
-                  {
-                    "left": "IFSE",
-                    "right": "Fonctions, sujétions, expertise"
-                  },
-                  {
-                    "left": "CIA",
-                    "right": "Engagement professionnel"
-                  }
-                ],
-                "explanation": "Les composantes de la rémunération."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "sfpm-f3",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 3 — Les enjeux de la rémunération des agents publics",
-                "type": "fill",
-                "instructions": "Complétez",
-                "text": "Le traitement indiciaire dépend du grade, de l’échelon et de l’indice [[majoré|majore]] ; il est calculé à partir de la valeur du [[point]] d’indice. Les éléments de rémunération sont énumérés à l’article [[L.712-1|L712-1|L. 712-1]] du CGFP.",
-                "explanation": "Traitement et article L.712-1."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "sfpm-c3",
-                "notions": [],
-                "difficulty": 1,
-                "points": 1,
-                "chapter": "Thème 3 — Les enjeux de la rémunération des agents publics",
-                "type": "flashcard",
-                "front": "Quels sont les quatre éléments de rémunération de l’article L.712-1 du CGFP ?",
-                "back": "Traitement, indemnité de résidence, supplément familial de traitement, primes et indemnités instituées par un texte."
-              }
-            }
-          ]
-        },
-        {
-          "id": "ch4",
-          "title": "Thème 4 — L’encadrement juridique nuit-il à l’attractivité ?",
-          "kind": "lesson",
-          "durationMin": 20,
-          "timedExam": false,
-          "blocks": [
-            {
-              "type": "callout",
-              "variant": "info",
-              "title": "Idée directrice",
-              "text": "Le statut est à la fois une garantie et une contrainte organisationnelle : il protège l’indépendance et l’égalité, mais la complexité des règles et la rigidité perçue des carrières peuvent rendre certains recrutements moins compétitifs."
-            },
-            {
-              "type": "table",
-              "caption": "Le statut : garanties et rigidités",
-              "headers": [
-                "Garanties (attractivité)",
-                "Rigidités (difficultés)"
-              ],
-              "rows": [
-                [
-                  "Protection contre l’arbitraire et les pressions",
-                  "Procédures de concours parfois longues"
-                ],
-                [
-                  "Égalité d’accès aux emplois publics (art. 6 DDHC)",
-                  "Grilles indiciaires moins réactives que certains marchés privés"
-                ],
-                [
-                  "Continuité du service ; neutralité, impartialité, probité, laïcité",
-                  "Mobilités parfois complexes"
-                ],
-                [
-                  "Sécurité de l’emploi et perspectives de carrière",
-                  "Écarts de rémunération avec le privé dans les métiers en tension"
-                ]
-              ]
-            },
-            {
-              "type": "paragraph",
-              "text": "**Réponses des réformes** : la loi du 6 août 2019 élargit le recours aux contractuels et facilite certaines mobilités ; le CGFP (2022) rend le droit plus accessible ; formation, reconversion, détachement et mobilité adaptent les parcours."
-            },
-            {
-              "type": "paragraph",
-              "text": "**Une question d’équilibre** : une dérégulation excessive affaiblirait impartialité, neutralité et protection contre les pressions ; une rigidité excessive empêche de recruter vite des compétences rares. L’attractivité dépend aussi du management, du sens des missions, de la qualité de vie au travail, de la reconnaissance et des perspectives."
-            },
-            {
-              "type": "example",
-              "title": "Exemple mobilisable",
-              "text": "Un service informatique public doit recruter rapidement un expert en cybersécurité. Le statut offre des garanties et une carrière, mais la rémunération et la lenteur des recrutements rendent le poste moins compétitif. L’ouverture encadrée au contrat peut répondre au besoin, à condition de préserver la déontologie et la fidélisation."
-            },
-            {
-              "type": "callout",
-              "variant": "warning",
-              "title": "Limites / discussion",
-              "text": "Il serait erroné d’affirmer que le statut est uniquement un frein : il protège l’intérêt général et l’indépendance des agents. L’attractivité est multifactorielle ; les réformes doivent être évaluées sur leurs résultats."
-            },
-            {
-              "type": "example",
-              "title": "QRC type corrigée",
-              "text": "L’encadrement juridique de la fonction publique peut être perçu comme une contrainte, mais il constitue également une garantie essentielle de l’intérêt général. Le statut organise l’accès aux emplois publics, la carrière et les obligations des agents ; il protège l’égalité, la neutralité, l’impartialité et la continuité du service public. Toutefois, la complexité des règles, la rigidité de certaines grilles et les délais de recrutement peuvent limiter la réactivité des employeurs, notamment dans les métiers en tension. La loi n° 2019-828 du 6 août 2019 a cherché à moderniser la gestion des ressources humaines en élargissant le recours aux contractuels et en facilitant certaines mobilités ; l’ordonnance n° 2021-1574 du 24 novembre 2021 a codifié les principales dispositions dans le CGFP, entré en vigueur pour sa partie législative le 1er mars 2022. Ces évolutions visent à rendre le droit plus lisible et les recrutements plus souples. Cependant, une dérégulation excessive pourrait fragiliser les garanties statutaires et l’indépendance des agents. L’attractivité dépend donc d’un équilibre entre souplesse de gestion, sécurité juridique, rémunération, conditions de travail et perspectives de carrière."
-            },
-            {
-              "type": "heading",
-              "text": "Testez-vous"
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "sfpm-q41",
-                "notions": [],
-                "difficulty": 1,
-                "points": 1,
-                "chapter": "Thème 4 — L’encadrement juridique nuit-il à l’attractivité ?",
-                "type": "mcq",
-                "question": "Le principe d’égal accès aux emplois publics repose sur :",
-                "options": [
-                  "L’article 6 de la DDHC",
-                  "L’article 34 de la Constitution",
-                  "L’article L.712-1 du CGFP",
-                  "La loi Sapin II"
-                ],
-                "correct": [
-                  0
-                ],
-                "multiple": false,
-                "explanation": "Art. 6 DDHC."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "sfpm-tf4",
-                "notions": [],
-                "difficulty": 1,
-                "points": 1,
-                "chapter": "Thème 4 — L’encadrement juridique nuit-il à l’attractivité ?",
-                "type": "truefalse",
-                "statement": "Selon le cours, le statut est uniquement un frein à l’attractivité.",
-                "answer": false,
-                "explanation": "Il protège aussi l’intérêt général et l’indépendance des agents ; l’attractivité est multifactorielle."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "sfpm-f4",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 4 — L’encadrement juridique nuit-il à l’attractivité ?",
-                "type": "fill",
-                "instructions": "Complétez",
-                "text": "L’attractivité est [[multifactorielle]] : rémunération, management, conditions de travail, sens des missions, mobilité et [[formation]]. Une dérégulation excessive fragiliserait l’[[indépendance|independance]] des agents.",
-                "explanation": "L’équilibre du thème 4."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "sfpm-c4",
-                "notions": [],
-                "difficulty": 1,
-                "points": 1,
-                "chapter": "Thème 4 — L’encadrement juridique nuit-il à l’attractivité ?",
-                "type": "flashcard",
-                "front": "Deux risques opposés à éviter sur l’encadrement juridique ?",
-                "back": "Une dérégulation excessive (perte d’impartialité, de neutralité, de protection) et une rigidité excessive (impossibilité de recruter vite des compétences rares)."
-              }
-            }
-          ]
-        },
-        {
-          "id": "redaction",
-          "title": "Entraînement : les QRC types",
-          "kind": "open",
-          "durationMin": 8,
-          "timedExam": false,
-          "blocks": [
-            {
-              "type": "callout",
-              "variant": "warning",
-              "text": "Les règles de retraite évoluent et varient selon la génération, le régime et la carrière : dater explicitement les mesures et vérifier leur entrée en vigueur."
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "sfpm-r1",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Cadre général et méthode",
-                "type": "open",
-                "kind": "question",
-                "prompt": "Quels sont les principaux apports de la loi de transformation de la fonction publique du 6 août 2019 ?",
-                "expectedMinutes": 15
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "sfpm-r2",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Cadre général et méthode",
-                "type": "open",
-                "kind": "question",
-                "prompt": "Quels objectifs et quelles mesures caractérisent la réforme des retraites de 2023 ?",
-                "expectedMinutes": 15
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "sfpm-r3",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Cadre général et méthode",
-                "type": "open",
-                "kind": "question",
-                "prompt": "Comment est composée la rémunération d’un fonctionnaire ?",
-                "expectedMinutes": 15
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "sfpm-r4",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Cadre général et méthode",
-                "type": "open",
-                "kind": "question",
-                "prompt": "L’encadrement juridique actuellement applicable à la fonction publique nuit-il à son attractivité ?",
-                "expectedMinutes": 15
-              }
-            }
-          ]
         },
         {
           "id": "master",
-          "title": "Questions corrigées du master",
-          "kind": "open",
-          "durationMin": 12,
+          "title": "Questions et calculs corrigés du master",
+          "kind": "exercises",
+          "durationMin": 10,
           "timedExam": false,
           "blocks": [
             {
@@ -6354,120 +4524,96 @@
             {
               "type": "exercise",
               "exercise": {
-                "id": "sfpx-r1",
+                "id": "gpm-n1",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "numeric",
+                "question": "Recettes de fonctionnement 18 M€, dépenses de fonctionnement 15,3 M€. Épargne brute (M€) ?",
+                "answer": 2.7,
+                "tolerance": 0.01,
+                "unit": "M€",
+                "explanation": "18 − 15,3 = 2,7 M€."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gpm-n2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "numeric",
+                "question": "Même collectivité : taux d’épargne brute (en %) ?",
+                "answer": 15,
+                "tolerance": 0,
+                "unit": "%",
+                "explanation": "2,7 / 18 × 100 = 15 % des recettes de fonctionnement."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gpm-n3",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "numeric",
+                "question": "Dette 32 M€, épargne brute 4 M€. Capacité de désendettement (années) ?",
+                "answer": 8,
+                "tolerance": 0,
+                "unit": "ans",
+                "explanation": "32 / 4 = 8 ans ; indicateur théorique supposant une épargne constante."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gpm-n4",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "numeric",
+                "question": "Épargne brute 1,6 M€ ; remboursement du capital 0,7 M€. Épargne nette (M€) ?",
+                "answer": 0.9,
+                "tolerance": 0.01,
+                "unit": "M€",
+                "explanation": "1,6 − 0,7 = 0,9 M€."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gpm-n5",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "numeric",
+                "question": "Dette 45 M€ ; épargne brute 5 M€. Capacité de désendettement (années) ?",
+                "answer": 9,
+                "tolerance": 0,
+                "unit": "ans",
+                "explanation": "45 / 5 = 9 ans ; compléter par l’évolution de l’épargne, les taux, les échéances et les investissements."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gpm-r1",
                 "notions": [],
                 "difficulty": 2,
                 "points": 1,
                 "chapter": "Questions corrigées (master)",
                 "type": "open",
                 "kind": "question",
-                "prompt": "Quels sont les principaux apports de la loi du 6 août 2019 ?",
-                "modelAnswer": "La loi n° 2019-828 du 6 août 2019 modernise la gestion des ressources humaines publiques. Elle élargit les possibilités de recrutement de contractuels sans supprimer le principe du recrutement statutaire. Elle réforme le dialogue social en regroupant plusieurs instances au sein de comités sociaux. Elle facilite certaines mobilités et prévoit des dispositifs d’accompagnement des restructurations. Elle renforce aussi les politiques d’égalité professionnelle et les règles de déontologie. Ces évolutions peuvent favoriser l’adaptation des services et le recrutement de compétences spécifiques. Elles soulèvent toutefois la question de l’équilibre entre souplesse managériale et garanties du statut, notamment stabilité, indépendance et égalité de traitement.",
+                "prompt": "Pourquoi le PPI est-il stratégique ?",
+                "modelAnswer": "Le PPI permet de programmer les équipements sur plusieurs années au lieu de décider projet par projet sans vision d’ensemble. Il recense les besoins, hiérarchise les priorités, fixe un calendrier et identifie les financements. Il relie les choix politiques à la capacité financière réelle. L’analyse doit intégrer le coût initial mais aussi les dépenses futures de fonctionnement, d’entretien et de renouvellement. Il facilite l’arbitrage et la recherche de subventions. Il doit rester actualisable car inflation, recettes, taux et subventions évoluent.",
                 "expectedMinutes": 10
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "sfpx-r2",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Questions corrigées (master)",
-                "type": "open",
-                "kind": "question",
-                "prompt": "Quels sont les objectifs et les limites de la réforme des retraites ?",
-                "modelAnswer": "La réforme vise à assurer la pérennité financière du système par répartition dans un contexte de vieillissement démographique. La loi du 14 avril 2023 a initialement prévu un relèvement progressif de l’âge légal et une accélération de la durée d’assurance nécessaire au taux plein. Elle comporte aussi des dispositifs concernant les carrières longues, la pénibilité et les petites pensions. L’âge légal ne doit pas être confondu avec la durée d’assurance ni avec le taux plein. Les règles ont évolué en 2026 et doivent être vérifiées selon la génération. La réforme soulève des enjeux de justice sociale, car tous les métiers n’exposent pas les agents aux mêmes contraintes. La soutenabilité financière doit être conciliée avec la prévention de l’usure professionnelle et la prise en compte des carrières longues ou pénibles.",
-                "expectedMinutes": 10
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "sfpx-r3",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Questions corrigées (master)",
-                "type": "open",
-                "kind": "question",
-                "prompt": "Comment est composée la rémunération d’un fonctionnaire ?",
-                "modelAnswer": "L’article L.712-1 du CGFP prévoit qu’après service fait, la rémunération comprend le traitement, l’indemnité de résidence, le supplément familial de traitement et les primes et indemnités instituées par un texte. Le traitement indiciaire dépend du grade et de l’échelon, auxquels correspond un indice majoré utilisé pour le calcul. L’indemnité de résidence tient compte de la zone géographique, tandis que le SFT dépend de la situation familiale. Des primes peuvent compléter la rémunération, notamment dans le cadre du RIFSEEP lorsqu’il est applicable. Les contractuels relèvent d’un régime distinct : l’article L.713-1 prévoit une rémunération fixée selon les fonctions, la qualification et l’expérience. La rémunération est un enjeu d’attractivité et de reconnaissance, mais aussi de maîtrise de la masse salariale.",
-                "expectedMinutes": 10
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "sfpx-m1",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Questions corrigées (master)",
-                "type": "match",
-                "pairs": [
-                  {
-                    "left": "CGFP L.712-1",
-                    "right": "Rémunération des fonctionnaires"
-                  },
-                  {
-                    "left": "CGFP L.713-1",
-                    "right": "Rémunération des contractuels"
-                  },
-                  {
-                    "left": "Loi n° 2019-828",
-                    "right": "Transformation de la fonction publique"
-                  },
-                  {
-                    "left": "Loi du 14 avril 2023",
-                    "right": "Réforme des retraites"
-                  }
-                ],
-                "explanation": "Les références."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "sfpx-r4",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Questions corrigées (master)",
-                "type": "open",
-                "kind": "question",
-                "prompt": "Le recours aux contractuels a-t-il supprimé le modèle de carrière ?",
-                "modelAnswer": "Non. La loi de 2019 a élargi les possibilités de recrutement de contractuels, mais les fonctionnaires titulaires restent recrutés et gérés dans un cadre statutaire. Le système combine modèle de carrière et logique d’emploi.",
-                "expectedMinutes": 6
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "sfpx-r5",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Questions corrigées (master)",
-                "type": "open",
-                "kind": "question",
-                "prompt": "Différence entre grade et emploi ?",
-                "modelAnswer": "Le grade est un élément du statut du fonctionnaire et lui donne vocation à occuper certains emplois. L’emploi est le poste effectivement occupé. Le grade est conservé dans les conditions statutaires, alors que l’emploi peut évoluer selon les besoins du service.",
-                "expectedMinutes": 6
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "sfpx-tf1",
-                "notions": [],
-                "difficulty": 1,
-                "points": 1,
-                "chapter": "Questions corrigées (master)",
-                "type": "truefalse",
-                "statement": "Le taux plein signifie nécessairement la pension maximale.",
-                "answer": false,
-                "explanation": "Il signifie l’absence de décote selon les conditions légales."
               }
             }
           ]
@@ -6475,14 +4621,14 @@
       ]
     },
     {
-      "id": "p-sfp-cours",
+      "id": "p-sfp-m1",
       "week": 1,
       "day": 5,
-      "order": 3,
+      "order": 2,
       "subject": "fonction-publique",
-      "title": "Statut de la fonction publique — le cours de l’enseignant",
+      "title": "Partiel Statut de la fonction publique — le cours de l’enseignant",
       "summary": "Rappel du statut, revue d’actualité 2025-2026, loi de transformation du 6 août 2019, réforme des retraites de 2023 et rémunération (traitement, accessoires, RIFSEEP), d’après les notes du cours.",
-      "durationMin": 80,
+      "durationMin": 92,
       "optional": true,
       "goal": "partiel-sfp",
       "prerequisites": [],
@@ -6496,6 +4642,11 @@
       "sources": [
         {
           "label": "Cours de droit de la fonction publique — notes de cours fournies (2026-2027)",
+          "kind": "manuel",
+          "verified": true
+        },
+        {
+          "label": "Master de préparation aux partiels IPAG L3 SEM (6 décembre 2026) — document fourni",
           "kind": "manuel",
           "verified": true
         }
@@ -6793,7 +4944,7 @@
         },
         {
           "id": "ch2",
-          "title": "La loi de transformation du 6 août 2019 (cours)",
+          "title": "Thème 2 — La fonction publique de carrière après la loi du 6 août 2019",
           "kind": "lesson",
           "durationMin": 20,
           "timedExam": false,
@@ -6990,7 +5141,7 @@
         },
         {
           "id": "ch1",
-          "title": "La réforme des retraites de 2023 dans la fonction publique (cours)",
+          "title": "Thème 1 — Retraites, pénibilité et usure professionnelle",
           "kind": "lesson",
           "durationMin": 18,
           "timedExam": false,
@@ -7118,7 +5269,7 @@
         },
         {
           "id": "ch3",
-          "title": "La rémunération des agents publics (cours)",
+          "title": "Thème 3 — Les enjeux de la rémunération des agents publics",
           "kind": "lesson",
           "durationMin": 18,
           "timedExam": false,
@@ -7299,6 +5450,138 @@
                 "type": "flashcard",
                 "front": "Pourquoi parle-t-on de « traitement » et pas de « salaire » ?",
                 "back": "Le traitement n’est pas la contrepartie d’un travail : il garantit un train de vie conforme à la position sociale ; il est fixé par les textes, sans droit acquis à son montant."
+              }
+            }
+          ]
+        },
+        {
+          "id": "master",
+          "title": "Questions corrigées du master",
+          "kind": "open",
+          "durationMin": 12,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Corrigés issus du **master de préparation aux partiels** (version du 6 décembre 2026). Rédige d’abord ta réponse, puis compare au corrigé."
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "sfpx-r1",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Quels sont les principaux apports de la loi du 6 août 2019 ?",
+                "modelAnswer": "La loi n° 2019-828 du 6 août 2019 modernise la gestion des ressources humaines publiques. Elle élargit les possibilités de recrutement de contractuels sans supprimer le principe du recrutement statutaire. Elle réforme le dialogue social en regroupant plusieurs instances au sein de comités sociaux. Elle facilite certaines mobilités et prévoit des dispositifs d’accompagnement des restructurations. Elle renforce aussi les politiques d’égalité professionnelle et les règles de déontologie. Ces évolutions peuvent favoriser l’adaptation des services et le recrutement de compétences spécifiques. Elles soulèvent toutefois la question de l’équilibre entre souplesse managériale et garanties du statut, notamment stabilité, indépendance et égalité de traitement.",
+                "expectedMinutes": 10
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "sfpx-r2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Quels sont les objectifs et les limites de la réforme des retraites ?",
+                "modelAnswer": "La réforme vise à assurer la pérennité financière du système par répartition dans un contexte de vieillissement démographique. La loi du 14 avril 2023 a initialement prévu un relèvement progressif de l’âge légal et une accélération de la durée d’assurance nécessaire au taux plein. Elle comporte aussi des dispositifs concernant les carrières longues, la pénibilité et les petites pensions. L’âge légal ne doit pas être confondu avec la durée d’assurance ni avec le taux plein. Les règles ont évolué en 2026 et doivent être vérifiées selon la génération. La réforme soulève des enjeux de justice sociale, car tous les métiers n’exposent pas les agents aux mêmes contraintes. La soutenabilité financière doit être conciliée avec la prévention de l’usure professionnelle et la prise en compte des carrières longues ou pénibles.",
+                "expectedMinutes": 10
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "sfpx-r3",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Comment est composée la rémunération d’un fonctionnaire ?",
+                "modelAnswer": "L’article L.712-1 du CGFP prévoit qu’après service fait, la rémunération comprend le traitement, l’indemnité de résidence, le supplément familial de traitement et les primes et indemnités instituées par un texte. Le traitement indiciaire dépend du grade et de l’échelon, auxquels correspond un indice majoré utilisé pour le calcul. L’indemnité de résidence tient compte de la zone géographique, tandis que le SFT dépend de la situation familiale. Des primes peuvent compléter la rémunération, notamment dans le cadre du RIFSEEP lorsqu’il est applicable. Les contractuels relèvent d’un régime distinct : l’article L.713-1 prévoit une rémunération fixée selon les fonctions, la qualification et l’expérience. La rémunération est un enjeu d’attractivité et de reconnaissance, mais aussi de maîtrise de la masse salariale.",
+                "expectedMinutes": 10
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "sfpx-m1",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "match",
+                "pairs": [
+                  {
+                    "left": "CGFP L.712-1",
+                    "right": "Rémunération des fonctionnaires"
+                  },
+                  {
+                    "left": "CGFP L.713-1",
+                    "right": "Rémunération des contractuels"
+                  },
+                  {
+                    "left": "Loi n° 2019-828",
+                    "right": "Transformation de la fonction publique"
+                  },
+                  {
+                    "left": "Loi du 14 avril 2023",
+                    "right": "Réforme des retraites"
+                  }
+                ],
+                "explanation": "Les références."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "sfpx-r4",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Le recours aux contractuels a-t-il supprimé le modèle de carrière ?",
+                "modelAnswer": "Non. La loi de 2019 a élargi les possibilités de recrutement de contractuels, mais les fonctionnaires titulaires restent recrutés et gérés dans un cadre statutaire. Le système combine modèle de carrière et logique d’emploi.",
+                "expectedMinutes": 6
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "sfpx-r5",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Différence entre grade et emploi ?",
+                "modelAnswer": "Le grade est un élément du statut du fonctionnaire et lui donne vocation à occuper certains emplois. L’emploi est le poste effectivement occupé. Le grade est conservé dans les conditions statutaires, alors que l’emploi peut évoluer selon les besoins du service.",
+                "expectedMinutes": 6
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "sfpx-tf1",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "truefalse",
+                "statement": "Le taux plein signifie nécessairement la pension maximale.",
+                "answer": false,
+                "explanation": "Il signifie l’absence de décote selon les conditions légales."
               }
             }
           ]
