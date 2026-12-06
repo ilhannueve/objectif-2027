@@ -148,7 +148,10 @@ function Runner({ items, startedAt, mode, revealed, onReveal, onExit, title, chi
 }
 
 /** Les chapitres de révision du cours (« Méthode… », « Thème 1… ») passent avant les autres. */
-const chapRank = (c: string) => (/^Méthode/.test(c) ? 0 : /^(Thème|Chapitre)\s*\d/i.test(c) ? 1 : 2);
+const chapRank = (c: string) => (/^Méthode/.test(c) ? 0 : /^(Thème|Chapitre|Fiche)\s*\d/i.test(c) ? 1 : 2);
+/** Matières des partiels, dans l'ordre des épreuves de décembre. */
+const PARTIEL_SUBJECTS = ['finances-publiques', 'ppse', 'gestion-publique', 'fonction-publique', 'economie-politique', 'culture-numerique'];
+const subjRank = (s: string) => (PARTIEL_SUBJECTS.includes(s) ? PARTIEL_SUBJECTS.indexOf(s) : PARTIEL_SUBJECTS.length);
 
 type ChapterMode = 'qcm' | 'relier' | 'trous' | 'tout';
 const CH_MODE_LABEL: Record<ChapterMode, string> = { qcm: 'QCM', relier: 'Flashcards à relier', trous: 'Textes à trous', tout: 'Tout le chapitre' };
@@ -160,7 +163,7 @@ function ParChapitre() {
   const bank = useMemo(() => buildBank(sessions, library), [sessions, library]);
   const cards = useMemo(() => buildCards(sessions, library), [sessions, library]);
   const all = useMemo(() => chapterSummaries(bank, cards), [bank, cards]);
-  const subjects = [...new Set(all.map((c) => c.subject))];
+  const subjects = [...new Set(all.map((c) => c.subject))].sort((a, b) => subjRank(a) - subjRank(b));
   const preferred = subjects.includes('finances-publiques') ? 'finances-publiques' : subjects[0] || '';
   const [subject, setSubject] = useState(preferred);
   const [run, setRun] = useState<{ items: BankItem[]; startedAt: number; title: string; summary: ChapterSummary; mode: ChapterMode } | null>(null);

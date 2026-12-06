@@ -496,7 +496,16 @@
       "kind": "ecrit",
       "goalId": "partiel-ppse",
       "checklist": {},
-      "chapters": []
+      "chapters": [
+        "Thème 1 — Frontières : contrôler sans isoler",
+        "Thème 2 — Limites des organisations administratives",
+        "Thème 3 — L’État, l’argent et les grandes fortunes",
+        "Thème 4 — L’argent et le pouvoir",
+        "Thème 5 — Géopolitique mondiale en 2026",
+        "Thème 6 — Progrès technique et place de l’homme au travail",
+        "Thème 7 — Les inégalités",
+        "Méthode de la dissertation"
+      ]
     },
     {
       "id": "ue-gp",
@@ -507,7 +516,13 @@
       "kind": "ecrit",
       "goalId": "partiel-gp",
       "checklist": {},
-      "chapters": []
+      "chapters": [
+        "Thème 1 — Le millefeuille territorial",
+        "Thème 2 — Les cycles budgétaires",
+        "Thème 3 — Les ratios financiers",
+        "Thème 4 — Le PPI : plan pluriannuel d’investissement",
+        "Méthode de la QRC"
+      ]
     },
     {
       "id": "ue-sfp",
@@ -518,7 +533,12 @@
       "kind": "ecrit",
       "goalId": "partiel-sfp",
       "checklist": {},
-      "chapters": []
+      "chapters": [
+        "Thème 1 — Retraites, pénibilité et usure professionnelle",
+        "Thème 2 — La fonction publique de carrière après la loi du 6 août 2019",
+        "Thème 3 — Les enjeux de la rémunération des agents publics",
+        "Thème 4 — L’encadrement juridique nuit-il à l’attractivité ?"
+      ]
     },
     {
       "id": "ue-eco",
@@ -529,7 +549,22 @@
       "kind": "ecrit",
       "goalId": "partiel-eco",
       "checklist": {},
-      "chapters": []
+      "chapters": [
+        "Fiche 1 — Rareté, choix et méthodes économiques",
+        "Fiche 2 — Les ménages et leurs arbitrages",
+        "Fiche 3 — Les entreprises, la production et le circuit",
+        "Fiche 4 — Le marché et la formation des prix",
+        "Fiche 5 — Main invisible, concurrence et défaillances",
+        "Fiche 6 — Les fonctions économiques de l’État",
+        "Fiche 7 — La monnaie : fonctions, formes et confiance",
+        "Fiche 8 — Création monétaire et financement",
+        "Fiche 9 — Commerce international : mesurer et expliquer",
+        "Fiche 10 — Mondialisation, nouvelles théories et protection",
+        "Fiche 11 — Politiques budgétaire et fiscale (complément)",
+        "Fiche 12 — Politique monétaire et change (complément)",
+        "Fiche 13 — Croissance et fluctuations (complément)",
+        "Fiche 14 — Chômage et inflation (complément)"
+      ]
     },
     {
       "id": "ue-gpac",
@@ -562,7 +597,20 @@
       "kind": "ecrit",
       "goalId": "partiel-cn",
       "checklist": {},
-      "chapters": []
+      "chapters": [
+        "Fiche 1 — Le socle des compétences numériques",
+        "Fiche 2 — Chercher, vérifier et organiser l’information",
+        "Fiche 3 — Partager, collaborer et produire un document",
+        "Fiche 4 — Dématérialisation et qualité du service public",
+        "Fiche 5 — Données ouvertes, big data et réutilisation",
+        "Fiche 6 — Cloud, souveraineté et dépendances",
+        "Fiche 7 — Les acteurs et les règles de l’administration numérique",
+        "Fiche 8 — RGPD : données, bases légales et principes",
+        "Fiche 9 — Droits, sécurité et gestion des risques",
+        "Fiche 10 — IA, algorithmes et IA générative",
+        "Fiche 11 — IA et droits : les garanties à connaître",
+        "Fiche 12 — Utiliser l’IA pour réviser et répondre au partiel"
+      ]
     },
     {
       "id": "ue-cmcag",

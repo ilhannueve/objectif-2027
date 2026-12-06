@@ -1,0 +1,132 @@
+import { session, page, h, p, ol, def, tip, warn, exam, method, ex, table, formula, flow, X, withPageChapters } from '../helpers';
+
+/** Gestion publique — cours complet en 4 thèmes (pack partiels, décembre 2026). Contenu repris du PDF fourni. */
+const raw = session({
+  id: 'p-gp',
+  week: 1,
+  day: 5,
+  order: 1,
+  optional: true,
+  subject: 'gestion-publique',
+  goal: 'partiel-gp',
+  title: 'Partiel Gestion publique — millefeuille, cycle budgétaire, ratios, PPI',
+  summary: 'Quatre thèmes expliqués simplement : le millefeuille territorial, les cycles budgétaires, les ratios financiers (épargne brute, épargne nette, capacité de désendettement) et le PPI, avec QRC et exercices de calcul.',
+  durationMin: 90,
+  status: 'verifie',
+  exams: ['partiels', 'inet'],
+  sources: [
+    { label: 'Gestion publique — cours complet, 4 thèmes (pack partiels, décembre 2026) — cours fourni', kind: 'manuel', verified: true },
+    { label: 'Direction générale des collectivités locales — documents budgétaires', url: 'https://www.collectivites-locales.gouv.fr/', kind: 'officiel', verified: false },
+    { label: 'DGFiP — séparation ordonnateur / comptable', url: 'https://www.economie.gouv.fr/dgfip', kind: 'officiel', verified: false },
+  ],
+  pages: [
+    page('prep', 'Préparer l’épreuve (vendredi 11 décembre, 9 h–12 h)', 'intro', 6, [
+      def('Gestion publique', `Organiser les moyens humains, matériels et financiers des administrations pour rendre un service à la population. Une commune doit décider quels services proposer, prévoir leur coût, voter un budget, payer les dépenses et vérifier si l’argent a été bien utilisé, en respectant les règles de droit public, la transparence et l’intérêt général.`),
+      method(`**QRC d’environ 20 lignes** : définition, cadre institutionnel, mécanisme en étapes, exemple concret, avantage/limite et conclusion.\n\n**Pour un ratio** : écrire la formule, remplacer par les chiffres, calculer, donner l’unité puis interpréter.`, 'Méthode d’épreuve'),
+      table(['Partie de la QRC', 'Contenu'], [
+        ['Introduction (2 à 3 lignes)', 'Définir la notion et annoncer son intérêt'],
+        ['Développement (3 paragraphes)', 'Étapes ou mécanismes, acteurs, exemple concret'],
+        ['Conclusion (2 lignes)', 'Rappeler l’intérêt et éventuellement une limite'],
+      ], 'QRC de 20 à 25 lignes'),
+      tip(`Un thème par jour : lis le cours, apprends les mots en gras, puis réponds à la question sans regarder. Tu dois comprendre et expliquer avec un exemple, pas réciter.`),
+    ]),
+
+    page('ch1', 'Thème 1 — Le millefeuille territorial', 'lesson', 18, [
+      p(`En France, plusieurs niveaux d’administration et de collectivités interviennent sur un même territoire. On parle de **« millefeuille territorial »** lorsque leurs compétences se superposent et rendent l’organisation difficile à comprendre.`),
+      table(['Niveau', 'Exemples de compétences'], [
+        ['Commune (proximité)', 'État civil, écoles primaires (bâtiments et fonctionnement), voirie communale, urbanisme local, équipements et services de proximité'],
+        ['Département (solidarités)', 'Aide sociale à l’enfance, personnes âgées, personnes handicapées, RSA, collèges, routes départementales'],
+        ['Région', 'Développement économique, lycées, formation professionnelle, transports régionaux, aménagement du territoire'],
+      ], 'Les trois collectivités territoriales (compétences fixées par la loi, pouvant évoluer)'),
+      def('L’État', `N’est pas une collectivité territoriale. Il conserve des missions nationales (justice, défense, sécurité nationale, diplomatie, grandes règles communes) et dispose de **services déconcentrés** dans les territoires, sous l’autorité notamment des préfets.`),
+      def('EPCI', `Établissement public de coopération intercommunale : regroupe plusieurs communes pour exercer certaines compétences ensemble (déchets, eau, assainissement, transports, développement économique selon le type d’EPCI et les transferts décidés). Ce n’est **pas une collectivité territoriale** de droit commun : c’est un établissement public.`),
+      p(`**Critique** : un même projet peut impliquer plusieurs institutions : délais, réunions, financements croisés ; l’habitant ne sait plus qui décide. **Mais** plusieurs niveaux peuvent être utiles : la commune connaît les besoins locaux, le département organise les solidarités, la région planifie à plus large échelle.`),
+      tip(`Clarifier les compétences, désigner un chef de file lorsque la loi le prévoit, mutualiser des services, développer les guichets communs et mieux informer les citoyens. Supprimer un niveau ne suffit pas : il faut transférer ses compétences, ses agents, ses bâtiments, ses dettes éventuelles et ses financements.`, 'Comment simplifier ?'),
+      exam(`Commune, département et région = collectivités territoriales. EPCI = établissement public regroupant des communes. **Décentralisation** = transfert de compétences à des collectivités élues. **Déconcentration** = organisation locale de l’État.`, 'À retenir'),
+      ex(`**Le millefeuille territorial est-il un obstacle à l’efficacité de l’action publique ?** I. La pluralité des acteurs peut rendre les responsabilités peu lisibles et ralentir les décisions. II. La diversité des échelons permet aussi d’adapter les politiques aux territoires. Conclusion : clarifier les compétences et renforcer la coordination est souvent plus pertinent qu’une suppression sans préparation.`, 'Question probable'),
+      h('Testez-vous'),
+      X.mcq('gp-q11', [], 'Le RSA et l’aide sociale à l’enfance relèvent principalement :', ['De la commune', 'Du département', 'De la région', 'De l’EPCI'], 1, 'Le département joue un rôle majeur dans les solidarités.', 1),
+      X.mcq('gp-q12', [], 'Les lycées relèvent principalement :', ['De la commune', 'Du département', 'De la région', 'De l’État déconcentré'], 2, 'Région : lycées (collèges = département ; écoles primaires = commune).', 1),
+      X.mcq('gp-q13', [], 'Une communauté de communes est :', ['Une collectivité territoriale de droit commun', 'Un établissement public de coopération intercommunale', 'Un service déconcentré de l’État', 'Une région'], 1, 'Elle regroupe des communes ; la région a une assemblée élue et des compétences propres.'),
+      X.match('gp-m1', [], [['Commune', 'État civil, écoles primaires'], ['Département', 'RSA, collèges'], ['Région', 'Lycées, transports régionaux'], ['État', 'Justice, défense, diplomatie']], 'Qui fait quoi.', 'Reliez chaque niveau à ses compétences'),
+      X.fill('gp-f1', [], `La [[décentralisation|decentralisation]] transfère des compétences à des collectivités élues ; la [[déconcentration|deconcentration]] est l’organisation locale de l’État, sous l’autorité notamment des [[préfets|prefets]].`, 'Décentralisation ≠ déconcentration.', 'Complétez'),
+      X.card('gp-c1', [], 'Pourquoi supprimer un niveau ne suffit-il pas à simplifier ?', 'Il faut transférer ses compétences, ses agents, ses bâtiments, ses dettes éventuelles et ses financements.'),
+    ]),
+
+    page('ch2', 'Thème 2 — Les cycles budgétaires', 'lesson', 20, [
+      p(`Le **cycle budgétaire** est l’ensemble des étapes qui permettent à une collectivité de prévoir ses recettes et dépenses, de faire voter son budget, de l’exécuter puis de rendre compte de son utilisation.`),
+      flow([
+        { label: 'Préparation', text: 'Besoins (salaires, bâtiments, énergie, subventions, investissements) et recettes (impôts locaux, dotations, tarifs, subventions, emprunts) ; priorités des élus' },
+        { label: 'ROB / DOB', text: 'Rapport puis débat d’orientations budgétaires, avant le vote (collectivités concernées)' },
+        { label: 'Budget primitif', text: 'Voté par l’assemblée délibérante ; sections de fonctionnement et d’investissement' },
+        { label: 'Exécution', text: 'Ordonnateur et comptable public' },
+        { label: 'Décision modificative', text: 'Ajustement des crédits en cours d’année' },
+        { label: 'Clôture', text: 'Compte administratif (ou compte financier unique) et compte de gestion' },
+      ], 'Les étapes'),
+      def('Budget primitif (BP)', `Document voté par l’assemblée délibérante : il prévoit les recettes et autorise les dépenses pour l’année. En principe voté **avant le 15 avril**, ou **avant le 30 avril** l’année du renouvellement de l’assemblée, sous réserve des règles particulières.`),
+      table(['Acteur', 'Rôle'], [
+        ['Ordonnateur (maire, président du conseil départemental ou régional)', 'Décide et prescrit : engage la dépense, vérifie le service fait, liquide la somme due et mandate le paiement'],
+        ['Comptable public', 'Contrôle les éléments relevant de ses fonctions, prend en charge le mandat et effectue le paiement'],
+      ], 'L’exécution : qui fait quoi ? (séparation qui limite les erreurs et protège l’argent public)'),
+      p(`**Clôture** : l’ordonnateur rend compte des opérations exécutées dans le **compte administratif** (ou le cadre du **compte financier unique** selon le déploiement) ; le comptable établit le **compte de gestion**. Les comptes permettent de comparer prévisions et réalisations.`),
+      ex(`Une commune vote 200 000 € pour rénover une école. Le maire lance la procédure et engage la dépense. Après les travaux et vérification du service fait, la dépense est liquidée puis mandatée. Le comptable public vérifie les pièces et paie l’entreprise. En fin d’année, les comptes retracent le montant réellement dépensé.`, 'Exemple concret'),
+      exam(`ROB/DOB = débat avant le vote. BP = prévision et autorisation. Décision modificative = adaptation. Ordonnateur = décide et ordonne. Comptable public = contrôle et paie/encaisse. Compte de fin d’exercice = retrace les opérations réalisées.`, 'À retenir'),
+      h('Testez-vous'),
+      X.mcq('gp-q21', [], 'En principe, le budget primitif doit être voté avant :', ['Le 31 décembre', 'Le 15 avril (30 avril l’année du renouvellement de l’assemblée)', 'Le premier mardi d’octobre', 'Le 30 juin'], 1, 'Sous réserve des règles particulières.'),
+      X.mcq('gp-q22', [], 'Qui effectue le paiement ?', ['L’ordonnateur', 'Le comptable public', 'Le préfet', 'L’assemblée délibérante'], 1, 'L’ordonnateur émet le mandat qui prescrit le paiement ; le comptable paie après ses contrôles.', 1),
+      X.mcq('gp-q23', [], 'Le compte de gestion est établi par :', ['L’ordonnateur', 'Le comptable', 'Le DOB', 'La chambre régionale des comptes'], 1, 'L’ordonnateur établit le compte administratif ; le comptable, le compte de gestion.'),
+      X.order('gp-o2', [], 'Remettez dans l’ordre les opérations de dépense de l’ordonnateur puis du comptable.', ['Engager la dépense', 'Vérifier le service fait', 'Liquider la somme due', 'Mandater le paiement', 'Paiement par le comptable public'], 'Engagement → service fait → liquidation → mandatement → paiement.'),
+      X.fill('gp-f2', [], `Le [[DOB]] permet aux élus de discuter des orientations avant le vote. Le budget [[primitif]] prévoit les recettes et autorise les dépenses. Une décision [[modificative]] ajuste les crédits en cours d’année.`, 'Le vocabulaire du cycle.', 'Complétez'),
+      X.card('gp-c2', [], 'Pourquoi séparer ordonnateur et comptable ?', 'Cette séparation limite les erreurs et protège l’argent public.'),
+    ]),
+
+    page('ch3', 'Thème 3 — Les ratios financiers', 'lesson', 22, [
+      p(`Un **ratio financier** est un calcul qui résume une information financière. Il aide élus et services à savoir si une collectivité peut financer ses dépenses courantes, investir et rembourser sa dette.`),
+      p(`**Fonctionnement** : recettes régulières (fiscalité, dotations, tarifs, loyers, produits courants) et dépenses du quotidien (personnel, énergie, entretien, achats, subventions). **Investissement** : opérations durables (école, route, équipement important).`),
+      formula('Épargne brute = recettes réelles de fonctionnement − dépenses réelles de fonctionnement', 'Ce qu’il reste de la section de fonctionnement avant remboursement du capital de la dette. Ex. : 10 M€ − 8,5 M€ = 1,5 M€.'),
+      formula('Épargne nette = épargne brute − remboursement annuel du capital de la dette', 'Autofinancement restant après remboursement du capital. Ex. : 1,5 M€ − 0,6 M€ = 0,9 M€.'),
+      formula('Capacité de désendettement = encours de dette ÷ épargne brute', 'Ex. : 12 M€ ÷ 1,5 M€ = 8 ans. Indicateur théorique : ce n’est pas une prévision réelle, la collectivité doit aussi financer ses services et ses investissements.'),
+      p(`**Autres indicateurs** : dépenses de personnel, charges d’intérêts, dette par habitant, poids des recettes fiscales, niveau des dotations, dépenses d’équipement. Aucun ratio ne suffit seul : comparer plusieurs années et des collectivités de taille et de compétences proches.`),
+      warn(`Une épargne brute élevée donne de la marge de manœuvre, mais il faut vérifier si elle est durable. Une capacité de désendettement qui augmente peut signaler une dette plus lourde ou une baisse de l’épargne. Un ratio n’est pas automatiquement bon ou mauvais sans contexte. Toujours préciser les unités.`, 'Interpréter'),
+      ex(`Une commune a 8 M€ de recettes de fonctionnement, 7 M€ de dépenses et 5 M€ de dette. Épargne brute = 8 − 7 = **1 M€**. Capacité de désendettement = 5 ÷ 1 = **5 ans** : indicateur théorique, pas une promesse de remboursement en cinq ans.`, 'Petit exercice corrigé'),
+      ex(`L’épargne brute correspond à la différence entre les recettes réelles et les dépenses réelles de fonctionnement d’une collectivité. Elle mesure la ressource dégagée par son activité courante et peut contribuer au financement des investissements et au remboursement du capital de la dette. Par exemple, une commune qui perçoit 10 millions d’euros de recettes et dépense 8,5 millions dispose d’une épargne brute de 1,5 million. Cet indicateur permet d’apprécier sa marge de manœuvre ; il doit toutefois être analysé dans le temps et comparé à des collectivités similaires.`, 'Exemple de réponse courte — l’épargne brute'),
+      h('Testez-vous'),
+      X.num('gp-n1', [], 'Recettes réelles de fonctionnement : 12 M€ ; dépenses réelles de fonctionnement : 10 M€. Épargne brute (en M€) ?', 2, '12 − 10 = 2 M€.', { unit: 'M€' }),
+      X.num('gp-n2', [], 'Épargne brute : 2 M€ ; remboursement du capital : 0,8 M€. Épargne nette (en M€) ?', 1.2, '2 − 0,8 = 1,2 M€.', { unit: 'M€', tolerance: 0.01 }),
+      X.num('gp-n3', [], 'Encours de dette : 15 M€ ; épargne brute : 2 M€. Capacité de désendettement (en années) ?', 7.5, '15 ÷ 2 = 7,5 ans (indicateur théorique).', { unit: 'ans', tolerance: 0.01 }),
+      X.mcq('gp-q31', [], 'La capacité de désendettement se calcule ainsi :', ['Épargne brute ÷ encours de dette', 'Encours de dette ÷ épargne brute', 'Recettes − dépenses de fonctionnement', 'Épargne brute − remboursement du capital'], 1, 'Encours ÷ épargne brute, exprimé en années.'),
+      X.tf('gp-tf3', [], 'Une capacité de désendettement de 8 ans signifie que la dette sera remboursée dans 8 ans.', false, 'C’est un indicateur théorique : il faudrait consacrer toute l’épargne brute au remboursement.'),
+      X.fill('gp-f3', [], `Épargne brute = recettes réelles de [[fonctionnement]] − dépenses réelles de fonctionnement. Épargne nette = épargne brute − remboursement du [[capital]]. Capacité de désendettement = encours de [[dette]] ÷ épargne [[brute]].`, 'Les trois formules à connaître par cœur.', 'Complétez'),
+      X.card('gp-c3', [], 'Pourquoi un ratio seul ne suffit-il pas ?', 'Il faut comparer plusieurs années et des collectivités de taille et de compétences proches ; un ratio n’est pas bon ou mauvais sans contexte.'),
+    ]),
+
+    page('ch4', 'Thème 4 — Le PPI : plan pluriannuel d’investissement', 'lesson', 18, [
+      def('PPI', `Outil qui permet à une collectivité de programmer ses grands projets sur plusieurs années, d’en prévoir le coût et d’anticiper leur financement.`),
+      p(`**Pourquoi ?** Une école ou une médiathèque se prépare, se finance et se réalise sur plusieurs exercices. Le PPI donne une vision globale et aide à éviter de lancer trop de projets en même temps.`),
+      p(`**Contenu, pour chaque opération** : nom, objectif, coût estimé, calendrier, dépenses prévues chaque année, subventions attendues, autofinancement, emprunt éventuel et **coûts futurs de fonctionnement** (personnel, énergie, entretien).`),
+      p(`**Choisir** : hiérarchiser selon la sécurité, l’état des bâtiments, la transition énergétique, les besoins de la population, les obligations réglementaires et la capacité financière. **Financer** : épargne, subventions de l’État ou d’autres collectivités, fonds européens, recettes propres, emprunts.`),
+      warn(`Les subventions espérées ne doivent pas être considérées comme certaines avant leur notification. Coûts en hausse, retards, subventions refusées, recettes en baisse : le PPI doit être **actualisé** régulièrement. Il ne remplace pas le **vote annuel des crédits** dans le budget.`, 'Limites'),
+      table(['Année', 'Dépenses', 'Financement global (3 M€)'], [
+        ['Année 1', '0,5 M€ (études et début des travaux)', '1 M€ de subventions'],
+        ['Année 2', '1,5 M€', '1 M€ d’autofinancement'],
+        ['Année 3', '1 M€', '1 M€ d’emprunt'],
+      ], 'Exemple : rénovation d’école de 3 M€ sur trois ans'),
+      exam(`PPI = programmation des investissements sur plusieurs années : projets, coûts, calendrier, financements. Il doit être actualisé et ne vaut pas autorisation annuelle de dépense : les crédits doivent être votés dans les budgets.`, 'À retenir'),
+      h('Testez-vous'),
+      X.mcq('gp-q41', [], 'Le PPI permet-il à lui seul de payer des travaux ?', ['Oui, dès son adoption', 'Non : il faut des crédits ouverts et autorisés dans le budget de l’année', 'Oui, si les subventions sont espérées', 'Oui, avec l’accord du préfet'], 1, 'Le PPI est une programmation ; la dépense exige des crédits votés.'),
+      X.mcq('gp-q42', [], 'Une subvention attendue mais non notifiée doit être :', ['Considérée comme certaine', 'Considérée comme incertaine tant qu’elle n’est pas notifiée', 'Inscrite comme emprunt', 'Ignorée dans le PPI'], 1, 'Prudence : pas de certitude avant notification.'),
+      X.mcq('gp-q43', [], 'Lequel de ces éléments doit figurer dans un PPI ?', ['Les coûts futurs de fonctionnement du projet', 'Le résultat des élections', 'Le compte de gestion', 'Le budget de l’État'], 0, 'Personnel, énergie, entretien après la livraison.'),
+      X.fill('gp-f4', [], `Le PPI programme les investissements sur plusieurs [[années|annees|exercices]]. Il doit être [[actualisé|actualise]] régulièrement et ne remplace pas le vote [[annuel]] des crédits.`, 'Définition et limites du PPI.', 'Complétez'),
+      X.card('gp-c4', [], 'Que contient un PPI pour chaque opération ?', 'Nom, objectif, coût estimé, calendrier, dépenses annuelles, subventions attendues, autofinancement, emprunt éventuel et coûts futurs de fonctionnement.'),
+    ]),
+
+    page('redaction', 'Entraînement : QRC', 'open', 6, [
+      ol('En quoi le millefeuille territorial peut-il compliquer l’action publique ?', 'Présentez les principales étapes du cycle budgétaire d’une collectivité.', 'Comment analyser les ratios financiers d’une collectivité ?', 'Quel est le rôle d’un plan pluriannuel d’investissement ?'),
+      X.open('gp-r1', [], 'Présentez les étapes du cycle budgétaire d’une collectivité territoriale (20 à 25 lignes).', { kind: 'question', minutes: 15, modelAnswer: 'Préparation des besoins et recettes ; ROB/DOB lorsque requis ; vote du budget primitif ; exécution par l’ordonnateur et le comptable ; ajustements éventuels (décision modificative) ; clôture et contrôle des comptes.' }),
+      X.open('gp-r2', [], 'Quels sont les principaux ratios permettant d’apprécier la santé financière d’une commune ?', { kind: 'question', minutes: 15, modelAnswer: 'Épargne brute (marge dégagée par le fonctionnement), épargne nette (autofinancement après remboursement du capital), capacité de désendettement (dette rapportée à l’épargne) ; analyser sur plusieurs années et comparer à des collectivités semblables.' }),
+      X.open('gp-r3', [], 'À quoi sert un PPI et quelles informations doit-il contenir ?', { kind: 'question', minutes: 15, modelAnswer: 'Définition ; contenu (projets, coûts, calendrier, financement) ; hiérarchiser et préserver la soutenabilité ; actualisation et vote annuel des crédits.' }),
+    ]),
+  ],
+});
+
+export const pGp = withPageChapters(raw, { prep: 'Méthode de la QRC', redaction: 'Méthode de la QRC' });

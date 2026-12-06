@@ -3788,6 +3788,103 @@
       "color": "#8E7CC3",
       "group": "revision",
       "chapters": []
+    },
+    {
+      "id": "ppse",
+      "name": "Problèmes politiques, sociaux et environnementaux",
+      "color": "#DB2777",
+      "group": "societe",
+      "chapters": [
+        {
+          "id": "ppse.frontieres",
+          "name": "Thème 1 — Frontières",
+          "notions": []
+        },
+        {
+          "id": "ppse.organisations",
+          "name": "Thème 2 — Limites des organisations administratives",
+          "notions": []
+        },
+        {
+          "id": "ppse.fortunes",
+          "name": "Thème 3 — L’État, l’argent et les grandes fortunes",
+          "notions": []
+        },
+        {
+          "id": "ppse.argent-pouvoir",
+          "name": "Thème 4 — L’argent et le pouvoir",
+          "notions": []
+        },
+        {
+          "id": "ppse.geopolitique",
+          "name": "Thème 5 — Géopolitique mondiale",
+          "notions": []
+        },
+        {
+          "id": "ppse.travail",
+          "name": "Thème 6 — Progrès technique et travail",
+          "notions": []
+        },
+        {
+          "id": "ppse.inegalites",
+          "name": "Thème 7 — Les inégalités",
+          "notions": []
+        }
+      ]
+    },
+    {
+      "id": "gestion-publique",
+      "name": "Gestion publique",
+      "color": "#D77878",
+      "group": "finances",
+      "chapters": [
+        {
+          "id": "gp.territoires",
+          "name": "Thème 1 — Le millefeuille territorial",
+          "notions": []
+        },
+        {
+          "id": "gp.cycles",
+          "name": "Thème 2 — Les cycles budgétaires",
+          "notions": []
+        },
+        {
+          "id": "gp.ratios",
+          "name": "Thème 3 — Les ratios financiers",
+          "notions": []
+        },
+        {
+          "id": "gp.ppi",
+          "name": "Thème 4 — Le PPI",
+          "notions": []
+        }
+      ]
+    },
+    {
+      "id": "economie-politique",
+      "name": "Économie politique (partiel)",
+      "color": "#5189D5",
+      "group": "economie",
+      "chapters": [
+        {
+          "id": "ecop.fiches",
+          "name": "Les 14 fiches du cours",
+          "notions": []
+        }
+      ]
+    },
+    {
+      "id": "culture-numerique",
+      "name": "Culture numérique",
+      "color": "#0E9F8E",
+      "group": "culture",
+      "chapters": [
+        {
+          "id": "cn.fiches",
+          "name": "Les 12 fiches du cours",
+          "notions": []
+        }
+      ]
     }
   ],
   "tracks": [

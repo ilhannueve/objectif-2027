@@ -238,7 +238,7 @@ describe('Contenus v0.2', () => {
   it('le pack socle est valide et ses durées cohérentes', () => {
     const pack = ContentPackSchema.parse(socle);
     for (const s of pack.sessions) expect(s.pages.reduce((a, p) => a + p.durationMin, 0)).toBe(s.durationMin);
-    expect(pack.sessions.map((s) => s.goal)).toEqual(['partiel-fp', 'partiel-sfp', 'partiel-ns', 'bdf-dossier', 'bdf-eco', 'darija', 'darija']);
+    expect(pack.sessions.map((s) => s.goal)).toEqual(['partiel-fp', 'partiel-ppse', 'partiel-gp', 'partiel-sfp', 'partiel-eco', 'partiel-cn', 'partiel-sfp', 'partiel-ns', 'bdf-dossier', 'bdf-eco', 'darija', 'darija']);
   });
   it('le calendrier ne présente aucune date comme confirmée et garde le 20 mars comme date de travail', () => {
     for (const e of calendar.events) expect(e.dateStatus).not.toBe('confirmee');
@@ -285,3 +285,31 @@ describe('Cours de finances publiques M1', () => {
   });
 });
 
+describe('Cours du pack de partiels (décembre 2026)', () => {
+  const cases: [string, string, number][] = [
+    ['p-ppse', 'partiel-ppse', 7],
+    ['p-gp', 'partiel-gp', 4],
+    ['p-sfp-m1', 'partiel-sfp', 4],
+    ['p-eco', 'partiel-eco', 14],
+    ['p-cn', 'partiel-cn', 12],
+  ];
+  it.each(cases)('%s : durées cohérentes, chapitres, QCM et flashcards', async (id, goal, nChapters) => {
+    const { buildBank, buildCards, chapterSummaries } = await import('../src/core/practice');
+    const pack = ContentPackSchema.parse(socle);
+    const s = pack.sessions.find((x) => x.id === id)!;
+    expect(s.goal).toBe(goal);
+    expect(s.pages.reduce((a, p) => a + p.durationMin, 0)).toBe(s.durationMin);
+    const ex = s.pages.flatMap((p) => p.blocks).filter((b) => b.type === 'exercise').map((b) => (b as { exercise: { chapter?: string | null } }).exercise);
+    expect(ex.every((e) => !!e.chapter)).toBe(true);
+    const empty = { questions: [], cards: [], courses: [], resources: [], subjects: [], dossiers: [], files: [] };
+    const sums = chapterSummaries(buildBank([s], empty as never), buildCards([s], empty as never));
+    const chapters = sums.filter((c) => /^(Thème|Fiche) \d/.test(c.chapter));
+    expect(chapters).toHaveLength(nChapters);
+    for (const c of chapters) expect(c.qcm.length + c.cards.length).toBeGreaterThanOrEqual(2);
+  });
+  it('les exercices ont des identifiants uniques sur tout le socle', () => {
+    const pack = ContentPackSchema.parse(socle);
+    const ids = pack.sessions.flatMap((s) => s.pages.flatMap((p) => p.blocks)).filter((b) => b.type === 'exercise').map((b) => (b as { exercise: { id: string } }).exercise.id);
+    expect(new Set(ids).size).toBe(ids.length);
+  });
+});
