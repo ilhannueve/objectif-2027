@@ -1,6 +1,6 @@
 import { session, page, h, p, ol, def, tip, warn, exam, method, ex, table, formula, flow, X, withPageChapters } from '../helpers';
 
-/** Gestion publique — cours complet en 4 thèmes (pack partiels, décembre 2026). Contenu repris du PDF fourni. */
+/** Gestion publique — ancien cours du pack, utilisé pour compléter le cours de l’enseignant (gp-cours.ts). Cours complet en 4 thèmes (pack partiels, décembre 2026). Contenu repris du PDF fourni. */
 const raw = session({
   id: 'p-gp',
   week: 1,
@@ -129,4 +129,4 @@ const raw = session({
   ],
 });
 
-export const pGp = withPageChapters(raw, { prep: 'Méthode de la QRC', redaction: 'Méthode de la QRC' });
+export const pGpPack = withPageChapters(raw, { prep: 'Méthode de la QRC', redaction: 'Méthode de la QRC' });

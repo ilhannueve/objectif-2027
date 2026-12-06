@@ -3,7 +3,7 @@
   "schemaVersion": "1.0",
   "packId": "socle-2027",
   "title": "Socle 2027 — partiels, Banque de France, darija",
-  "version": 5,
+  "version": 7,
   "createdAt": "2026-12-06",
   "author": "Claude (développement) — à vérifier et enrichir par ChatGPT",
   "notes": "Contenus provisoires : références et chiffres à vérifier sur les sources officielles.",
@@ -3837,9 +3837,9 @@
       "day": 5,
       "order": 1,
       "subject": "gestion-publique",
-      "title": "Partiel Gestion publique — millefeuille, cycle budgétaire, ratios, PPI",
-      "summary": "Quatre thèmes expliqués simplement : le millefeuille territorial, les cycles budgétaires, les ratios financiers (épargne brute, épargne nette, capacité de désendettement) et le PPI, avec QRC et exercices de calcul.",
-      "durationMin": 100,
+      "title": "Partiel Gestion publique — le cours de B. Charbonnier",
+      "summary": "Millefeuille territorial, cycle budgétaire (DOB, vote, compte administratif, règle d’or, M57), les 11 ratios de l’article R.2313-1 du CGCT et la PPI, avec deux cas pratiques.",
+      "durationMin": 163,
       "optional": true,
       "goal": "partiel-gp",
       "prerequisites": [],
@@ -3851,6 +3851,11 @@
       "status": "verifie",
       "version": 1,
       "sources": [
+        {
+          "label": "Cours de gestion publique, B. Charbonnier — notes de cours fournies",
+          "kind": "manuel",
+          "verified": true
+        },
         {
           "label": "Gestion publique — cours complet, 4 thèmes (pack partiels, décembre 2026) — cours fourni",
           "kind": "manuel",
@@ -3923,12 +3928,213 @@
           ]
         },
         {
+          "id": "intro",
+          "title": "Le partiel et la méthode de la QRC",
+          "kind": "intro",
+          "durationMin": 5,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**Partiel** : questions à réponses courtes avec M. Coste (**4 questions**)."
+            },
+            {
+              "type": "callout",
+              "variant": "method",
+              "title": "Structurer sa réponse",
+              "text": "Toute présentation doit être structurée : une **introduction avec annonce de plan**, des transitions. Trois types de plans : **chronologique, thématique, mixte**."
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Questions découlant de l’entretien : situation et environnement professionnels, compétences techniques, parcours, motivations, management.",
+                "Mises en situation : imprévu / gestion de crise, éthique, conflit.",
+                "Questions pêle-mêle sur la fonction publique : actualité, réglementation, statut."
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "text": "Exemples de questions posées en entretien : un projet dont vous êtes fier, un échec, une crise à gérer, un problème managérial, une question financière (le budget de sa collectivité), un gain de productivité."
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gpc-q0",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Méthode de la QRC",
+                "type": "mcq",
+                "question": "Quels sont les trois types de plans présentés dans le cours ?",
+                "options": [
+                  "Analytique, dialectique, comparatif",
+                  "Chronologique, thématique, mixte",
+                  "Descriptif, critique, prospectif",
+                  "Thèse, antithèse, synthèse"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Cours de M. Charbonnier."
+              }
+            }
+          ]
+        },
+        {
           "id": "ch1",
           "title": "Thème 1 — Le millefeuille territorial",
           "kind": "lesson",
-          "durationMin": 18,
+          "durationMin": 30,
           "timedExam": false,
           "blocks": [
+            {
+              "type": "paragraph",
+              "text": "**Quatre échelons principaux** : régions, départements, communes, EPCI."
+            },
+            {
+              "type": "definition",
+              "term": "Clause générale de compétence",
+              "text": "Capacité d’intervention générale d’une collectivité lorsque deux conditions sont réunies : un **intérêt public local** et une compétence **non attribuée exclusivement par la loi** à une autre personne publique. Supprimée pour les départements et les régions par la **loi NOTRe du 7 août 2015** : seules les communes peuvent s’en prévaloir."
+            },
+            {
+              "type": "table",
+              "caption": "Qui fait quoi ?",
+              "headers": [
+                "Échelon",
+                "Compétences principales (selon le cours)"
+              ],
+              "rows": [
+                [
+                  "Communes",
+                  "Écoles (bâtiments, personnel non enseignant), état civil, voirie (transférable aux EPCI), urbanisme (PLU, permis de construire), eau et assainissement, culture et sport, action sociale (CCAS), police (arrêtés, policiers municipaux), développement économique, déchets"
+                ],
+                [
+                  "EPCI",
+                  "Réseaux, développement économique (ZAE, pépinières), déchets, eau et assainissement, transports publics, logement, politique de la ville, culture et loisirs, environnement ; SCOT et PLUi"
+                ],
+                [
+                  "Départements",
+                  "Collèges, SDIS, action sociale et solidaire (ASE, APA, handicap, RSA), protection maternelle et infantile, transports"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "caption": "Budget communal",
+              "headers": [
+                "Section",
+                "Recettes",
+                "Dépenses"
+              ],
+              "rows": [
+                [
+                  "Fonctionnement",
+                  "Impôts (taxe foncière), taxe d’aménagement, droits de mutation, produits des services et du domaine, dotations (DGF…), revenus des immeubles",
+                  "Personnel (60 % : seuil d’alerte), charges à caractère général, autres charges (subventions, indemnités)"
+                ],
+                [
+                  "Investissement",
+                  "Subventions, emprunts, FCTVA",
+                  "Bâtiments, terrains, matériels ; remboursement des emprunts"
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Présentation par **fonctions** : 9 fonctions en M57 ; obligatoire pour les communes de plus de **3 500 habitants**. Les départements sont décrits comme un échelon en grande difficulté financière : ils ont perdu leur levier fiscal ; l’État leur reverse une part de TVA."
+            },
+            {
+              "type": "heading",
+              "text": "Testez-vous"
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gpc-q1",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Thème 1 — Le millefeuille territorial",
+                "type": "mcq",
+                "question": "Depuis la loi NOTRe, la clause générale de compétence bénéficie :",
+                "options": [
+                  "À toutes les collectivités",
+                  "Aux seules communes",
+                  "Aux régions et départements",
+                  "Aux EPCI"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Supprimée pour départements et régions en 2015."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gpc-f1",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Thème 1 — Le millefeuille territorial",
+                "type": "fill",
+                "instructions": "Complétez",
+                "text": "La clause générale de compétence suppose un intérêt public [[local]] et une compétence non attribuée [[exclusivement]] par la loi à une autre personne publique.",
+                "explanation": "Cours, séance 1."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gpc-m1",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Thème 1 — Le millefeuille territorial",
+                "type": "match",
+                "instructions": "Reliez chaque compétence à l’échelon",
+                "pairs": [
+                  {
+                    "left": "Collèges",
+                    "right": "Départements"
+                  },
+                  {
+                    "left": "Écoles",
+                    "right": "Communes"
+                  },
+                  {
+                    "left": "SCOT et PLUi",
+                    "right": "EPCI"
+                  },
+                  {
+                    "left": "RSA et ASE",
+                    "right": "Départements"
+                  }
+                ],
+                "explanation": "Qui est compétent ?"
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gpc-c1",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Thème 1 — Le millefeuille territorial",
+                "type": "flashcard",
+                "front": "À partir de quel seuil la présentation du budget par fonction est-elle obligatoire pour une commune ?",
+                "back": "Plus de 3 500 habitants (9 fonctions en M57)."
+              }
+            },
+            {
+              "type": "heading",
+              "text": "Pour compléter : synthèse, exemple et QRC type"
+            },
             {
               "type": "paragraph",
               "text": "En France, plusieurs niveaux d’administration et de collectivités interviennent sur un même territoire. On parle de **« millefeuille territorial »** lorsque leurs compétences se superposent et rendent l’organisation difficile à comprendre."
@@ -4123,9 +4329,122 @@
           "id": "ch2",
           "title": "Thème 2 — Les cycles budgétaires",
           "kind": "lesson",
-          "durationMin": 20,
+          "durationMin": 34,
           "timedExam": false,
           "blocks": [
+            {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                "**Débat d’orientation budgétaire (DOB)** : obligatoire pour régions, départements, communes de plus de 3 500 habitants et intercommunalités ; au maximum **10 semaines** avant le vote ; précédé du **ROB** (depuis la loi NOTRe) : orientations, engagements pluriannuels, structure et gestion de la dette ; pour les communes de plus de 10 000 habitants, structure des effectifs, dépenses de personnel et durée du travail (1 607 h).",
+                "**Vote du budget avant le 15 avril** (transmission au préfet) ; documents communiqués **12 jours** au moins avant la première réunion (M57) ; équilibre réel (suréquilibre autorisé), sincérité, recettes propres couvrant le remboursement en capital des emprunts.",
+                "**Compte administratif avant le 30 juin de N+1** ; séparation ordonnateur (maire) / comptable (finances publiques) ; précédé d’une note brève et synthétique (contexte, ressources et charges, épargne brute et nette, endettement, capacité de désendettement, taux d’imposition, ratios, effectifs).",
+                "**Étapes facultatives** : budget supplémentaire (reprise et affectation des résultats, restes à réaliser) et décisions modificatives, soumis aux mêmes règles."
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "text": "**Règle d’or** : si le déficit du compte administratif atteint **10 % des recettes de fonctionnement** (communes de plus de 20 000 habitants) ou **5 %** dans les autres cas, la **CRC** propose des mesures de redressement. L’équilibre s’apprécie sur le budget principal et les budgets annexes ; les deux sections se compensent ; les restes à réaliser sont pris en compte."
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "text": "**Nouveautés** : article 191 de la loi de finances pour 2024 — état annexe « impact du budget pour la transition écologique » (collectivités de plus de 3 500 habitants, dépenses d’investissement). **M57** : l’assemblée peut autoriser l’exécutif à transférer des crédits de chapitre à chapitre dans la limite de **7,5 %** des dépenses réelles de la section, hors dépenses de personnel (fongibilité)."
+            },
+            {
+              "type": "heading",
+              "text": "Testez-vous"
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gpc-o2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Thème 2 — Les cycles budgétaires",
+                "type": "order",
+                "instructions": "Remettez le cycle budgétaire dans l’ordre.",
+                "items": [
+                  "Rapport et débat d’orientation budgétaire",
+                  "Vote du budget primitif",
+                  "Exécution (ordonnateur et comptable)",
+                  "Vote du compte administratif"
+                ],
+                "explanation": "DOB → budget (15 avril) → exécution → compte administratif (30 juin N+1)."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gpc-n2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Thème 2 — Les cycles budgétaires",
+                "type": "numeric",
+                "question": "Délai maximal (en semaines) entre le DOB et le vote du budget ?",
+                "answer": 10,
+                "tolerance": 0,
+                "unit": "semaines",
+                "explanation": "Dix semaines au maximum."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gpc-q2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Thème 2 — Les cycles budgétaires",
+                "type": "mcq",
+                "question": "Le compte administratif doit être voté :",
+                "options": [
+                  "Avant le 15 avril de l’année N",
+                  "Avant le 30 juin de l’année N+1",
+                  "Avant le 31 décembre de l’année N",
+                  "Dans les 12 jours du budget"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Le budget est voté avant le 15 avril ; le CA avant le 30 juin N+1."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gpc-f2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Thème 2 — Les cycles budgétaires",
+                "type": "fill",
+                "instructions": "Complétez",
+                "text": "Règle d’or : la CRC intervient si le déficit du compte administratif atteint [[10]] % des recettes de fonctionnement pour les communes de plus de 20 000 habitants, et [[5]] % dans les autres cas. En M57, la fongibilité est limitée à [[7,5|7.5]] % des dépenses réelles de la section.",
+                "explanation": "Cours, séance 2."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gpc-c2",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Thème 2 — Les cycles budgétaires",
+                "type": "flashcard",
+                "front": "Que doit contenir le ROB ?",
+                "back": "Orientations budgétaires (fonctionnement et investissement), engagements pluriannuels, structure et gestion de la dette ; + effectifs, dépenses de personnel et durée du travail pour les communes de plus de 10 000 habitants."
+              }
+            },
+            {
+              "type": "heading",
+              "text": "Pour compléter : synthèse, exemple et QRC type"
+            },
             {
               "type": "paragraph",
               "text": "Le **cycle budgétaire** est l’ensemble des étapes qui permettent à une collectivité de prévoir ses recettes et dépenses, de faire voter son budget, de l’exécuter puis de rendre compte de son utilisation."
@@ -4322,865 +4641,9 @@
         },
         {
           "id": "ch3",
-          "title": "Thème 3 — Les ratios financiers",
+          "title": "Thème 3 — Les ratios financiers (article R.2313-1 du CGCT)",
           "kind": "lesson",
-          "durationMin": 22,
-          "timedExam": false,
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Un **ratio financier** est un calcul qui résume une information financière. Il aide élus et services à savoir si une collectivité peut financer ses dépenses courantes, investir et rembourser sa dette."
-            },
-            {
-              "type": "paragraph",
-              "text": "**Fonctionnement** : recettes régulières (fiscalité, dotations, tarifs, loyers, produits courants) et dépenses du quotidien (personnel, énergie, entretien, achats, subventions). **Investissement** : opérations durables (école, route, équipement important)."
-            },
-            {
-              "type": "formula",
-              "expr": "Épargne brute = recettes réelles de fonctionnement − dépenses réelles de fonctionnement",
-              "explanation": "Ce qu’il reste de la section de fonctionnement avant remboursement du capital de la dette. Ex. : 10 M€ − 8,5 M€ = 1,5 M€."
-            },
-            {
-              "type": "formula",
-              "expr": "Épargne nette = épargne brute − remboursement annuel du capital de la dette",
-              "explanation": "Autofinancement restant après remboursement du capital. Ex. : 1,5 M€ − 0,6 M€ = 0,9 M€."
-            },
-            {
-              "type": "formula",
-              "expr": "Capacité de désendettement = encours de dette ÷ épargne brute",
-              "explanation": "Ex. : 12 M€ ÷ 1,5 M€ = 8 ans. Indicateur théorique : ce n’est pas une prévision réelle, la collectivité doit aussi financer ses services et ses investissements."
-            },
-            {
-              "type": "paragraph",
-              "text": "**Autres indicateurs** : dépenses de personnel, charges d’intérêts, dette par habitant, poids des recettes fiscales, niveau des dotations, dépenses d’équipement. Aucun ratio ne suffit seul : comparer plusieurs années et des collectivités de taille et de compétences proches."
-            },
-            {
-              "type": "callout",
-              "variant": "warning",
-              "title": "Interpréter",
-              "text": "Une épargne brute élevée donne de la marge de manœuvre, mais il faut vérifier si elle est durable. Une capacité de désendettement qui augmente peut signaler une dette plus lourde ou une baisse de l’épargne. Un ratio n’est pas automatiquement bon ou mauvais sans contexte. Toujours préciser les unités."
-            },
-            {
-              "type": "example",
-              "title": "Petit exercice corrigé",
-              "text": "Une commune a 8 M€ de recettes de fonctionnement, 7 M€ de dépenses et 5 M€ de dette. Épargne brute = 8 − 7 = **1 M€**. Capacité de désendettement = 5 ÷ 1 = **5 ans** : indicateur théorique, pas une promesse de remboursement en cinq ans."
-            },
-            {
-              "type": "example",
-              "title": "Exemple de réponse courte — l’épargne brute",
-              "text": "L’épargne brute correspond à la différence entre les recettes réelles et les dépenses réelles de fonctionnement d’une collectivité. Elle mesure la ressource dégagée par son activité courante et peut contribuer au financement des investissements et au remboursement du capital de la dette. Par exemple, une commune qui perçoit 10 millions d’euros de recettes et dépense 8,5 millions dispose d’une épargne brute de 1,5 million. Cet indicateur permet d’apprécier sa marge de manœuvre ; il doit toutefois être analysé dans le temps et comparé à des collectivités similaires."
-            },
-            {
-              "type": "heading",
-              "text": "Testez-vous"
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gp-n1",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 3 — Les ratios financiers",
-                "type": "numeric",
-                "question": "Recettes réelles de fonctionnement : 12 M€ ; dépenses réelles de fonctionnement : 10 M€. Épargne brute (en M€) ?",
-                "answer": 2,
-                "tolerance": 0,
-                "unit": "M€",
-                "explanation": "12 − 10 = 2 M€."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gp-n2",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 3 — Les ratios financiers",
-                "type": "numeric",
-                "question": "Épargne brute : 2 M€ ; remboursement du capital : 0,8 M€. Épargne nette (en M€) ?",
-                "answer": 1.2,
-                "tolerance": 0.01,
-                "unit": "M€",
-                "explanation": "2 − 0,8 = 1,2 M€."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gp-n3",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 3 — Les ratios financiers",
-                "type": "numeric",
-                "question": "Encours de dette : 15 M€ ; épargne brute : 2 M€. Capacité de désendettement (en années) ?",
-                "answer": 7.5,
-                "tolerance": 0.01,
-                "unit": "ans",
-                "explanation": "15 ÷ 2 = 7,5 ans (indicateur théorique)."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gp-q31",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 3 — Les ratios financiers",
-                "type": "mcq",
-                "question": "La capacité de désendettement se calcule ainsi :",
-                "options": [
-                  "Épargne brute ÷ encours de dette",
-                  "Encours de dette ÷ épargne brute",
-                  "Recettes − dépenses de fonctionnement",
-                  "Épargne brute − remboursement du capital"
-                ],
-                "correct": [
-                  1
-                ],
-                "multiple": false,
-                "explanation": "Encours ÷ épargne brute, exprimé en années."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gp-tf3",
-                "notions": [],
-                "difficulty": 1,
-                "points": 1,
-                "chapter": "Thème 3 — Les ratios financiers",
-                "type": "truefalse",
-                "statement": "Une capacité de désendettement de 8 ans signifie que la dette sera remboursée dans 8 ans.",
-                "answer": false,
-                "explanation": "C’est un indicateur théorique : il faudrait consacrer toute l’épargne brute au remboursement."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gp-f3",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 3 — Les ratios financiers",
-                "type": "fill",
-                "instructions": "Complétez",
-                "text": "Épargne brute = recettes réelles de [[fonctionnement]] − dépenses réelles de fonctionnement. Épargne nette = épargne brute − remboursement du [[capital]]. Capacité de désendettement = encours de [[dette]] ÷ épargne [[brute]].",
-                "explanation": "Les trois formules à connaître par cœur."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gp-c3",
-                "notions": [],
-                "difficulty": 1,
-                "points": 1,
-                "chapter": "Thème 3 — Les ratios financiers",
-                "type": "flashcard",
-                "front": "Pourquoi un ratio seul ne suffit-il pas ?",
-                "back": "Il faut comparer plusieurs années et des collectivités de taille et de compétences proches ; un ratio n’est pas bon ou mauvais sans contexte."
-              }
-            }
-          ]
-        },
-        {
-          "id": "ch4",
-          "title": "Thème 4 — Le PPI : plan pluriannuel d’investissement",
-          "kind": "lesson",
-          "durationMin": 18,
-          "timedExam": false,
-          "blocks": [
-            {
-              "type": "definition",
-              "term": "PPI",
-              "text": "Outil qui permet à une collectivité de programmer ses grands projets sur plusieurs années, d’en prévoir le coût et d’anticiper leur financement."
-            },
-            {
-              "type": "paragraph",
-              "text": "**Pourquoi ?** Une école ou une médiathèque se prépare, se finance et se réalise sur plusieurs exercices. Le PPI donne une vision globale et aide à éviter de lancer trop de projets en même temps."
-            },
-            {
-              "type": "paragraph",
-              "text": "**Contenu, pour chaque opération** : nom, objectif, coût estimé, calendrier, dépenses prévues chaque année, subventions attendues, autofinancement, emprunt éventuel et **coûts futurs de fonctionnement** (personnel, énergie, entretien)."
-            },
-            {
-              "type": "paragraph",
-              "text": "**Choisir** : hiérarchiser selon la sécurité, l’état des bâtiments, la transition énergétique, les besoins de la population, les obligations réglementaires et la capacité financière. **Financer** : épargne, subventions de l’État ou d’autres collectivités, fonds européens, recettes propres, emprunts."
-            },
-            {
-              "type": "callout",
-              "variant": "warning",
-              "title": "Limites",
-              "text": "Les subventions espérées ne doivent pas être considérées comme certaines avant leur notification. Coûts en hausse, retards, subventions refusées, recettes en baisse : le PPI doit être **actualisé** régulièrement. Il ne remplace pas le **vote annuel des crédits** dans le budget."
-            },
-            {
-              "type": "table",
-              "caption": "Exemple : rénovation d’école de 3 M€ sur trois ans",
-              "headers": [
-                "Année",
-                "Dépenses",
-                "Financement global (3 M€)"
-              ],
-              "rows": [
-                [
-                  "Année 1",
-                  "0,5 M€ (études et début des travaux)",
-                  "1 M€ de subventions"
-                ],
-                [
-                  "Année 2",
-                  "1,5 M€",
-                  "1 M€ d’autofinancement"
-                ],
-                [
-                  "Année 3",
-                  "1 M€",
-                  "1 M€ d’emprunt"
-                ]
-              ]
-            },
-            {
-              "type": "callout",
-              "variant": "exam",
-              "title": "À retenir",
-              "text": "PPI = programmation des investissements sur plusieurs années : projets, coûts, calendrier, financements. Il doit être actualisé et ne vaut pas autorisation annuelle de dépense : les crédits doivent être votés dans les budgets."
-            },
-            {
-              "type": "heading",
-              "text": "Testez-vous"
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gp-q41",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 4 — Le PPI : plan pluriannuel d’investissement",
-                "type": "mcq",
-                "question": "Le PPI permet-il à lui seul de payer des travaux ?",
-                "options": [
-                  "Oui, dès son adoption",
-                  "Non : il faut des crédits ouverts et autorisés dans le budget de l’année",
-                  "Oui, si les subventions sont espérées",
-                  "Oui, avec l’accord du préfet"
-                ],
-                "correct": [
-                  1
-                ],
-                "multiple": false,
-                "explanation": "Le PPI est une programmation ; la dépense exige des crédits votés."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gp-q42",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 4 — Le PPI : plan pluriannuel d’investissement",
-                "type": "mcq",
-                "question": "Une subvention attendue mais non notifiée doit être :",
-                "options": [
-                  "Considérée comme certaine",
-                  "Considérée comme incertaine tant qu’elle n’est pas notifiée",
-                  "Inscrite comme emprunt",
-                  "Ignorée dans le PPI"
-                ],
-                "correct": [
-                  1
-                ],
-                "multiple": false,
-                "explanation": "Prudence : pas de certitude avant notification."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gp-q43",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 4 — Le PPI : plan pluriannuel d’investissement",
-                "type": "mcq",
-                "question": "Lequel de ces éléments doit figurer dans un PPI ?",
-                "options": [
-                  "Les coûts futurs de fonctionnement du projet",
-                  "Le résultat des élections",
-                  "Le compte de gestion",
-                  "Le budget de l’État"
-                ],
-                "correct": [
-                  0
-                ],
-                "multiple": false,
-                "explanation": "Personnel, énergie, entretien après la livraison."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gp-f4",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 4 — Le PPI : plan pluriannuel d’investissement",
-                "type": "fill",
-                "instructions": "Complétez",
-                "text": "Le PPI programme les investissements sur plusieurs [[années|annees|exercices]]. Il doit être [[actualisé|actualise]] régulièrement et ne remplace pas le vote [[annuel]] des crédits.",
-                "explanation": "Définition et limites du PPI."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gp-c4",
-                "notions": [],
-                "difficulty": 1,
-                "points": 1,
-                "chapter": "Thème 4 — Le PPI : plan pluriannuel d’investissement",
-                "type": "flashcard",
-                "front": "Que contient un PPI pour chaque opération ?",
-                "back": "Nom, objectif, coût estimé, calendrier, dépenses annuelles, subventions attendues, autofinancement, emprunt éventuel et coûts futurs de fonctionnement."
-              }
-            }
-          ]
-        },
-        {
-          "id": "redaction",
-          "title": "Entraînement : QRC",
-          "kind": "open",
-          "durationMin": 6,
-          "timedExam": false,
-          "blocks": [
-            {
-              "type": "list",
-              "ordered": true,
-              "items": [
-                "En quoi le millefeuille territorial peut-il compliquer l’action publique ?",
-                "Présentez les principales étapes du cycle budgétaire d’une collectivité.",
-                "Comment analyser les ratios financiers d’une collectivité ?",
-                "Quel est le rôle d’un plan pluriannuel d’investissement ?"
-              ]
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gp-r1",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Méthode de la QRC",
-                "type": "open",
-                "kind": "question",
-                "prompt": "Présentez les étapes du cycle budgétaire d’une collectivité territoriale (20 à 25 lignes).",
-                "modelAnswer": "Préparation des besoins et recettes ; ROB/DOB lorsque requis ; vote du budget primitif ; exécution par l’ordonnateur et le comptable ; ajustements éventuels (décision modificative) ; clôture et contrôle des comptes.",
-                "expectedMinutes": 15
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gp-r2",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Méthode de la QRC",
-                "type": "open",
-                "kind": "question",
-                "prompt": "Quels sont les principaux ratios permettant d’apprécier la santé financière d’une commune ?",
-                "modelAnswer": "Épargne brute (marge dégagée par le fonctionnement), épargne nette (autofinancement après remboursement du capital), capacité de désendettement (dette rapportée à l’épargne) ; analyser sur plusieurs années et comparer à des collectivités semblables.",
-                "expectedMinutes": 15
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gp-r3",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Méthode de la QRC",
-                "type": "open",
-                "kind": "question",
-                "prompt": "À quoi sert un PPI et quelles informations doit-il contenir ?",
-                "modelAnswer": "Définition ; contenu (projets, coûts, calendrier, financement) ; hiérarchiser et préserver la soutenabilité ; actualisation et vote annuel des crédits.",
-                "expectedMinutes": 15
-              }
-            }
-          ]
-        },
-        {
-          "id": "master",
-          "title": "Questions et calculs corrigés du master",
-          "kind": "exercises",
-          "durationMin": 10,
-          "timedExam": false,
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Corrigés issus du **master de préparation aux partiels** (version du 6 décembre 2026). Rédige d’abord ta réponse, puis compare au corrigé."
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gpm-n1",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Questions corrigées (master)",
-                "type": "numeric",
-                "question": "Recettes de fonctionnement 18 M€, dépenses de fonctionnement 15,3 M€. Épargne brute (M€) ?",
-                "answer": 2.7,
-                "tolerance": 0.01,
-                "unit": "M€",
-                "explanation": "18 − 15,3 = 2,7 M€."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gpm-n2",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Questions corrigées (master)",
-                "type": "numeric",
-                "question": "Même collectivité : taux d’épargne brute (en %) ?",
-                "answer": 15,
-                "tolerance": 0,
-                "unit": "%",
-                "explanation": "2,7 / 18 × 100 = 15 % des recettes de fonctionnement."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gpm-n3",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Questions corrigées (master)",
-                "type": "numeric",
-                "question": "Dette 32 M€, épargne brute 4 M€. Capacité de désendettement (années) ?",
-                "answer": 8,
-                "tolerance": 0,
-                "unit": "ans",
-                "explanation": "32 / 4 = 8 ans ; indicateur théorique supposant une épargne constante."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gpm-n4",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Questions corrigées (master)",
-                "type": "numeric",
-                "question": "Épargne brute 1,6 M€ ; remboursement du capital 0,7 M€. Épargne nette (M€) ?",
-                "answer": 0.9,
-                "tolerance": 0.01,
-                "unit": "M€",
-                "explanation": "1,6 − 0,7 = 0,9 M€."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gpm-n5",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Questions corrigées (master)",
-                "type": "numeric",
-                "question": "Dette 45 M€ ; épargne brute 5 M€. Capacité de désendettement (années) ?",
-                "answer": 9,
-                "tolerance": 0,
-                "unit": "ans",
-                "explanation": "45 / 5 = 9 ans ; compléter par l’évolution de l’épargne, les taux, les échéances et les investissements."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gpm-r1",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Questions corrigées (master)",
-                "type": "open",
-                "kind": "question",
-                "prompt": "Pourquoi le PPI est-il stratégique ?",
-                "modelAnswer": "Le PPI permet de programmer les équipements sur plusieurs années au lieu de décider projet par projet sans vision d’ensemble. Il recense les besoins, hiérarchise les priorités, fixe un calendrier et identifie les financements. Il relie les choix politiques à la capacité financière réelle. L’analyse doit intégrer le coût initial mais aussi les dépenses futures de fonctionnement, d’entretien et de renouvellement. Il facilite l’arbitrage et la recherche de subventions. Il doit rester actualisable car inflation, recettes, taux et subventions évoluent.",
-                "expectedMinutes": 10
-              }
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "p-gp-cours",
-      "week": 1,
-      "day": 5,
-      "order": 2,
-      "subject": "gestion-publique",
-      "title": "Gestion publique — le cours de l’enseignant (B. Charbonnier)",
-      "summary": "Millefeuille territorial, cycle budgétaire (DOB, vote, compte administratif, règle d’or, M57), les 11 ratios de l’article R.2313-1 du CGCT et la PPI, avec deux cas pratiques.",
-      "durationMin": 63,
-      "optional": true,
-      "goal": "partiel-gp",
-      "prerequisites": [],
-      "notions": [],
-      "exams": [
-        "partiels"
-      ],
-      "status": "verifie",
-      "version": 1,
-      "sources": [
-        {
-          "label": "Cours de gestion publique, B. Charbonnier — notes de cours fournies",
-          "kind": "manuel",
-          "verified": true
-        }
-      ],
-      "pages": [
-        {
-          "id": "intro",
-          "title": "Le partiel et la méthode",
-          "kind": "intro",
-          "durationMin": 5,
-          "timedExam": false,
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "**Partiel** : questions à réponses courtes avec M. Coste (**4 questions**)."
-            },
-            {
-              "type": "callout",
-              "variant": "method",
-              "title": "Structurer sa réponse",
-              "text": "Toute présentation doit être structurée : une **introduction avec annonce de plan**, des transitions. Trois types de plans : **chronologique, thématique, mixte**."
-            },
-            {
-              "type": "list",
-              "ordered": false,
-              "items": [
-                "Questions découlant de l’entretien : situation et environnement professionnels, compétences techniques, parcours, motivations, management.",
-                "Mises en situation : imprévu / gestion de crise, éthique, conflit.",
-                "Questions pêle-mêle sur la fonction publique : actualité, réglementation, statut."
-              ]
-            },
-            {
-              "type": "callout",
-              "variant": "info",
-              "text": "Exemples de questions posées en entretien : un projet dont vous êtes fier, un échec, une crise à gérer, un problème managérial, une question financière (le budget de sa collectivité), un gain de productivité."
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gpc-q0",
-                "notions": [],
-                "difficulty": 1,
-                "points": 1,
-                "chapter": "Méthode de la QRC",
-                "type": "mcq",
-                "question": "Quels sont les trois types de plans présentés dans le cours ?",
-                "options": [
-                  "Analytique, dialectique, comparatif",
-                  "Chronologique, thématique, mixte",
-                  "Descriptif, critique, prospectif",
-                  "Thèse, antithèse, synthèse"
-                ],
-                "correct": [
-                  1
-                ],
-                "multiple": false,
-                "explanation": "Cours de M. Charbonnier."
-              }
-            }
-          ]
-        },
-        {
-          "id": "ch1",
-          "title": "Le millefeuille territorial (cours)",
-          "kind": "lesson",
-          "durationMin": 12,
-          "timedExam": false,
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "**Quatre échelons principaux** : régions, départements, communes, EPCI."
-            },
-            {
-              "type": "definition",
-              "term": "Clause générale de compétence",
-              "text": "Capacité d’intervention générale d’une collectivité lorsque deux conditions sont réunies : un **intérêt public local** et une compétence **non attribuée exclusivement par la loi** à une autre personne publique. Supprimée pour les départements et les régions par la **loi NOTRe du 7 août 2015** : seules les communes peuvent s’en prévaloir."
-            },
-            {
-              "type": "table",
-              "caption": "Qui fait quoi ?",
-              "headers": [
-                "Échelon",
-                "Compétences principales (selon le cours)"
-              ],
-              "rows": [
-                [
-                  "Communes",
-                  "Écoles (bâtiments, personnel non enseignant), état civil, voirie (transférable aux EPCI), urbanisme (PLU, permis de construire), eau et assainissement, culture et sport, action sociale (CCAS), police (arrêtés, policiers municipaux), développement économique, déchets"
-                ],
-                [
-                  "EPCI",
-                  "Réseaux, développement économique (ZAE, pépinières), déchets, eau et assainissement, transports publics, logement, politique de la ville, culture et loisirs, environnement ; SCOT et PLUi"
-                ],
-                [
-                  "Départements",
-                  "Collèges, SDIS, action sociale et solidaire (ASE, APA, handicap, RSA), protection maternelle et infantile, transports"
-                ]
-              ]
-            },
-            {
-              "type": "table",
-              "caption": "Budget communal",
-              "headers": [
-                "Section",
-                "Recettes",
-                "Dépenses"
-              ],
-              "rows": [
-                [
-                  "Fonctionnement",
-                  "Impôts (taxe foncière), taxe d’aménagement, droits de mutation, produits des services et du domaine, dotations (DGF…), revenus des immeubles",
-                  "Personnel (60 % : seuil d’alerte), charges à caractère général, autres charges (subventions, indemnités)"
-                ],
-                [
-                  "Investissement",
-                  "Subventions, emprunts, FCTVA",
-                  "Bâtiments, terrains, matériels ; remboursement des emprunts"
-                ]
-              ]
-            },
-            {
-              "type": "paragraph",
-              "text": "Présentation par **fonctions** : 9 fonctions en M57 ; obligatoire pour les communes de plus de **3 500 habitants**. Les départements sont décrits comme un échelon en grande difficulté financière : ils ont perdu leur levier fiscal ; l’État leur reverse une part de TVA."
-            },
-            {
-              "type": "heading",
-              "text": "Testez-vous"
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gpc-q1",
-                "notions": [],
-                "difficulty": 1,
-                "points": 1,
-                "chapter": "Thème 1 — Le millefeuille territorial",
-                "type": "mcq",
-                "question": "Depuis la loi NOTRe, la clause générale de compétence bénéficie :",
-                "options": [
-                  "À toutes les collectivités",
-                  "Aux seules communes",
-                  "Aux régions et départements",
-                  "Aux EPCI"
-                ],
-                "correct": [
-                  1
-                ],
-                "multiple": false,
-                "explanation": "Supprimée pour départements et régions en 2015."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gpc-f1",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 1 — Le millefeuille territorial",
-                "type": "fill",
-                "instructions": "Complétez",
-                "text": "La clause générale de compétence suppose un intérêt public [[local]] et une compétence non attribuée [[exclusivement]] par la loi à une autre personne publique.",
-                "explanation": "Cours, séance 1."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gpc-m1",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 1 — Le millefeuille territorial",
-                "type": "match",
-                "instructions": "Reliez chaque compétence à l’échelon",
-                "pairs": [
-                  {
-                    "left": "Collèges",
-                    "right": "Départements"
-                  },
-                  {
-                    "left": "Écoles",
-                    "right": "Communes"
-                  },
-                  {
-                    "left": "SCOT et PLUi",
-                    "right": "EPCI"
-                  },
-                  {
-                    "left": "RSA et ASE",
-                    "right": "Départements"
-                  }
-                ],
-                "explanation": "Qui est compétent ?"
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gpc-c1",
-                "notions": [],
-                "difficulty": 1,
-                "points": 1,
-                "chapter": "Thème 1 — Le millefeuille territorial",
-                "type": "flashcard",
-                "front": "À partir de quel seuil la présentation du budget par fonction est-elle obligatoire pour une commune ?",
-                "back": "Plus de 3 500 habitants (9 fonctions en M57)."
-              }
-            }
-          ]
-        },
-        {
-          "id": "ch2",
-          "title": "Le cycle budgétaire (cours)",
-          "kind": "lesson",
-          "durationMin": 14,
-          "timedExam": false,
-          "blocks": [
-            {
-              "type": "list",
-              "ordered": true,
-              "items": [
-                "**Débat d’orientation budgétaire (DOB)** : obligatoire pour régions, départements, communes de plus de 3 500 habitants et intercommunalités ; au maximum **10 semaines** avant le vote ; précédé du **ROB** (depuis la loi NOTRe) : orientations, engagements pluriannuels, structure et gestion de la dette ; pour les communes de plus de 10 000 habitants, structure des effectifs, dépenses de personnel et durée du travail (1 607 h).",
-                "**Vote du budget avant le 15 avril** (transmission au préfet) ; documents communiqués **12 jours** au moins avant la première réunion (M57) ; équilibre réel (suréquilibre autorisé), sincérité, recettes propres couvrant le remboursement en capital des emprunts.",
-                "**Compte administratif avant le 30 juin de N+1** ; séparation ordonnateur (maire) / comptable (finances publiques) ; précédé d’une note brève et synthétique (contexte, ressources et charges, épargne brute et nette, endettement, capacité de désendettement, taux d’imposition, ratios, effectifs).",
-                "**Étapes facultatives** : budget supplémentaire (reprise et affectation des résultats, restes à réaliser) et décisions modificatives, soumis aux mêmes règles."
-              ]
-            },
-            {
-              "type": "callout",
-              "variant": "warning",
-              "text": "**Règle d’or** : si le déficit du compte administratif atteint **10 % des recettes de fonctionnement** (communes de plus de 20 000 habitants) ou **5 %** dans les autres cas, la **CRC** propose des mesures de redressement. L’équilibre s’apprécie sur le budget principal et les budgets annexes ; les deux sections se compensent ; les restes à réaliser sont pris en compte."
-            },
-            {
-              "type": "callout",
-              "variant": "tip",
-              "text": "**Nouveautés** : article 191 de la loi de finances pour 2024 — état annexe « impact du budget pour la transition écologique » (collectivités de plus de 3 500 habitants, dépenses d’investissement). **M57** : l’assemblée peut autoriser l’exécutif à transférer des crédits de chapitre à chapitre dans la limite de **7,5 %** des dépenses réelles de la section, hors dépenses de personnel (fongibilité)."
-            },
-            {
-              "type": "heading",
-              "text": "Testez-vous"
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gpc-o2",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 2 — Les cycles budgétaires",
-                "type": "order",
-                "instructions": "Remettez le cycle budgétaire dans l’ordre.",
-                "items": [
-                  "Rapport et débat d’orientation budgétaire",
-                  "Vote du budget primitif",
-                  "Exécution (ordonnateur et comptable)",
-                  "Vote du compte administratif"
-                ],
-                "explanation": "DOB → budget (15 avril) → exécution → compte administratif (30 juin N+1)."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gpc-n2",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 2 — Les cycles budgétaires",
-                "type": "numeric",
-                "question": "Délai maximal (en semaines) entre le DOB et le vote du budget ?",
-                "answer": 10,
-                "tolerance": 0,
-                "unit": "semaines",
-                "explanation": "Dix semaines au maximum."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gpc-q2",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 2 — Les cycles budgétaires",
-                "type": "mcq",
-                "question": "Le compte administratif doit être voté :",
-                "options": [
-                  "Avant le 15 avril de l’année N",
-                  "Avant le 30 juin de l’année N+1",
-                  "Avant le 31 décembre de l’année N",
-                  "Dans les 12 jours du budget"
-                ],
-                "correct": [
-                  1
-                ],
-                "multiple": false,
-                "explanation": "Le budget est voté avant le 15 avril ; le CA avant le 30 juin N+1."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gpc-f2",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 2 — Les cycles budgétaires",
-                "type": "fill",
-                "instructions": "Complétez",
-                "text": "Règle d’or : la CRC intervient si le déficit du compte administratif atteint [[10]] % des recettes de fonctionnement pour les communes de plus de 20 000 habitants, et [[5]] % dans les autres cas. En M57, la fongibilité est limitée à [[7,5|7.5]] % des dépenses réelles de la section.",
-                "explanation": "Cours, séance 2."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "gpc-c2",
-                "notions": [],
-                "difficulty": 1,
-                "points": 1,
-                "chapter": "Thème 2 — Les cycles budgétaires",
-                "type": "flashcard",
-                "front": "Que doit contenir le ROB ?",
-                "back": "Orientations budgétaires (fonctionnement et investissement), engagements pluriannuels, structure et gestion de la dette ; + effectifs, dépenses de personnel et durée du travail pour les communes de plus de 10 000 habitants."
-              }
-            }
-          ]
-        },
-        {
-          "id": "ch3",
-          "title": "Les ratios de l’article R.2313-1 du CGCT (cours)",
-          "kind": "lesson",
-          "durationMin": 14,
+          "durationMin": 36,
           "timedExam": false,
           "blocks": [
             {
@@ -5366,14 +4829,177 @@
                 "front": "Épargne brute, épargne nette ?",
                 "back": "Épargne brute = recettes − dépenses de fonctionnement (CAF) ; épargne nette = épargne brute − remboursement en capital de la dette."
               }
+            },
+            {
+              "type": "heading",
+              "text": "Pour compléter : synthèse, exemple et QRC type"
+            },
+            {
+              "type": "paragraph",
+              "text": "Un **ratio financier** est un calcul qui résume une information financière. Il aide élus et services à savoir si une collectivité peut financer ses dépenses courantes, investir et rembourser sa dette."
+            },
+            {
+              "type": "paragraph",
+              "text": "**Fonctionnement** : recettes régulières (fiscalité, dotations, tarifs, loyers, produits courants) et dépenses du quotidien (personnel, énergie, entretien, achats, subventions). **Investissement** : opérations durables (école, route, équipement important)."
+            },
+            {
+              "type": "formula",
+              "expr": "Épargne brute = recettes réelles de fonctionnement − dépenses réelles de fonctionnement",
+              "explanation": "Ce qu’il reste de la section de fonctionnement avant remboursement du capital de la dette. Ex. : 10 M€ − 8,5 M€ = 1,5 M€."
+            },
+            {
+              "type": "formula",
+              "expr": "Épargne nette = épargne brute − remboursement annuel du capital de la dette",
+              "explanation": "Autofinancement restant après remboursement du capital. Ex. : 1,5 M€ − 0,6 M€ = 0,9 M€."
+            },
+            {
+              "type": "formula",
+              "expr": "Capacité de désendettement = encours de dette ÷ épargne brute",
+              "explanation": "Ex. : 12 M€ ÷ 1,5 M€ = 8 ans. Indicateur théorique : ce n’est pas une prévision réelle, la collectivité doit aussi financer ses services et ses investissements."
+            },
+            {
+              "type": "paragraph",
+              "text": "**Autres indicateurs** : dépenses de personnel, charges d’intérêts, dette par habitant, poids des recettes fiscales, niveau des dotations, dépenses d’équipement. Aucun ratio ne suffit seul : comparer plusieurs années et des collectivités de taille et de compétences proches."
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "Interpréter",
+              "text": "Une épargne brute élevée donne de la marge de manœuvre, mais il faut vérifier si elle est durable. Une capacité de désendettement qui augmente peut signaler une dette plus lourde ou une baisse de l’épargne. Un ratio n’est pas automatiquement bon ou mauvais sans contexte. Toujours préciser les unités."
+            },
+            {
+              "type": "example",
+              "title": "Petit exercice corrigé",
+              "text": "Une commune a 8 M€ de recettes de fonctionnement, 7 M€ de dépenses et 5 M€ de dette. Épargne brute = 8 − 7 = **1 M€**. Capacité de désendettement = 5 ÷ 1 = **5 ans** : indicateur théorique, pas une promesse de remboursement en cinq ans."
+            },
+            {
+              "type": "example",
+              "title": "Exemple de réponse courte — l’épargne brute",
+              "text": "L’épargne brute correspond à la différence entre les recettes réelles et les dépenses réelles de fonctionnement d’une collectivité. Elle mesure la ressource dégagée par son activité courante et peut contribuer au financement des investissements et au remboursement du capital de la dette. Par exemple, une commune qui perçoit 10 millions d’euros de recettes et dépense 8,5 millions dispose d’une épargne brute de 1,5 million. Cet indicateur permet d’apprécier sa marge de manœuvre ; il doit toutefois être analysé dans le temps et comparé à des collectivités similaires."
+            },
+            {
+              "type": "heading",
+              "text": "Testez-vous"
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gp-n1",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Thème 3 — Les ratios financiers",
+                "type": "numeric",
+                "question": "Recettes réelles de fonctionnement : 12 M€ ; dépenses réelles de fonctionnement : 10 M€. Épargne brute (en M€) ?",
+                "answer": 2,
+                "tolerance": 0,
+                "unit": "M€",
+                "explanation": "12 − 10 = 2 M€."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gp-n2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Thème 3 — Les ratios financiers",
+                "type": "numeric",
+                "question": "Épargne brute : 2 M€ ; remboursement du capital : 0,8 M€. Épargne nette (en M€) ?",
+                "answer": 1.2,
+                "tolerance": 0.01,
+                "unit": "M€",
+                "explanation": "2 − 0,8 = 1,2 M€."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gp-n3",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Thème 3 — Les ratios financiers",
+                "type": "numeric",
+                "question": "Encours de dette : 15 M€ ; épargne brute : 2 M€. Capacité de désendettement (en années) ?",
+                "answer": 7.5,
+                "tolerance": 0.01,
+                "unit": "ans",
+                "explanation": "15 ÷ 2 = 7,5 ans (indicateur théorique)."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gp-q31",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Thème 3 — Les ratios financiers",
+                "type": "mcq",
+                "question": "La capacité de désendettement se calcule ainsi :",
+                "options": [
+                  "Épargne brute ÷ encours de dette",
+                  "Encours de dette ÷ épargne brute",
+                  "Recettes − dépenses de fonctionnement",
+                  "Épargne brute − remboursement du capital"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Encours ÷ épargne brute, exprimé en années."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gp-tf3",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Thème 3 — Les ratios financiers",
+                "type": "truefalse",
+                "statement": "Une capacité de désendettement de 8 ans signifie que la dette sera remboursée dans 8 ans.",
+                "answer": false,
+                "explanation": "C’est un indicateur théorique : il faudrait consacrer toute l’épargne brute au remboursement."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gp-f3",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Thème 3 — Les ratios financiers",
+                "type": "fill",
+                "instructions": "Complétez",
+                "text": "Épargne brute = recettes réelles de [[fonctionnement]] − dépenses réelles de fonctionnement. Épargne nette = épargne brute − remboursement du [[capital]]. Capacité de désendettement = encours de [[dette]] ÷ épargne [[brute]].",
+                "explanation": "Les trois formules à connaître par cœur."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gp-c3",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Thème 3 — Les ratios financiers",
+                "type": "flashcard",
+                "front": "Pourquoi un ratio seul ne suffit-il pas ?",
+                "back": "Il faut comparer plusieurs années et des collectivités de taille et de compétences proches ; un ratio n’est pas bon ou mauvais sans contexte."
+              }
             }
           ]
         },
         {
           "id": "ch4",
-          "title": "La programmation pluriannuelle d’investissement (cours)",
+          "title": "Thème 4 — Le PPI : plan pluriannuel d’investissement",
           "kind": "lesson",
-          "durationMin": 10,
+          "durationMin": 28,
           "timedExam": false,
           "blocks": [
             {
@@ -5457,6 +5083,165 @@
                 "multiple": false,
                 "explanation": "Décisions lourdes, d’où ce délai."
               }
+            },
+            {
+              "type": "heading",
+              "text": "Pour compléter : synthèse, exemple et QRC type"
+            },
+            {
+              "type": "definition",
+              "term": "PPI",
+              "text": "Outil qui permet à une collectivité de programmer ses grands projets sur plusieurs années, d’en prévoir le coût et d’anticiper leur financement."
+            },
+            {
+              "type": "paragraph",
+              "text": "**Pourquoi ?** Une école ou une médiathèque se prépare, se finance et se réalise sur plusieurs exercices. Le PPI donne une vision globale et aide à éviter de lancer trop de projets en même temps."
+            },
+            {
+              "type": "paragraph",
+              "text": "**Contenu, pour chaque opération** : nom, objectif, coût estimé, calendrier, dépenses prévues chaque année, subventions attendues, autofinancement, emprunt éventuel et **coûts futurs de fonctionnement** (personnel, énergie, entretien)."
+            },
+            {
+              "type": "paragraph",
+              "text": "**Choisir** : hiérarchiser selon la sécurité, l’état des bâtiments, la transition énergétique, les besoins de la population, les obligations réglementaires et la capacité financière. **Financer** : épargne, subventions de l’État ou d’autres collectivités, fonds européens, recettes propres, emprunts."
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "Limites",
+              "text": "Les subventions espérées ne doivent pas être considérées comme certaines avant leur notification. Coûts en hausse, retards, subventions refusées, recettes en baisse : le PPI doit être **actualisé** régulièrement. Il ne remplace pas le **vote annuel des crédits** dans le budget."
+            },
+            {
+              "type": "table",
+              "caption": "Exemple : rénovation d’école de 3 M€ sur trois ans",
+              "headers": [
+                "Année",
+                "Dépenses",
+                "Financement global (3 M€)"
+              ],
+              "rows": [
+                [
+                  "Année 1",
+                  "0,5 M€ (études et début des travaux)",
+                  "1 M€ de subventions"
+                ],
+                [
+                  "Année 2",
+                  "1,5 M€",
+                  "1 M€ d’autofinancement"
+                ],
+                [
+                  "Année 3",
+                  "1 M€",
+                  "1 M€ d’emprunt"
+                ]
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "exam",
+              "title": "À retenir",
+              "text": "PPI = programmation des investissements sur plusieurs années : projets, coûts, calendrier, financements. Il doit être actualisé et ne vaut pas autorisation annuelle de dépense : les crédits doivent être votés dans les budgets."
+            },
+            {
+              "type": "heading",
+              "text": "Testez-vous"
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gp-q41",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Thème 4 — Le PPI : plan pluriannuel d’investissement",
+                "type": "mcq",
+                "question": "Le PPI permet-il à lui seul de payer des travaux ?",
+                "options": [
+                  "Oui, dès son adoption",
+                  "Non : il faut des crédits ouverts et autorisés dans le budget de l’année",
+                  "Oui, si les subventions sont espérées",
+                  "Oui, avec l’accord du préfet"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Le PPI est une programmation ; la dépense exige des crédits votés."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gp-q42",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Thème 4 — Le PPI : plan pluriannuel d’investissement",
+                "type": "mcq",
+                "question": "Une subvention attendue mais non notifiée doit être :",
+                "options": [
+                  "Considérée comme certaine",
+                  "Considérée comme incertaine tant qu’elle n’est pas notifiée",
+                  "Inscrite comme emprunt",
+                  "Ignorée dans le PPI"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Prudence : pas de certitude avant notification."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gp-q43",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Thème 4 — Le PPI : plan pluriannuel d’investissement",
+                "type": "mcq",
+                "question": "Lequel de ces éléments doit figurer dans un PPI ?",
+                "options": [
+                  "Les coûts futurs de fonctionnement du projet",
+                  "Le résultat des élections",
+                  "Le compte de gestion",
+                  "Le budget de l’État"
+                ],
+                "correct": [
+                  0
+                ],
+                "multiple": false,
+                "explanation": "Personnel, énergie, entretien après la livraison."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gp-f4",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Thème 4 — Le PPI : plan pluriannuel d’investissement",
+                "type": "fill",
+                "instructions": "Complétez",
+                "text": "Le PPI programme les investissements sur plusieurs [[années|annees|exercices]]. Il doit être [[actualisé|actualise]] régulièrement et ne remplace pas le vote [[annuel]] des crédits.",
+                "explanation": "Définition et limites du PPI."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gp-c4",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Thème 4 — Le PPI : plan pluriannuel d’investissement",
+                "type": "flashcard",
+                "front": "Que contient un PPI pour chaque opération ?",
+                "back": "Nom, objectif, coût estimé, calendrier, dépenses annuelles, subventions attendues, autofinancement, emprunt éventuel et coûts futurs de fonctionnement."
+              }
             }
           ]
         },
@@ -5498,6 +5283,178 @@
               }
             }
           ]
+        },
+        {
+          "id": "redaction",
+          "title": "Entraînement : QRC",
+          "kind": "open",
+          "durationMin": 6,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                "En quoi le millefeuille territorial peut-il compliquer l’action publique ?",
+                "Présentez les principales étapes du cycle budgétaire d’une collectivité.",
+                "Comment analyser les ratios financiers d’une collectivité ?",
+                "Quel est le rôle d’un plan pluriannuel d’investissement ?"
+              ]
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gp-r1",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Méthode de la QRC",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Présentez les étapes du cycle budgétaire d’une collectivité territoriale (20 à 25 lignes).",
+                "modelAnswer": "Préparation des besoins et recettes ; ROB/DOB lorsque requis ; vote du budget primitif ; exécution par l’ordonnateur et le comptable ; ajustements éventuels (décision modificative) ; clôture et contrôle des comptes.",
+                "expectedMinutes": 15
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gp-r2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Méthode de la QRC",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Quels sont les principaux ratios permettant d’apprécier la santé financière d’une commune ?",
+                "modelAnswer": "Épargne brute (marge dégagée par le fonctionnement), épargne nette (autofinancement après remboursement du capital), capacité de désendettement (dette rapportée à l’épargne) ; analyser sur plusieurs années et comparer à des collectivités semblables.",
+                "expectedMinutes": 15
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gp-r3",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Méthode de la QRC",
+                "type": "open",
+                "kind": "question",
+                "prompt": "À quoi sert un PPI et quelles informations doit-il contenir ?",
+                "modelAnswer": "Définition ; contenu (projets, coûts, calendrier, financement) ; hiérarchiser et préserver la soutenabilité ; actualisation et vote annuel des crédits.",
+                "expectedMinutes": 15
+              }
+            }
+          ]
+        },
+        {
+          "id": "master",
+          "title": "Questions et calculs corrigés du master",
+          "kind": "exercises",
+          "durationMin": 10,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Corrigés issus du **master de préparation aux partiels** (version du 6 décembre 2026). Rédige d’abord ta réponse, puis compare au corrigé."
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gpm-n1",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "numeric",
+                "question": "Recettes de fonctionnement 18 M€, dépenses de fonctionnement 15,3 M€. Épargne brute (M€) ?",
+                "answer": 2.7,
+                "tolerance": 0.01,
+                "unit": "M€",
+                "explanation": "18 − 15,3 = 2,7 M€."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gpm-n2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "numeric",
+                "question": "Même collectivité : taux d’épargne brute (en %) ?",
+                "answer": 15,
+                "tolerance": 0,
+                "unit": "%",
+                "explanation": "2,7 / 18 × 100 = 15 % des recettes de fonctionnement."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gpm-n3",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "numeric",
+                "question": "Dette 32 M€, épargne brute 4 M€. Capacité de désendettement (années) ?",
+                "answer": 8,
+                "tolerance": 0,
+                "unit": "ans",
+                "explanation": "32 / 4 = 8 ans ; indicateur théorique supposant une épargne constante."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gpm-n4",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "numeric",
+                "question": "Épargne brute 1,6 M€ ; remboursement du capital 0,7 M€. Épargne nette (M€) ?",
+                "answer": 0.9,
+                "tolerance": 0.01,
+                "unit": "M€",
+                "explanation": "1,6 − 0,7 = 0,9 M€."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gpm-n5",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "numeric",
+                "question": "Dette 45 M€ ; épargne brute 5 M€. Capacité de désendettement (années) ?",
+                "answer": 9,
+                "tolerance": 0,
+                "unit": "ans",
+                "explanation": "45 / 5 = 9 ans ; compléter par l’évolution de l’épargne, les taux, les échéances et les investissements."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "gpm-r1",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Questions corrigées (master)",
+                "type": "open",
+                "kind": "question",
+                "prompt": "Pourquoi le PPI est-il stratégique ?",
+                "modelAnswer": "Le PPI permet de programmer les équipements sur plusieurs années au lieu de décider projet par projet sans vision d’ensemble. Il recense les besoins, hiérarchise les priorités, fixe un calendrier et identifie les financements. Il relie les choix politiques à la capacité financière réelle. L’analyse doit intégrer le coût initial mais aussi les dépenses futures de fonctionnement, d’entretien et de renouvellement. Il facilite l’arbitrage et la recherche de subventions. Il doit rester actualisable car inflation, recettes, taux et subventions évoluent.",
+                "expectedMinutes": 10
+              }
+            }
+          ]
         }
       ]
     },
@@ -5507,9 +5464,9 @@
       "day": 5,
       "order": 2,
       "subject": "fonction-publique",
-      "title": "Partiel Statut de la fonction publique — 4 thèmes et 4 QRC types",
-      "summary": "Retraites, pénibilité et usure professionnelle ; fonction publique de carrière après la loi du 6 août 2019 ; rémunération des agents publics ; encadrement juridique et attractivité. Avec une QRC type corrigée par thème.",
-      "durationMin": 112,
+      "title": "Partiel Statut de la fonction publique — le cours de l’enseignant",
+      "summary": "Rappel du statut, revue d’actualité 2025-2026, loi de transformation du 6 août 2019, réforme des retraites de 2023 et rémunération (traitement, accessoires, RIFSEEP), d’après les notes du cours.",
+      "durationMin": 192,
       "optional": true,
       "goal": "partiel-sfp",
       "prerequisites": [],
@@ -5521,6 +5478,11 @@
       "status": "verifie",
       "version": 1,
       "sources": [
+        {
+          "label": "Cours de droit de la fonction publique — notes de cours fournies (2026-2027)",
+          "kind": "manuel",
+          "verified": true
+        },
         {
           "label": "Statut de la fonction publique — cours approfondi (pack partiels, décembre 2026) — cours fourni",
           "kind": "manuel",
@@ -5625,68 +5587,77 @@
           ]
         },
         {
-          "id": "ch1",
-          "title": "Thème 1 — Retraites, pénibilité et usure professionnelle",
+          "id": "rappel",
+          "title": "Rappel : le statut et ses textes",
           "kind": "lesson",
-          "durationMin": 22,
+          "durationMin": 10,
           "timedExam": false,
           "blocks": [
             {
-              "type": "callout",
-              "variant": "info",
-              "title": "Idée directrice",
-              "text": "La réforme des retraites doit assurer la soutenabilité financière du système tout en tenant compte de l’inégalité des carrières, de l’exposition aux risques professionnels et de l’usure liée à certains métiers publics."
-            },
-            {
               "type": "paragraph",
-              "text": "**Cadre général** : le système repose principalement sur la **répartition** : les cotisations des actifs et des employeurs financent les pensions des retraités. Les régimes des fonctionnaires ont des règles propres (État, territoriaux, hospitaliers, selon les catégories d’emplois). Distinguer **âge légal** de départ, **durée d’assurance** requise pour le taux plein et **âge d’annulation de la décote**."
-            },
-            {
-              "type": "definition",
-              "term": "Loi n° 2023-270 du 14 avril 2023",
-              "text": "Loi de financement rectificative de la sécurité sociale pour 2023 : relèvement progressif de l’âge légal de **62 à 64 ans** et accélération de la durée d’assurance requise pour le taux plein ; dispositions sur les carrières longues, la prévention de l’usure professionnelle, les petites pensions et certains régimes spéciaux. Les règles d’application dépendent de la génération et de la situation individuelle."
+              "text": "Les agents publics sont régis par des règles propres, différentes de celles des salariés de droit commun. **Tous les agents publics ne sont pas fonctionnaires** : le fonctionnaire est la personne **titularisée dans un grade**."
             },
             {
               "type": "table",
-              "caption": "Pénibilité et usure : ne pas confondre",
+              "caption": "Deux modèles de fonction publique",
               "headers": [
-                "Notion",
-                "Définition"
+                "Modèle",
+                "Principe"
               ],
               "rows": [
                 [
-                  "Pénibilité",
-                  "Exposition à des facteurs de risques professionnels susceptibles de laisser des traces durables, identifiables et irréversibles sur la santé"
+                  "Carrière (fermé) — choix français",
+                  "L’emploi public n’est pas un métier comme un autre : régime à part (CGFP et non code du travail), recrutement par concours, droit à la carrière"
                 ],
                 [
-                  "Usure professionnelle",
-                  "Processus cumulatif lié aux contraintes physiques, horaires ou psychosociales"
+                  "Emploi (ouvert)",
+                  "Pas de spécificité du secteur public : on recrute quelqu’un pour occuper un emploi donné"
                 ]
               ]
             },
             {
-              "type": "paragraph",
-              "text": "**Prévention** : évaluation des risques, **DUERP** (document unique d’évaluation des risques professionnels), aménagement des postes, formation, prévention des TMS, médecine de prévention, dialogue social. Les départs anticipés ou carrières longues ne remplacent pas la prévention au cours de la vie professionnelle."
+              "type": "timeline",
+              "title": "Les grands textes",
+              "events": [
+                {
+                  "date": "19 octobre 1946",
+                  "label": "Premier statut général"
+                },
+                {
+                  "date": "4 février 1959",
+                  "label": "Ordonnance : statut adapté à la Constitution de 1958"
+                },
+                {
+                  "date": "13 juillet 1983",
+                  "label": "Droits et obligations de tous les fonctionnaires"
+                },
+                {
+                  "date": "11 janvier 1984",
+                  "label": "Fonction publique de l’État"
+                },
+                {
+                  "date": "26 janvier 1984",
+                  "label": "Fonction publique territoriale"
+                },
+                {
+                  "date": "9 janvier 1986",
+                  "label": "Fonction publique hospitalière"
+                },
+                {
+                  "date": "1er mars 2022",
+                  "label": "Code général de la fonction publique (CGFP)"
+                }
+              ]
             },
             {
-              "type": "paragraph",
-              "text": "**Enjeux** : relever l’âge peut contribuer à l’équilibre financier mais suppose que les seniors puissent rester en emploi ; or santé, conditions de travail, discriminations liées à l’âge et métiers physiquement exigeants rendent cette hypothèse inégale. Une politique de retraite doit être articulée à une politique d’emploi des seniors et de prévention."
-            },
-            {
-              "type": "example",
-              "title": "Exemple mobilisable",
-              "text": "Un agent hospitalier exerçant des fonctions de soins peut être exposé à des horaires atypiques, à la manutention de patients et à une charge émotionnelle élevée. Le seul report de l’âge de départ ne répond pas à ces contraintes : prévention des risques, équipements adaptés, effectifs suffisants, formation et accompagnement des parcours."
+              "type": "definition",
+              "term": "Grade et emploi (L.411-5 CGFP)",
+              "text": "Le grade est distinct de l’emploi : c’est le titre qui confère à son titulaire vocation à occuper l’un des emplois qui lui correspondent. **L’emploi n’appartient pas à l’agent.**"
             },
             {
               "type": "callout",
-              "variant": "tip",
-              "title": "Références à connaître",
-              "text": "Textes : loi n° 2023-270 du 14 avril 2023 ; Code de la sécurité sociale ; CGFP ; Code du travail, art. **L.4121-1** et **L.4121-3** (obligations générales de prévention, DUERP). Notions : répartition, âge légal, taux plein, durée d’assurance, carrière longue, pénibilité, usure, prévention primaire/secondaire/tertiaire."
-            },
-            {
-              "type": "example",
-              "title": "QRC type corrigée",
-              "text": "La réforme des retraites soulève un double enjeu de soutenabilité financière et de justice sociale. Le système français repose principalement sur la répartition : les cotisations des actifs financent les pensions versées aux retraités. La loi n° 2023-270 du 14 avril 2023 a notamment prévu le relèvement progressif de l’âge légal de départ et l’accélération de la durée d’assurance requise pour le taux plein. Toutefois, les effets de ces mesures diffèrent selon les générations, les carrières et les métiers. Dans la fonction publique, certains agents sont exposés à des contraintes physiques, horaires ou psychologiques susceptibles de provoquer une usure professionnelle. Il faut distinguer la pénibilité, liée à l’exposition à des facteurs de risques, de l’usure, qui résulte d’une accumulation au cours de la carrière. La réponse ne peut donc être uniquement financière : prévention des risques, adaptation des postes, formation, suivi médical et dialogue social. Les articles L.4121-1 et L.4121-3 du Code du travail posent des obligations générales de prévention applicables dans leur champ. Le maintien en emploi des seniors suppose également des conditions de travail adaptées. Ainsi, la soutenabilité du système de retraite doit être conciliée avec la protection de la santé et la reconnaissance des carrières particulièrement exigeantes."
+              "variant": "info",
+              "text": "Les réformes successives, jusqu’à la loi du 6 août 2019, empruntent des instruments au secteur privé et gomment certaines spécificités : la question est de savoir si l’on bascule vers un système d’emploi."
             },
             {
               "type": "heading",
@@ -5695,104 +5666,212 @@
             {
               "type": "exercise",
               "exercise": {
-                "id": "sfpm-q11",
+                "id": "dfp-o1",
                 "notions": [],
                 "difficulty": 2,
                 "points": 1,
-                "chapter": "Thème 1 — Retraites, pénibilité et usure professionnelle",
-                "type": "mcq",
-                "question": "La loi n° 2023-270 du 14 avril 2023 prévoit notamment :",
-                "options": [
-                  "Le passage immédiat à 64 ans pour tous",
-                  "Le relèvement progressif de l’âge légal de 62 à 64 ans et l’accélération de la durée d’assurance",
-                  "La suppression de la répartition",
-                  "La création du RIFSEEP"
+                "chapter": "Actualité 2025-2026 et rappel du statut",
+                "type": "order",
+                "instructions": "Remettez les textes statutaires dans l’ordre chronologique.",
+                "items": [
+                  "Statut général de 1946",
+                  "Ordonnance du 4 février 1959",
+                  "Loi du 13 juillet 1983",
+                  "Code général de la fonction publique (2022)"
                 ],
-                "correct": [
-                  1
-                ],
-                "multiple": false,
-                "explanation": "Ne jamais écrire « 64 ans pour tous » sans préciser la génération."
+                "explanation": "1946 → 1959 → lois des années 1980 → CGFP au 1er mars 2022."
               }
             },
             {
               "type": "exercise",
               "exercise": {
-                "id": "sfpm-q12",
-                "notions": [],
-                "difficulty": 1,
-                "points": 1,
-                "chapter": "Thème 1 — Retraites, pénibilité et usure professionnelle",
-                "type": "mcq",
-                "question": "Le système de retraite français repose principalement sur :",
-                "options": [
-                  "La capitalisation",
-                  "La répartition",
-                  "L’épargne individuelle obligatoire",
-                  "Le budget de l’État seul"
-                ],
-                "correct": [
-                  1
-                ],
-                "multiple": false,
-                "explanation": "Les cotisations des actifs financent les pensions des retraités."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "sfpm-m1",
+                "id": "dfp-m1",
                 "notions": [],
                 "difficulty": 2,
                 "points": 1,
-                "chapter": "Thème 1 — Retraites, pénibilité et usure professionnelle",
+                "chapter": "Actualité 2025-2026 et rappel du statut",
                 "type": "match",
+                "instructions": "Reliez chaque loi à son champ",
                 "pairs": [
                   {
-                    "left": "Pénibilité",
-                    "right": "Exposition à des facteurs de risques laissant des traces durables"
+                    "left": "Loi du 11 janvier 1984",
+                    "right": "Fonction publique de l’État"
                   },
                   {
-                    "left": "Usure professionnelle",
-                    "right": "Processus cumulatif lié aux contraintes"
+                    "left": "Loi du 26 janvier 1984",
+                    "right": "Fonction publique territoriale"
                   },
                   {
-                    "left": "DUERP",
-                    "right": "Document unique d’évaluation des risques"
+                    "left": "Loi du 9 janvier 1986",
+                    "right": "Fonction publique hospitalière"
                   },
                   {
-                    "left": "Répartition",
-                    "right": "Les actifs financent les pensions des retraités"
+                    "left": "Loi du 13 juillet 1983",
+                    "right": "Tous les fonctionnaires"
                   }
                 ],
-                "explanation": "Les notions du thème 1."
+                "explanation": "Les quatre lois statutaires, remplacées par le CGFP."
               }
             },
             {
               "type": "exercise",
               "exercise": {
-                "id": "sfpm-f1",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 1 — Retraites, pénibilité et usure professionnelle",
-                "type": "fill",
-                "instructions": "Complétez",
-                "text": "Les obligations générales de prévention figurent aux articles [[L.4121-1|L4121-1|L. 4121-1]] et [[L.4121-3|L4121-3|L. 4121-3]] du Code du travail. Il faut distinguer l’âge [[légal|legal]], la durée d’[[assurance]] et l’âge d’annulation de la décote.",
-                "explanation": "Références et notions du thème 1."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "sfpm-c1",
+                "id": "dfp-q1",
                 "notions": [],
                 "difficulty": 1,
                 "points": 1,
-                "chapter": "Thème 1 — Retraites, pénibilité et usure professionnelle",
+                "chapter": "Actualité 2025-2026 et rappel du statut",
+                "type": "mcq",
+                "question": "Ce qui distingue le fonctionnaire de l’agent en CDI :",
+                "options": [
+                  "Le concours",
+                  "La titularisation dans un grade",
+                  "Le temps complet",
+                  "Le versant"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "La titularisation est la différence entre un fonctionnaire et un agent en CDI."
+              }
+            }
+          ]
+        },
+        {
+          "id": "actu",
+          "title": "Revue d’actualité (septembre 2025 – septembre 2026)",
+          "kind": "lesson",
+          "durationMin": 14,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "**Janvier 2026** : la DGAFP publie son projet à l’horizon 2030 en 5 axes (politique RH sur le temps long, consolider la DRH de l’État, un droit plus simple et accessible, une fonction publique exemplaire, la RH au service des transformations).",
+                "**25 février 2026** : projet de loi portant mesures urgentes de sécurisation de la fonction publique, après des censures du Conseil constitutionnel (conditions d’accès au CDI ; information de l’agent poursuivi sur son droit de se taire).",
+                "**Février 2026** : publication des accords négociés ; depuis l’**ordonnance du 17 février 2021**, des accords peuvent avoir une portée juridique dans les domaines listés par la loi (L.222-3 CGFP).",
+                "**Février-mars 2026** : revue stratégique de la fonction publique 2035-2050 (statut, unicité et diversité, l’agent et l’organisation).",
+                "**1er août 2026** : entrée en vigueur du livre IV de la partie réglementaire du CGFP (télétravail, formation)."
+              ]
+            },
+            {
+              "type": "table",
+              "caption": "Textes à connaître",
+              "headers": [
+                "Texte",
+                "Ce qu’il change (selon le cours)"
+              ],
+              "rows": [
+                [
+                  "Loi n° 2025-1251 du 22 décembre 2025",
+                  "Protection sociale complémentaire des agents territoriaux"
+                ],
+                [
+                  "LFSS 2026 (n° 2025-1403 du 30 décembre 2025) ; décrets n° 2026-427 et 2026-428 du 30 mai 2026",
+                  "Congé supplémentaire de naissance : jusqu’à 2 mois, 70 % puis 60 %, dans les 9 mois suivant la naissance ; en vigueur le 1er juillet 2026"
+                ],
+                [
+                  "Loi de finances pour 2026 (n° 2026-103 du 19 février 2026) ; décrets n° 2026-745 et 2026-746 du 6 août 2026",
+                  "Pérennise la rupture conventionnelle des fonctionnaires ; remboursement de l’indemnité en cas de retour dans la fonction publique dans les 6 ans ; congé pathologique de grossesse porté de 15 jours à 3 semaines"
+                ],
+                [
+                  "Loi n° 2026-553 du 29 juin 2026",
+                  "Accès au logement des travailleurs des services publics ; clause de fonction"
+                ],
+                [
+                  "Décret n° 2025-1169 du 5 décembre 2025",
+                  "Conditions de la disponibilité"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "caption": "Jurisprudence",
+              "headers": [
+                "Décision",
+                "Apport"
+              ],
+              "rows": [
+                [
+                  "CE, 19 décembre 2024, n° 490157",
+                  "Droit de se taire dans la procédure disciplinaire"
+                ],
+                [
+                  "CE, 10 avril 2026, n° 504836",
+                  "Contentieux des ruptures conventionnelles"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Testez-vous"
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "dfp-f2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Actualité 2025-2026 et rappel du statut",
+                "type": "fill",
+                "instructions": "Complétez",
+                "text": "Le congé supplémentaire de naissance dure au plus [[2|deux]] mois, rémunéré à [[70]] % le premier mois et [[60]] % le second ; il doit être pris dans les [[9|neuf]] mois qui suivent la naissance.",
+                "explanation": "LFSS pour 2026 et décrets du 30 mai 2026."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "dfp-q2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Actualité 2025-2026 et rappel du statut",
+                "type": "mcq",
+                "question": "Quel texte pérennise la rupture conventionnelle pour les fonctionnaires ?",
+                "options": [
+                  "La loi du 6 août 2019",
+                  "La loi de finances pour 2026",
+                  "L’ordonnance du 17 février 2021",
+                  "La LFSS pour 2026"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Loi n° 2026-103 du 19 février 2026, décrets du 6 août 2026."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "dfp-n2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Actualité 2025-2026 et rappel du statut",
+                "type": "numeric",
+                "question": "Dans quel délai (en années) un retour dans la fonction publique oblige-t-il à rembourser l’indemnité de rupture conventionnelle ?",
+                "answer": 6,
+                "tolerance": 0,
+                "unit": "ans",
+                "explanation": "Six ans."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "dfp-c2",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Actualité 2025-2026 et rappel du statut",
                 "type": "flashcard",
-                "front": "Pénibilité ou usure professionnelle ?",
-                "back": "Pénibilité : exposition à des facteurs de risques (traces durables, identifiables, irréversibles). Usure : accumulation au cours de la carrière."
+                "front": "Que change l’ordonnance du 17 février 2021 ?",
+                "back": "Les accords négociés peuvent avoir une portée juridique dans les domaines listés par la loi (L.222-3 CGFP) ; avant, ils n’en avaient pas."
               }
             }
           ]
@@ -5801,9 +5880,201 @@
           "id": "ch2",
           "title": "Thème 2 — La fonction publique de carrière après la loi du 6 août 2019",
           "kind": "lesson",
-          "durationMin": 22,
+          "durationMin": 42,
           "timedExam": false,
           "blocks": [
+            {
+              "type": "table",
+              "caption": "Les principales mesures",
+              "headers": [
+                "Mesure",
+                "Contenu"
+              ],
+              "rows": [
+                [
+                  "Contrat de projet",
+                  "Contrat de droit public à durée déterminée, échéance = réalisation du projet ; 1 an minimum, 6 ans maximum ; ne peut pas devenir un CDI"
+                ],
+                [
+                  "Dialogue social",
+                  "CAP recentrées sur les décisions individuelles défavorables ; CT et CHSCT fusionnés en comités sociaux"
+                ],
+                [
+                  "Restructurations",
+                  "Détachement d’office vers le privé en cas d’externalisation (L.441-1 et s.) ; accompagnement en cas de suppression d’emploi (L.442-1 et s.), démission avec indemnité de départ volontaire (L.442-9)"
+                ],
+                [
+                  "FMPE (territoriale)",
+                  "Plancher de 50 % supprimé : dès la 2e année de prise en charge, rémunération réduite de 10 % par an pendant 10 ans ; ensuite retraite ou licenciement"
+                ],
+                [
+                  "Évaluation",
+                  "Entretien professionnel généralisé à la place de la notation"
+                ],
+                [
+                  "Congé de proche aidant (L.634-1)",
+                  "3 mois renouvelables, dans la limite d’un an sur la carrière"
+                ],
+                [
+                  "Temps de travail",
+                  "1 607 heures annuelles (L.611-1, art. 47 de la loi) ; validé par le Conseil constitutionnel (QPC du 29 juillet 2022)"
+                ],
+                [
+                  "Grève dans la territoriale (L.114-7 et s.)",
+                  "Continuité dans certains services ; déclaration individuelle 48 h avant (L.114-9)"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "caption": "Déontologie, discipline, égalité, handicap",
+              "headers": [
+                "Domaine",
+                "Ce qu’il faut retenir"
+              ],
+              "rows": [
+                [
+                  "Déontologie (L.121-1, L.121-2)",
+                  "Dignité, impartialité, intégrité et probité (L.121-1) ; neutralité (L.121-2) ; référent déontologue ; la HATVP absorbe la commission de déontologie depuis le 1er février 2020"
+                ],
+                [
+                  "Discipline",
+                  "Prescription de 3 ans depuis la connaissance effective des faits ; 4 groupes de sanctions harmonisés (L.533-1) ; protection des témoins (L.532-6) ; contrôle normal du juge depuis CE, Dahan, 2013"
+                ],
+                [
+                  "Égalité femmes-hommes",
+                  "Plan d’action (L.132-1) ; jurys équilibrés (L.325-17) ; loi du 19 juillet 2023 : quota porté de 40 % à 50 % sur les postes à responsabilité, index de l’égalité"
+                ],
+                [
+                  "Handicap",
+                  "Obligation d’emploi de 6 % ; sinon contribution au FIPHFP ; aménagement raisonnable (L.131-8)"
+                ]
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "text": "Une QRC sur la loi de 2019 doit montrer la **tension** : la loi garde le statut mais importe des outils du privé (contrat de projet, rupture conventionnelle, détachement d’office). Ne pas conclure que le statut a disparu."
+            },
+            {
+              "type": "heading",
+              "text": "Testez-vous"
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "dfp-q3",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Thème 2 — La fonction publique de carrière après la loi du 6 août 2019",
+                "type": "mcq",
+                "question": "Le contrat de projet :",
+                "options": [
+                  "Peut devenir un CDI après 6 ans",
+                  "Dure de 1 à 6 ans et ne peut pas devenir un CDI",
+                  "Est un contrat de droit privé",
+                  "Est réservé à la fonction publique hospitalière"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Échéance : la réalisation du projet."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "dfp-f3",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Thème 2 — La fonction publique de carrière après la loi du 6 août 2019",
+                "type": "fill",
+                "instructions": "Complétez",
+                "text": "Pour un FMPE, dès la [[2e|deuxième|2]] année de prise en charge, la rémunération baisse de [[10]] % par an pendant [[10|dix]] ans. Le congé de proche aidant dure [[3|trois]] mois renouvelables, dans la limite d’[[un|1]] an sur la carrière.",
+                "explanation": "Loi de transformation de la fonction publique."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "dfp-m3",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Thème 2 — La fonction publique de carrière après la loi du 6 août 2019",
+                "type": "match",
+                "instructions": "Reliez article et contenu",
+                "pairs": [
+                  {
+                    "left": "L.611-1",
+                    "right": "1 607 heures annuelles"
+                  },
+                  {
+                    "left": "L.634-1",
+                    "right": "Congé de proche aidant"
+                  },
+                  {
+                    "left": "L.533-1",
+                    "right": "4 groupes de sanctions"
+                  },
+                  {
+                    "left": "L.114-9",
+                    "right": "Déclaration de grève 48 h avant"
+                  }
+                ],
+                "explanation": "Articles du CGFP."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "dfp-tf3",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Thème 2 — La fonction publique de carrière après la loi du 6 août 2019",
+                "type": "truefalse",
+                "statement": "Depuis l’arrêt Dahan (2013), le juge exerce un contrôle normal sur l’adéquation de la sanction aux faits.",
+                "answer": true,
+                "explanation": "Contrôle restreint auparavant (erreur manifeste)."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "dfp-n3",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Thème 2 — La fonction publique de carrière après la loi du 6 août 2019",
+                "type": "numeric",
+                "question": "Délai de prescription de l’action disciplinaire (en années) ?",
+                "answer": 3,
+                "tolerance": 0,
+                "unit": "ans",
+                "explanation": "Trois ans depuis la connaissance effective des faits."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "dfp-c3",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Thème 2 — La fonction publique de carrière après la loi du 6 août 2019",
+                "type": "flashcard",
+                "front": "Qu’a fait la loi du 19 juillet 2023 pour les nominations ?",
+                "back": "Quota porté de 40 % à 50 % pour les postes à responsabilité ; index de l’égalité professionnelle."
+              }
+            },
+            {
+              "type": "heading",
+              "text": "Pour compléter : synthèse, exemple et QRC type"
+            },
             {
               "type": "callout",
               "variant": "info",
@@ -5982,12 +6253,490 @@
           ]
         },
         {
+          "id": "ch1",
+          "title": "Thème 1 — Retraites, pénibilité et usure professionnelle",
+          "kind": "lesson",
+          "durationMin": 40,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Le **régime par répartition** (les actifs financent les pensions) s’oppose à la **capitalisation**. Le montant dépend des trimestres : à **taux plein**, la pension égale **75 % du traitement des 6 derniers mois**."
+            },
+            {
+              "type": "table",
+              "caption": "Les âges selon le cours",
+              "headers": [
+                "Catégorie",
+                "Avant",
+                "Après la réforme de 2023",
+                "Ce qui ne change pas"
+              ],
+              "rows": [
+                [
+                  "Sédentaires",
+                  "—",
+                  "Âge d’ouverture porté à 64 ans",
+                  "Annulation de la décote à 67 ans ; maintien possible jusqu’à 70 ans sur autorisation (L.556-1)"
+                ],
+                [
+                  "Actifs",
+                  "57 ans",
+                  "59 ans",
+                  "Annulation de la décote à 62 ans ; 17 ans de services"
+                ],
+                [
+                  "Super-actifs",
+                  "52 ans",
+                  "54 ans",
+                  "Annulation de la décote à 57 ans ; 27 ans de services"
+                ]
+              ]
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "**Portabilité** des services actifs (les durées s’additionnent) et fin de la **clause d’achèvement**.",
+                "**Surcote de 5 %** pour certaines mères de famille.",
+                "**Carrières longues (RACL)** : dispositif de 2003 simplifié et maintenu.",
+                "**Fonds de prévention de l’usure professionnelle** (FPH, FPT) : ils n’ont jamais vu le jour.",
+                "**Retraite progressive** étendue au public (150 trimestres) ; âge abaissé à 60 ans par des décrets du 15 juillet 2025. **Cumul emploi-retraite** ouvert.",
+                "**Suspension** de la réforme par la LFSS pour 2026, jusqu’en janvier 2028 : on suspend là où elle en était, sans revenir à l’état antérieur."
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "text": "Ne jamais écrire « 64 ans pour tous » : préciser la catégorie (sédentaire, active, super-active) et la génération."
+            },
+            {
+              "type": "heading",
+              "text": "Testez-vous"
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "dfp-f1",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Thème 1 — Retraites, pénibilité et usure professionnelle",
+                "type": "fill",
+                "instructions": "Complétez",
+                "text": "Avec la réforme de 2023, l’âge d’ouverture des droits passe de 57 à [[59]] ans pour les actifs et de 52 à [[54]] ans pour les super-actifs. L’âge d’annulation de la décote reste [[62]] ans pour les actifs et [[57]] ans pour les super-actifs.",
+                "explanation": "Cours, thème retraites."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "dfp-q4",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Thème 1 — Retraites, pénibilité et usure professionnelle",
+                "type": "mcq",
+                "question": "À taux plein, la pension d’un fonctionnaire égale :",
+                "options": [
+                  "50 % des 25 meilleures années",
+                  "75 % du traitement des 6 derniers mois",
+                  "100 % du dernier traitement",
+                  "75 % de la moyenne de carrière"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Règle du code des pensions rappelée en cours."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "dfp-tf4",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Thème 1 — Retraites, pénibilité et usure professionnelle",
+                "type": "truefalse",
+                "statement": "Les fonds de prévention de l’usure professionnelle prévus pour la FPH et la FPT fonctionnent depuis 2024.",
+                "answer": false,
+                "explanation": "Selon le cours, ils n’ont jamais vu le jour."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "dfp-c4",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Thème 1 — Retraites, pénibilité et usure professionnelle",
+                "type": "flashcard",
+                "front": "Portabilité et clause d’achèvement ?",
+                "back": "Les durées de services actifs s’additionnent entre métiers ; on n’est plus obligé de finir sa carrière sur un emploi actif."
+              }
+            },
+            {
+              "type": "heading",
+              "text": "Pour compléter : synthèse, exemple et QRC type"
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "title": "Idée directrice",
+              "text": "La réforme des retraites doit assurer la soutenabilité financière du système tout en tenant compte de l’inégalité des carrières, de l’exposition aux risques professionnels et de l’usure liée à certains métiers publics."
+            },
+            {
+              "type": "paragraph",
+              "text": "**Cadre général** : le système repose principalement sur la **répartition** : les cotisations des actifs et des employeurs financent les pensions des retraités. Les régimes des fonctionnaires ont des règles propres (État, territoriaux, hospitaliers, selon les catégories d’emplois). Distinguer **âge légal** de départ, **durée d’assurance** requise pour le taux plein et **âge d’annulation de la décote**."
+            },
+            {
+              "type": "definition",
+              "term": "Loi n° 2023-270 du 14 avril 2023",
+              "text": "Loi de financement rectificative de la sécurité sociale pour 2023 : relèvement progressif de l’âge légal de **62 à 64 ans** et accélération de la durée d’assurance requise pour le taux plein ; dispositions sur les carrières longues, la prévention de l’usure professionnelle, les petites pensions et certains régimes spéciaux. Les règles d’application dépendent de la génération et de la situation individuelle."
+            },
+            {
+              "type": "table",
+              "caption": "Pénibilité et usure : ne pas confondre",
+              "headers": [
+                "Notion",
+                "Définition"
+              ],
+              "rows": [
+                [
+                  "Pénibilité",
+                  "Exposition à des facteurs de risques professionnels susceptibles de laisser des traces durables, identifiables et irréversibles sur la santé"
+                ],
+                [
+                  "Usure professionnelle",
+                  "Processus cumulatif lié aux contraintes physiques, horaires ou psychosociales"
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "**Prévention** : évaluation des risques, **DUERP** (document unique d’évaluation des risques professionnels), aménagement des postes, formation, prévention des TMS, médecine de prévention, dialogue social. Les départs anticipés ou carrières longues ne remplacent pas la prévention au cours de la vie professionnelle."
+            },
+            {
+              "type": "paragraph",
+              "text": "**Enjeux** : relever l’âge peut contribuer à l’équilibre financier mais suppose que les seniors puissent rester en emploi ; or santé, conditions de travail, discriminations liées à l’âge et métiers physiquement exigeants rendent cette hypothèse inégale. Une politique de retraite doit être articulée à une politique d’emploi des seniors et de prévention."
+            },
+            {
+              "type": "example",
+              "title": "Exemple mobilisable",
+              "text": "Un agent hospitalier exerçant des fonctions de soins peut être exposé à des horaires atypiques, à la manutention de patients et à une charge émotionnelle élevée. Le seul report de l’âge de départ ne répond pas à ces contraintes : prévention des risques, équipements adaptés, effectifs suffisants, formation et accompagnement des parcours."
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "title": "Références à connaître",
+              "text": "Textes : loi n° 2023-270 du 14 avril 2023 ; Code de la sécurité sociale ; CGFP ; Code du travail, art. **L.4121-1** et **L.4121-3** (obligations générales de prévention, DUERP). Notions : répartition, âge légal, taux plein, durée d’assurance, carrière longue, pénibilité, usure, prévention primaire/secondaire/tertiaire."
+            },
+            {
+              "type": "example",
+              "title": "QRC type corrigée",
+              "text": "La réforme des retraites soulève un double enjeu de soutenabilité financière et de justice sociale. Le système français repose principalement sur la répartition : les cotisations des actifs financent les pensions versées aux retraités. La loi n° 2023-270 du 14 avril 2023 a notamment prévu le relèvement progressif de l’âge légal de départ et l’accélération de la durée d’assurance requise pour le taux plein. Toutefois, les effets de ces mesures diffèrent selon les générations, les carrières et les métiers. Dans la fonction publique, certains agents sont exposés à des contraintes physiques, horaires ou psychologiques susceptibles de provoquer une usure professionnelle. Il faut distinguer la pénibilité, liée à l’exposition à des facteurs de risques, de l’usure, qui résulte d’une accumulation au cours de la carrière. La réponse ne peut donc être uniquement financière : prévention des risques, adaptation des postes, formation, suivi médical et dialogue social. Les articles L.4121-1 et L.4121-3 du Code du travail posent des obligations générales de prévention applicables dans leur champ. Le maintien en emploi des seniors suppose également des conditions de travail adaptées. Ainsi, la soutenabilité du système de retraite doit être conciliée avec la protection de la santé et la reconnaissance des carrières particulièrement exigeantes."
+            },
+            {
+              "type": "heading",
+              "text": "Testez-vous"
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "sfpm-q11",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Thème 1 — Retraites, pénibilité et usure professionnelle",
+                "type": "mcq",
+                "question": "La loi n° 2023-270 du 14 avril 2023 prévoit notamment :",
+                "options": [
+                  "Le passage immédiat à 64 ans pour tous",
+                  "Le relèvement progressif de l’âge légal de 62 à 64 ans et l’accélération de la durée d’assurance",
+                  "La suppression de la répartition",
+                  "La création du RIFSEEP"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Ne jamais écrire « 64 ans pour tous » sans préciser la génération."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "sfpm-q12",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Thème 1 — Retraites, pénibilité et usure professionnelle",
+                "type": "mcq",
+                "question": "Le système de retraite français repose principalement sur :",
+                "options": [
+                  "La capitalisation",
+                  "La répartition",
+                  "L’épargne individuelle obligatoire",
+                  "Le budget de l’État seul"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Les cotisations des actifs financent les pensions des retraités."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "sfpm-m1",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Thème 1 — Retraites, pénibilité et usure professionnelle",
+                "type": "match",
+                "pairs": [
+                  {
+                    "left": "Pénibilité",
+                    "right": "Exposition à des facteurs de risques laissant des traces durables"
+                  },
+                  {
+                    "left": "Usure professionnelle",
+                    "right": "Processus cumulatif lié aux contraintes"
+                  },
+                  {
+                    "left": "DUERP",
+                    "right": "Document unique d’évaluation des risques"
+                  },
+                  {
+                    "left": "Répartition",
+                    "right": "Les actifs financent les pensions des retraités"
+                  }
+                ],
+                "explanation": "Les notions du thème 1."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "sfpm-f1",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Thème 1 — Retraites, pénibilité et usure professionnelle",
+                "type": "fill",
+                "instructions": "Complétez",
+                "text": "Les obligations générales de prévention figurent aux articles [[L.4121-1|L4121-1|L. 4121-1]] et [[L.4121-3|L4121-3|L. 4121-3]] du Code du travail. Il faut distinguer l’âge [[légal|legal]], la durée d’[[assurance]] et l’âge d’annulation de la décote.",
+                "explanation": "Références et notions du thème 1."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "sfpm-c1",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Thème 1 — Retraites, pénibilité et usure professionnelle",
+                "type": "flashcard",
+                "front": "Pénibilité ou usure professionnelle ?",
+                "back": "Pénibilité : exposition à des facteurs de risques (traces durables, identifiables, irréversibles). Usure : accumulation au cours de la carrière."
+              }
+            }
+          ]
+        },
+        {
           "id": "ch3",
           "title": "Thème 3 — Les enjeux de la rémunération des agents publics",
           "kind": "lesson",
-          "durationMin": 20,
+          "durationMin": 38,
           "timedExam": false,
           "blocks": [
+            {
+              "type": "definition",
+              "term": "Traitement",
+              "text": "Pas un salaire contrepartie d’un travail, mais une somme destinée à garantir un train de vie conforme à la position sociale de l’agent. Fixé unilatéralement par les textes : **pas de droit acquis** à son montant. Versé après **service fait** (L.711-1) : pas de traitement les jours de grève."
+            },
+            {
+              "type": "paragraph",
+              "text": "**Traitement indiciaire brut = indice majoré × valeur du point d’indice** (valeur donnée en cours : 4,92). Il dépend du grade et de l’échelon (L.712-2). L’avancement d’échelon est un droit ; l’avancement de grade dépend du mérite."
+            },
+            {
+              "type": "table",
+              "caption": "Traitement et accessoires",
+              "headers": [
+                "Élément",
+                "Repère du cours"
+              ],
+              "rows": [
+                [
+                  "Rémunération (L.712-1)",
+                  "Traitement, indemnité de résidence, supplément familial de traitement, primes et indemnités"
+                ],
+                [
+                  "Indemnité de résidence (L.712-7)",
+                  "Créée en 1919 ; trois zones"
+                ],
+                [
+                  "SFT (L.712-8 et s.)",
+                  "Créé en 1941 ; selon le nombre d’enfants ; partage possible en résidence alternée (L.712-10)"
+                ],
+                [
+                  "GIPA",
+                  "Créée en 2008 ; compense une évolution du traitement plus lente que l’inflation ; utilisée jusqu’en 2024"
+                ],
+                [
+                  "Télétravail",
+                  "2,88 € par jour, dans la limite de 253,44 € par an"
+                ],
+                [
+                  "Transport domicile-travail",
+                  "Prise en charge passée de 50 % à 75 % de l’abonnement"
+                ],
+                [
+                  "Forfait mobilités durables",
+                  "100 € (30 à 59 jours), 200 € (60 à 99 jours), 300 € (100 jours et plus)"
+                ],
+                [
+                  "NBI (L.712-12)",
+                  "Points d’indice liés à l’emploi (responsabilité, technicité) ; compte pour la retraite ; cesse avec le poste"
+                ],
+                [
+                  "CTI",
+                  "49 points d’indice majoré ; né pendant le Covid pour les hôpitaux et Ehpad, puis étendu"
+                ],
+                [
+                  "Heures supplémentaires",
+                  "Catégories B et C ; 25 h par mois au plus ; jamais plus de 48 h par semaine"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "caption": "Le RIFSEEP (décret du 20 mai 2014)",
+              "headers": [
+                "Composante du RIFSEEP",
+                "Contenu"
+              ],
+              "rows": [
+                [
+                  "IFSE (part fixe)",
+                  "Selon les fonctions (encadrement-coordination-conception ; technicité-expertise ; sujétions-exposition) et l’expérience ; groupes de fonctions (en général 4 en A, 3 en B, 2 en C) ; réexamen en cas de mobilité, de changement de groupe ou de grade et après 4 ans sur le même poste"
+                ],
+                [
+                  "CIA (part variable)",
+                  "Facultatif ; engagement professionnel et manière de servir ; versé en 1 ou 2 fractions par an"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Testez-vous"
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "dfp-m5",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Thème 3 — Les enjeux de la rémunération des agents publics",
+                "type": "match",
+                "instructions": "Reliez chaque élément à sa date",
+                "pairs": [
+                  {
+                    "left": "Indemnité de résidence",
+                    "right": "1919"
+                  },
+                  {
+                    "left": "Supplément familial de traitement",
+                    "right": "1941"
+                  },
+                  {
+                    "left": "GIPA",
+                    "right": "2008"
+                  },
+                  {
+                    "left": "RIFSEEP",
+                    "right": "2014"
+                  }
+                ],
+                "explanation": "Dates de création données en cours."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "dfp-q5",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Thème 3 — Les enjeux de la rémunération des agents publics",
+                "type": "mcq",
+                "question": "La NBI dépend :",
+                "options": [
+                  "Du corps ou cadre d’emplois",
+                  "De l’emploi occupé",
+                  "De l’ancienneté",
+                  "Du nombre d’enfants"
+                ],
+                "correct": [
+                  1
+                ],
+                "multiple": false,
+                "explanation": "Elle cesse quand l’agent quitte le poste éligible."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "dfp-n5",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Thème 3 — Les enjeux de la rémunération des agents publics",
+                "type": "numeric",
+                "question": "Plafond annuel de l’indemnité de télétravail (en euros) ?",
+                "answer": 253.44,
+                "tolerance": 0.01,
+                "unit": "€",
+                "explanation": "2,88 € par jour, dans la limite de 253,44 € par an."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "dfp-f5",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "chapter": "Thème 3 — Les enjeux de la rémunération des agents publics",
+                "type": "fill",
+                "instructions": "Complétez",
+                "text": "Le RIFSEEP comprend une part fixe, l’[[IFSE]], et une part variable facultative, le [[CIA]]. L’IFSE est réexaminée après [[4|quatre]] ans sur le même poste.",
+                "explanation": "Décret du 20 mai 2014."
+              }
+            },
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "dfp-c5",
+                "notions": [],
+                "difficulty": 1,
+                "points": 1,
+                "chapter": "Thème 3 — Les enjeux de la rémunération des agents publics",
+                "type": "flashcard",
+                "front": "Pourquoi parle-t-on de « traitement » et pas de « salaire » ?",
+                "back": "Le traitement n’est pas la contrepartie d’un travail : il garantit un train de vie conforme à la position sociale ; il est fixé par les textes, sans droit acquis à son montant."
+              }
+            },
+            {
+              "type": "heading",
+              "text": "Pour compléter : synthèse, exemple et QRC type"
+            },
             {
               "type": "callout",
               "variant": "info",
@@ -6468,837 +7217,6 @@
                 "statement": "Le taux plein signifie nécessairement la pension maximale.",
                 "answer": false,
                 "explanation": "Il signifie l’absence de décote selon les conditions légales."
-              }
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "p-sfp-cours",
-      "week": 1,
-      "day": 5,
-      "order": 3,
-      "subject": "fonction-publique",
-      "title": "Statut de la fonction publique — le cours de l’enseignant",
-      "summary": "Rappel du statut, revue d’actualité 2025-2026, loi de transformation du 6 août 2019, réforme des retraites de 2023 et rémunération (traitement, accessoires, RIFSEEP), d’après les notes du cours.",
-      "durationMin": 80,
-      "optional": true,
-      "goal": "partiel-sfp",
-      "prerequisites": [],
-      "notions": [],
-      "exams": [
-        "partiels",
-        "inet"
-      ],
-      "status": "verifie",
-      "version": 1,
-      "sources": [
-        {
-          "label": "Cours de droit de la fonction publique — notes de cours fournies (2026-2027)",
-          "kind": "manuel",
-          "verified": true
-        }
-      ],
-      "pages": [
-        {
-          "id": "rappel",
-          "title": "Rappel : le statut et ses textes",
-          "kind": "lesson",
-          "durationMin": 10,
-          "timedExam": false,
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Les agents publics sont régis par des règles propres, différentes de celles des salariés de droit commun. **Tous les agents publics ne sont pas fonctionnaires** : le fonctionnaire est la personne **titularisée dans un grade**."
-            },
-            {
-              "type": "table",
-              "caption": "Deux modèles de fonction publique",
-              "headers": [
-                "Modèle",
-                "Principe"
-              ],
-              "rows": [
-                [
-                  "Carrière (fermé) — choix français",
-                  "L’emploi public n’est pas un métier comme un autre : régime à part (CGFP et non code du travail), recrutement par concours, droit à la carrière"
-                ],
-                [
-                  "Emploi (ouvert)",
-                  "Pas de spécificité du secteur public : on recrute quelqu’un pour occuper un emploi donné"
-                ]
-              ]
-            },
-            {
-              "type": "timeline",
-              "title": "Les grands textes",
-              "events": [
-                {
-                  "date": "19 octobre 1946",
-                  "label": "Premier statut général"
-                },
-                {
-                  "date": "4 février 1959",
-                  "label": "Ordonnance : statut adapté à la Constitution de 1958"
-                },
-                {
-                  "date": "13 juillet 1983",
-                  "label": "Droits et obligations de tous les fonctionnaires"
-                },
-                {
-                  "date": "11 janvier 1984",
-                  "label": "Fonction publique de l’État"
-                },
-                {
-                  "date": "26 janvier 1984",
-                  "label": "Fonction publique territoriale"
-                },
-                {
-                  "date": "9 janvier 1986",
-                  "label": "Fonction publique hospitalière"
-                },
-                {
-                  "date": "1er mars 2022",
-                  "label": "Code général de la fonction publique (CGFP)"
-                }
-              ]
-            },
-            {
-              "type": "definition",
-              "term": "Grade et emploi (L.411-5 CGFP)",
-              "text": "Le grade est distinct de l’emploi : c’est le titre qui confère à son titulaire vocation à occuper l’un des emplois qui lui correspondent. **L’emploi n’appartient pas à l’agent.**"
-            },
-            {
-              "type": "callout",
-              "variant": "info",
-              "text": "Les réformes successives, jusqu’à la loi du 6 août 2019, empruntent des instruments au secteur privé et gomment certaines spécificités : la question est de savoir si l’on bascule vers un système d’emploi."
-            },
-            {
-              "type": "heading",
-              "text": "Testez-vous"
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "dfp-o1",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Actualité 2025-2026 et rappel du statut",
-                "type": "order",
-                "instructions": "Remettez les textes statutaires dans l’ordre chronologique.",
-                "items": [
-                  "Statut général de 1946",
-                  "Ordonnance du 4 février 1959",
-                  "Loi du 13 juillet 1983",
-                  "Code général de la fonction publique (2022)"
-                ],
-                "explanation": "1946 → 1959 → lois des années 1980 → CGFP au 1er mars 2022."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "dfp-m1",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Actualité 2025-2026 et rappel du statut",
-                "type": "match",
-                "instructions": "Reliez chaque loi à son champ",
-                "pairs": [
-                  {
-                    "left": "Loi du 11 janvier 1984",
-                    "right": "Fonction publique de l’État"
-                  },
-                  {
-                    "left": "Loi du 26 janvier 1984",
-                    "right": "Fonction publique territoriale"
-                  },
-                  {
-                    "left": "Loi du 9 janvier 1986",
-                    "right": "Fonction publique hospitalière"
-                  },
-                  {
-                    "left": "Loi du 13 juillet 1983",
-                    "right": "Tous les fonctionnaires"
-                  }
-                ],
-                "explanation": "Les quatre lois statutaires, remplacées par le CGFP."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "dfp-q1",
-                "notions": [],
-                "difficulty": 1,
-                "points": 1,
-                "chapter": "Actualité 2025-2026 et rappel du statut",
-                "type": "mcq",
-                "question": "Ce qui distingue le fonctionnaire de l’agent en CDI :",
-                "options": [
-                  "Le concours",
-                  "La titularisation dans un grade",
-                  "Le temps complet",
-                  "Le versant"
-                ],
-                "correct": [
-                  1
-                ],
-                "multiple": false,
-                "explanation": "La titularisation est la différence entre un fonctionnaire et un agent en CDI."
-              }
-            }
-          ]
-        },
-        {
-          "id": "actu",
-          "title": "Revue d’actualité (septembre 2025 – septembre 2026)",
-          "kind": "lesson",
-          "durationMin": 14,
-          "timedExam": false,
-          "blocks": [
-            {
-              "type": "list",
-              "ordered": false,
-              "items": [
-                "**Janvier 2026** : la DGAFP publie son projet à l’horizon 2030 en 5 axes (politique RH sur le temps long, consolider la DRH de l’État, un droit plus simple et accessible, une fonction publique exemplaire, la RH au service des transformations).",
-                "**25 février 2026** : projet de loi portant mesures urgentes de sécurisation de la fonction publique, après des censures du Conseil constitutionnel (conditions d’accès au CDI ; information de l’agent poursuivi sur son droit de se taire).",
-                "**Février 2026** : publication des accords négociés ; depuis l’**ordonnance du 17 février 2021**, des accords peuvent avoir une portée juridique dans les domaines listés par la loi (L.222-3 CGFP).",
-                "**Février-mars 2026** : revue stratégique de la fonction publique 2035-2050 (statut, unicité et diversité, l’agent et l’organisation).",
-                "**1er août 2026** : entrée en vigueur du livre IV de la partie réglementaire du CGFP (télétravail, formation)."
-              ]
-            },
-            {
-              "type": "table",
-              "caption": "Textes à connaître",
-              "headers": [
-                "Texte",
-                "Ce qu’il change (selon le cours)"
-              ],
-              "rows": [
-                [
-                  "Loi n° 2025-1251 du 22 décembre 2025",
-                  "Protection sociale complémentaire des agents territoriaux"
-                ],
-                [
-                  "LFSS 2026 (n° 2025-1403 du 30 décembre 2025) ; décrets n° 2026-427 et 2026-428 du 30 mai 2026",
-                  "Congé supplémentaire de naissance : jusqu’à 2 mois, 70 % puis 60 %, dans les 9 mois suivant la naissance ; en vigueur le 1er juillet 2026"
-                ],
-                [
-                  "Loi de finances pour 2026 (n° 2026-103 du 19 février 2026) ; décrets n° 2026-745 et 2026-746 du 6 août 2026",
-                  "Pérennise la rupture conventionnelle des fonctionnaires ; remboursement de l’indemnité en cas de retour dans la fonction publique dans les 6 ans ; congé pathologique de grossesse porté de 15 jours à 3 semaines"
-                ],
-                [
-                  "Loi n° 2026-553 du 29 juin 2026",
-                  "Accès au logement des travailleurs des services publics ; clause de fonction"
-                ],
-                [
-                  "Décret n° 2025-1169 du 5 décembre 2025",
-                  "Conditions de la disponibilité"
-                ]
-              ]
-            },
-            {
-              "type": "table",
-              "caption": "Jurisprudence",
-              "headers": [
-                "Décision",
-                "Apport"
-              ],
-              "rows": [
-                [
-                  "CE, 19 décembre 2024, n° 490157",
-                  "Droit de se taire dans la procédure disciplinaire"
-                ],
-                [
-                  "CE, 10 avril 2026, n° 504836",
-                  "Contentieux des ruptures conventionnelles"
-                ]
-              ]
-            },
-            {
-              "type": "heading",
-              "text": "Testez-vous"
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "dfp-f2",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Actualité 2025-2026 et rappel du statut",
-                "type": "fill",
-                "instructions": "Complétez",
-                "text": "Le congé supplémentaire de naissance dure au plus [[2|deux]] mois, rémunéré à [[70]] % le premier mois et [[60]] % le second ; il doit être pris dans les [[9|neuf]] mois qui suivent la naissance.",
-                "explanation": "LFSS pour 2026 et décrets du 30 mai 2026."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "dfp-q2",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Actualité 2025-2026 et rappel du statut",
-                "type": "mcq",
-                "question": "Quel texte pérennise la rupture conventionnelle pour les fonctionnaires ?",
-                "options": [
-                  "La loi du 6 août 2019",
-                  "La loi de finances pour 2026",
-                  "L’ordonnance du 17 février 2021",
-                  "La LFSS pour 2026"
-                ],
-                "correct": [
-                  1
-                ],
-                "multiple": false,
-                "explanation": "Loi n° 2026-103 du 19 février 2026, décrets du 6 août 2026."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "dfp-n2",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Actualité 2025-2026 et rappel du statut",
-                "type": "numeric",
-                "question": "Dans quel délai (en années) un retour dans la fonction publique oblige-t-il à rembourser l’indemnité de rupture conventionnelle ?",
-                "answer": 6,
-                "tolerance": 0,
-                "unit": "ans",
-                "explanation": "Six ans."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "dfp-c2",
-                "notions": [],
-                "difficulty": 1,
-                "points": 1,
-                "chapter": "Actualité 2025-2026 et rappel du statut",
-                "type": "flashcard",
-                "front": "Que change l’ordonnance du 17 février 2021 ?",
-                "back": "Les accords négociés peuvent avoir une portée juridique dans les domaines listés par la loi (L.222-3 CGFP) ; avant, ils n’en avaient pas."
-              }
-            }
-          ]
-        },
-        {
-          "id": "ch2",
-          "title": "La loi de transformation du 6 août 2019 (cours)",
-          "kind": "lesson",
-          "durationMin": 20,
-          "timedExam": false,
-          "blocks": [
-            {
-              "type": "table",
-              "caption": "Les principales mesures",
-              "headers": [
-                "Mesure",
-                "Contenu"
-              ],
-              "rows": [
-                [
-                  "Contrat de projet",
-                  "Contrat de droit public à durée déterminée, échéance = réalisation du projet ; 1 an minimum, 6 ans maximum ; ne peut pas devenir un CDI"
-                ],
-                [
-                  "Dialogue social",
-                  "CAP recentrées sur les décisions individuelles défavorables ; CT et CHSCT fusionnés en comités sociaux"
-                ],
-                [
-                  "Restructurations",
-                  "Détachement d’office vers le privé en cas d’externalisation (L.441-1 et s.) ; accompagnement en cas de suppression d’emploi (L.442-1 et s.), démission avec indemnité de départ volontaire (L.442-9)"
-                ],
-                [
-                  "FMPE (territoriale)",
-                  "Plancher de 50 % supprimé : dès la 2e année de prise en charge, rémunération réduite de 10 % par an pendant 10 ans ; ensuite retraite ou licenciement"
-                ],
-                [
-                  "Évaluation",
-                  "Entretien professionnel généralisé à la place de la notation"
-                ],
-                [
-                  "Congé de proche aidant (L.634-1)",
-                  "3 mois renouvelables, dans la limite d’un an sur la carrière"
-                ],
-                [
-                  "Temps de travail",
-                  "1 607 heures annuelles (L.611-1, art. 47 de la loi) ; validé par le Conseil constitutionnel (QPC du 29 juillet 2022)"
-                ],
-                [
-                  "Grève dans la territoriale (L.114-7 et s.)",
-                  "Continuité dans certains services ; déclaration individuelle 48 h avant (L.114-9)"
-                ]
-              ]
-            },
-            {
-              "type": "table",
-              "caption": "Déontologie, discipline, égalité, handicap",
-              "headers": [
-                "Domaine",
-                "Ce qu’il faut retenir"
-              ],
-              "rows": [
-                [
-                  "Déontologie (L.121-1, L.121-2)",
-                  "Dignité, impartialité, intégrité et probité (L.121-1) ; neutralité (L.121-2) ; référent déontologue ; la HATVP absorbe la commission de déontologie depuis le 1er février 2020"
-                ],
-                [
-                  "Discipline",
-                  "Prescription de 3 ans depuis la connaissance effective des faits ; 4 groupes de sanctions harmonisés (L.533-1) ; protection des témoins (L.532-6) ; contrôle normal du juge depuis CE, Dahan, 2013"
-                ],
-                [
-                  "Égalité femmes-hommes",
-                  "Plan d’action (L.132-1) ; jurys équilibrés (L.325-17) ; loi du 19 juillet 2023 : quota porté de 40 % à 50 % sur les postes à responsabilité, index de l’égalité"
-                ],
-                [
-                  "Handicap",
-                  "Obligation d’emploi de 6 % ; sinon contribution au FIPHFP ; aménagement raisonnable (L.131-8)"
-                ]
-              ]
-            },
-            {
-              "type": "callout",
-              "variant": "warning",
-              "text": "Une QRC sur la loi de 2019 doit montrer la **tension** : la loi garde le statut mais importe des outils du privé (contrat de projet, rupture conventionnelle, détachement d’office). Ne pas conclure que le statut a disparu."
-            },
-            {
-              "type": "heading",
-              "text": "Testez-vous"
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "dfp-q3",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 2 — La fonction publique de carrière après la loi du 6 août 2019",
-                "type": "mcq",
-                "question": "Le contrat de projet :",
-                "options": [
-                  "Peut devenir un CDI après 6 ans",
-                  "Dure de 1 à 6 ans et ne peut pas devenir un CDI",
-                  "Est un contrat de droit privé",
-                  "Est réservé à la fonction publique hospitalière"
-                ],
-                "correct": [
-                  1
-                ],
-                "multiple": false,
-                "explanation": "Échéance : la réalisation du projet."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "dfp-f3",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 2 — La fonction publique de carrière après la loi du 6 août 2019",
-                "type": "fill",
-                "instructions": "Complétez",
-                "text": "Pour un FMPE, dès la [[2e|deuxième|2]] année de prise en charge, la rémunération baisse de [[10]] % par an pendant [[10|dix]] ans. Le congé de proche aidant dure [[3|trois]] mois renouvelables, dans la limite d’[[un|1]] an sur la carrière.",
-                "explanation": "Loi de transformation de la fonction publique."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "dfp-m3",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 2 — La fonction publique de carrière après la loi du 6 août 2019",
-                "type": "match",
-                "instructions": "Reliez article et contenu",
-                "pairs": [
-                  {
-                    "left": "L.611-1",
-                    "right": "1 607 heures annuelles"
-                  },
-                  {
-                    "left": "L.634-1",
-                    "right": "Congé de proche aidant"
-                  },
-                  {
-                    "left": "L.533-1",
-                    "right": "4 groupes de sanctions"
-                  },
-                  {
-                    "left": "L.114-9",
-                    "right": "Déclaration de grève 48 h avant"
-                  }
-                ],
-                "explanation": "Articles du CGFP."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "dfp-tf3",
-                "notions": [],
-                "difficulty": 1,
-                "points": 1,
-                "chapter": "Thème 2 — La fonction publique de carrière après la loi du 6 août 2019",
-                "type": "truefalse",
-                "statement": "Depuis l’arrêt Dahan (2013), le juge exerce un contrôle normal sur l’adéquation de la sanction aux faits.",
-                "answer": true,
-                "explanation": "Contrôle restreint auparavant (erreur manifeste)."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "dfp-n3",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 2 — La fonction publique de carrière après la loi du 6 août 2019",
-                "type": "numeric",
-                "question": "Délai de prescription de l’action disciplinaire (en années) ?",
-                "answer": 3,
-                "tolerance": 0,
-                "unit": "ans",
-                "explanation": "Trois ans depuis la connaissance effective des faits."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "dfp-c3",
-                "notions": [],
-                "difficulty": 1,
-                "points": 1,
-                "chapter": "Thème 2 — La fonction publique de carrière après la loi du 6 août 2019",
-                "type": "flashcard",
-                "front": "Qu’a fait la loi du 19 juillet 2023 pour les nominations ?",
-                "back": "Quota porté de 40 % à 50 % pour les postes à responsabilité ; index de l’égalité professionnelle."
-              }
-            }
-          ]
-        },
-        {
-          "id": "ch1",
-          "title": "La réforme des retraites de 2023 dans la fonction publique (cours)",
-          "kind": "lesson",
-          "durationMin": 18,
-          "timedExam": false,
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Le **régime par répartition** (les actifs financent les pensions) s’oppose à la **capitalisation**. Le montant dépend des trimestres : à **taux plein**, la pension égale **75 % du traitement des 6 derniers mois**."
-            },
-            {
-              "type": "table",
-              "caption": "Les âges selon le cours",
-              "headers": [
-                "Catégorie",
-                "Avant",
-                "Après la réforme de 2023",
-                "Ce qui ne change pas"
-              ],
-              "rows": [
-                [
-                  "Sédentaires",
-                  "—",
-                  "Âge d’ouverture porté à 64 ans",
-                  "Annulation de la décote à 67 ans ; maintien possible jusqu’à 70 ans sur autorisation (L.556-1)"
-                ],
-                [
-                  "Actifs",
-                  "57 ans",
-                  "59 ans",
-                  "Annulation de la décote à 62 ans ; 17 ans de services"
-                ],
-                [
-                  "Super-actifs",
-                  "52 ans",
-                  "54 ans",
-                  "Annulation de la décote à 57 ans ; 27 ans de services"
-                ]
-              ]
-            },
-            {
-              "type": "list",
-              "ordered": false,
-              "items": [
-                "**Portabilité** des services actifs (les durées s’additionnent) et fin de la **clause d’achèvement**.",
-                "**Surcote de 5 %** pour certaines mères de famille.",
-                "**Carrières longues (RACL)** : dispositif de 2003 simplifié et maintenu.",
-                "**Fonds de prévention de l’usure professionnelle** (FPH, FPT) : ils n’ont jamais vu le jour.",
-                "**Retraite progressive** étendue au public (150 trimestres) ; âge abaissé à 60 ans par des décrets du 15 juillet 2025. **Cumul emploi-retraite** ouvert.",
-                "**Suspension** de la réforme par la LFSS pour 2026, jusqu’en janvier 2028 : on suspend là où elle en était, sans revenir à l’état antérieur."
-              ]
-            },
-            {
-              "type": "callout",
-              "variant": "tip",
-              "text": "Ne jamais écrire « 64 ans pour tous » : préciser la catégorie (sédentaire, active, super-active) et la génération."
-            },
-            {
-              "type": "heading",
-              "text": "Testez-vous"
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "dfp-f1",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 1 — Retraites, pénibilité et usure professionnelle",
-                "type": "fill",
-                "instructions": "Complétez",
-                "text": "Avec la réforme de 2023, l’âge d’ouverture des droits passe de 57 à [[59]] ans pour les actifs et de 52 à [[54]] ans pour les super-actifs. L’âge d’annulation de la décote reste [[62]] ans pour les actifs et [[57]] ans pour les super-actifs.",
-                "explanation": "Cours, thème retraites."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "dfp-q4",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 1 — Retraites, pénibilité et usure professionnelle",
-                "type": "mcq",
-                "question": "À taux plein, la pension d’un fonctionnaire égale :",
-                "options": [
-                  "50 % des 25 meilleures années",
-                  "75 % du traitement des 6 derniers mois",
-                  "100 % du dernier traitement",
-                  "75 % de la moyenne de carrière"
-                ],
-                "correct": [
-                  1
-                ],
-                "multiple": false,
-                "explanation": "Règle du code des pensions rappelée en cours."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "dfp-tf4",
-                "notions": [],
-                "difficulty": 1,
-                "points": 1,
-                "chapter": "Thème 1 — Retraites, pénibilité et usure professionnelle",
-                "type": "truefalse",
-                "statement": "Les fonds de prévention de l’usure professionnelle prévus pour la FPH et la FPT fonctionnent depuis 2024.",
-                "answer": false,
-                "explanation": "Selon le cours, ils n’ont jamais vu le jour."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "dfp-c4",
-                "notions": [],
-                "difficulty": 1,
-                "points": 1,
-                "chapter": "Thème 1 — Retraites, pénibilité et usure professionnelle",
-                "type": "flashcard",
-                "front": "Portabilité et clause d’achèvement ?",
-                "back": "Les durées de services actifs s’additionnent entre métiers ; on n’est plus obligé de finir sa carrière sur un emploi actif."
-              }
-            }
-          ]
-        },
-        {
-          "id": "ch3",
-          "title": "La rémunération des agents publics (cours)",
-          "kind": "lesson",
-          "durationMin": 18,
-          "timedExam": false,
-          "blocks": [
-            {
-              "type": "definition",
-              "term": "Traitement",
-              "text": "Pas un salaire contrepartie d’un travail, mais une somme destinée à garantir un train de vie conforme à la position sociale de l’agent. Fixé unilatéralement par les textes : **pas de droit acquis** à son montant. Versé après **service fait** (L.711-1) : pas de traitement les jours de grève."
-            },
-            {
-              "type": "paragraph",
-              "text": "**Traitement indiciaire brut = indice majoré × valeur du point d’indice** (valeur donnée en cours : 4,92). Il dépend du grade et de l’échelon (L.712-2). L’avancement d’échelon est un droit ; l’avancement de grade dépend du mérite."
-            },
-            {
-              "type": "table",
-              "caption": "Traitement et accessoires",
-              "headers": [
-                "Élément",
-                "Repère du cours"
-              ],
-              "rows": [
-                [
-                  "Rémunération (L.712-1)",
-                  "Traitement, indemnité de résidence, supplément familial de traitement, primes et indemnités"
-                ],
-                [
-                  "Indemnité de résidence (L.712-7)",
-                  "Créée en 1919 ; trois zones"
-                ],
-                [
-                  "SFT (L.712-8 et s.)",
-                  "Créé en 1941 ; selon le nombre d’enfants ; partage possible en résidence alternée (L.712-10)"
-                ],
-                [
-                  "GIPA",
-                  "Créée en 2008 ; compense une évolution du traitement plus lente que l’inflation ; utilisée jusqu’en 2024"
-                ],
-                [
-                  "Télétravail",
-                  "2,88 € par jour, dans la limite de 253,44 € par an"
-                ],
-                [
-                  "Transport domicile-travail",
-                  "Prise en charge passée de 50 % à 75 % de l’abonnement"
-                ],
-                [
-                  "Forfait mobilités durables",
-                  "100 € (30 à 59 jours), 200 € (60 à 99 jours), 300 € (100 jours et plus)"
-                ],
-                [
-                  "NBI (L.712-12)",
-                  "Points d’indice liés à l’emploi (responsabilité, technicité) ; compte pour la retraite ; cesse avec le poste"
-                ],
-                [
-                  "CTI",
-                  "49 points d’indice majoré ; né pendant le Covid pour les hôpitaux et Ehpad, puis étendu"
-                ],
-                [
-                  "Heures supplémentaires",
-                  "Catégories B et C ; 25 h par mois au plus ; jamais plus de 48 h par semaine"
-                ]
-              ]
-            },
-            {
-              "type": "table",
-              "caption": "Le RIFSEEP (décret du 20 mai 2014)",
-              "headers": [
-                "Composante du RIFSEEP",
-                "Contenu"
-              ],
-              "rows": [
-                [
-                  "IFSE (part fixe)",
-                  "Selon les fonctions (encadrement-coordination-conception ; technicité-expertise ; sujétions-exposition) et l’expérience ; groupes de fonctions (en général 4 en A, 3 en B, 2 en C) ; réexamen en cas de mobilité, de changement de groupe ou de grade et après 4 ans sur le même poste"
-                ],
-                [
-                  "CIA (part variable)",
-                  "Facultatif ; engagement professionnel et manière de servir ; versé en 1 ou 2 fractions par an"
-                ]
-              ]
-            },
-            {
-              "type": "heading",
-              "text": "Testez-vous"
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "dfp-m5",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 3 — Les enjeux de la rémunération des agents publics",
-                "type": "match",
-                "instructions": "Reliez chaque élément à sa date",
-                "pairs": [
-                  {
-                    "left": "Indemnité de résidence",
-                    "right": "1919"
-                  },
-                  {
-                    "left": "Supplément familial de traitement",
-                    "right": "1941"
-                  },
-                  {
-                    "left": "GIPA",
-                    "right": "2008"
-                  },
-                  {
-                    "left": "RIFSEEP",
-                    "right": "2014"
-                  }
-                ],
-                "explanation": "Dates de création données en cours."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "dfp-q5",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 3 — Les enjeux de la rémunération des agents publics",
-                "type": "mcq",
-                "question": "La NBI dépend :",
-                "options": [
-                  "Du corps ou cadre d’emplois",
-                  "De l’emploi occupé",
-                  "De l’ancienneté",
-                  "Du nombre d’enfants"
-                ],
-                "correct": [
-                  1
-                ],
-                "multiple": false,
-                "explanation": "Elle cesse quand l’agent quitte le poste éligible."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "dfp-n5",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 3 — Les enjeux de la rémunération des agents publics",
-                "type": "numeric",
-                "question": "Plafond annuel de l’indemnité de télétravail (en euros) ?",
-                "answer": 253.44,
-                "tolerance": 0.01,
-                "unit": "€",
-                "explanation": "2,88 € par jour, dans la limite de 253,44 € par an."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "dfp-f5",
-                "notions": [],
-                "difficulty": 2,
-                "points": 1,
-                "chapter": "Thème 3 — Les enjeux de la rémunération des agents publics",
-                "type": "fill",
-                "instructions": "Complétez",
-                "text": "Le RIFSEEP comprend une part fixe, l’[[IFSE]], et une part variable facultative, le [[CIA]]. L’IFSE est réexaminée après [[4|quatre]] ans sur le même poste.",
-                "explanation": "Décret du 20 mai 2014."
-              }
-            },
-            {
-              "type": "exercise",
-              "exercise": {
-                "id": "dfp-c5",
-                "notions": [],
-                "difficulty": 1,
-                "points": 1,
-                "chapter": "Thème 3 — Les enjeux de la rémunération des agents publics",
-                "type": "flashcard",
-                "front": "Pourquoi parle-t-on de « traitement » et pas de « salaire » ?",
-                "back": "Le traitement n’est pas la contrepartie d’un travail : il garantit un train de vie conforme à la position sociale ; il est fixé par les textes, sans droit acquis à son montant."
               }
             }
           ]

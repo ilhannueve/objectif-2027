@@ -1,7 +1,7 @@
 import { session, page, h, p, ul, ol, def, info, tip, warn, method, table, X, withPageChapters } from '../helpers';
 import type { Session } from '../../src/core/schema';
 
-/** Gestion publique — notes du cours de B. Charbonnier (document fourni). Les exercices rejoignent les chapitres du cours p-gp. */
+/** Gestion publique — cours du partiel, d’après les notes du cours de B. Charbonnier (document fourni). Remplace l’ancien cours du pack. */
 const CH = {
   m: 'Méthode de la QRC',
   t1: 'Thème 1 — Le millefeuille territorial',
@@ -11,21 +11,21 @@ const CH = {
 };
 
 const raw = session({
-  id: 'p-gp-cours',
+  id: 'p-gp',
   week: 1,
   day: 5,
-  order: 2,
+  order: 1,
   optional: true,
   subject: 'gestion-publique',
   goal: 'partiel-gp',
-  title: 'Gestion publique — le cours de l’enseignant (B. Charbonnier)',
+  title: 'Partiel Gestion publique — le cours de B. Charbonnier',
   summary: 'Millefeuille territorial, cycle budgétaire (DOB, vote, compte administratif, règle d’or, M57), les 11 ratios de l’article R.2313-1 du CGCT et la PPI, avec deux cas pratiques.',
   durationMin: 63,
   status: 'verifie',
-  exams: ['partiels'],
+  exams: ['partiels', 'inet'],
   sources: [{ label: 'Cours de gestion publique, B. Charbonnier — notes de cours fournies', kind: 'manuel', verified: true }],
   pages: [
-    page('intro', 'Le partiel et la méthode', 'intro', 5, [
+    page('intro', 'Le partiel et la méthode de la QRC', 'intro', 5, [
       p(`**Partiel** : questions à réponses courtes avec M. Coste (**4 questions**).`),
       method(`Toute présentation doit être structurée : une **introduction avec annonce de plan**, des transitions. Trois types de plans : **chronologique, thématique, mixte**.`, 'Structurer sa réponse'),
       ul(
@@ -37,7 +37,7 @@ const raw = session({
       X.mcq('gpc-q0', [], 'Quels sont les trois types de plans présentés dans le cours ?', ['Analytique, dialectique, comparatif', 'Chronologique, thématique, mixte', 'Descriptif, critique, prospectif', 'Thèse, antithèse, synthèse'], 1, 'Cours de M. Charbonnier.', 1),
     ]),
 
-    page('ch1', 'Le millefeuille territorial (cours)', 'lesson', 12, [
+    page('ch1', CH.t1, 'lesson', 12, [
       p(`**Quatre échelons principaux** : régions, départements, communes, EPCI.`),
       def('Clause générale de compétence', `Capacité d’intervention générale d’une collectivité lorsque deux conditions sont réunies : un **intérêt public local** et une compétence **non attribuée exclusivement par la loi** à une autre personne publique. Supprimée pour les départements et les régions par la **loi NOTRe du 7 août 2015** : seules les communes peuvent s’en prévaloir.`),
       table(['Échelon', 'Compétences principales (selon le cours)'], [
@@ -57,7 +57,7 @@ const raw = session({
       X.card('gpc-c1', [], 'À partir de quel seuil la présentation du budget par fonction est-elle obligatoire pour une commune ?', 'Plus de 3 500 habitants (9 fonctions en M57).'),
     ]),
 
-    page('ch2', 'Le cycle budgétaire (cours)', 'lesson', 14, [
+    page('ch2', CH.t2, 'lesson', 14, [
       ol(
         '**Débat d’orientation budgétaire (DOB)** : obligatoire pour régions, départements, communes de plus de 3 500 habitants et intercommunalités ; au maximum **10 semaines** avant le vote ; précédé du **ROB** (depuis la loi NOTRe) : orientations, engagements pluriannuels, structure et gestion de la dette ; pour les communes de plus de 10 000 habitants, structure des effectifs, dépenses de personnel et durée du travail (1 607 h).',
         '**Vote du budget avant le 15 avril** (transmission au préfet) ; documents communiqués **12 jours** au moins avant la première réunion (M57) ; équilibre réel (suréquilibre autorisé), sincérité, recettes propres couvrant le remboursement en capital des emprunts.',
@@ -74,7 +74,7 @@ const raw = session({
       X.card('gpc-c2', [], 'Que doit contenir le ROB ?', 'Orientations budgétaires (fonctionnement et investissement), engagements pluriannuels, structure et gestion de la dette ; + effectifs, dépenses de personnel et durée du travail pour les communes de plus de 10 000 habitants.'),
     ]),
 
-    page('ch3', 'Les ratios de l’article R.2313-1 du CGCT (cours)', 'lesson', 14, [
+    page('ch3', 'Thème 3 — Les ratios financiers (article R.2313-1 du CGCT)', 'lesson', 14, [
       p(`**Article L.2313-1 du CGCT** : publicité des budgets ; dans les communes de **3 500 habitants et plus**, les documents budgétaires comportent en annexe des **données synthétiques** sur la situation financière. **Article R.2313-1** : **11 ratios**, dont **6 seulement** obligatoires pour les communes de moins de 10 000 habitants. En vigueur depuis l’exercice 2006 (décret du 27 décembre 2005) ; mêmes ratios pour les départements (R.3313-1).`),
       table(['N°', 'Ratio', 'Ce qu’il mesure'], [
         ['1', 'Dépenses réelles de fonctionnement / population', 'Niveau de service et coût d’exploitation des équipements'],
@@ -100,7 +100,7 @@ const raw = session({
       X.card('gpc-c3', [], 'Épargne brute, épargne nette ?', 'Épargne brute = recettes − dépenses de fonctionnement (CAF) ; épargne nette = épargne brute − remboursement en capital de la dette.'),
     ]),
 
-    page('ch4', 'La programmation pluriannuelle d’investissement (cours)', 'lesson', 10, [
+    page('ch4', CH.t4, 'lesson', 10, [
       def('PPI', `Outil de pilotage politique et financier : feuille de route pour les élus et l’administration, qui recense les projets de la mandature et leurs financements ; évolutive ; elle formalise les choix d’investissement à partir de la situation financière et des arbitrages de fonctionnement.`),
       ul(
         'À quoi ça sert : rendre lisible la stratégie, lisser et anticiper les recettes, anticiper les financements, réagir aux aléas — pas de PPI sans projet de mandat et de territoire.',

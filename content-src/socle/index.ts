@@ -5,10 +5,11 @@ import { bdfDossier, bdfEco } from './bdf';
 import { darija1, darija2 } from './darija';
 import { fpM1 } from './fp-m1';
 import { pPpse } from '../partiels/ppse';
-import { pGp } from '../partiels/gp';
-import { pSfpM1 } from '../partiels/sfp';
 import { pGpCours } from '../partiels/gp-cours';
 import { pSfpCours } from '../partiels/sfp-cours';
+import { pGpPack } from '../partiels/gp-pack';
+import { pSfpPack } from '../partiels/sfp-pack';
+import { completeCourse } from '../helpers';
 import { pEco } from '../partiels/eco';
 import { pCn } from '../partiels/cn';
 import { pEcoAnnale } from '../partiels/master-eco';
@@ -22,17 +23,15 @@ export function buildSocle(): ContentPack {
     schemaVersion: CONTENT_SCHEMA_VERSION,
     packId: 'socle-2027',
     title: 'Socle 2027 — partiels, Banque de France, darija',
-    version: 5,
+    version: 7,
     createdAt: '2026-12-06',
     author: 'Claude (développement) — à vérifier et enrichir par ChatGPT',
     notes: 'Contenus provisoires : références et chiffres à vérifier sur les sources officielles.',
     sessions: [
       withMasterPage(fpM1, FP_MASTER, 'Questions corrigées (master)'),
       withMasterPage(pPpse, PPSE_MASTER, 'Questions corrigées (master)'),
-      withMasterPage(pGp, GP_MASTER, 'Questions corrigées (master)'),
-      pGpCours,
-      withMasterPage(pSfpM1, SFP_MASTER, 'Questions corrigées (master)'),
-      pSfpCours,
+      withMasterPage(completeCourse(pGpCours, pGpPack, { before: ['prep'] }), GP_MASTER, 'Questions corrigées (master)'),
+      withMasterPage(completeCourse(pSfpCours, pSfpPack, { before: ['prep'] }), SFP_MASTER, 'Questions corrigées (master)'),
       pEco, pEcoAnnale,
       pGpac, pNsComplete,
       withMasterPage(pCn, CN_MASTER, 'Questions corrigées (master)'),

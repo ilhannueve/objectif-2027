@@ -102,3 +102,26 @@ export function withPageChapters(s: Session, extra: Record<string, string> = {})
     }),
   };
 }
+
+/**
+ * Complète un cours par un autre cours de la même matière, sans rien perdre :
+ * les pages « chN » communes sont fusionnées (le contenu complémentaire est ajouté sous un intertitre),
+ * les pages propres au cours complémentaire sont insérées (`before` en tête, les autres après le dernier chapitre ou en fin).
+ */
+export function completeCourse(main: Session, extra: Session, o: { before?: string[]; heading?: string } = {}): Session {
+  const heading = o.heading ?? 'Pour compléter : synthèse, exemple et QRC type';
+  const mainIds = new Set(main.pages.map((pg) => pg.id));
+  const byId = new Map(extra.pages.map((pg) => [pg.id, pg]));
+  const merged = main.pages.map((pg) => {
+    const add = byId.get(pg.id);
+    return add ? { ...pg, durationMin: pg.durationMin + add.durationMin, blocks: [...pg.blocks, h(heading), ...add.blocks] } : pg;
+  });
+  const before = extra.pages.filter((pg) => !mainIds.has(pg.id) && (o.before ?? []).includes(pg.id));
+  const newChapters = extra.pages.filter((pg) => !mainIds.has(pg.id) && pg.id.startsWith('ch'));
+  const after = extra.pages.filter((pg) => !mainIds.has(pg.id) && !pg.id.startsWith('ch') && !(o.before ?? []).includes(pg.id));
+  const lastCh = merged.reduce((k, pg, i) => (pg.id.startsWith('ch') ? i : k), merged.length - 1);
+  const pages = [...before, ...merged.slice(0, lastCh + 1), ...newChapters, ...merged.slice(lastCh + 1), ...after];
+  const seen = new Set<string>();
+  const sources = [...main.sources, ...extra.sources].filter((s) => (seen.has(s.label) ? false : (seen.add(s.label), true)));
+  return { ...main, pages, sources, durationMin: pages.reduce((a, pg) => a + pg.durationMin, 0) };
+}

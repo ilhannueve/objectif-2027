@@ -1,6 +1,6 @@
 import { session, page, h, p, def, info, tip, warn, method, ex, table, X, withPageChapters } from '../helpers';
 
-/** Statut de la fonction publique — cours approfondi, 4 thèmes (pack partiels, décembre 2026). Contenu repris du PDF fourni. */
+/** Statut de la fonction publique — ancien cours du pack, utilisé pour compléter le cours de l’enseignant (sfp-cours.ts). Cours approfondi, 4 thèmes (pack partiels, décembre 2026). Contenu repris du PDF fourni. */
 const raw = session({
   id: 'p-sfp-m1',
   week: 1,
@@ -121,4 +121,4 @@ const raw = session({
   ],
 });
 
-export const pSfpM1 = withPageChapters(raw, { prep: 'Cadre général et méthode', redaction: 'Cadre général et méthode' });
+export const pSfpPack = withPageChapters(raw, { prep: 'Cadre général et méthode', redaction: 'Cadre général et méthode' });
