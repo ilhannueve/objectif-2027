@@ -14,6 +14,8 @@ import { calendar } from '../content-src/calendar';
 import { progressExample } from '../content-src/progress-example';
 import { libraryBase } from '../content-src/library';
 import { LibraryPackSchema } from '../src/core/schema';
+import { CatalogueSchema, PersoSchema } from '../src/core/masters';
+import { BUILTIN_MASTERS } from '../src/content/masters';
 
 const OUT = new URL('../chatgpt/', import.meta.url);
 mkdirSync(OUT, { recursive: true });
@@ -65,6 +67,9 @@ write('PROGRESS_EXAMPLE.json', progressExample);
 write('LIBRARY_BASE.json', lib);
 write('LIBRARY_SCHEMA.json', { ...zodToJsonSchema(LibraryPackSchema, { name: 'LibraryPack', $refStrategy: 'none' }), title: 'Objectif 2027 — bibliothèque (QCM, flashcards, cours, ressources, dossiers)' });
 write('CONTENT_SCHEMA.json', { ...zodToJsonSchema(ContentPackSchema, { name: 'ContentPack', $refStrategy: 'none' }), title: `Objectif 2027 — pack de cours (schemaVersion ${CONTENT_SCHEMA_VERSION})` });
+write('MASTERS_SCHEMA.json', { ...zodToJsonSchema(CatalogueSchema, { name: 'MastersCatalogue', $refStrategy: 'none' }), title: 'Cap Prépa — catalogue Masters et IAE (format cap-prepa.masters, version 1)' });
+write('MASTERS_CATALOGUE_2027.json', BUILTIN_MASTERS);
+write('MASTERS_PERSO_SCHEMA.json', { ...zodToJsonSchema(PersoSchema, { name: 'MastersPerso', $refStrategy: 'none' }), title: 'Cap Prépa — sauvegarde personnelle Masters (ne pas versionner)' });
 write('PROGRESS_SCHEMA.json', { ...zodToJsonSchema(ProgressSchema, { name: 'Progress', $refStrategy: 'none' }), title: 'Objectif 2027 — export de progression' });
 
 const s = (week as any).sessions;
@@ -72,4 +77,5 @@ const pages = s.reduce((a: number, x: any) => a + x.pages.length, 0);
 const exos = s.reduce((a: number, x: any) => a + x.pages.reduce((b: number, p: any) => b + p.blocks.filter((bl: any) => bl.type === 'exercise').length, 0), 0);
 console.log(`✓ WEEK_01 : ${s.length} séances, ${pages} pages, ${exos} exercices, ${s.reduce((a: number, x: any) => a + x.durationMin, 0)} min`);
 console.log(`✓ SOCLE_2027 : ${(socle as any).sessions.length} séances`);
+console.log(`✓ MASTERS : ${BUILTIN_MASTERS.formations.length} fiches intégrées`);
 console.log(`✓ CURRICULUM : ${known.size} notions · CALENDAR : ${calendar.events.length} entrées · schémas générés`);

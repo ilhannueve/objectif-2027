@@ -1,0 +1,836 @@
+{
+  "$ref": "#/definitions/MastersCatalogue",
+  "definitions": {
+    "MastersCatalogue": {
+      "type": "object",
+      "properties": {
+        "format": {
+          "type": "string",
+          "const": "cap-prepa.masters"
+        },
+        "version": {
+          "type": "number",
+          "const": 1
+        },
+        "campagne": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^\\d{4}$"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "exporteLe": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "description": {
+          "anyOf": [
+            {
+              "type": "string",
+              "maxLength": 2000
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "formations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:[.-][a-z0-9]+)*$"
+              },
+              "etablissement": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9]+(?:[.-][a-z0-9]+)*$"
+                  },
+                  "nom": {
+                    "type": "string",
+                    "maxLength": 2000
+                  },
+                  "type": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "enum": [
+                          "iae",
+                          "universite",
+                          "ecole",
+                          "ipag",
+                          "iep",
+                          "institut",
+                          "autre"
+                        ]
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ],
+                    "default": null
+                  }
+                },
+                "required": [
+                  "id",
+                  "nom"
+                ],
+                "additionalProperties": false
+              },
+              "parcours": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9]+(?:[.-][a-z0-9]+)*$"
+                  },
+                  "intitule": {
+                    "type": "string",
+                    "maxLength": 2000
+                  },
+                  "mention": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "maxLength": 2000
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ],
+                    "default": null
+                  }
+                },
+                "required": [
+                  "id",
+                  "intitule"
+                ],
+                "additionalProperties": false
+              },
+              "campus": {
+                "type": "object",
+                "properties": {
+                  "ville": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "maxLength": 2000
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "region": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "maxLength": 2000
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "ville",
+                  "region"
+                ],
+                "additionalProperties": false
+              },
+              "anneeEntree": {
+                "type": "string",
+                "enum": [
+                  "M1",
+                  "M2",
+                  "AST1",
+                  "AST2",
+                  "IEP-4A",
+                  "IEP-cycle-master",
+                  "autre"
+                ]
+              },
+              "niveauFinal": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "enum": [
+                      "bac+5",
+                      "bac+6",
+                      "autre"
+                    ]
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "diplome": {
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "enum": [
+                      "master-national",
+                      "grade-master",
+                      "autre-titre",
+                      "a-verifier"
+                    ]
+                  },
+                  "libelle": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "maxLength": 2000
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ],
+                    "default": null
+                  }
+                },
+                "required": [
+                  "type"
+                ],
+                "additionalProperties": false
+              },
+              "voie": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "enum": [
+                      "initiale",
+                      "alternance",
+                      "continue",
+                      "plusieurs"
+                    ]
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "campagne": {
+                "type": "string",
+                "pattern": "^\\d{4}$"
+              },
+              "domaines": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "maxLength": 2000
+                },
+                "default": []
+              },
+              "acces": {
+                "type": "object",
+                "properties": {
+                  "externe": {
+                    "type": "string",
+                    "enum": [
+                      "ouvert",
+                      "ferme",
+                      "inconnu"
+                    ]
+                  },
+                  "modalites": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "maxLength": 2000
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ],
+                    "default": null
+                  },
+                  "disciplinesAdmises": {
+                    "anyOf": [
+                      {
+                        "type": "array",
+                        "items": {
+                          "type": "string",
+                          "maxLength": 2000
+                        }
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ],
+                    "default": null
+                  },
+                  "disciplinesNote": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "maxLength": 2000
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ],
+                    "default": null
+                  },
+                  "conditions": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "id": {
+                          "type": "string",
+                          "pattern": "^[a-z0-9]+(?:[.-][a-z0-9]+)*$"
+                        },
+                        "type": {
+                          "type": "string",
+                          "enum": [
+                            "diplome",
+                            "discipline",
+                            "langue",
+                            "test",
+                            "dossier",
+                            "autre"
+                          ]
+                        },
+                        "libelle": {
+                          "type": "string",
+                          "maxLength": 2000
+                        },
+                        "statut": {
+                          "type": "string",
+                          "enum": [
+                            "confirmee",
+                            "a-verifier"
+                          ]
+                        },
+                        "obligatoire": {
+                          "type": [
+                            "boolean",
+                            "null"
+                          ]
+                        },
+                        "exige": {
+                          "anyOf": [
+                            {
+                              "type": "object",
+                              "properties": {
+                                "niveau": {
+                                  "anyOf": [
+                                    {
+                                      "type": "string",
+                                      "enum": [
+                                        "bac+3",
+                                        "bac+4",
+                                        "bac+5"
+                                      ]
+                                    },
+                                    {
+                                      "type": "null"
+                                    }
+                                  ],
+                                  "default": null
+                                },
+                                "ects": {
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "exclusiveMinimum": 0
+                                    },
+                                    {
+                                      "type": "null"
+                                    }
+                                  ],
+                                  "default": null
+                                }
+                              },
+                              "additionalProperties": false
+                            },
+                            {
+                              "type": "null"
+                            }
+                          ],
+                          "default": null
+                        },
+                        "note": {
+                          "anyOf": [
+                            {
+                              "type": "string",
+                              "maxLength": 2000
+                            },
+                            {
+                              "type": "null"
+                            }
+                          ],
+                          "default": null
+                        },
+                        "sourceId": {
+                          "anyOf": [
+                            {
+                              "type": "string",
+                              "pattern": "^[a-z0-9]+(?:[.-][a-z0-9]+)*$"
+                            },
+                            {
+                              "type": "null"
+                            }
+                          ],
+                          "default": null
+                        }
+                      },
+                      "required": [
+                        "id",
+                        "type",
+                        "libelle",
+                        "statut",
+                        "obligatoire"
+                      ],
+                      "additionalProperties": false
+                    },
+                    "default": []
+                  }
+                },
+                "required": [
+                  "externe"
+                ],
+                "additionalProperties": false
+              },
+              "alternance": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "string",
+                  "enum": [
+                    "oui",
+                    "non",
+                    "inconnu"
+                  ]
+                },
+                "propertyNames": {
+                  "enum": [
+                    "M1",
+                    "M2"
+                  ]
+                },
+                "default": {}
+              },
+              "frais": {
+                "type": "object",
+                "properties": {
+                  "candidature": {
+                    "type": "object",
+                    "properties": {
+                      "montant": {
+                        "anyOf": [
+                          {
+                            "type": "number",
+                            "minimum": 0
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      },
+                      "note": {
+                        "anyOf": [
+                          {
+                            "type": "string",
+                            "maxLength": 2000
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ],
+                        "default": null
+                      }
+                    },
+                    "required": [
+                      "montant"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "scolarite": {
+                    "type": "object",
+                    "properties": {
+                      "montant": {
+                        "anyOf": [
+                          {
+                            "type": "number",
+                            "minimum": 0
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      },
+                      "note": {
+                        "anyOf": [
+                          {
+                            "type": "string",
+                            "maxLength": 2000
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ],
+                        "default": null
+                      }
+                    },
+                    "required": [
+                      "montant"
+                    ],
+                    "additionalProperties": false
+                  }
+                },
+                "required": [
+                  "candidature",
+                  "scolarite"
+                ],
+                "additionalProperties": false,
+                "default": {
+                  "candidature": {
+                    "montant": null,
+                    "note": null
+                  },
+                  "scolarite": {
+                    "montant": null,
+                    "note": null
+                  }
+                }
+              },
+              "tests": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "nom": {
+                      "type": "string",
+                      "maxLength": 2000
+                    },
+                    "statut": {
+                      "type": "string",
+                      "enum": [
+                        "exige",
+                        "facultatif",
+                        "inconnu"
+                      ]
+                    },
+                    "dispense": {
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "maxLength": 2000
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ],
+                      "default": null
+                    },
+                    "note": {
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "maxLength": 2000
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ],
+                      "default": null
+                    }
+                  },
+                  "required": [
+                    "nom",
+                    "statut"
+                  ],
+                  "additionalProperties": false
+                },
+                "default": []
+              },
+              "portail": {
+                "type": "object",
+                "properties": {
+                  "nom": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "maxLength": 2000
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "url": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "maxLength": 2000
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ],
+                    "default": null
+                  },
+                  "note": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "maxLength": 2000
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ],
+                    "default": null
+                  }
+                },
+                "required": [
+                  "nom"
+                ],
+                "additionalProperties": false,
+                "default": {
+                  "nom": null,
+                  "url": null,
+                  "note": null
+                }
+              },
+              "lienCandidature": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "maxLength": 2000
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null
+              },
+              "echeances": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "pattern": "^[a-z0-9]+(?:[.-][a-z0-9]+)*$"
+                    },
+                    "type": {
+                      "type": "string",
+                      "enum": [
+                        "ouverture",
+                        "cloture",
+                        "scores",
+                        "ecrits",
+                        "entretiens",
+                        "resultats",
+                        "autre"
+                      ]
+                    },
+                    "libelle": {
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "maxLength": 2000
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ],
+                      "default": null
+                    },
+                    "date": {
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "dateFin": {
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ],
+                      "default": null
+                    },
+                    "heure": {
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "pattern": "^([01]\\d|2[0-3]):[0-5]\\d$"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ],
+                      "default": null
+                    },
+                    "precision": {
+                      "type": "string",
+                      "enum": [
+                        "jour",
+                        "periode",
+                        "mois",
+                        "inconnue"
+                      ]
+                    },
+                    "statut": {
+                      "type": "string",
+                      "enum": [
+                        "confirmee",
+                        "a-verifier"
+                      ]
+                    },
+                    "sourceId": {
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "pattern": "^[a-z0-9]+(?:[.-][a-z0-9]+)*$"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ],
+                      "default": null
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "type",
+                    "date",
+                    "precision",
+                    "statut"
+                  ],
+                  "additionalProperties": false
+                },
+                "default": []
+              },
+              "sources": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "pattern": "^[a-z0-9]+(?:[.-][a-z0-9]+)*$"
+                    },
+                    "url": {
+                      "type": "string",
+                      "maxLength": 2000
+                    },
+                    "titre": {
+                      "type": "string",
+                      "maxLength": 2000
+                    },
+                    "consulteLe": {
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "url",
+                    "titre",
+                    "consulteLe"
+                  ],
+                  "additionalProperties": false
+                },
+                "minItems": 1
+              },
+              "verifieLe": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "statutFiche": {
+                "type": "string",
+                "enum": [
+                  "controlee",
+                  "a-completer"
+                ]
+              },
+              "remarques": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "maxLength": 2000
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null
+              }
+            },
+            "required": [
+              "id",
+              "etablissement",
+              "parcours",
+              "campus",
+              "anneeEntree",
+              "niveauFinal",
+              "diplome",
+              "voie",
+              "campagne",
+              "acces",
+              "sources",
+              "verifieLe",
+              "statutFiche"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "format",
+        "version",
+        "formations"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Cap Prépa — catalogue Masters et IAE (format cap-prepa.masters, version 1)"
+}

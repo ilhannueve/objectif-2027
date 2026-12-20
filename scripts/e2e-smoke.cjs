@@ -13,6 +13,10 @@ const ok = (c, m) => { if (!c) throw new Error('ÉCHEC : ' + m); console.log('�
   const b = await chromium.launch();
   const ctx = await b.newContext({ viewport: { width: 1180, height: 860 }, acceptDownloads: true, permissions: ['clipboard-read', 'clipboard-write'] });
   const p = await ctx.newPage();
+  // Le scénario a été écrit pendant la période des partiels : on fixe le point de départ de l'horloge
+  // (le temps s'écoule ensuite normalement). SMOKE_DATE=reel pour utiliser la vraie date.
+  const SMOKE_DATE = process.env.SMOKE_DATE || '2026-12-08T09:00:00+01:00';
+  if (SMOKE_DATE !== 'reel') await p.clock.install({ time: new Date(SMOKE_DATE) });
   const errors = [];
   p.on('pageerror', (e) => errors.push(e.message));
   p.on('dialog', (d) => d.accept());
