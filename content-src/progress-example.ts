@@ -1,5 +1,6 @@
 /** Exemple FICTIF de progression (aucune donnée personnelle) → chatgpt/PROGRESS_EXAMPLE.json */
 import type { Progress } from '../src/core/schema';
+import { GuidedStateSchema } from '../src/core/schema';
 import { DEFAULT_WEEKLY_PLAN } from '../src/core/defaults';
 import { defaultGoals, defaultUniExams } from '../src/core/goals';
 
@@ -38,4 +39,5 @@ export const progressExample: Progress = {
   cardStates: { 'c-exemple': { box: 2, due: t0 + 3 * 86_400_000, reps: 2, lapses: 0, last: t0, history: [{ at: t0, grade: 2 }] } },
   writings: [{ id: 'w_ex1', type: 'qrc', title: 'QRC — Déficit et dette', subject: 'finances-publiques', goal: 'partiel-fp', prompt: 'Distinguez déficit et dette publics.', text: 'Le déficit est un flux…', createdAt: t0, updatedAt: t0 + 900_000, seconds: 900, limitMin: 20, versions: [], correction: { note: 13, comments: 'Bonne distinction flux/stock.', errors: 'Pas de chiffres sourcés.', improvements: 'Citer la dette au sens de Maastricht.', model: 'Éléments de corrigé…', date: '2026-12-08' } }],
   aptitudeRuns: [{ id: 'r_ex1', at: t0, mode: 'mixte', total: 10, correct: 7, points: 7, seconds: 480, byType: { suites: { n: 4, ok: 3 }, pourcentages: { n: 6, ok: 4 } }, mistakes: [] }],
+  guided: GuidedStateSchema.parse({}),
 };

@@ -1,5 +1,5 @@
 import type { Progress, Settings, PlanItem } from './schema';
-import { PROGRESS_SCHEMA_VERSION } from './schema';
+import { PROGRESS_SCHEMA_VERSION, GuidedStateSchema } from './schema';
 import { dayKey, startOfWeek } from './dates';
 
 /** Ancien programme (1 h 30 par jour), conservé pour la migration. */
@@ -59,5 +59,6 @@ export function emptyProgress(now = Date.now()): Progress {
     cardStates: {},
     writings: [],
     aptitudeRuns: [],
+    guided: GuidedStateSchema.parse({}),
   };
 }

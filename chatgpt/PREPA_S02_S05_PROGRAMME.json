@@ -1,0 +1,3222 @@
+{
+  "type": "prepa-programme",
+  "id": "prepa-s02-s05",
+  "title": "Semaines 2 à 5 — Du chiffre à la décision",
+  "sourceVersion": "1.0",
+  "days": [
+    {
+      "id": "CP27-B01",
+      "code": "B01",
+      "index": 0,
+      "week": 2,
+      "day": 1,
+      "parcours": "Banque de France",
+      "matiere": "Étude de dossier",
+      "title": "Une question, une réponse",
+      "indicativeDate": "2026-12-28",
+      "goal": "bdf-dossier",
+      "refs": [],
+      "blocks": [
+        {
+          "kind": "cours",
+          "minutes": 90,
+          "label": "Une question, une réponse",
+          "pageIds": [
+            "cours",
+            "tests",
+            "production"
+          ],
+          "exerciseIds": [
+            "CP27-B01-E1",
+            "CP27-B01-E2",
+            "CP27-B01-E3",
+            "CP27-B01-E4"
+          ],
+          "goal": "bdf-dossier",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier1",
+          "minutes": 60,
+          "label": "INET • Coût par bénéficiaire",
+          "pageIds": [
+            "atelier-1"
+          ],
+          "exerciseIds": [
+            "CP27-B01-E5"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier2",
+          "minutes": 45,
+          "label": "Anglais • Traduire “The number of users grew faster than expenditure.” Puis défendre la phrase en anglais avec deux chiffres.",
+          "pageIds": [
+            "atelier-2"
+          ],
+          "exerciseIds": [
+            "CP27-B01-E6"
+          ],
+          "goal": "bdf-anglais",
+          "needsExternal": false
+        },
+        {
+          "kind": "variante",
+          "minutes": 30,
+          "label": "Application nouvelle",
+          "pageIds": [
+            "variante"
+          ],
+          "exerciseIds": [
+            "CP27-B01-E7"
+          ],
+          "goal": "bdf-dossier",
+          "needsExternal": false
+        },
+        {
+          "kind": "rappel",
+          "minutes": 15,
+          "label": "Rappel actif",
+          "pageIds": [
+            "rappel"
+          ],
+          "exerciseIds": [
+            "CP27-B01-F1",
+            "CP27-B01-F2",
+            "CP27-B01-F3"
+          ],
+          "goal": "bdf-dossier",
+          "needsExternal": false
+        }
+      ],
+      "autoIds": [
+        "CP27-B01-E1",
+        "CP27-B01-E2",
+        "CP27-B01-E3"
+      ],
+      "cardIds": [
+        "CP27-B01-F1",
+        "CP27-B01-F2",
+        "CP27-B01-F3"
+      ],
+      "echoCardIds": [
+        "CP27-B01-F3"
+      ],
+      "productionId": "CP27-B01-E4"
+    },
+    {
+      "id": "CP27-I01",
+      "code": "I01",
+      "index": 1,
+      "week": 2,
+      "day": 2,
+      "parcours": "INET",
+      "matiere": "Composition économique",
+      "title": "Qui gagne quand la ville finance un festival ?",
+      "indicativeDate": "2026-12-29",
+      "goal": "inet",
+      "refs": [],
+      "blocks": [
+        {
+          "kind": "cours",
+          "minutes": 90,
+          "label": "Qui gagne quand la ville finance un festival ?",
+          "pageIds": [
+            "cours",
+            "tests",
+            "production"
+          ],
+          "exerciseIds": [
+            "CP27-I01-E1",
+            "CP27-I01-E2",
+            "CP27-I01-E3",
+            "CP27-I01-E4"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier1",
+          "minutes": 60,
+          "label": "Banque • Lire un effet de base",
+          "pageIds": [
+            "atelier-1"
+          ],
+          "exerciseIds": [
+            "CP27-I01-E5"
+          ],
+          "goal": "bdf-dossier",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier2",
+          "minutes": 45,
+          "label": "Lille • Défends puis réfute « Une place gratuite démocratise la culture » dans deux paragraphes de 80 mots.",
+          "pageIds": [
+            "atelier-2"
+          ],
+          "exerciseIds": [
+            "CP27-I01-E6"
+          ],
+          "goal": "iep",
+          "needsExternal": false
+        },
+        {
+          "kind": "variante",
+          "minutes": 30,
+          "label": "Application nouvelle",
+          "pageIds": [
+            "variante"
+          ],
+          "exerciseIds": [
+            "CP27-I01-E7"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        },
+        {
+          "kind": "rappel",
+          "minutes": 15,
+          "label": "Rappel actif",
+          "pageIds": [
+            "rappel"
+          ],
+          "exerciseIds": [
+            "CP27-I01-F1",
+            "CP27-I01-F2",
+            "CP27-I01-F3"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        }
+      ],
+      "autoIds": [
+        "CP27-I01-E1",
+        "CP27-I01-E2",
+        "CP27-I01-E3"
+      ],
+      "cardIds": [
+        "CP27-I01-F1",
+        "CP27-I01-F2",
+        "CP27-I01-F3"
+      ],
+      "echoCardIds": [
+        "CP27-I01-F3"
+      ],
+      "productionId": "CP27-I01-E4"
+    },
+    {
+      "id": "CP27-B02",
+      "code": "B02",
+      "index": 2,
+      "week": 2,
+      "day": 3,
+      "parcours": "Banque de France",
+      "matiere": "Dette publique",
+      "title": "Pourquoi la dette peut monter quand le ratio baisse",
+      "indicativeDate": "2026-12-30",
+      "goal": "bdf-eco",
+      "refs": [],
+      "blocks": [
+        {
+          "kind": "cours",
+          "minutes": 90,
+          "label": "Pourquoi la dette peut monter quand le ratio baisse",
+          "pageIds": [
+            "cours",
+            "tests",
+            "production"
+          ],
+          "exerciseIds": [
+            "CP27-B02-E1",
+            "CP27-B02-E2",
+            "CP27-B02-E3",
+            "CP27-B02-E4"
+          ],
+          "goal": "bdf-eco",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier1",
+          "minutes": 60,
+          "label": "INET • Gouvernance européenne",
+          "pageIds": [
+            "atelier-1"
+          ],
+          "exerciseIds": [
+            "CP27-B02-E5"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier2",
+          "minutes": 45,
+          "label": "Finances • Représente par trois flèches les acteurs. Explique pendant trois minutes comment la trajectoire se distingue du budget voté chaque année.",
+          "pageIds": [
+            "atelier-2"
+          ],
+          "exerciseIds": [
+            "CP27-B02-E6"
+          ],
+          "goal": "bdf-eco",
+          "needsExternal": false
+        },
+        {
+          "kind": "variante",
+          "minutes": 30,
+          "label": "Application nouvelle",
+          "pageIds": [
+            "variante"
+          ],
+          "exerciseIds": [
+            "CP27-B02-E7"
+          ],
+          "goal": "bdf-eco",
+          "needsExternal": false
+        },
+        {
+          "kind": "rappel",
+          "minutes": 15,
+          "label": "Rappel actif",
+          "pageIds": [
+            "rappel"
+          ],
+          "exerciseIds": [
+            "CP27-B02-F1",
+            "CP27-B02-F2",
+            "CP27-B02-F3"
+          ],
+          "goal": "bdf-eco",
+          "needsExternal": false
+        }
+      ],
+      "autoIds": [
+        "CP27-B02-E1",
+        "CP27-B02-E2",
+        "CP27-B02-E3"
+      ],
+      "cardIds": [
+        "CP27-B02-F1",
+        "CP27-B02-F2",
+        "CP27-B02-F3"
+      ],
+      "echoCardIds": [
+        "CP27-B02-F3"
+      ],
+      "productionId": "CP27-B02-E4"
+    },
+    {
+      "id": "CP27-I02",
+      "code": "I02",
+      "index": 3,
+      "week": 2,
+      "day": 4,
+      "parcours": "INET",
+      "matiere": "Droit public",
+      "title": "De la protection d’un élu à une question de droit",
+      "indicativeDate": "2026-12-31",
+      "goal": "inet",
+      "refs": [],
+      "blocks": [
+        {
+          "kind": "cours",
+          "minutes": 90,
+          "label": "De la protection d’un élu à une question de droit",
+          "pageIds": [
+            "cours",
+            "tests",
+            "production"
+          ],
+          "exerciseIds": [
+            "CP27-I02-E1",
+            "CP27-I02-E2",
+            "CP27-I02-E3",
+            "CP27-I02-E4"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier1",
+          "minutes": 60,
+          "label": "DGFiP et magistrature • Le juge de l’urgence",
+          "pageIds": [
+            "atelier-1"
+          ],
+          "exerciseIds": [
+            "CP27-I02-E5"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier2",
+          "minutes": 45,
+          "label": "Banque • Résume le raisonnement en 100 mots pour un lecteur non juriste. Explique pourquoi deux procédures urgentes n’ont pas le même objet.",
+          "pageIds": [
+            "atelier-2"
+          ],
+          "exerciseIds": [
+            "CP27-I02-E6"
+          ],
+          "goal": "bdf-dossier",
+          "needsExternal": false
+        },
+        {
+          "kind": "variante",
+          "minutes": 30,
+          "label": "Application nouvelle",
+          "pageIds": [
+            "variante"
+          ],
+          "exerciseIds": [
+            "CP27-I02-E7"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        },
+        {
+          "kind": "rappel",
+          "minutes": 15,
+          "label": "Rappel actif",
+          "pageIds": [
+            "rappel"
+          ],
+          "exerciseIds": [
+            "CP27-I02-F1",
+            "CP27-I02-F2",
+            "CP27-I02-F3"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        }
+      ],
+      "autoIds": [
+        "CP27-I02-E1",
+        "CP27-I02-E2",
+        "CP27-I02-E3"
+      ],
+      "cardIds": [
+        "CP27-I02-F1",
+        "CP27-I02-F2",
+        "CP27-I02-F3"
+      ],
+      "echoCardIds": [
+        "CP27-I02-F3"
+      ],
+      "productionId": "CP27-I02-E4"
+    },
+    {
+      "id": "CP27-M01",
+      "code": "M01",
+      "index": 4,
+      "week": 2,
+      "day": 5,
+      "parcours": "Écoles de commerce",
+      "matiere": "TAGE MAGE",
+      "title": "Savoir quand on dispose d’assez d’informations",
+      "indicativeDate": "2027-01-01",
+      "goal": "autres-voies",
+      "refs": [],
+      "blocks": [
+        {
+          "kind": "cours",
+          "minutes": 90,
+          "label": "Savoir quand on dispose d’assez d’informations",
+          "pageIds": [
+            "cours",
+            "tests",
+            "production"
+          ],
+          "exerciseIds": [
+            "CP27-M01-E1",
+            "CP27-M01-E2",
+            "CP27-M01-E3",
+            "CP27-M01-E4"
+          ],
+          "goal": "autres-voies",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier1",
+          "minutes": 60,
+          "label": "Banque • Statistiques et conditions",
+          "pageIds": [
+            "atelier-1"
+          ],
+          "exerciseIds": [
+            "CP27-M01-E5"
+          ],
+          "goal": "bdf-dossier",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier2",
+          "minutes": 45,
+          "label": "Expression • Corrige « Le taux a monté de deux fois plus » en proposant deux formulations chiffrées pour un taux allant de 2 à 4 %.",
+          "pageIds": [
+            "atelier-2"
+          ],
+          "exerciseIds": [
+            "CP27-M01-E6"
+          ],
+          "goal": "autres-voies",
+          "needsExternal": false
+        },
+        {
+          "kind": "variante",
+          "minutes": 30,
+          "label": "Application nouvelle",
+          "pageIds": [
+            "variante"
+          ],
+          "exerciseIds": [
+            "CP27-M01-E7"
+          ],
+          "goal": "autres-voies",
+          "needsExternal": false
+        },
+        {
+          "kind": "rappel",
+          "minutes": 15,
+          "label": "Rappel actif",
+          "pageIds": [
+            "rappel"
+          ],
+          "exerciseIds": [
+            "CP27-M01-F1",
+            "CP27-M01-F2",
+            "CP27-M01-F3"
+          ],
+          "goal": "autres-voies",
+          "needsExternal": false
+        }
+      ],
+      "autoIds": [
+        "CP27-M01-E1",
+        "CP27-M01-E2",
+        "CP27-M01-E3"
+      ],
+      "cardIds": [
+        "CP27-M01-F1",
+        "CP27-M01-F2",
+        "CP27-M01-F3"
+      ],
+      "echoCardIds": [
+        "CP27-M01-F3"
+      ],
+      "productionId": "CP27-M01-E4"
+    },
+    {
+      "id": "CP27-I03",
+      "code": "I03",
+      "index": 5,
+      "week": 2,
+      "day": 6,
+      "parcours": "INET",
+      "matiere": "Finances locales",
+      "title": "Écrire une QRC sur la dette locale",
+      "indicativeDate": "2027-01-02",
+      "goal": "inet",
+      "refs": [],
+      "blocks": [
+        {
+          "kind": "cours",
+          "minutes": 90,
+          "label": "Écrire une QRC sur la dette locale",
+          "pageIds": [
+            "cours",
+            "tests",
+            "production"
+          ],
+          "exerciseIds": [
+            "CP27-I03-E1",
+            "CP27-I03-E2",
+            "CP27-I03-E3",
+            "CP27-I03-E4"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier1",
+          "minutes": 60,
+          "label": "Banque • Choc de refinancement",
+          "pageIds": [
+            "atelier-1"
+          ],
+          "exerciseIds": [
+            "CP27-I03-E5"
+          ],
+          "goal": "bdf-dossier",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier2",
+          "minutes": 45,
+          "label": "Oral • Un élu veut reporter toute discussion puisque trois quarts sont à taux fixe. Réponds sans dramatiser.",
+          "pageIds": [
+            "atelier-2"
+          ],
+          "exerciseIds": [
+            "CP27-I03-E6"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        },
+        {
+          "kind": "variante",
+          "minutes": 30,
+          "label": "Application nouvelle",
+          "pageIds": [
+            "variante"
+          ],
+          "exerciseIds": [
+            "CP27-I03-E7"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        },
+        {
+          "kind": "rappel",
+          "minutes": 15,
+          "label": "Rappel actif",
+          "pageIds": [
+            "rappel"
+          ],
+          "exerciseIds": [
+            "CP27-I03-F1",
+            "CP27-I03-F2",
+            "CP27-I03-F3"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        }
+      ],
+      "autoIds": [
+        "CP27-I03-E1",
+        "CP27-I03-E2",
+        "CP27-I03-E3"
+      ],
+      "cardIds": [
+        "CP27-I03-F1",
+        "CP27-I03-F2",
+        "CP27-I03-F3"
+      ],
+      "echoCardIds": [
+        "CP27-I03-F3"
+      ],
+      "productionId": "CP27-I03-E4"
+    },
+    {
+      "id": "CP27-S01",
+      "code": "S01",
+      "index": 6,
+      "week": 2,
+      "day": 7,
+      "parcours": "Sciences Po Lyon",
+      "matiere": "Lecture d’ouvrage",
+      "title": "Faire parler un détail urbain",
+      "indicativeDate": "2027-01-03",
+      "goal": "iep",
+      "refs": [],
+      "blocks": [
+        {
+          "kind": "cours",
+          "minutes": 90,
+          "label": "Faire parler un détail urbain",
+          "pageIds": [
+            "cours",
+            "tests",
+            "production"
+          ],
+          "exerciseIds": [
+            "CP27-S01-E1",
+            "CP27-S01-E2",
+            "CP27-S01-E3",
+            "CP27-S01-E4"
+          ],
+          "goal": "iep",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier1",
+          "minutes": 60,
+          "label": "INET • Service urbain et usages",
+          "pageIds": [
+            "atelier-1"
+          ],
+          "exerciseIds": [
+            "CP27-S01-E5"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier2",
+          "minutes": 45,
+          "label": "Lyon • Prépare une carte de lecture séparant affirmation de l’auteur, preuve précise, objection du lecteur et traduction anglaise d’une idée.",
+          "pageIds": [
+            "atelier-2"
+          ],
+          "exerciseIds": [
+            "CP27-S01-E6"
+          ],
+          "goal": "iep",
+          "needsExternal": false
+        },
+        {
+          "kind": "variante",
+          "minutes": 30,
+          "label": "Application nouvelle",
+          "pageIds": [
+            "variante"
+          ],
+          "exerciseIds": [
+            "CP27-S01-E7"
+          ],
+          "goal": "iep",
+          "needsExternal": false
+        },
+        {
+          "kind": "rappel",
+          "minutes": 15,
+          "label": "Rappel actif",
+          "pageIds": [
+            "rappel"
+          ],
+          "exerciseIds": [
+            "CP27-S01-F1",
+            "CP27-S01-F2",
+            "CP27-S01-F3"
+          ],
+          "goal": "iep",
+          "needsExternal": false
+        }
+      ],
+      "autoIds": [
+        "CP27-S01-E1",
+        "CP27-S01-E2",
+        "CP27-S01-E3"
+      ],
+      "cardIds": [
+        "CP27-S01-F1",
+        "CP27-S01-F2",
+        "CP27-S01-F3"
+      ],
+      "echoCardIds": [
+        "CP27-S01-F3"
+      ],
+      "productionId": "CP27-S01-E4"
+    },
+    {
+      "id": "CP27-B03",
+      "code": "B03",
+      "index": 7,
+      "week": 3,
+      "day": 1,
+      "parcours": "Banque de France",
+      "matiere": "Anglais économique",
+      "title": "Lire les chiffres et les réserves en anglais",
+      "indicativeDate": "2027-01-04",
+      "goal": "bdf-anglais",
+      "refs": [],
+      "blocks": [
+        {
+          "kind": "cours",
+          "minutes": 90,
+          "label": "Lire les chiffres et les réserves en anglais",
+          "pageIds": [
+            "cours",
+            "tests",
+            "production"
+          ],
+          "exerciseIds": [
+            "CP27-B03-E1",
+            "CP27-B03-E2",
+            "CP27-B03-E3",
+            "CP27-B03-E4"
+          ],
+          "goal": "bdf-anglais",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier1",
+          "minutes": 60,
+          "label": "Économie • Le salaire réel",
+          "pageIds": [
+            "atelier-1"
+          ],
+          "exerciseIds": [
+            "CP27-B03-E5"
+          ],
+          "goal": "bdf-eco",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier2",
+          "minutes": 45,
+          "label": "TAGE • Quel salaire rétablirait le pouvoir d’achat initial ? Donne aussi la hausse en pourcentage par rapport à 1 890 €.",
+          "pageIds": [
+            "atelier-2"
+          ],
+          "exerciseIds": [
+            "CP27-B03-E6"
+          ],
+          "goal": "bdf-aptitude",
+          "needsExternal": false
+        },
+        {
+          "kind": "variante",
+          "minutes": 30,
+          "label": "Application nouvelle",
+          "pageIds": [
+            "variante"
+          ],
+          "exerciseIds": [
+            "CP27-B03-E7"
+          ],
+          "goal": "bdf-anglais",
+          "needsExternal": false
+        },
+        {
+          "kind": "rappel",
+          "minutes": 15,
+          "label": "Rappel actif",
+          "pageIds": [
+            "rappel"
+          ],
+          "exerciseIds": [
+            "CP27-B03-F1",
+            "CP27-B03-F2",
+            "CP27-B03-F3"
+          ],
+          "goal": "bdf-anglais",
+          "needsExternal": false
+        }
+      ],
+      "autoIds": [
+        "CP27-B03-E1",
+        "CP27-B03-E2",
+        "CP27-B03-E3"
+      ],
+      "cardIds": [
+        "CP27-B03-F1",
+        "CP27-B03-F2",
+        "CP27-B03-F3"
+      ],
+      "echoCardIds": [
+        "CP27-B03-F3"
+      ],
+      "productionId": "CP27-B03-E4"
+    },
+    {
+      "id": "CP27-I04",
+      "code": "I04",
+      "index": 8,
+      "week": 3,
+      "day": 2,
+      "parcours": "INET",
+      "matiere": "Note de synthèse et de propositions",
+      "title": "Du diagnostic au service rendu",
+      "indicativeDate": "2027-01-05",
+      "goal": "inet",
+      "refs": [],
+      "blocks": [
+        {
+          "kind": "cours",
+          "minutes": 90,
+          "label": "Du diagnostic au service rendu",
+          "pageIds": [
+            "cours",
+            "tests",
+            "production"
+          ],
+          "exerciseIds": [
+            "CP27-I04-E1",
+            "CP27-I04-E2",
+            "CP27-I04-E3",
+            "CP27-I04-E4"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier1",
+          "minutes": 60,
+          "label": "IRA • Document pour un partenaire",
+          "pageIds": [
+            "atelier-1"
+          ],
+          "exerciseIds": [
+            "CP27-I04-E5"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier2",
+          "minutes": 45,
+          "label": "Banque • Explique en anglais pourquoi un mauvais indicateur peut conduire au mauvais investissement.",
+          "pageIds": [
+            "atelier-2"
+          ],
+          "exerciseIds": [
+            "CP27-I04-E6"
+          ],
+          "goal": "bdf-dossier",
+          "needsExternal": false
+        },
+        {
+          "kind": "variante",
+          "minutes": 30,
+          "label": "Application nouvelle",
+          "pageIds": [
+            "variante"
+          ],
+          "exerciseIds": [
+            "CP27-I04-E7"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        },
+        {
+          "kind": "rappel",
+          "minutes": 15,
+          "label": "Rappel actif",
+          "pageIds": [
+            "rappel"
+          ],
+          "exerciseIds": [
+            "CP27-I04-F1",
+            "CP27-I04-F2",
+            "CP27-I04-F3"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        }
+      ],
+      "autoIds": [
+        "CP27-I04-E1",
+        "CP27-I04-E2",
+        "CP27-I04-E3"
+      ],
+      "cardIds": [
+        "CP27-I04-F1",
+        "CP27-I04-F2",
+        "CP27-I04-F3"
+      ],
+      "echoCardIds": [
+        "CP27-I04-F3"
+      ],
+      "productionId": "CP27-I04-E4"
+    },
+    {
+      "id": "CP27-B04",
+      "code": "B04",
+      "index": 9,
+      "week": 3,
+      "day": 3,
+      "parcours": "Banque de France",
+      "matiere": "Culture financière",
+      "title": "Les trois vies d’une monnaie internationale",
+      "indicativeDate": "2027-01-06",
+      "goal": "bdf-eco",
+      "refs": [],
+      "blocks": [
+        {
+          "kind": "cours",
+          "minutes": 90,
+          "label": "Les trois vies d’une monnaie internationale",
+          "pageIds": [
+            "cours",
+            "tests",
+            "production"
+          ],
+          "exerciseIds": [
+            "CP27-B04-E1",
+            "CP27-B04-E2",
+            "CP27-B04-E3",
+            "CP27-B04-E4"
+          ],
+          "goal": "bdf-eco",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier1",
+          "minutes": 60,
+          "label": "INET • Développement économique",
+          "pageIds": [
+            "atelier-1"
+          ],
+          "exerciseIds": [
+            "CP27-B04-E5"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier2",
+          "minutes": 45,
+          "label": "Anglais • Explique “A weaker currency does not necessarily boost exporters’ profits.” Utilise un exemple de charge importée.",
+          "pageIds": [
+            "atelier-2"
+          ],
+          "exerciseIds": [
+            "CP27-B04-E6"
+          ],
+          "goal": "bdf-anglais",
+          "needsExternal": false
+        },
+        {
+          "kind": "variante",
+          "minutes": 30,
+          "label": "Application nouvelle",
+          "pageIds": [
+            "variante"
+          ],
+          "exerciseIds": [
+            "CP27-B04-E7"
+          ],
+          "goal": "bdf-eco",
+          "needsExternal": false
+        },
+        {
+          "kind": "rappel",
+          "minutes": 15,
+          "label": "Rappel actif",
+          "pageIds": [
+            "rappel"
+          ],
+          "exerciseIds": [
+            "CP27-B04-F1",
+            "CP27-B04-F2",
+            "CP27-B04-F3"
+          ],
+          "goal": "bdf-eco",
+          "needsExternal": false
+        }
+      ],
+      "autoIds": [
+        "CP27-B04-E1",
+        "CP27-B04-E2",
+        "CP27-B04-E3"
+      ],
+      "cardIds": [
+        "CP27-B04-F1",
+        "CP27-B04-F2",
+        "CP27-B04-F3"
+      ],
+      "echoCardIds": [
+        "CP27-B04-F3"
+      ],
+      "productionId": "CP27-B04-E4"
+    },
+    {
+      "id": "CP27-I05",
+      "code": "I05",
+      "index": 10,
+      "week": 3,
+      "day": 4,
+      "parcours": "INET",
+      "matiere": "Questions contemporaines",
+      "title": "Le vieillissement change-t-il les solidarités ?",
+      "indicativeDate": "2027-01-07",
+      "goal": "inet",
+      "refs": [],
+      "blocks": [
+        {
+          "kind": "cours",
+          "minutes": 90,
+          "label": "Le vieillissement change-t-il les solidarités ?",
+          "pageIds": [
+            "cours",
+            "tests",
+            "production"
+          ],
+          "exerciseIds": [
+            "CP27-I05-E1",
+            "CP27-I05-E2",
+            "CP27-I05-E3",
+            "CP27-I05-E4"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier1",
+          "minutes": 60,
+          "label": "Banque • La structure d’un portefeuille",
+          "pageIds": [
+            "atelier-1"
+          ],
+          "exerciseIds": [
+            "CP27-I05-E5"
+          ],
+          "goal": "bdf-dossier",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier2",
+          "minutes": 45,
+          "label": "Oral Aix • Propose une enquête non intrusive pour comprendre les obstacles rencontrés.",
+          "pageIds": [
+            "atelier-2"
+          ],
+          "exerciseIds": [
+            "CP27-I05-E6"
+          ],
+          "goal": "iep",
+          "needsExternal": false
+        },
+        {
+          "kind": "variante",
+          "minutes": 30,
+          "label": "Application nouvelle",
+          "pageIds": [
+            "variante"
+          ],
+          "exerciseIds": [
+            "CP27-I05-E7"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        },
+        {
+          "kind": "rappel",
+          "minutes": 15,
+          "label": "Rappel actif",
+          "pageIds": [
+            "rappel"
+          ],
+          "exerciseIds": [
+            "CP27-I05-F1",
+            "CP27-I05-F2",
+            "CP27-I05-F3"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        }
+      ],
+      "autoIds": [
+        "CP27-I05-E1",
+        "CP27-I05-E2",
+        "CP27-I05-E3"
+      ],
+      "cardIds": [
+        "CP27-I05-F1",
+        "CP27-I05-F2",
+        "CP27-I05-F3"
+      ],
+      "echoCardIds": [
+        "CP27-I05-F3"
+      ],
+      "productionId": "CP27-I05-E4"
+    },
+    {
+      "id": "CP27-M02",
+      "code": "M02",
+      "index": 11,
+      "week": 3,
+      "day": 5,
+      "parcours": "IAE",
+      "matiere": "Score IAE-Message",
+      "title": "Lire vite sans perdre une condition",
+      "indicativeDate": "2027-01-08",
+      "goal": "autres-voies",
+      "refs": [],
+      "blocks": [
+        {
+          "kind": "cours",
+          "minutes": 90,
+          "label": "Lire vite sans perdre une condition",
+          "pageIds": [
+            "cours",
+            "tests",
+            "production"
+          ],
+          "exerciseIds": [
+            "CP27-M02-E1",
+            "CP27-M02-E2",
+            "CP27-M02-E3",
+            "CP27-M02-E4"
+          ],
+          "goal": "autres-voies",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier1",
+          "minutes": 60,
+          "label": "INET • Représentativité",
+          "pageIds": [
+            "atelier-1"
+          ],
+          "exerciseIds": [
+            "CP27-M02-E5"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier2",
+          "minutes": 45,
+          "label": "Culture économique • Quel biais risque d’apparaître si le questionnaire sur la qualité du numérique est diffusé uniquement en ligne ?",
+          "pageIds": [
+            "atelier-2"
+          ],
+          "exerciseIds": [
+            "CP27-M02-E6"
+          ],
+          "goal": "bdf-eco",
+          "needsExternal": false
+        },
+        {
+          "kind": "variante",
+          "minutes": 30,
+          "label": "Application nouvelle",
+          "pageIds": [
+            "variante"
+          ],
+          "exerciseIds": [
+            "CP27-M02-E7"
+          ],
+          "goal": "autres-voies",
+          "needsExternal": false
+        },
+        {
+          "kind": "rappel",
+          "minutes": 15,
+          "label": "Rappel actif",
+          "pageIds": [
+            "rappel"
+          ],
+          "exerciseIds": [
+            "CP27-M02-F1",
+            "CP27-M02-F2",
+            "CP27-M02-F3"
+          ],
+          "goal": "autres-voies",
+          "needsExternal": false
+        }
+      ],
+      "autoIds": [
+        "CP27-M02-E1",
+        "CP27-M02-E2",
+        "CP27-M02-E3"
+      ],
+      "cardIds": [
+        "CP27-M02-F1",
+        "CP27-M02-F2",
+        "CP27-M02-F3"
+      ],
+      "echoCardIds": [
+        "CP27-M02-F3"
+      ],
+      "productionId": "CP27-M02-E4"
+    },
+    {
+      "id": "CP27-P01",
+      "code": "P01",
+      "index": 12,
+      "week": 3,
+      "day": 6,
+      "parcours": "IRA",
+      "matiere": "Cas pratique",
+      "title": "Une note et deux annexes vraiment utilisables",
+      "indicativeDate": "2027-01-09",
+      "goal": "autres-voies",
+      "refs": [],
+      "blocks": [
+        {
+          "kind": "cours",
+          "minutes": 90,
+          "label": "Une note et deux annexes vraiment utilisables",
+          "pageIds": [
+            "cours",
+            "tests",
+            "production"
+          ],
+          "exerciseIds": [
+            "CP27-P01-E1",
+            "CP27-P01-E2",
+            "CP27-P01-E3",
+            "CP27-P01-E4"
+          ],
+          "goal": "autres-voies",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier1",
+          "minutes": 60,
+          "label": "INET • Continuité de service",
+          "pageIds": [
+            "atelier-1"
+          ],
+          "exerciseIds": [
+            "CP27-P01-E5"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier2",
+          "minutes": 45,
+          "label": "Inspection du travail • À partir d’une annale disponible, isoler la commande et les livrables sans les confondre avec ceux de l’IRA. Hors ligne, rédiger la liste des points à vérifier avant de lancer un sujet.",
+          "pageIds": [
+            "atelier-2"
+          ],
+          "exerciseIds": [
+            "CP27-P01-E6"
+          ],
+          "goal": "autres-voies",
+          "needsExternal": true
+        },
+        {
+          "kind": "variante",
+          "minutes": 30,
+          "label": "Application nouvelle",
+          "pageIds": [
+            "variante"
+          ],
+          "exerciseIds": [
+            "CP27-P01-E7"
+          ],
+          "goal": "autres-voies",
+          "needsExternal": false
+        },
+        {
+          "kind": "rappel",
+          "minutes": 15,
+          "label": "Rappel actif",
+          "pageIds": [
+            "rappel"
+          ],
+          "exerciseIds": [
+            "CP27-P01-F1",
+            "CP27-P01-F2",
+            "CP27-P01-F3"
+          ],
+          "goal": "autres-voies",
+          "needsExternal": false
+        }
+      ],
+      "autoIds": [
+        "CP27-P01-E1",
+        "CP27-P01-E2",
+        "CP27-P01-E3"
+      ],
+      "cardIds": [
+        "CP27-P01-F1",
+        "CP27-P01-F2",
+        "CP27-P01-F3"
+      ],
+      "echoCardIds": [
+        "CP27-P01-F3"
+      ],
+      "productionId": "CP27-P01-E4"
+    },
+    {
+      "id": "CP27-S02",
+      "code": "S02",
+      "index": 13,
+      "week": 3,
+      "day": 7,
+      "parcours": "Sciences Po Lille",
+      "matiere": "Essai de majeure",
+      "title": "Défendre une idée sans raconter son CV",
+      "indicativeDate": "2027-01-10",
+      "goal": "iep",
+      "refs": [],
+      "blocks": [
+        {
+          "kind": "cours",
+          "minutes": 90,
+          "label": "Défendre une idée sans raconter son CV",
+          "pageIds": [
+            "cours",
+            "tests",
+            "production"
+          ],
+          "exerciseIds": [
+            "CP27-S02-E1",
+            "CP27-S02-E2",
+            "CP27-S02-E3",
+            "CP27-S02-E4"
+          ],
+          "goal": "iep",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier1",
+          "minutes": 60,
+          "label": "INET • Introduction de composition",
+          "pageIds": [
+            "atelier-1"
+          ],
+          "exerciseIds": [
+            "CP27-S02-E5"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier2",
+          "minutes": 45,
+          "label": "Entretien Lille • Présente une objection en anglais à ton propre essai puis réponds-y sans réciter un texte.",
+          "pageIds": [
+            "atelier-2"
+          ],
+          "exerciseIds": [
+            "CP27-S02-E6"
+          ],
+          "goal": "iep",
+          "needsExternal": false
+        },
+        {
+          "kind": "variante",
+          "minutes": 30,
+          "label": "Application nouvelle",
+          "pageIds": [
+            "variante"
+          ],
+          "exerciseIds": [
+            "CP27-S02-E7"
+          ],
+          "goal": "iep",
+          "needsExternal": false
+        },
+        {
+          "kind": "rappel",
+          "minutes": 15,
+          "label": "Rappel actif",
+          "pageIds": [
+            "rappel"
+          ],
+          "exerciseIds": [
+            "CP27-S02-F1",
+            "CP27-S02-F2",
+            "CP27-S02-F3"
+          ],
+          "goal": "iep",
+          "needsExternal": false
+        }
+      ],
+      "autoIds": [
+        "CP27-S02-E1",
+        "CP27-S02-E2",
+        "CP27-S02-E3"
+      ],
+      "cardIds": [
+        "CP27-S02-F1",
+        "CP27-S02-F2",
+        "CP27-S02-F3"
+      ],
+      "echoCardIds": [
+        "CP27-S02-F3"
+      ],
+      "productionId": "CP27-S02-E4"
+    },
+    {
+      "id": "CP27-B05",
+      "code": "B05",
+      "index": 14,
+      "week": 4,
+      "day": 1,
+      "parcours": "Banque de France",
+      "matiere": "Monnaie et paiements",
+      "title": "Ce que change l’euro numérique",
+      "indicativeDate": "2027-01-11",
+      "goal": "bdf-eco",
+      "refs": [],
+      "blocks": [
+        {
+          "kind": "cours",
+          "minutes": 90,
+          "label": "Ce que change l’euro numérique",
+          "pageIds": [
+            "cours",
+            "tests",
+            "production"
+          ],
+          "exerciseIds": [
+            "CP27-B05-E1",
+            "CP27-B05-E2",
+            "CP27-B05-E3",
+            "CP27-B05-E4"
+          ],
+          "goal": "bdf-eco",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier1",
+          "minutes": 60,
+          "label": "Sciences Po • L’inclusion par les espèces",
+          "pageIds": [
+            "atelier-1"
+          ],
+          "exerciseIds": [
+            "CP27-B05-E5"
+          ],
+          "goal": "iep",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier2",
+          "minutes": 45,
+          "label": "Calcul • 700 paiements de 18 € et 30 paiements de 600 €. Établis les classements en nombre et en montant.",
+          "pageIds": [
+            "atelier-2"
+          ],
+          "exerciseIds": [
+            "CP27-B05-E6"
+          ],
+          "goal": "bdf-aptitude",
+          "needsExternal": false
+        },
+        {
+          "kind": "variante",
+          "minutes": 30,
+          "label": "Application nouvelle",
+          "pageIds": [
+            "variante"
+          ],
+          "exerciseIds": [
+            "CP27-B05-E7"
+          ],
+          "goal": "bdf-eco",
+          "needsExternal": false
+        },
+        {
+          "kind": "rappel",
+          "minutes": 15,
+          "label": "Rappel actif",
+          "pageIds": [
+            "rappel"
+          ],
+          "exerciseIds": [
+            "CP27-B05-F1",
+            "CP27-B05-F2",
+            "CP27-B05-F3"
+          ],
+          "goal": "bdf-eco",
+          "needsExternal": false
+        }
+      ],
+      "autoIds": [
+        "CP27-B05-E1",
+        "CP27-B05-E2",
+        "CP27-B05-E3"
+      ],
+      "cardIds": [
+        "CP27-B05-F1",
+        "CP27-B05-F2",
+        "CP27-B05-F3"
+      ],
+      "echoCardIds": [
+        "CP27-B05-F3"
+      ],
+      "productionId": "CP27-B05-E4"
+    },
+    {
+      "id": "CP27-I06",
+      "code": "I06",
+      "index": 15,
+      "week": 4,
+      "day": 2,
+      "parcours": "INET",
+      "matiere": "Finances publiques",
+      "title": "Une dotation doit-elle traiter les communes à égalité ?",
+      "indicativeDate": "2027-01-12",
+      "goal": "inet",
+      "refs": [],
+      "blocks": [
+        {
+          "kind": "cours",
+          "minutes": 90,
+          "label": "Une dotation doit-elle traiter les communes à égalité ?",
+          "pageIds": [
+            "cours",
+            "tests",
+            "production"
+          ],
+          "exerciseIds": [
+            "CP27-I06-E1",
+            "CP27-I06-E2",
+            "CP27-I06-E3",
+            "CP27-I06-E4"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier1",
+          "minutes": 60,
+          "label": "Banque • Moyenne pondérée",
+          "pageIds": [
+            "atelier-1"
+          ],
+          "exerciseIds": [
+            "CP27-I06-E5"
+          ],
+          "goal": "bdf-dossier",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier2",
+          "minutes": 45,
+          "label": "Anglais • Résume why weights matter en quatre phrases accessibles.",
+          "pageIds": [
+            "atelier-2"
+          ],
+          "exerciseIds": [
+            "CP27-I06-E6"
+          ],
+          "goal": "bdf-anglais",
+          "needsExternal": false
+        },
+        {
+          "kind": "variante",
+          "minutes": 30,
+          "label": "Application nouvelle",
+          "pageIds": [
+            "variante"
+          ],
+          "exerciseIds": [
+            "CP27-I06-E7"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        },
+        {
+          "kind": "rappel",
+          "minutes": 15,
+          "label": "Rappel actif",
+          "pageIds": [
+            "rappel"
+          ],
+          "exerciseIds": [
+            "CP27-I06-F1",
+            "CP27-I06-F2",
+            "CP27-I06-F3"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        }
+      ],
+      "autoIds": [
+        "CP27-I06-E1",
+        "CP27-I06-E2",
+        "CP27-I06-E3"
+      ],
+      "cardIds": [
+        "CP27-I06-F1",
+        "CP27-I06-F2",
+        "CP27-I06-F3"
+      ],
+      "echoCardIds": [
+        "CP27-I06-F3"
+      ],
+      "productionId": "CP27-I06-E4"
+    },
+    {
+      "id": "CP27-B06",
+      "code": "B06",
+      "index": 16,
+      "week": 4,
+      "day": 3,
+      "parcours": "Banque de France",
+      "matiere": "Politique monétaire",
+      "title": "Quand la hausse des taux atteint-elle les ménages ?",
+      "indicativeDate": "2027-01-13",
+      "goal": "bdf-eco",
+      "refs": [],
+      "blocks": [
+        {
+          "kind": "cours",
+          "minutes": 90,
+          "label": "Quand la hausse des taux atteint-elle les ménages ?",
+          "pageIds": [
+            "cours",
+            "tests",
+            "production"
+          ],
+          "exerciseIds": [
+            "CP27-B06-E1",
+            "CP27-B06-E2",
+            "CP27-B06-E3",
+            "CP27-B06-E4"
+          ],
+          "goal": "bdf-eco",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier1",
+          "minutes": 60,
+          "label": "INET • Politique de l’offre",
+          "pageIds": [
+            "atelier-1"
+          ],
+          "exerciseIds": [
+            "CP27-B06-E5"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier2",
+          "minutes": 45,
+          "label": "TAGE • Travaux 90 000 €, économies brutes annuelles 18 000 €, maintenance 3 000 €. Délai simple de récupération ? Et si les économies diminuent d’un tiers ?",
+          "pageIds": [
+            "atelier-2"
+          ],
+          "exerciseIds": [
+            "CP27-B06-E6"
+          ],
+          "goal": "bdf-aptitude",
+          "needsExternal": false
+        },
+        {
+          "kind": "variante",
+          "minutes": 30,
+          "label": "Application nouvelle",
+          "pageIds": [
+            "variante"
+          ],
+          "exerciseIds": [
+            "CP27-B06-E7"
+          ],
+          "goal": "bdf-eco",
+          "needsExternal": false
+        },
+        {
+          "kind": "rappel",
+          "minutes": 15,
+          "label": "Rappel actif",
+          "pageIds": [
+            "rappel"
+          ],
+          "exerciseIds": [
+            "CP27-B06-F1",
+            "CP27-B06-F2",
+            "CP27-B06-F3"
+          ],
+          "goal": "bdf-eco",
+          "needsExternal": false
+        }
+      ],
+      "autoIds": [
+        "CP27-B06-E1",
+        "CP27-B06-E2",
+        "CP27-B06-E3"
+      ],
+      "cardIds": [
+        "CP27-B06-F1",
+        "CP27-B06-F2",
+        "CP27-B06-F3"
+      ],
+      "echoCardIds": [
+        "CP27-B06-F3"
+      ],
+      "productionId": "CP27-B06-E4"
+    },
+    {
+      "id": "CP27-I07",
+      "code": "I07",
+      "index": 17,
+      "week": 4,
+      "day": 4,
+      "parcours": "INET",
+      "matiere": "Finances publiques",
+      "title": "Que garantit la certification des comptes ?",
+      "indicativeDate": "2027-01-14",
+      "goal": "inet",
+      "refs": [],
+      "blocks": [
+        {
+          "kind": "cours",
+          "minutes": 90,
+          "label": "Que garantit la certification des comptes ?",
+          "pageIds": [
+            "cours",
+            "tests",
+            "production"
+          ],
+          "exerciseIds": [
+            "CP27-I07-E1",
+            "CP27-I07-E2",
+            "CP27-I07-E3",
+            "CP27-I07-E4"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier1",
+          "minutes": 60,
+          "label": "Banque • L’information financière",
+          "pageIds": [
+            "atelier-1"
+          ],
+          "exerciseIds": [
+            "CP27-I07-E5"
+          ],
+          "goal": "bdf-dossier",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier2",
+          "minutes": 45,
+          "label": "CRC • Monte un programme de trois contrôles documentaires sur ces chiffres.",
+          "pageIds": [
+            "atelier-2"
+          ],
+          "exerciseIds": [
+            "CP27-I07-E6"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        },
+        {
+          "kind": "variante",
+          "minutes": 30,
+          "label": "Application nouvelle",
+          "pageIds": [
+            "variante"
+          ],
+          "exerciseIds": [
+            "CP27-I07-E7"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        },
+        {
+          "kind": "rappel",
+          "minutes": 15,
+          "label": "Rappel actif",
+          "pageIds": [
+            "rappel"
+          ],
+          "exerciseIds": [
+            "CP27-I07-F1",
+            "CP27-I07-F2",
+            "CP27-I07-F3"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        }
+      ],
+      "autoIds": [
+        "CP27-I07-E1",
+        "CP27-I07-E2",
+        "CP27-I07-E3"
+      ],
+      "cardIds": [
+        "CP27-I07-F1",
+        "CP27-I07-F2",
+        "CP27-I07-F3"
+      ],
+      "echoCardIds": [
+        "CP27-I07-F3"
+      ],
+      "productionId": "CP27-I07-E4"
+    },
+    {
+      "id": "CP27-P02",
+      "code": "P02",
+      "index": 18,
+      "week": 4,
+      "day": 5,
+      "parcours": "DGFiP",
+      "matiere": "Écrits et option droit public",
+      "title": "Conseiller, juger et argumenter",
+      "indicativeDate": "2027-01-15",
+      "goal": "autres-voies",
+      "refs": [],
+      "blocks": [
+        {
+          "kind": "cours",
+          "minutes": 90,
+          "label": "Conseiller, juger et argumenter",
+          "pageIds": [
+            "cours",
+            "tests",
+            "production"
+          ],
+          "exerciseIds": [
+            "CP27-P02-E1",
+            "CP27-P02-E2",
+            "CP27-P02-E3",
+            "CP27-P02-E4"
+          ],
+          "goal": "autres-voies",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier1",
+          "minutes": 60,
+          "label": "Banque • Regrouper les preuves",
+          "pageIds": [
+            "atelier-1"
+          ],
+          "exerciseIds": [
+            "CP27-P02-E5"
+          ],
+          "goal": "bdf-dossier",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier2",
+          "minutes": 45,
+          "label": "Douanes et DGCCRF • Écris quatre lignes sur la différence entre un signalement et une infraction démontrée. Cherche les sujets correspondant à la voie choisie dans les deux index.",
+          "pageIds": [
+            "atelier-2"
+          ],
+          "exerciseIds": [
+            "CP27-P02-E6"
+          ],
+          "goal": "autres-voies",
+          "needsExternal": true
+        },
+        {
+          "kind": "variante",
+          "minutes": 30,
+          "label": "Application nouvelle",
+          "pageIds": [
+            "variante"
+          ],
+          "exerciseIds": [
+            "CP27-P02-E7"
+          ],
+          "goal": "autres-voies",
+          "needsExternal": false
+        },
+        {
+          "kind": "rappel",
+          "minutes": 15,
+          "label": "Rappel actif",
+          "pageIds": [
+            "rappel"
+          ],
+          "exerciseIds": [
+            "CP27-P02-F1",
+            "CP27-P02-F2",
+            "CP27-P02-F3"
+          ],
+          "goal": "autres-voies",
+          "needsExternal": false
+        }
+      ],
+      "autoIds": [
+        "CP27-P02-E1",
+        "CP27-P02-E2",
+        "CP27-P02-E3"
+      ],
+      "cardIds": [
+        "CP27-P02-F1",
+        "CP27-P02-F2",
+        "CP27-P02-F3"
+      ],
+      "echoCardIds": [
+        "CP27-P02-F3"
+      ],
+      "productionId": "CP27-P02-E4"
+    },
+    {
+      "id": "CP27-I08",
+      "code": "I08",
+      "index": 19,
+      "week": 4,
+      "day": 6,
+      "parcours": "INET",
+      "matiere": "Mise en situation collective",
+      "title": "Faire progresser le groupe sans le diriger de force",
+      "indicativeDate": "2027-01-16",
+      "goal": "inet",
+      "refs": [],
+      "blocks": [
+        {
+          "kind": "cours",
+          "minutes": 90,
+          "label": "Faire progresser le groupe sans le diriger de force",
+          "pageIds": [
+            "cours",
+            "tests",
+            "production"
+          ],
+          "exerciseIds": [
+            "CP27-I08-E1",
+            "CP27-I08-E2",
+            "CP27-I08-E3",
+            "CP27-I08-E4"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier1",
+          "minutes": 60,
+          "label": "Sciences Po • Débat contradictoire",
+          "pageIds": [
+            "atelier-1"
+          ],
+          "exerciseIds": [
+            "CP27-I08-E5"
+          ],
+          "goal": "iep",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier2",
+          "minutes": 45,
+          "label": "Calcul • Sur 300 bénéficiaires de A et 180 de B, 90 utilisent les deux. Quel total unique et quelle part des usagers de B sont aussi dans A ?",
+          "pageIds": [
+            "atelier-2"
+          ],
+          "exerciseIds": [
+            "CP27-I08-E6"
+          ],
+          "goal": "bdf-aptitude",
+          "needsExternal": false
+        },
+        {
+          "kind": "variante",
+          "minutes": 30,
+          "label": "Application nouvelle",
+          "pageIds": [
+            "variante"
+          ],
+          "exerciseIds": [
+            "CP27-I08-E7"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        },
+        {
+          "kind": "rappel",
+          "minutes": 15,
+          "label": "Rappel actif",
+          "pageIds": [
+            "rappel"
+          ],
+          "exerciseIds": [
+            "CP27-I08-F1",
+            "CP27-I08-F2",
+            "CP27-I08-F3"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        }
+      ],
+      "autoIds": [
+        "CP27-I08-E1",
+        "CP27-I08-E2",
+        "CP27-I08-E3"
+      ],
+      "cardIds": [
+        "CP27-I08-F1",
+        "CP27-I08-F2",
+        "CP27-I08-F3"
+      ],
+      "echoCardIds": [
+        "CP27-I08-F3"
+      ],
+      "productionId": "CP27-I08-E4"
+    },
+    {
+      "id": "CP27-S03",
+      "code": "S03",
+      "index": 20,
+      "week": 4,
+      "day": 7,
+      "parcours": "Sciences Po Aix",
+      "matiere": "Dossier et audition",
+      "title": "Faire de l’alternance une preuve",
+      "indicativeDate": "2027-01-17",
+      "goal": "iep",
+      "refs": [
+        "S01"
+      ],
+      "blocks": [
+        {
+          "kind": "cours",
+          "minutes": 90,
+          "label": "Faire de l’alternance une preuve",
+          "pageIds": [
+            "cours",
+            "tests",
+            "production"
+          ],
+          "exerciseIds": [
+            "CP27-S03-E1",
+            "CP27-S03-E2",
+            "CP27-S03-E3",
+            "CP27-S03-E4"
+          ],
+          "goal": "iep",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier1",
+          "minutes": 60,
+          "label": "Lyon • Construire le carnet de lecture",
+          "pageIds": [
+            "atelier-1"
+          ],
+          "exerciseIds": [
+            "CP27-S03-E5"
+          ],
+          "goal": "iep",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier2",
+          "minutes": 45,
+          "label": "Dossiers • Vérifie séparément pour les trois IEP les vœux possibles, les preuves de langue et les documents à déposer. Marque les informations manquantes.",
+          "pageIds": [
+            "atelier-2"
+          ],
+          "exerciseIds": [
+            "CP27-S03-E6"
+          ],
+          "goal": "iep",
+          "needsExternal": false
+        },
+        {
+          "kind": "variante",
+          "minutes": 30,
+          "label": "Application nouvelle",
+          "pageIds": [
+            "variante"
+          ],
+          "exerciseIds": [
+            "CP27-S03-E7"
+          ],
+          "goal": "iep",
+          "needsExternal": false
+        },
+        {
+          "kind": "rappel",
+          "minutes": 15,
+          "label": "Rappel actif",
+          "pageIds": [
+            "rappel"
+          ],
+          "exerciseIds": [
+            "CP27-S03-F1",
+            "CP27-S03-F2",
+            "CP27-S03-F3"
+          ],
+          "goal": "iep",
+          "needsExternal": false
+        }
+      ],
+      "autoIds": [
+        "CP27-S03-E1",
+        "CP27-S03-E2",
+        "CP27-S03-E3"
+      ],
+      "cardIds": [
+        "CP27-S03-F1",
+        "CP27-S03-F2",
+        "CP27-S03-F3"
+      ],
+      "echoCardIds": [
+        "CP27-S03-F3"
+      ],
+      "productionId": "CP27-S03-E4"
+    },
+    {
+      "id": "CP27-B07",
+      "code": "B07",
+      "index": 21,
+      "week": 5,
+      "day": 1,
+      "parcours": "Banque de France",
+      "matiere": "Étude de dossier bilingue",
+      "title": "Deux sources se contredisent-elles vraiment ?",
+      "indicativeDate": "2027-01-18",
+      "goal": "bdf-dossier",
+      "refs": [],
+      "blocks": [
+        {
+          "kind": "cours",
+          "minutes": 90,
+          "label": "Deux sources se contredisent-elles vraiment ?",
+          "pageIds": [
+            "cours",
+            "tests",
+            "production"
+          ],
+          "exerciseIds": [
+            "CP27-B07-E1",
+            "CP27-B07-E2",
+            "CP27-B07-E3",
+            "CP27-B07-E4"
+          ],
+          "goal": "bdf-dossier",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier1",
+          "minutes": 60,
+          "label": "INET • Production statistique et transparence",
+          "pageIds": [
+            "atelier-1"
+          ],
+          "exerciseIds": [
+            "CP27-B07-E5"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier2",
+          "minutes": 45,
+          "label": "Anglais • Écris le titre et le premier paragraphe d’un avertissement statistique de 60 mots.",
+          "pageIds": [
+            "atelier-2"
+          ],
+          "exerciseIds": [
+            "CP27-B07-E6"
+          ],
+          "goal": "bdf-anglais",
+          "needsExternal": false
+        },
+        {
+          "kind": "variante",
+          "minutes": 30,
+          "label": "Application nouvelle",
+          "pageIds": [
+            "variante"
+          ],
+          "exerciseIds": [
+            "CP27-B07-E7"
+          ],
+          "goal": "bdf-dossier",
+          "needsExternal": false
+        },
+        {
+          "kind": "rappel",
+          "minutes": 15,
+          "label": "Rappel actif",
+          "pageIds": [
+            "rappel"
+          ],
+          "exerciseIds": [
+            "CP27-B07-F1",
+            "CP27-B07-F2",
+            "CP27-B07-F3"
+          ],
+          "goal": "bdf-dossier",
+          "needsExternal": false
+        }
+      ],
+      "autoIds": [
+        "CP27-B07-E1",
+        "CP27-B07-E2",
+        "CP27-B07-E3"
+      ],
+      "cardIds": [
+        "CP27-B07-F1",
+        "CP27-B07-F2",
+        "CP27-B07-F3"
+      ],
+      "echoCardIds": [
+        "CP27-B07-F3"
+      ],
+      "productionId": "CP27-B07-E4"
+    },
+    {
+      "id": "CP27-I09",
+      "code": "I09",
+      "index": 22,
+      "week": 5,
+      "day": 2,
+      "parcours": "INET",
+      "matiere": "Oral de spécialité et langue",
+      "title": "Défendre une politique sociale à partir d’un chiffre",
+      "indicativeDate": "2027-01-19",
+      "goal": "inet",
+      "refs": [],
+      "blocks": [
+        {
+          "kind": "cours",
+          "minutes": 90,
+          "label": "Défendre une politique sociale à partir d’un chiffre",
+          "pageIds": [
+            "cours",
+            "tests",
+            "production"
+          ],
+          "exerciseIds": [
+            "CP27-I09-E1",
+            "CP27-I09-E2",
+            "CP27-I09-E3",
+            "CP27-I09-E4"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier1",
+          "minutes": 60,
+          "label": "INET • Option Europe",
+          "pageIds": [
+            "atelier-1"
+          ],
+          "exerciseIds": [
+            "CP27-I09-E5"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier2",
+          "minutes": 45,
+          "label": "Banque • Explique à un anglophone pourquoi un accord politique ne signifie pas nécessairement qu’un règlement est déjà applicable.",
+          "pageIds": [
+            "atelier-2"
+          ],
+          "exerciseIds": [
+            "CP27-I09-E6"
+          ],
+          "goal": "bdf-dossier",
+          "needsExternal": false
+        },
+        {
+          "kind": "variante",
+          "minutes": 30,
+          "label": "Application nouvelle",
+          "pageIds": [
+            "variante"
+          ],
+          "exerciseIds": [
+            "CP27-I09-E7"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        },
+        {
+          "kind": "rappel",
+          "minutes": 15,
+          "label": "Rappel actif",
+          "pageIds": [
+            "rappel"
+          ],
+          "exerciseIds": [
+            "CP27-I09-F1",
+            "CP27-I09-F2",
+            "CP27-I09-F3"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        }
+      ],
+      "autoIds": [
+        "CP27-I09-E1",
+        "CP27-I09-E2",
+        "CP27-I09-E3"
+      ],
+      "cardIds": [
+        "CP27-I09-F1",
+        "CP27-I09-F2",
+        "CP27-I09-F3"
+      ],
+      "echoCardIds": [
+        "CP27-I09-F3"
+      ],
+      "productionId": "CP27-I09-E4"
+    },
+    {
+      "id": "CP27-B08",
+      "code": "B08",
+      "index": 23,
+      "week": 5,
+      "day": 3,
+      "parcours": "Banque de France",
+      "matiere": "Entretien en français et anglais",
+      "title": "Expliquer une décision professionnelle",
+      "indicativeDate": "2027-01-20",
+      "goal": "bdf-anglais",
+      "refs": [],
+      "blocks": [
+        {
+          "kind": "cours",
+          "minutes": 90,
+          "label": "Expliquer une décision professionnelle",
+          "pageIds": [
+            "cours",
+            "tests",
+            "production"
+          ],
+          "exerciseIds": [
+            "CP27-B08-E1",
+            "CP27-B08-E2",
+            "CP27-B08-E3",
+            "CP27-B08-E4"
+          ],
+          "goal": "bdf-anglais",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier1",
+          "minutes": 60,
+          "label": "INET • Fiche de parcours",
+          "pageIds": [
+            "atelier-1"
+          ],
+          "exerciseIds": [
+            "CP27-B08-E5"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier2",
+          "minutes": 45,
+          "label": "Aix • Enregistre, si tu le souhaites, une version de 90 secondes puis écoute-la en relevant les mots vagues.",
+          "pageIds": [
+            "atelier-2"
+          ],
+          "exerciseIds": [
+            "CP27-B08-E6"
+          ],
+          "goal": "iep",
+          "needsExternal": false
+        },
+        {
+          "kind": "variante",
+          "minutes": 30,
+          "label": "Application nouvelle",
+          "pageIds": [
+            "variante"
+          ],
+          "exerciseIds": [
+            "CP27-B08-E7"
+          ],
+          "goal": "bdf-anglais",
+          "needsExternal": false
+        },
+        {
+          "kind": "rappel",
+          "minutes": 15,
+          "label": "Rappel actif",
+          "pageIds": [
+            "rappel"
+          ],
+          "exerciseIds": [
+            "CP27-B08-F1",
+            "CP27-B08-F2",
+            "CP27-B08-F3"
+          ],
+          "goal": "bdf-anglais",
+          "needsExternal": false
+        }
+      ],
+      "autoIds": [
+        "CP27-B08-E1",
+        "CP27-B08-E2",
+        "CP27-B08-E3"
+      ],
+      "cardIds": [
+        "CP27-B08-F1",
+        "CP27-B08-F2",
+        "CP27-B08-F3"
+      ],
+      "echoCardIds": [
+        "CP27-B08-F3"
+      ],
+      "productionId": "CP27-B08-E4"
+    },
+    {
+      "id": "CP27-I10",
+      "code": "I10",
+      "index": 24,
+      "week": 5,
+      "day": 4,
+      "parcours": "INET",
+      "matiere": "Jury et gestion locale",
+      "title": "Répondre à un élu qui veut décider aujourd’hui",
+      "indicativeDate": "2027-01-21",
+      "goal": "inet",
+      "refs": [],
+      "blocks": [
+        {
+          "kind": "cours",
+          "minutes": 90,
+          "label": "Répondre à un élu qui veut décider aujourd’hui",
+          "pageIds": [
+            "cours",
+            "tests",
+            "production"
+          ],
+          "exerciseIds": [
+            "CP27-I10-E1",
+            "CP27-I10-E2",
+            "CP27-I10-E3",
+            "CP27-I10-E4"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier1",
+          "minutes": 60,
+          "label": "Banque • Coût complet",
+          "pageIds": [
+            "atelier-1"
+          ],
+          "exerciseIds": [
+            "CP27-I10-E5"
+          ],
+          "goal": "bdf-dossier",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier2",
+          "minutes": 45,
+          "label": "Droit • Explique en deux minutes pourquoi un choix moins cher ne suffit pas pour autoriser une dépense.",
+          "pageIds": [
+            "atelier-2"
+          ],
+          "exerciseIds": [
+            "CP27-I10-E6"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        },
+        {
+          "kind": "variante",
+          "minutes": 30,
+          "label": "Application nouvelle",
+          "pageIds": [
+            "variante"
+          ],
+          "exerciseIds": [
+            "CP27-I10-E7"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        },
+        {
+          "kind": "rappel",
+          "minutes": 15,
+          "label": "Rappel actif",
+          "pageIds": [
+            "rappel"
+          ],
+          "exerciseIds": [
+            "CP27-I10-F1",
+            "CP27-I10-F2",
+            "CP27-I10-F3"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        }
+      ],
+      "autoIds": [
+        "CP27-I10-E1",
+        "CP27-I10-E2",
+        "CP27-I10-E3"
+      ],
+      "cardIds": [
+        "CP27-I10-F1",
+        "CP27-I10-F2",
+        "CP27-I10-F3"
+      ],
+      "echoCardIds": [
+        "CP27-I10-F3"
+      ],
+      "productionId": "CP27-I10-E4"
+    },
+    {
+      "id": "CP27-P03",
+      "code": "P03",
+      "index": 25,
+      "week": 5,
+      "day": 5,
+      "parcours": "INSP",
+      "matiere": "Note opérationnelle",
+      "title": "Arbitrer entre sécurité et concurrence",
+      "indicativeDate": "2027-01-22",
+      "goal": "autres-voies",
+      "refs": [],
+      "blocks": [
+        {
+          "kind": "cours",
+          "minutes": 90,
+          "label": "Arbitrer entre sécurité et concurrence",
+          "pageIds": [
+            "cours",
+            "tests",
+            "production"
+          ],
+          "exerciseIds": [
+            "CP27-P03-E1",
+            "CP27-P03-E2",
+            "CP27-P03-E3",
+            "CP27-P03-E4"
+          ],
+          "goal": "autres-voies",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier1",
+          "minutes": 60,
+          "label": "INET • Décider sous contrainte",
+          "pageIds": [
+            "atelier-1"
+          ],
+          "exerciseIds": [
+            "CP27-P03-E5"
+          ],
+          "goal": "inet",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier2",
+          "minutes": 45,
+          "label": "Secteur sanitaire et social • Comment traiter une rupture de prestation dans un établissement accueillant des personnes dépendantes ?",
+          "pageIds": [
+            "atelier-2"
+          ],
+          "exerciseIds": [
+            "CP27-P03-E6"
+          ],
+          "goal": "autres-voies",
+          "needsExternal": false
+        },
+        {
+          "kind": "variante",
+          "minutes": 30,
+          "label": "Application nouvelle",
+          "pageIds": [
+            "variante"
+          ],
+          "exerciseIds": [
+            "CP27-P03-E7"
+          ],
+          "goal": "autres-voies",
+          "needsExternal": false
+        },
+        {
+          "kind": "rappel",
+          "minutes": 15,
+          "label": "Rappel actif",
+          "pageIds": [
+            "rappel"
+          ],
+          "exerciseIds": [
+            "CP27-P03-F1",
+            "CP27-P03-F2",
+            "CP27-P03-F3"
+          ],
+          "goal": "autres-voies",
+          "needsExternal": false
+        }
+      ],
+      "autoIds": [
+        "CP27-P03-E1",
+        "CP27-P03-E2",
+        "CP27-P03-E3"
+      ],
+      "cardIds": [
+        "CP27-P03-F1",
+        "CP27-P03-F2",
+        "CP27-P03-F3"
+      ],
+      "echoCardIds": [
+        "CP27-P03-F3"
+      ],
+      "productionId": "CP27-P03-E4"
+    },
+    {
+      "id": "CP27-M03",
+      "code": "M03",
+      "index": 26,
+      "week": 5,
+      "day": 6,
+      "parcours": "Masters Montpellier et Toulouse",
+      "matiere": "Entrée externe en M2",
+      "title": "Montrer une compétence transférable",
+      "indicativeDate": "2027-01-23",
+      "goal": "autres-voies",
+      "refs": [],
+      "blocks": [
+        {
+          "kind": "cours",
+          "minutes": 90,
+          "label": "Montrer une compétence transférable",
+          "pageIds": [
+            "cours",
+            "tests",
+            "production"
+          ],
+          "exerciseIds": [
+            "CP27-M03-E1",
+            "CP27-M03-E2",
+            "CP27-M03-E3",
+            "CP27-M03-E4"
+          ],
+          "goal": "autres-voies",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier1",
+          "minutes": 60,
+          "label": "Sciences Po • Entretien croisé",
+          "pageIds": [
+            "atelier-1"
+          ],
+          "exerciseIds": [
+            "CP27-M03-E5"
+          ],
+          "goal": "iep",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier2",
+          "minutes": 45,
+          "label": "IAE • Rassemble les preuves académiques déjà disponibles et les pièces encore conditionnelles dans deux colonnes.",
+          "pageIds": [
+            "atelier-2"
+          ],
+          "exerciseIds": [
+            "CP27-M03-E6"
+          ],
+          "goal": "autres-voies",
+          "needsExternal": false
+        },
+        {
+          "kind": "variante",
+          "minutes": 30,
+          "label": "Application nouvelle",
+          "pageIds": [
+            "variante"
+          ],
+          "exerciseIds": [
+            "CP27-M03-E7"
+          ],
+          "goal": "autres-voies",
+          "needsExternal": false
+        },
+        {
+          "kind": "rappel",
+          "minutes": 15,
+          "label": "Rappel actif",
+          "pageIds": [
+            "rappel"
+          ],
+          "exerciseIds": [
+            "CP27-M03-F1",
+            "CP27-M03-F2",
+            "CP27-M03-F3"
+          ],
+          "goal": "autres-voies",
+          "needsExternal": false
+        }
+      ],
+      "autoIds": [
+        "CP27-M03-E1",
+        "CP27-M03-E2",
+        "CP27-M03-E3"
+      ],
+      "cardIds": [
+        "CP27-M03-F1",
+        "CP27-M03-F2",
+        "CP27-M03-F3"
+      ],
+      "echoCardIds": [
+        "CP27-M03-F3"
+      ],
+      "productionId": "CP27-M03-E4"
+    },
+    {
+      "id": "CP27-M04",
+      "code": "M04",
+      "index": 27,
+      "week": 5,
+      "day": 7,
+      "parcours": "Écoles et masters",
+      "matiere": "Anglais, entretien et décision",
+      "title": "Présenter un arbitrage en anglais",
+      "indicativeDate": "2027-01-24",
+      "goal": "autres-voies",
+      "refs": [],
+      "blocks": [
+        {
+          "kind": "cours",
+          "minutes": 90,
+          "label": "Présenter un arbitrage en anglais",
+          "pageIds": [
+            "cours",
+            "tests",
+            "production"
+          ],
+          "exerciseIds": [
+            "CP27-M04-E1",
+            "CP27-M04-E2",
+            "CP27-M04-E3",
+            "CP27-M04-E4"
+          ],
+          "goal": "autres-voies",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier1",
+          "minutes": 60,
+          "label": "Banque • Réponse à une direction",
+          "pageIds": [
+            "atelier-1"
+          ],
+          "exerciseIds": [
+            "CP27-M04-E5"
+          ],
+          "goal": "bdf-dossier",
+          "needsExternal": false
+        },
+        {
+          "kind": "atelier2",
+          "minutes": 45,
+          "label": "Anglais • Présente les chiffres en 45 secondes puis défends un indicateur à suivre le mois prochain.",
+          "pageIds": [
+            "atelier-2"
+          ],
+          "exerciseIds": [
+            "CP27-M04-E6"
+          ],
+          "goal": "bdf-anglais",
+          "needsExternal": false
+        },
+        {
+          "kind": "variante",
+          "minutes": 30,
+          "label": "Application nouvelle",
+          "pageIds": [
+            "variante"
+          ],
+          "exerciseIds": [
+            "CP27-M04-E7"
+          ],
+          "goal": "autres-voies",
+          "needsExternal": false
+        },
+        {
+          "kind": "rappel",
+          "minutes": 15,
+          "label": "Rappel actif",
+          "pageIds": [
+            "rappel"
+          ],
+          "exerciseIds": [
+            "CP27-M04-F1",
+            "CP27-M04-F2",
+            "CP27-M04-F3"
+          ],
+          "goal": "autres-voies",
+          "needsExternal": false
+        }
+      ],
+      "autoIds": [
+        "CP27-M04-E1",
+        "CP27-M04-E2",
+        "CP27-M04-E3"
+      ],
+      "cardIds": [
+        "CP27-M04-F1",
+        "CP27-M04-F2",
+        "CP27-M04-F3"
+      ],
+      "echoCardIds": [
+        "CP27-M04-F3"
+      ],
+      "productionId": "CP27-M04-E4"
+    }
+  ],
+  "cases": [
+    {
+      "id": "CP27-CAS2",
+      "week": 2,
+      "title": "Banque de France • Le recul des espèces est-il uniforme ?",
+      "parcours": "Banque de France",
+      "pieces": [
+        "Un observatoire recense les paiements chez les mêmes commerçants. En N, 6 000 achats sont réglés en espèces pour 90 000 € et 4 000 par carte pour 160 000 €. En N+1, on observe 5 400 achats en espèces pour 108 000 € et 6 600 par carte pour 198 000 €. Aucun autre mode de règlement n’est recensé.",
+        "“The survey covers shops that stayed open throughout both years. Online transactions and newly opened shops were excluded. Several merchants raised their prices during the second year.”",
+        "Une association locale attribue le recul des espèces à la fermeture de deux distributeurs. Elle ne donne ni la date des fermetures ni la localisation des commerces concernés."
+      ],
+      "question": "En français, compare les parts en nombre et en montant. Calcule le panier moyen en espèces. Explique pourquoi il faut nuancer l’expression « abandon des espèces ». Discute l’explication de l’association en exploitant les trois pièces.",
+      "correction": "Sur 10 000 puis 12 000 opérations, les espèces passent de 60 % à 45 %, soit −15 points. En valeur, 90 000 sur 250 000 puis 108 000 sur 306 000 donnent 36 % puis 35,29 %. Le panier moyen en espèces monte de 15 à 20 €. La valeur totale en espèces augmente donc de 20 % malgré la baisse en nombre. Le champ constant facilite la comparaison mais écarte les nouvelles boutiques et internet. La hausse de certains prix peut jouer. Pour tester la thèse des distributeurs, il faudrait dater les fermetures et comparer des zones exposées à des zones similaires non exposées.",
+      "bareme": "6 points pour les deux séries de parts, 4 pour les paniers et les unités, 4 pour le champ et les prix, 4 pour la causalité, 2 pour la rédaction.",
+      "minutes": 60,
+      "sources": [
+        "B26",
+        "BM"
+      ],
+      "goal": "bdf-dossier"
+    },
+    {
+      "id": "CP27-CAS3",
+      "week": 3,
+      "title": "INET • Une permanence mobile pour quels habitants ?",
+      "parcours": "INET",
+      "pieces": [
+        "La direction dispose de 48 000 € pour un essai d’un an couvrant deux vallées. Option A, permanence fixe à 42 000 € pour 1 400 visites prévues. Option B, équipe mobile à 46 000 € pour 1 000 visites. Les estimations incluent les frais de déplacement et de personnel.",
+        "Sur 80 résidents interrogés en mairie, 52 préfèrent la permanence fixe. Les travailleurs sociaux signalent que les personnes sans moyen de transport se rendent peu en mairie. Aucun comptage par vallée n’existe.",
+        "La délégation estime que 15 % des visites de A et 45 % de B concerneraient des habitants éloignés. Les mêmes personnes peuvent venir plusieurs fois. Un véhicule de remplacement coûterait 3 000 € en cas de panne et cette dépense est exclue du devis."
+      ],
+      "question": "Rédige une note de 350 mots à la direction générale. Distingue rendement global et accès du public prioritaire. Propose un choix sous conditions, un calendrier, une solution de repli et deux indicateurs. Ajoute quatre lignes d’information aux usagers.",
+      "correction": "A coûte 30 € par visite, B 46 €. Pour les visites du public éloigné, on prévoit 210 contre 450. Rapporté à ces visites, le budget entier représente 200 € contre environ 102 €. Il ne s’agit pas du surcoût marginal. Si la priorité est l’accès, retenir B sous réserve d’un repli compatible avec le solde de 2 000 €. Le remplacement à 3 000 € dépasserait le budget de 1 000 €. Avant le lancement, rechercher un prêt conventionné ou revoir le devis. Le responsable de secteur valide les tournées avec les deux vallées. Après trois mois, examiner usagers distincts éloignés et démarches abouties. L’enquête en mairie surreprésente potentiellement ceux qui peuvent se déplacer. Pour le public, indiquer lieux, horaires, contact et procédure en cas d’annulation une fois confirmés.",
+      "bareme": "5 points pour les calculs, 4 pour les biais, 4 pour le risque budgétaire, 4 pour la mise en œuvre, 3 pour le message aux habitants.",
+      "minutes": 60,
+      "sources": [
+        "IX",
+        "J"
+      ],
+      "goal": "inet"
+    },
+    {
+      "id": "CP27-CAS4",
+      "week": 4,
+      "title": "Sciences Po • Faut-il supprimer la file d’attente ?",
+      "parcours": "Sciences Po",
+      "pieces": [
+        "« À neuf heures, la salle paraît vide. Il y a un an, la file débordait sur la place. Aujourd’hui, pour obtenir une place, il faut actualiser la page des rendez-vous à huit heures précises. Une partie de l’attente s’est déplacée dans les cuisines et les autobus. » Texte original.",
+        "Avant la réforme, la mairie mesurait un délai moyen de 42 minutes entre le ticket et l’accueil. Après la réforme, le délai moyen entre l’arrivée sur place et l’entretien est de 8 minutes. La mairie ne collecte aucune donnée sur la recherche d’un créneau.",
+        "Une agente estime que la prise de rendez-vous permet de préparer les dossiers complexes. Une association réclame un accueil libre matinal. Aucune des deux parties n’a mesuré les abandons."
+      ],
+      "question": "Lyon, restitue la thèse et explique le rôle des lieux en deux paragraphes, puis réponds à “What is missing from the new indicator?” Lille, construis une objection à la thèse. Aix, défends en deux minutes une expérience permettant de trancher. Ces trois formats sont des exercices distincts.",
+      "correction": "Le contraste entre la place publique et les espaces du quotidien rend invisible une partie du temps consacré à l’accès. Il ne prouve pas une augmentation générale. “The indicator starts when visitors arrive. It excludes time spent looking for a slot and people who gave up.” Une objection solide distingue le déplacement d’une charge et une préparation susceptible d’éviter des retours. Tester un accueil mixte sur des matinées comparables. Mesurer délai depuis la première tentative, taux de résolution et renoncements par enquête incluant les absents. Prévoir un retour des agents sur la qualité des dossiers.",
+      "bareme": "5 points pour la restitution, 3 pour le rôle des lieux, 4 pour l’anglais, 4 pour l’objection, 4 pour l’expérience.",
+      "minutes": 60,
+      "sources": [
+        "L",
+        "LI",
+        "A"
+      ],
+      "goal": "iep"
+    },
+    {
+      "id": "CP27-CAS5",
+      "week": 5,
+      "title": "IAE et masters • Une formation peut-elle s’autofinancer ?",
+      "parcours": "IAE et masters",
+      "pieces": [
+        "Un établissement envisage une formation courte. La location et la préparation coûtent 9 600 € au total. Chaque participant entraîne 80 € de frais et verse 320 €. La capacité est limitée à 48 personnes. Tous les inscrits viennent et paient, sauf précision contraire.",
+        "Le directeur envisage d’accorder huit gratuités incluses dans les 48 places. Les frais par participant ne changent pas. Une entreprise propose une aide forfaitaire de 800 € si les huit places sont réservées.",
+        "“Of the 120 people who responded to an online survey, 72 expressed interest. No deposits have been collected.” Le lien a surtout circulé parmi les anciens étudiants."
+      ],
+      "question": "Calcule le seuil initial, puis le résultat à capacité pleine avec huit gratuités avant et après l’aide. L’aide suffit-elle si deux payants se désistent avant tout engagement de frais variables ? Présente la décision en anglais et explique en quoi cette analyse peut nourrir une candidature en gestion publique.",
+      "correction": "La marge unitaire est de 240 €. Il faut 40 payants sans gratuités. Avec 40 payants et 8 invités, recettes 12 800 €, coûts 9 600 + 3 840 = 13 440 €, soit −640 €. L’aide fait passer le solde à +160 €. Deux désistements retranchent 480 € de marge, soit −320 €. “The grant covers the gap only if all forty paying participants attend. I would secure bookings before committing to fixed costs.” Les 60 % intéressés ne constituent pas des réservations. En entretien, articuler objectif d’accès, coût par place et risque de fréquentation. Présenter ce cas comme un exercice personnel.",
+      "bareme": "4 points pour le seuil, 6 pour les deux soldes, 4 pour les désistements, 3 pour le biais, 3 pour la décision en anglais.",
+      "minutes": 60,
+      "sources": [
+        "SCORE",
+        "MOM",
+        "TSM",
+        "TAGE"
+      ],
+      "goal": "autres-voies"
+    }
+  ],
+  "sources": [
+    {
+      "code": "B",
+      "title": "Banque de France • Concours cadre 2027",
+      "url": "https://www.recrutement.banque-france.fr/fr/nos-concours/le-concours-cadre-de-la-banque-de-france"
+    },
+    {
+      "code": "B24",
+      "title": "Sujet cadre 2024 • Rôle international de l’euro",
+      "url": "https://www.recrutement.banque-france.fr/system/files/2026-04/CCS_CADRE_2024_EDD.pdf"
+    },
+    {
+      "code": "B25",
+      "title": "Sujet cadre 2025 • Dette publique",
+      "url": "https://www.recrutement.banque-france.fr/system/files/2026-04/CCS_CADRE_2025_EDD.pdf"
+    },
+    {
+      "code": "B26",
+      "title": "Sujet cadre 2026 • Moyens de paiement",
+      "url": "https://www.recrutement.banque-france.fr/system/files/2026-07/CCS_CADRE_2026_EDD.pdf"
+    },
+    {
+      "code": "BM",
+      "title": "Méthodologie officielle • Étude de dossier",
+      "url": "https://www.recrutement.banque-france.fr/system/files/2026-04/CCS_CADRE_METHODOLOGIE_EDD.pdf"
+    },
+    {
+      "code": "IX",
+      "title": "CNFPT • Administrateur territorial externe",
+      "url": "https://www.cnfpt.fr/sites/default/files/standalone/1795789173/20260925_03_FIC_CADMEXT_VD.pdf"
+    },
+    {
+      "code": "J",
+      "title": "Bilan du jury territorial 2025",
+      "url": "https://www.cnfpt.fr/sites/default/files/document/1776763679/S12.03.CADM2025.bilan_concours.pdf"
+    },
+    {
+      "code": "J2",
+      "title": "Bilan du jury territorial 2024",
+      "url": "https://www.cnfpt.fr/sites/default/files/document/1743582124/bilan-concours-administrateur-territorial-2024.pdf"
+    },
+    {
+      "code": "I25E",
+      "title": "Sujet externe 2025 • Composition économique",
+      "url": "https://www.cnfpt.fr/sites/default/files/document/1773308930/Epreuve%201.composition%20%C3%A9conomie%20externe.pdf"
+    },
+    {
+      "code": "L",
+      "title": "Sciences Po Lyon • Entrée en quatrième année",
+      "url": "https://www.sciencespo-lyon.fr/admission/les-concours/concours-4-annee/"
+    },
+    {
+      "code": "LY6",
+      "title": "Lyon • Sujet sur ouvrage de 2026",
+      "url": "https://www.sciencespo-lyon.fr/?jet_download=495ea4b665c76c4d9b664f52eb713b61ab2c7fc6"
+    },
+    {
+      "code": "A",
+      "title": "Sciences Po Aix • Entrée en quatrième année",
+      "url": "https://www.sciencespo-aix.fr/admissions/diplome-entree-en-4e-annee/"
+    },
+    {
+      "code": "LI",
+      "title": "Sciences Po Lille • Admission en cycle master",
+      "url": "https://sciencespo-lille.eu/admissions/cycle-master/admission-en-cycle-master/"
+    },
+    {
+      "code": "IRA",
+      "title": "Fonction publique • Index des annales",
+      "url": "https://www.fonction-publique.gouv.fr/devenir-agent-public/les-annales-des-concours"
+    },
+    {
+      "code": "IR26",
+      "title": "IRA • Cas pratique 2026",
+      "url": "https://www.fonction-publique.gouv.fr/files/files/Devenir%20agent%20public/IRA/2026/CP%20IRA_%202026_%2021_04.pdf"
+    },
+    {
+      "code": "IR25",
+      "title": "IRA • Cas pratique 2025",
+      "url": "https://www.fonction-publique.gouv.fr/files/files/devenir-agent-public/IRA-2025-resolution-cas-pratique.pdf"
+    },
+    {
+      "code": "IRJ",
+      "title": "IRA de Lyon • Jury 2025",
+      "url": "https://www.fonction-publique.gouv.fr/files/files/Devenir%20agent%20public/IRA/Rapports%20jury/2025/Rapport_jury_IRA_Lyon_2025.pdf"
+    },
+    {
+      "code": "DG",
+      "title": "DGFiP • Inspecteur externe",
+      "url": "https://www.economie.gouv.fr/rejoignez-nous/inspecteur-des-finances-publiques-externe-dgfip?language=fr"
+    },
+    {
+      "code": "DOPT",
+      "title": "DGFiP • Sujet de droit public 2026",
+      "url": "https://rejoindrelesfinancespubliques.economie.gouv.fr/files/files/concours/Annales/2026_A_ADM_Epreuve02_Droit_public.pdf"
+    },
+    {
+      "code": "NX",
+      "title": "INSP • Rapport de jury 2026",
+      "url": "https://www.insp.gouv.fr/files/files/actualites/2026-10/Rapport%20du%20jury/rapport_president_des_jurys_de_concours_insp_2026.pdf"
+    },
+    {
+      "code": "SCORE",
+      "title": "IAE France • Score IAE-Message",
+      "url": "https://www.iae-france.fr/faq/score-iae-message/"
+    },
+    {
+      "code": "TAGE",
+      "title": "TAGE MAGE • Sous-tests",
+      "url": "https://www.tagemage.fr/page/sous-tests"
+    },
+    {
+      "code": "ENG",
+      "title": "ETS • Ressources de préparation en anglais",
+      "url": "https://www.etsglobal.org/fr/fr/preparation-tools?testTypeFamilyName=Test+TOEIC%C2%AE+Listening+and+Reading"
+    },
+    {
+      "code": "TSM",
+      "title": "Toulouse School of Management • M2 MAE, formation initiale",
+      "url": "https://tsm-education.fr/formations/masters/management-et-administration-des-entreprises/parcours-administration-des-entreprises-fi-m2?tab=admission"
+    },
+    {
+      "code": "MOM",
+      "title": "Montpellier Management • Management public territorial",
+      "url": "https://www.montpellier-management.fr/formation/master-1-2-management-public-territorial/"
+    },
+    {
+      "code": "ECR",
+      "title": "ECRICOME • Tremplin Bac+3",
+      "url": "https://www.ecricome.org/concours-ecole-de-commerce-tremplin-bac-3/?lang=fr"
+    },
+    {
+      "code": "CE1",
+      "title": "Conseil d’État • Missions",
+      "url": "https://www.conseil-etat.fr/site/qui-sommes-nous/le-conseil-d-etat/missions"
+    },
+    {
+      "code": "PRIX",
+      "title": "Insee • Indice des prix",
+      "url": "https://www.insee.fr/fr/metadonnees/definition/c1473"
+    },
+    {
+      "code": "ECB",
+      "title": "BCE • Politique monétaire",
+      "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me/html/what-is-monetary-policy.fr.html"
+    },
+    {
+      "code": "MAG",
+      "title": "Magistrature administrative • Annales",
+      "url": "https://conseil-etat.fr/pages/nous-rejoindre/les-metiers-de-juge-et-de-conseil-juridique/devenir-magistrat-et-magistrate-administratif/annales-des-epreuves-des-concours-magistrat-administratif"
+    },
+    {
+      "code": "CRC1",
+      "title": "Chambres régionales des comptes • Recrutement direct",
+      "url": "https://www.ccomptes.fr/fr/chambres-regionales-et-territoriales/nous-rejoindre/recrutement-direct-conseiller"
+    },
+    {
+      "code": "IT",
+      "title": "Inspection du travail • Annales 2026",
+      "url": "https://travail-emploi.gouv.fr/annales-du-concours-de-linspection-du-travail-2026"
+    },
+    {
+      "code": "DATES",
+      "title": "CNFPT • Arrêté d’ouverture 2027",
+      "url": "https://www.cnfpt.fr/sites/default/files/standalone/1796305422/2026120303arreteouvpostescadm2027.pdf"
+    },
+    {
+      "code": "DOT",
+      "title": "Collectivités locales • DGF des communes",
+      "url": "https://www.collectivites-locales.gouv.fr/gerer-les-finances-publiques-locales/execution-des-recettes-et-des-depenses-locales/recettes-locales/dotations/dotation-globale-de-fonctionnement/dgf-des-communes"
+    },
+    {
+      "code": "CER",
+      "title": "Cour des comptes • Certification de l’État 2025",
+      "url": "https://www.ccomptes.fr/sites/default/files/2026-04/20260422-Certification-comptes-Etat-exercice-2025.pdf"
+    },
+    {
+      "code": "DEMO",
+      "title": "Insee • Données démographiques",
+      "url": "https://www.insee.fr/fr/statistiques/8996934"
+    },
+    {
+      "code": "DET",
+      "title": "Banque de France • La dette publique",
+      "url": "https://publications.banque-france.fr/sites/default/files/medias/documents/eco-bref_dette-publique_3-pages.pdf"
+    },
+    {
+      "code": "EUR",
+      "title": "BCE • Questions sur l’euro numérique",
+      "url": "https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.fr.html"
+    },
+    {
+      "code": "FLOC",
+      "title": "Vie publique • Rapport sur les finances locales",
+      "url": "https://www.vie-publique.fr/files/rapport/pdf/299350_0.pdf"
+    },
+    {
+      "code": "DOUA",
+      "title": "Douanes • Inspecteur",
+      "url": "https://www.douane.gouv.fr/fiche/inspecteur-des-douanes-categorie-a"
+    },
+    {
+      "code": "SEM",
+      "title": "Conseil de l’Union européenne • Semestre européen",
+      "url": "https://www.consilium.europa.eu/fr/policies/how-european-semester-works/"
+    },
+    {
+      "code": "REF",
+      "title": "Conseil d’État • Déposer un recours",
+      "url": "https://www.conseil-etat.fr/vos-demarches/je-suis-un-particulier/deposer-un-recours"
+    },
+    {
+      "code": "PE",
+      "title": "Parlement européen • Procédure législative ordinaire",
+      "url": "https://www.europarl.europa.eu/olp/fr/ordinary-legislative-procedure/overview"
+    },
+    {
+      "code": "CCRF",
+      "title": "DGCCRF • Inspecteur externe",
+      "url": "https://www.economie.gouv.fr/rejoignez-nous/inspecteur-externe-dgccrf"
+    },
+    {
+      "code": "D3",
+      "title": "D3S • Fiche métier",
+      "url": "https://www.cng.sante.fr/sites/default/files/media/2022-06/Fiche-metier-D3S.pdf"
+    }
+  ],
+  "reperes": [
+    {
+      "evenement": "Sciences Po Aix • candidature 4e année",
+      "debut": "2027-01-07",
+      "fin": "2027-03-10",
+      "source": "https://www.sciencespo-aix.fr/admissions/diplome-entree-en-4e-annee/",
+      "verification": "2026-12-23"
+    },
+    {
+      "evenement": "Cadre • inscription",
+      "debut": "2027-01-11",
+      "fin": "2027-02-15",
+      "source": "https://www.recrutement.banque-france.fr/fr/nos-concours/le-concours-cadre-de-la-banque-de-france",
+      "verification": "2026-12-23"
+    },
+    {
+      "evenement": "Cadre • écrits",
+      "debut": "2027-03-20",
+      "fin": "2027-03-20",
+      "source": "https://www.recrutement.banque-france.fr/fr/nos-concours/le-concours-cadre-de-la-banque-de-france",
+      "verification": "2026-12-23"
+    },
+    {
+      "evenement": "Sciences Po Lille • procédure cycle master",
+      "debut": "2027-02-15",
+      "fin": "2027-03-28",
+      "source": "https://sciencespo-lille.eu/admissions/cycle-master/admission-en-cycle-master/",
+      "verification": "2026-12-23"
+    },
+    {
+      "evenement": "Administrateur territorial • clôture",
+      "debut": "2027-03-19",
+      "fin": "2027-03-19",
+      "source": "https://www.cnfpt.fr/sites/default/files/standalone/1796305422/2026120303arreteouvpostescadm2027.pdf",
+      "verification": "2026-12-23"
+    },
+    {
+      "evenement": "Administrateur territorial • écrits",
+      "debut": "2027-06-21",
+      "fin": "2027-06-25",
+      "source": "https://www.cnfpt.fr/sites/default/files/standalone/1796305422/2026120303arreteouvpostescadm2027.pdf",
+      "verification": "2026-12-23"
+    }
+  ],
+  "method": [
+    {
+      "kind": "cours",
+      "text": "5 min pour tenter la question de départ. Lis et annote pendant 25 min. Reconstruis le tableau en 10 min. Passe 10 min sur les tests, 25 min sur la production et 15 min à corriger ce premier bloc. Cache les autres réponses."
+    },
+    {
+      "kind": "atelier1",
+      "text": "10 min au plan, 30 min à la production, 10 min à la comparaison avec le corrigé, 10 min à la réécriture."
+    },
+    {
+      "kind": "atelier2",
+      "text": "Premier essai en 15 min, vérifie chaque affirmation en 10 min, reprends sans aide en 15 min et note une erreur en 5 min."
+    },
+    {
+      "kind": "variante",
+      "text": "Traite la variante en 15 min, explique ton raisonnement à voix haute en 5 min, corrige en 10 min."
+    },
+    {
+      "kind": "rappel",
+      "text": "Cartes du jour et rappels à J+1, J+3, J+7 puis J+14. En cas d’erreur, la question revient le lendemain."
+    }
+  ],
+  "grid": [
+    "Ai-je traité tous les verbes de la consigne ?",
+    "Chaque affirmation a-t-elle un appui précis ?",
+    "Ai-je expliqué le lien entre la preuve et la conclusion ?",
+    "Ai-je formulé une limite utile ?"
+  ]
+}

@@ -8,6 +8,7 @@ coverage
 backups/
 *.backup.json
 objectif2027-sauvegarde-*.json
+cap-prepa-masters-*.json
 *.tsbuildinfo
 
 # Fichiers produits par le test navigateur

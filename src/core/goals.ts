@@ -63,6 +63,14 @@ export function defaultGoals(): Goal[] {
   ];
 }
 
+/** Objectifs de suivi du temps passé sur les voies hors INET et Banque de France (journées guidées). */
+export function guidedGoals(): Goal[] {
+  return [
+    { id: 'iep', name: 'Sciences Po Lyon, Lille et Aix — dossiers, écrits et oraux', track: 'autre', hours: 18, startDate: '2026-12-28', deadline: '2027-03-28', priority: 1, active: false, inCapacity: true, color: '#0E7C66', notes: 'Temps suivi par la journée guidée ; non réparti par le planning horaire.' },
+    { id: 'autres-voies', name: 'Autres voies — écoles, IAE, IRA, DGFiP, INSP', track: 'autre', hours: 30, startDate: '2026-12-28', deadline: '2027-06-30', priority: 3, active: false, inCapacity: true, color: '#64748b', notes: 'Temps suivi par la journée guidée ; non réparti par le planning horaire.' },
+  ];
+}
+
 /** Chapitres du cours de finances publiques fourni (cahier complet de révision M1). */
 export const FP_M1_CHAPTERS = [
   'Thème 1 — Le consentement à l’impôt',
@@ -187,7 +195,7 @@ export const REVISION_STEPS: [string, string][] = [
 
 /* ---------------- Migration ---------------- */
 
-export const DATA_VERSION = 7;
+export const DATA_VERSION = 8;
 
 /** Migre une progression ancienne : ajoute les nouveautés sans rien supprimer. */
 export function migrateProgress(p: Progress): { progress: Progress; changed: boolean; notes: string[] } {
@@ -239,6 +247,12 @@ export function migrateProgress(p: Progress): { progress: Progress; changed: boo
     return { ...u, chapters: [...COURSE_CHAPTERS[u.id]] };
   });
   if (filled.length) notes.push(`Chapitres de vos cours ajoutés : ${filled.join(', ')}.`);
+  // v8 : programme guidé S02–S05 — deux objectifs de suivi du temps (non planifiés par la répartition horaire)
+  const extra = guidedGoals().filter((g) => !next.goals.some((x) => x.id === g.id));
+  if (extra.length) {
+    next.goals = [...next.goals, ...extra];
+    notes.push('Semaines 2 à 5 intégrées : 28 journées guidées de 4 h (rubrique « Ma journée »). Vos cours, votre semaine 1, vos partiels et votre progression sont conservés.');
+  }
   next.dataVersion = DATA_VERSION;
   return { progress: next, changed: true, notes };
 }

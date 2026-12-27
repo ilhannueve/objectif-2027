@@ -1,4 +1,5 @@
 import { HashRouter, Route, Routes } from 'react-router-dom';
+import { Journee } from './pages/Journee';
 import { StoreProvider, useStore } from './state/store';
 import { Layout } from './components/Layout';
 import { Dashboard } from './pages/Dashboard';
@@ -20,6 +21,8 @@ import { Bibliotheque } from './pages/Bibliotheque';
 import { Matieres, MatiereDetail } from './pages/Matieres';
 import { Dossiers, DossierDetail, Ressources } from './pages/Dossiers';
 import { Prepa } from './pages/Prepa';
+import { Masters, MasterFiche } from './pages/Masters';
+import { MastersProvider } from './state/masters';
 
 function Routed() {
   const { loaded } = useStore();
@@ -49,6 +52,9 @@ function Routed() {
         <Route path="/dossiers/:id" element={<DossierDetail />} />
         <Route path="/ressources" element={<Ressources />} />
         <Route path="/prepa/:track" element={<Prepa />} />
+        <Route path="/journee" element={<Journee />} />
+        <Route path="/masters" element={<Masters />} />
+        <Route path="/masters/fiche/:id" element={<MasterFiche />} />
         <Route path="*" element={<Dashboard />} />
       </Routes>
     </Layout>
@@ -58,9 +64,11 @@ function Routed() {
 export function App() {
   return (
     <StoreProvider>
-      <HashRouter>
-        <Routed />
-      </HashRouter>
+      <MastersProvider>
+        <HashRouter>
+          <Routed />
+        </HashRouter>
+      </MastersProvider>
     </StoreProvider>
   );
 }
