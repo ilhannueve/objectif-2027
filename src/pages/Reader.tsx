@@ -11,12 +11,13 @@ import { Badge, Button, Modal, cx } from '../components/ui';
 import { ExerciseHostCtx } from '../exercises/context';
 import type { Page, Session } from '../core/schema';
 import { afterStudy, emptyNotion, LEVEL_LABELS } from '../core/srs';
-import { notionName } from '../content';
+import { notionName, CHAT_PROMPTS } from '../content';
 import { sessionAnalysisPrompt } from '../core/prompts';
 import { copyText, CHATGPT_URL } from '../core/io';
 import { sessionScore } from '../core/stats';
 import { activityOfPage, goalOfSession } from '../core/goals';
 import { GoalSelect } from '../components/GoalSelect';
+import { ChatDiscuss } from '../components/ChatDiscuss';
 
 const KIND_LABEL: Record<Page['kind'], string> = {
   intro: 'Introduction',
@@ -269,6 +270,11 @@ function ReaderInner({ session }: { session: Session }) {
         <div className="mt-6">
           <AskTeacherButton session={session} page={page} />
         </div>
+        {(page.id === 'sujet-v2' || (idx === session.pages.length - 1 && !session.pages.some((p) => p.id === 'sujet-v2'))) && (
+          <div className="mt-4">
+            <ChatDiscuss key={session.id} session={session} prompt={CHAT_PROMPTS[session.id]} exerciseId={page.id === 'sujet-v2' ? `${session.id}-SUJ-v2` : undefined} />
+          </div>
+        )}
       </article>
 
       {/* Navigation bas de page */}

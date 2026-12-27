@@ -238,7 +238,7 @@ describe('Planning des journées guidées', () => {
 describe('Rappels J+1, J+3, J+7, J+14 et consolidation', () => {
   const day = programme.days[0];
 
-  it('erreurs et cartes entrent dans le cycle ; réussite : J+3, J+7, J+14 ; erreur : retour à J+1', () => {
+  it('erreurs et cartes entrent dans le cycle ; réussite : J+3, J+7, J+14, J+30 ; erreur : retour à J+1', () => {
     let g = completeBlock(emptyGuided(), day, 0, D0, [att('CP27-B01-E1', true), att('CP27-B01-E2', false)]);
     expect(g.reviews['CP27-B01-E2'].due).toBe(addDay(D0, 1));
     expect(g.reviews['CP27-B01-E3'].kind).toBe('erreur'); // trou non tenté
@@ -262,6 +262,9 @@ describe('Rappels J+1, J+3, J+7, J+14 et consolidation', () => {
     }
     expect(c.reviews['CP27-B01-F1'].due).toBe(addDay(D0, 14));
     c = answerReview(c, 'CP27-B01-F1', true, addDay(D0, 14));
+    expect(c.reviews['CP27-B01-F1'].graduated).toBe(false);
+    expect(c.reviews['CP27-B01-F1'].due).toBe(addDay(D0, 30));
+    c = answerReview(c, 'CP27-B01-F1', true, addDay(D0, 30));
     expect(c.reviews['CP27-B01-F1'].graduated).toBe(true);
   });
 

@@ -18,6 +18,10 @@ const ok = (c, m) => { if (!c) throw new Error('ÉCHEC : ' + m); console.log('�
   p.on('pageerror', (e) => errors.push(e.message));
   ctx.on('request', (r) => { const u = new URL(r.url()); if (!['localhost', '127.0.0.1'].includes(u.hostname) && u.protocol.startsWith('http')) foreign.push(r.url()); });
 
+  // Le calendrier daté est le mode par défaut : cette recette porte sur les 28 journées à la suite.
+  await p.goto(BASE + '#/journee?vue=reglages');
+  await p.click('button:has-text("28 journées à la suite")');
+  await p.waitForTimeout(400);
   await p.goto(BASE);
   await p.waitForSelector('text=Ma journée guidée');
   ok(await p.locator('text=B01 · Une question, une réponse').count() > 0, 'Accueil : la journée du jour est proposée sans choix de matière (B01)');
@@ -76,7 +80,7 @@ const ok = (c, m) => { if (!c) throw new Error('ÉCHEC : ' + m); console.log('�
   await p.click('button:has-text("28 jours")');
   ok(await p.locator('li:has-text("consulter")').count() === 28, 'Programme : 28 journées datées');
   await p.click('button:has-text("Références")');
-  ok(await p.locator('main a[target="_blank"]').count() === 45, '45 références, ouvertes seulement sur action');
+  ok(await p.locator('main a[target="_blank"]').count() >= 45, '45 références du cahier (et sources 2027), ouvertes seulement sur action');
   await p.click('button:has-text("Réglages")');
   await p.fill('input[aria-label="Minutes Cours et copie"]', '200');
   ok(await p.locator('text=/ramené à/').count() === 1, 'Réglages : un total > 240 min est ramené à 240');

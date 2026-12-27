@@ -67,7 +67,7 @@ export function defaultGoals(): Goal[] {
 export function guidedGoals(): Goal[] {
   return [
     { id: 'iep', name: 'Sciences Po Lyon, Lille et Aix — dossiers, écrits et oraux', track: 'autre', hours: 18, startDate: '2026-12-28', deadline: '2027-03-28', priority: 1, active: false, inCapacity: true, color: '#0E7C66', notes: 'Temps suivi par la journée guidée ; non réparti par le planning horaire.' },
-    { id: 'autres-voies', name: 'Autres voies — écoles, IAE, IRA, DGFiP, INSP', track: 'autre', hours: 30, startDate: '2026-12-28', deadline: '2027-06-30', priority: 3, active: false, inCapacity: true, color: '#64748b', notes: 'Temps suivi par la journée guidée ; non réparti par le planning horaire.' },
+    { id: 'autres-voies', name: 'Autres voies — écoles et IAE', track: 'autre', hours: 30, startDate: '2026-12-28', deadline: '2027-06-30', priority: 3, active: false, inCapacity: true, color: '#64748b', notes: 'Temps suivi par la journée guidée ; non réparti par le planning horaire.' },
   ];
 }
 
@@ -195,7 +195,7 @@ export const REVISION_STEPS: [string, string][] = [
 
 /* ---------------- Migration ---------------- */
 
-export const DATA_VERSION = 8;
+export const DATA_VERSION = 9;
 
 /** Migre une progression ancienne : ajoute les nouveautés sans rien supprimer. */
 export function migrateProgress(p: Progress): { progress: Progress; changed: boolean; notes: string[] } {
@@ -252,6 +252,11 @@ export function migrateProgress(p: Progress): { progress: Progress; changed: boo
   if (extra.length) {
     next.goals = [...next.goals, ...extra];
     notes.push('Semaines 2 à 5 intégrées : 28 journées guidées de 4 h (rubrique « Ma journée »). Vos cours, votre semaine 1, vos partiels et votre progression sont conservés.');
+  }
+  // v9 : calendrier des écrits 2027 — voies IRA, DGFiP, INSP, magistratures et INSEE retirées du planning (données conservées)
+  if ((p.dataVersion ?? 1) < 9) {
+    next.goals = next.goals.map((g) => (g.id === 'autres-voies' && /IRA|DGFiP|INSP/.test(g.name) ? { ...g, name: 'Autres voies — écoles et IAE' } : g));
+    notes.push('Calendrier des écrits 2027 intégré (rubrique « Ma journée ») : 21 chapitres enrichis, 2 examens blancs. Les voies IRA, DGFiP, INSP, magistratures et INSEE sont retirées du planning ; tes cours, résultats, partiels et cartes sont conservés.');
   }
   next.dataVersion = DATA_VERSION;
   return { progress: next, changed: true, notes };

@@ -7,11 +7,19 @@ import libraryJson from '../../chatgpt/LIBRARY_BASE.json';
 import prepaJson from '../../chatgpt/PREPA_S02_S05.json';
 import programmeJson from '../../chatgpt/PREPA_S02_S05_PROGRAMME.json';
 import { ProgrammeSchema, type Programme } from '../core/prepa';
+import calendrierJson from '../../chatgpt/PREPA_CALENDRIER_2027.json';
+import { CalendrierSchema, type Calendrier } from '../core/ecrits';
 import { ContentPackSchema, CurriculumSchema, CalendarPackSchema, LibraryPackSchema, type LibraryItems, type ContentPack, type Curriculum, type CalendarEvent } from '../core/schema';
 import { registerSubject } from '../core/subjects';
 
 export const BUILTIN_PACKS: ContentPack[] = [ContentPackSchema.parse(week01), ContentPackSchema.parse(socle), ContentPackSchema.parse(prepaJson)];
 export const PROGRAMME: Programme = ProgrammeSchema.parse(programmeJson);
+export const CALENDRIER: Calendrier = CalendrierSchema.parse(calendrierJson);
+/** Consigne ChatGPT fournie par le dossier écrits 2027, par cours. */
+export const CHAT_PROMPTS: Record<string, string> = Object.fromEntries([
+  ...Object.values(CALENDRIER.modules).map((m) => [m.sessionId, m.prompt] as const),
+  ...CALENDRIER.blancs.map((b) => [b.id, b.prompt] as const),
+]);
 export const CURRICULUM: Curriculum = CurriculumSchema.parse(curriculumJson);
 export const BUILTIN_CALENDAR: CalendarEvent[] = CalendarPackSchema.parse(calendarJson).events;
 const libPack = LibraryPackSchema.parse(libraryJson);

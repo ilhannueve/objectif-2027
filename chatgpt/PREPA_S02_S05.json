@@ -2,8 +2,8 @@
   "type": "content",
   "schemaVersion": "1.0",
   "packId": "prepa-s02-s05",
-  "title": "Cap Prépa — semaines 2 à 5 (28 journées guidées)",
-  "version": 1,
+  "title": "Cap Prépa — semaines 2 à 5 et écrits 2027",
+  "version": 2,
   "createdAt": "2026-12-27",
   "author": "ChatGPT (cahier S02–S05), adapté par Claude",
   "notes": "Exercices originaux. Les liens officiels sont des références.",
@@ -15,8 +15,8 @@
       "order": 1,
       "subject": "etude-dossier",
       "title": "B01 · Une question, une réponse",
-      "summary": "Banque de France · Étude de dossier. Journée guidée de 240 min (cahier S02–S05).",
-      "durationMin": 240,
+      "summary": "Banque de France · Étude de dossier. Journée guidée de 240 min (cahier S02–S05). Écrits 2027 : « Du verbe à la preuve ».",
+      "durationMin": 286,
       "optional": false,
       "track": "prepa-s02-s05",
       "goal": "bdf-dossier",
@@ -171,6 +171,51 @@
           ]
         },
         {
+          "id": "detail-v2",
+          "title": "Approfondissement · Du verbe à la preuve",
+          "kind": "lesson",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Le brouillon à trois colonnes"
+            },
+            {
+              "type": "paragraph",
+              "text": "Quand on te demande si un service s’améliore, demande-toi d’abord ce qui serait différent si c’était vrai. Il peut traiter davantage de demandes, les traiter plus vite ou atteindre davantage d’usagers. Aucune de ces réussites n’entraîne mécaniquement les deux autres. Une bonne réponse indique donc très tôt la dimension que l’on peut mesurer."
+            },
+            {
+              "type": "paragraph",
+              "text": "Sur ton brouillon, réserve une colonne au verbe, une à la donnée et une à la conclusion autorisée. « Décrire » exige un constat situé dans le temps. « Expliquer » exige un lien entre des faits. Quand ce lien manque, nomme la donnée qui permettrait de le vérifier. À la relecture, souligne dans ta copie le passage qui répond à chaque verbe. Une case vide signale un oubli."
+            }
+          ]
+        },
+        {
+          "id": "methode-v2",
+          "title": "Exercice de méthode",
+          "kind": "exercises",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "CP27-B01-METH-v2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "En 6 min, découpe « Définissez la couverture, mesurez son évolution puis discutez sa pertinence » en trois lignes de brouillon. Une preuve différente par ligne.",
+                "guidance": "Fais l’exercice sans regarder la solution, puis compare avec le geste attendu.",
+                "modelAnswer": "1. Clôtures de la cohorte divisées par demandes reçues. 2. Deux fractions puis écart en points. 3. Le taux ignore le délai et la complexité. Un seul taux sans définition ne traite que la deuxième ligne.",
+                "expectedMinutes": 6
+              }
+            }
+          ]
+        },
+        {
           "id": "production",
           "title": "Production rédigée",
           "kind": "open",
@@ -191,6 +236,36 @@
                 "modelAnswer": "Le service traite 100 dossiers de plus, soit +12,5 %. Comme les demandes augmentent de 25 %, la part traitée tombe de 80 à 72 %, en recul de 8 points. Les effectifs stables ne suffisent pas à expliquer le changement. On ignore le temps travaillé et la complexité des dossiers. Une appréciation du service exigerait aussi de connaître le délai de traitement.",
                 "expectedMinutes": 25
               }
+            }
+          ]
+        },
+        {
+          "id": "sujet-v2",
+          "title": "Sujet original · 30 min",
+          "kind": "open",
+          "durationMin": 30,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "CP27-B01-SUJ-v2",
+                "notions": [],
+                "difficulty": 3,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "Une agence reçoit 2 000 demandes et en clôture 1 800. L’année suivante, elle en reçoit 2 500 et en clôture 2 100. Le délai médian passe de 12 à 9 jours. Les clôtures concernent uniquement les demandes de l’année. En 120 mots, mesure trois évolutions et discute la formule « la nouvelle organisation a tout amélioré ».",
+                "guidance": "Sujet de travail fictif (B01), chronométré : 30 min. Le corrigé pédagogique reste caché jusqu’à ta réponse.",
+                "modelAnswer": "Le volume clôturé augmente de 300, soit 16,7 %. La couverture tombe de 90 à 84 %, soit six points de moins. Le délai médian recule de 25 %. La rapidité et le volume progressent tandis que les demandes non clôturées passent de 200 à 400. La chronologie ne prouve pas l’effet de la réforme. Il manque notamment la complexité des cas et une comparaison sans réforme.\n\n**Relance :** Pourquoi une médiane en baisse ne garantit-elle rien sur les délais les plus longs ?",
+                "expectedMinutes": 30
+              }
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "title": "Sources et prolongements (internet requis)",
+              "text": "BM · Méthodologie officielle • Étude de dossier\nB25 · Sujet cadre 2025 • Dette publique"
             }
           ]
         },
@@ -320,8 +395,8 @@
       "order": 1,
       "subject": "macroeconomie",
       "title": "I01 · Qui gagne quand la ville finance un festival ?",
-      "summary": "INET · Composition économique. Journée guidée de 240 min (cahier S02–S05).",
-      "durationMin": 240,
+      "summary": "INET · Composition économique. Journée guidée de 240 min (cahier S02–S05). Écrits 2027 : « Le coût d’un festival ».",
+      "durationMin": 286,
       "optional": false,
       "track": "prepa-s02-s05",
       "goal": "inet",
@@ -476,6 +551,51 @@
           ]
         },
         {
+          "id": "detail-v2",
+          "title": "Approfondissement · Le coût d’un festival",
+          "kind": "lesson",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Comparer avec ce qui se serait passé sans le projet"
+            },
+            {
+              "type": "paragraph",
+              "text": "Il faut choisir un point de vue. Pour la mairie, une subvention est une dépense. Pour l’association qui la reçoit, c’est une ressource. Additionner les deux comme deux richesses nouvelles compterait deux fois le même transfert. Pour les habitants, la question est plus large. Le plaisir d’assister à un concert gratuit n’apparaît dans aucune recette de billetterie."
+            },
+            {
+              "type": "paragraph",
+              "text": "L’économiste construit un scénario de référence. Une famille locale qui aurait dépensé la même somme au cinéma déplace sa dépense. Un visiteur qui ne serait jamais venu apporte une demande supplémentaire. Encore faut-il savoir quelle part reste sur place après les achats aux fournisseurs extérieurs. Le projet se compare aussi à l’autre usage possible du budget, son coût d’opportunité."
+            }
+          ]
+        },
+        {
+          "id": "methode-v2",
+          "title": "Exercice de méthode",
+          "kind": "exercises",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "CP27-I01-METH-v2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "En 10 min, transforme « I. Avantages II. Inconvénients » en deux titres qui, lus seuls, répondent à la question de la subvention.",
+                "guidance": "Fais l’exercice sans regarder la solution, puis compare avec le geste attendu.",
+                "modelAnswer": "I. Les ventes du festival surestiment l’activité supplémentaire créée sur place. II. L’accès à la culture peut néanmoins justifier un soutien conditionné à des résultats. Les titres avancent chacun une proposition discutable.",
+                "expectedMinutes": 6
+              }
+            }
+          ]
+        },
+        {
           "id": "production",
           "title": "Production rédigée",
           "kind": "open",
@@ -496,6 +616,36 @@
                 "modelAnswer": "Problématique possible : jusqu’à quel point une ville peut-elle accepter un coût budgétaire pour des gains dont elle ne capte qu’une partie ? I. Faire apparaître les charges et les bénéficiaires réels. II. Conditionner le soutien à des résultats mesurables. L’objection forte est le renoncement à une autre dépense culturelle, par exemple une bibliothèque ouverte toute l’année.",
                 "expectedMinutes": 25
               }
+            }
+          ]
+        },
+        {
+          "id": "sujet-v2",
+          "title": "Sujet original · 30 min",
+          "kind": "open",
+          "durationMin": 30,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "CP27-I01-SUJ-v2",
+                "notions": [],
+                "difficulty": 3,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "Une ville verse 90 000 € à un festival. Sur 200 000 € de dépenses locales des visiteurs, 80 000 € auraient eu lieu de toute façon. La moitié des ventes additionnelles finance des achats hors du territoire. En 250 mots, discute le maintien de la subvention en proposant deux critères non marchands.",
+                "guidance": "Sujet de travail fictif (I01), chronométré : 30 min. Le corrigé pédagogique reste caché jusqu’à ta réponse.",
+                "modelAnswer": "Il reste 120 000 € de ventes additionnelles puis 60 000 € après les achats extérieurs indiqués. Ce solde ne mesure ni le profit ni le bien-être. Le comparer directement à la subvention donnerait un verdict trompeur. Étudier l’accès de nouveaux publics et les nuisances, puis comparer à une programmation annuelle de même coût. Conditionner le renouvellement à un suivi des publics et du bruit.\n\n**Relance :** Que changerait un festival déjà complet qui évince les touristes habituels ?",
+                "expectedMinutes": 30
+              }
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "title": "Sources et prolongements (internet requis)",
+              "text": "I25E · Sujet externe 2025 • Composition économique\nJ · Bilan du jury territorial 2025"
             }
           ]
         },
@@ -625,8 +775,8 @@
       "order": 1,
       "subject": "finances-publiques",
       "title": "B02 · Pourquoi la dette peut monter quand le ratio baisse",
-      "summary": "Banque de France · Dette publique. Journée guidée de 240 min (cahier S02–S05).",
-      "durationMin": 240,
+      "summary": "Banque de France · Dette publique. Journée guidée de 240 min (cahier S02–S05). Écrits 2027 : « Dette, déficit et croissance ».",
+      "durationMin": 286,
       "optional": false,
       "track": "prepa-s02-s05",
       "goal": "bdf-eco",
@@ -781,6 +931,51 @@
           ]
         },
         {
+          "id": "detail-v2",
+          "title": "Approfondissement · Dette, déficit et croissance",
+          "kind": "lesson",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Pourquoi le stock ne suit pas exactement le flux"
+            },
+            {
+              "type": "paragraph",
+              "text": "Un déficit est mesuré pendant une période. Une dette se mesure à un instant. Si un État emprunte pour rembourser un emprunt arrivé à échéance, il a levé des fonds mais sa dette nette de cette opération n’a pas augmenté. À l’inverse, il peut emprunter et conserver de la trésorerie. La dette brute augmente alors sans dépense publique équivalente."
+            },
+            {
+              "type": "paragraph",
+              "text": "Au sens de Maastricht, on retient certaines dettes des administrations publiques en valeur nominale. La consolidation élimine les créances correspondantes entre administrations. On ne déduit pas toute leur trésorerie. Pour suivre le poids de la dette, utilise un PIB en valeur sur la même économie. Les prix peuvent pousser le PIB nominal à la hausse même si la production en volume bouge peu."
+            }
+          ]
+        },
+        {
+          "id": "methode-v2",
+          "title": "Exercice de méthode",
+          "kind": "exercises",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "CP27-B02-METH-v2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "En 8 min, dessine trois lignes pour le stock initial, les mouvements, le stock final. Barre la phrase « la dette annuelle est le déficit ».",
+                "guidance": "Fais l’exercice sans regarder la solution, puis compare avec le geste attendu.",
+                "modelAnswer": "Date de départ, encours 900. Pendant l’année, besoin lié au déficit 35 et financement d’actifs 10. À la clôture, 945. Le premier et le dernier chiffres se comparent à une date, le second sur un intervalle.",
+                "expectedMinutes": 6
+              }
+            }
+          ]
+        },
+        {
           "id": "production",
           "title": "Production rédigée",
           "kind": "open",
@@ -801,6 +996,36 @@
                 "modelAnswer": "La dette passe de 180 à 189, soit +5 %. Le PIB augmente de 8 %. Le ratio recule de 90 à 87,5 %, soit 2,5 points. Il y a baisse du poids relatif, alors que le montant dû progresse.",
                 "expectedMinutes": 25
               }
+            }
+          ]
+        },
+        {
+          "id": "sujet-v2",
+          "title": "Sujet original · 30 min",
+          "kind": "open",
+          "durationMin": 30,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "CP27-B02-SUJ-v2",
+                "notions": [],
+                "difficulty": 3,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "Dette initiale 900, déficit 35, acquisition d’actifs financiers financée par emprunt 10, aucun autre ajustement. PIB nominal de 1 000 à 1 080. Un chroniqueur estime que le déficit empêche toute baisse du ratio. Réponds en 150 mots et explique ce que tu ne peux pas conclure sur les intérêts.",
+                "guidance": "Sujet de travail fictif (B02), chronométré : 30 min. Le corrigé pédagogique reste caché jusqu’à ta réponse.",
+                "modelAnswer": "La dette finale vaut 900 + 35 + 10 = 945. Le ratio passe de 90 % à 87,5 %. Le numérateur croît de 5 %, le dénominateur de 8 %. L’acquisition explique pourquoi la dette augmente de 45 malgré un déficit de 35. Sans taux, maturités et calendrier des refinancements, on ignore la variation des intérêts.\n\n**Relance :** Si le PIB final était 1 050, quel serait le ratio et pourquoi ?",
+                "expectedMinutes": 30
+              }
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "title": "Sources et prolongements (internet requis)",
+              "text": "B25 · Sujet cadre 2025 • Dette publique\nINSEE · Insee • Dette de Maastricht"
             }
           ]
         },
@@ -930,8 +1155,8 @@
       "order": 1,
       "subject": "droit-administratif",
       "title": "I02 · De la protection d’un élu à une question de droit",
-      "summary": "INET · Droit public. Journée guidée de 240 min (cahier S02–S05).",
-      "durationMin": 240,
+      "summary": "INET · Droit public. Journée guidée de 240 min (cahier S02–S05). Écrits 2027 : « Qualifier avant de conclure ».",
+      "durationMin": 286,
       "optional": false,
       "track": "prepa-s02-s05",
       "goal": "inet",
@@ -1098,6 +1323,51 @@
           ]
         },
         {
+          "id": "detail-v2",
+          "title": "Approfondissement · Qualifier avant de conclure",
+          "kind": "lesson",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Distinguer le mandat et la personne"
+            },
+            {
+              "type": "paragraph",
+              "text": "La qualification relie un fait concret à une catégorie juridique. Un courrier hostile peut être une critique politique, une injure ou une menace selon son contenu. Écrire simplement « l’élu est victime » laisse le raisonnement inachevé. Recherche la nature du fait, la fonction exercée, la date et le lien entre le comportement et le mandat."
+            },
+            {
+              "type": "paragraph",
+              "text": "Dans une composition, transforme ces distinctions en argument. La protection de l’exercice du mandat sert la continuité de la vie démocratique. Son champ doit toutefois être déterminé afin de préserver la liberté de critique et de distinguer les conflits privés. Pour une consultation réelle, il faudrait contrôler le texte applicable à la date des faits, les bénéficiaires et la procédure. Cet atelier porte sur la construction du raisonnement."
+            }
+          ]
+        },
+        {
+          "id": "methode-v2",
+          "title": "Exercice de méthode",
+          "kind": "exercises",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "CP27-I02-METH-v2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "En 8 min, réécris « le maire a forcément droit à tout » en séparant fait, règle à vérifier et conclusion conditionnelle.",
+                "guidance": "Fais l’exercice sans regarder la solution, puis compare avec le geste attendu.",
+                "modelAnswer": "Le message vise le vote. Vérifier bénéficiaire, nature de l’atteinte, lien avec les fonctions et procédure dans la version applicable. Conclure sous ces conditions. Ne cite aucun article de mémoire sans vérification.",
+                "expectedMinutes": 6
+              }
+            }
+          ]
+        },
+        {
           "id": "production",
           "title": "Production rédigée",
           "kind": "open",
@@ -1118,6 +1388,36 @@
                 "modelAnswer": "Comment sécuriser l’exercice d’un mandat sans transférer à la collectivité tout risque privé ? I. L’exercice des fonctions justifie des garanties adaptées, dont il faut préciser les bénéficiaires et les procédures. II. La portée de ces garanties dépend de la qualification des faits, de leur preuve et des moyens d’intervention. Le deuxième cas appelle une vérification du lien et non une conclusion automatique.",
                 "expectedMinutes": 25
               }
+            }
+          ]
+        },
+        {
+          "id": "sujet-v2",
+          "title": "Sujet original · 30 min",
+          "kind": "open",
+          "durationMin": 30,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "CP27-I02-SUJ-v2",
+                "notions": [],
+                "difficulty": 3,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "Un conseiller est vivement critiqué pour son vote, puis reçoit un message menaçant qui cite ce vote. Un voisin conteste également sa clôture. Propose une problématique et deux axes de composition en séparant les trois situations. Quelles pièces chercher ?",
+                "guidance": "Sujet de travail fictif (I02), chronométré : 30 min. Le corrigé pédagogique reste caché jusqu’à ta réponse.",
+                "modelAnswer": "Comment garantir l’exercice du mandat tout en préservant la critique démocratique ? I. Identifier les risques liés aux fonctions en rapprochant le message et le vote. II. Délimiter les garanties selon la nature des actes et leur lien avec le mandat. Conserver les propos exacts, dates et contexte. Une critique ne suffit pas à établir une menace. Le litige privé exige un examen distinct.\n\n**Relance :** Pourquoi une critique virulente et une menace ne se qualifient-elles pas sur le seul ton employé ?",
+                "expectedMinutes": 30
+              }
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "title": "Sources et prolongements (internet requis)",
+              "text": "J · Bilan du jury territorial 2025\nIX · CNFPT • Administrateur territorial externe"
             }
           ]
         },
@@ -1247,8 +1547,8 @@
       "order": 1,
       "subject": "logique",
       "title": "M01 · Savoir quand on dispose d’assez d’informations",
-      "summary": "Écoles de commerce · TAGE MAGE. Journée guidée de 240 min (cahier S02–S05).",
-      "durationMin": 240,
+      "summary": "Écoles de commerce · TAGE MAGE. Journée guidée de 240 min (cahier S02–S05). Écrits 2027 : « Conditions minimales ».",
+      "durationMin": 286,
       "optional": false,
       "track": "prepa-s02-s05",
       "goal": "autres-voies",
@@ -1391,6 +1691,51 @@
           ]
         },
         {
+          "id": "detail-v2",
+          "title": "Approfondissement · Conditions minimales",
+          "kind": "lesson",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Le test des deux mondes possibles"
+            },
+            {
+              "type": "paragraph",
+              "text": "Une indication est suffisante lorsque toutes les situations qu’elle permet donnent la même réponse à la question. Pour invalider cette propriété, deux exemples compatibles qui produisent des réponses différentes suffisent. Pour la démontrer, il faut épuiser les cas ou établir une règle générale."
+            },
+            {
+              "type": "paragraph",
+              "text": "Trace trois cases pour la première information seule, la seconde seule, puis leur intersection. Efface mentalement la première lorsque tu testes la seconde. La principale erreur consiste à conserver une restriction dans sa tête. Avant tout calcul, écris le domaine autorisé. Un entier positif ne se traite pas comme un réel quelconque."
+            }
+          ]
+        },
+        {
+          "id": "methode-v2",
+          "title": "Exercice de méthode",
+          "kind": "exercises",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "CP27-M01-METH-v2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "En 6 min, construis une grille avec deux colonnes « oui » et « non ». Cherche un témoin de chaque réponse pour chacune des informations.",
+                "guidance": "Fais l’exercice sans regarder la solution, puis compare avec le geste attendu.",
+                "modelAnswer": "Pour le seuil 25, les témoins 30 et 12 testent la première information. 30 et 20 testent la seconde. Ensemble, l’absence de témoin négatif doit être prouvée par la liste des multiples communs.",
+                "expectedMinutes": 6
+              }
+            }
+          ]
+        },
+        {
           "id": "production",
           "title": "Production rédigée",
           "kind": "open",
@@ -1411,6 +1756,36 @@
                 "modelAnswer": "Les multiples de 7 sont 56, 63, 70 et 77. Les multiples de 5 sont nombreux. Ensemble les deux indications imposent un multiple de 35, soit 70. Les deux sont nécessaires dans ce cas.",
                 "expectedMinutes": 25
               }
+            }
+          ]
+        },
+        {
+          "id": "sujet-v2",
+          "title": "Sujet original · 30 min",
+          "kind": "open",
+          "durationMin": 30,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "CP27-M01-SUJ-v2",
+                "notions": [],
+                "difficulty": 3,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "n est entier entre 10 et 40 inclus. Peut-on dire si n dépasse strictement 25 ? Indication 1, n est multiple de 6. Indication 2, le chiffre des unités vaut 0. Teste séparément puis ensemble. Recommence si la limite supérieure devient 70.",
+                "guidance": "Sujet de travail fictif (M01), chronométré : 30 min. Le corrigé pédagogique reste caché jusqu’à ta réponse.",
+                "modelAnswer": "Seule, la première admet 12 et 30, la seconde 20 et 30. Ensemble, elles imposent un multiple de 30. Dans le premier intervalle, seul 30 convient. Dans le second, 30 et 60 conviennent, tous deux supérieurs à 25. On répond encore oui, même sans connaître n exactement.\n\n**Relance :** Si la question portait sur la valeur exacte de n, quelle conclusion changerait ?",
+                "expectedMinutes": 30
+              }
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "title": "Sources et prolongements (internet requis)",
+              "text": "TAGE · TAGE MAGE • Sous-tests"
             }
           ]
         },
@@ -1540,8 +1915,8 @@
       "order": 1,
       "subject": "finances-locales",
       "title": "I03 · Écrire une QRC sur la dette locale",
-      "summary": "INET · Finances locales. Journée guidée de 240 min (cahier S02–S05).",
-      "durationMin": 240,
+      "summary": "INET · Finances locales. Journée guidée de 240 min (cahier S02–S05). Écrits 2027 : « Un emprunt peut en cacher un autre ».",
+      "durationMin": 268,
       "optional": false,
       "track": "prepa-s02-s05",
       "goal": "inet",
@@ -1702,6 +2077,51 @@
           ]
         },
         {
+          "id": "detail-v2",
+          "title": "Approfondissement · Un emprunt peut en cacher un autre",
+          "kind": "lesson",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Lire l’épargne avant de comparer les encours"
+            },
+            {
+              "type": "paragraph",
+              "text": "L’épargne brute représente ici les recettes réelles de fonctionnement diminuées des dépenses réelles de fonctionnement. Les intérêts pèsent déjà sur cette différence. Le remboursement du capital vient ensuite pour calculer l’épargne nette. Déduire une seconde fois les intérêts fausserait le diagnostic."
+            },
+            {
+              "type": "paragraph",
+              "text": "Le rapport entre encours et épargne brute exprime un nombre théorique d’années. Il suppose une épargne stable entièrement dédiée au remboursement. Une commune doit pourtant aussi investir. Vérifie les recettes exceptionnelles et fais varier une hypothèse. Si l’épargne est nulle ou négative, ce nombre d’années perd son sens économique."
+            }
+          ]
+        },
+        {
+          "id": "methode-v2",
+          "title": "Exercice de méthode",
+          "kind": "exercises",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "CP27-I03-METH-v2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "En 8 min, prépare quatre phrases de QRC. Utilise successivement une définition, un calcul, une limite et une recommandation.",
+                "guidance": "Fais l’exercice sans regarder la solution, puis compare avec le geste attendu.",
+                "modelAnswer": "Définir encours sur épargne brute. Donner le résultat en années. Retirer la recette ponctuelle. Demander l’échéancier avant de conclure. Le capital remboursé sert au calcul de l’épargne nette.",
+                "expectedMinutes": 6
+              }
+            }
+          ]
+        },
+        {
           "id": "production",
           "title": "Production rédigée",
           "kind": "open",
@@ -1722,6 +2142,36 @@
                 "modelAnswer": "A affiche 8 ans et B 9. La dette de A est plus importante en valeur mais son rapport à l’épargne est plus faible. Hors recette ponctuelle, B passerait à 13,5 ans dans ce calcul de sensibilité. La comparaison doit intégrer investissements, maturité des emprunts et charges futures. Elle ne suffit pas à autoriser ou écarter un emprunt.",
                 "expectedMinutes": 25
               }
+            }
+          ]
+        },
+        {
+          "id": "sujet-v2",
+          "title": "Sujet original · 12 min",
+          "kind": "open",
+          "durationMin": 12,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "CP27-I03-SUJ-v2",
+                "notions": [],
+                "difficulty": 3,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "Une commune affiche 24 M€ de recettes de fonctionnement dont 2 non récurrents, 20 M€ de dépenses, 1,5 M€ de capital à rembourser et une dette de 32 M€. En douze minutes, calcule les deux épargnes et le ratio, puis refais le diagnostic hors recette exceptionnelle.",
+                "guidance": "Sujet de travail fictif (I03), chronométré : 12 min. Le corrigé pédagogique reste caché jusqu’à ta réponse.",
+                "modelAnswer": "Épargne brute 4 M€, nette 2,5 M€, ratio 8 ans. Hors recette exceptionnelle, il reste respectivement 2 M€, 0,5 M€ et 16 ans. Un seul retraitement double le ratio. Examiner ensuite les échéances et le programme d’investissement avant de conseiller un nouvel emprunt.\n\n**Relance :** Une hausse durable de 1 M€ des dépenses modifierait-elle autant le ratio dans les deux scénarios ?",
+                "expectedMinutes": 12
+              }
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "title": "Sources et prolongements (internet requis)",
+              "text": "J · Bilan du jury territorial 2025\nFLOC · Vie publique • Rapport sur les finances locales"
             }
           ]
         },
@@ -1851,8 +2301,8 @@
       "order": 1,
       "subject": "culture-generale",
       "title": "S01 · Faire parler un détail urbain",
-      "summary": "Sciences Po Lyon · Lecture d’ouvrage. Journée guidée de 240 min (cahier S02–S05).",
-      "durationMin": 240,
+      "summary": "Sciences Po Lyon · Lecture d’ouvrage. Journée guidée de 240 min (cahier S02–S05). Écrits 2027 : « Lire un auteur sans lui prêter une idée ».",
+      "durationMin": 286,
       "optional": false,
       "track": "prepa-s02-s05",
       "goal": "iep",
@@ -2007,6 +2457,51 @@
           ]
         },
         {
+          "id": "detail-v2",
+          "title": "Approfondissement · Lire un auteur sans lui prêter une idée",
+          "kind": "lesson",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Du détail matériel à la thèse"
+            },
+            {
+              "type": "paragraph",
+              "text": "Un auteur peut faire réfléchir aux inégalités sans jamais prononcer le mot. Commence par identifier ce qui change entre les personnes du récit. Est-ce une différence de ressources, de temps disponible ou de règles ? Retrouve ensuite la phrase qui fait passer de l’observation particulière à l’idée générale."
+            },
+            {
+              "type": "paragraph",
+              "text": "Au brouillon, sépare les mots du texte, ton interprétation et l’objection que tu pourrais lui opposer. Si tu ajoutes une cause extérieure, dis qu’il s’agit d’une hypothèse. En langue étrangère, garde le même degré de certitude. « May discourage » préserve une possibilité tandis que « prevents » affirme un blocage."
+            }
+          ]
+        },
+        {
+          "id": "methode-v2",
+          "title": "Exercice de méthode",
+          "kind": "exercises",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "CP27-S01-METH-v2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "En 8 min, repère un indice textuel et écris une interprétation puis une extrapolation abusive. Explique la différence.",
+                "guidance": "Fais l’exercice sans regarder la solution, puis compare avec le geste attendu.",
+                "modelAnswer": "Le dernier bus est passé. Le salarié peut manquer l’accès malgré la gratuité. « Tous les salariés sont exclus » généralise sans preuve. La première inférence reste proportionnée au récit.",
+                "expectedMinutes": 6
+              }
+            }
+          ]
+        },
+        {
           "id": "production",
           "title": "Production rédigée",
           "kind": "open",
@@ -2027,6 +2522,36 @@
                 "modelAnswer": "Le passage distingue l’horaire et la possibilité matérielle d’accéder aux équipements. Après dix-huit heures, quatre fontaines sur dix restent hors des grilles. Pour certains usagers, deux d’entre elles présentent encore un obstacle. “The map counts facilities without showing when they can be used or who can reach them. A resident may therefore find fewer options than the map suggests.”",
                 "expectedMinutes": 25
               }
+            }
+          ]
+        },
+        {
+          "id": "sujet-v2",
+          "title": "Sujet original · 30 min",
+          "kind": "open",
+          "durationMin": 30,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "CP27-S01-SUJ-v2",
+                "notions": [],
+                "difficulty": 3,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "Texte original. « Le musée est gratuit le jeudi. Sur l’affiche, le prix a disparu. À la sortie de l’usine, le dernier bus est déjà passé. La gratuité n’a pas rapproché le musée. » Explique la dernière phrase, puis le rôle de l’affiche. En anglais, réponds à “Would a lower price be enough?”",
+                "guidance": "Sujet de travail fictif (S01), chronométré : 30 min. Le corrigé pédagogique reste caché jusqu’à ta réponse.",
+                "modelAnswer": "Le rapprochement est pratique et social. La suppression du coût d’entrée laisse subsister une contrainte d’horaire. L’affiche représente le point de vue de l’institution, confronté au trajet d’un salarié. On ne peut généraliser à tous les visiteurs. “Free entry removes one barrier. It may still be impossible for shift workers to reach the museum after work.”\n\n**Relance :** Quelle objection pourrait-on faire à un auteur qui généraliserait à partir de ce seul trajet ?",
+                "expectedMinutes": 30
+              }
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "title": "Sources et prolongements (internet requis)",
+              "text": "LY6 · Lyon • Sujet sur ouvrage de 2026\nL · Sciences Po Lyon • Entrée en quatrième année"
             }
           ]
         },
@@ -2156,8 +2681,8 @@
       "order": 1,
       "subject": "anglais",
       "title": "B03 · Lire les chiffres et les réserves en anglais",
-      "summary": "Banque de France · Anglais économique. Journée guidée de 240 min (cahier S02–S05).",
-      "durationMin": 240,
+      "summary": "Banque de France · Anglais économique. Journée guidée de 240 min (cahier S02–S05). Écrits 2027 : « Lire une variation en anglais ».",
+      "durationMin": 286,
       "optional": false,
       "track": "prepa-s02-s05",
       "goal": "bdf-anglais",
@@ -2324,6 +2849,51 @@
           ]
         },
         {
+          "id": "detail-v2",
+          "title": "Approfondissement · Lire une variation en anglais",
+          "kind": "lesson",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Retrouver le point de départ"
+            },
+            {
+              "type": "paragraph",
+              "text": "Un montant final égal à 120 après une hausse de 20 % représente 120 % du montant initial. Diviser par 1,20 rend donc 100. Enlever 20 % à 120 donnerait 96 car cette fois les 20 % portent sur la valeur finale. Une baisse suivie d’une hausse de même taux ne s’annule pas non plus."
+            },
+            {
+              "type": "paragraph",
+              "text": "Entoure « by » pour la variation et « to » pour le niveau atteint. Distingue « rose by two percentage points » et « rose by two percent ». Sur un taux de 10 %, la première expression mène à 12 %, la seconde à 10,2 %. Enfin, « is expected to » introduit une prévision, dont le résultat peut s’écarter."
+            }
+          ]
+        },
+        {
+          "id": "methode-v2",
+          "title": "Exercice de méthode",
+          "kind": "exercises",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "CP27-B03-METH-v2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "En 5 min, corrige “Loans decreased to 20% and costs will fall” d’après la pièce du sujet. Explique les deux erreurs.",
+                "guidance": "Fais l’exercice sans regarder la solution, puis compare avec le geste attendu.",
+                "modelAnswer": "“Loans decreased by 20% and borrowing costs may fall.” La première correction rétablit l’écart. La seconde rétablit l’incertitude de la prévision.",
+                "expectedMinutes": 6
+              }
+            }
+          ]
+        },
+        {
           "id": "production",
           "title": "Production rédigée",
           "kind": "open",
@@ -2344,6 +2914,36 @@
                 "modelAnswer": "Total initial 550 / 1,10 = 500 M€. Ménages, 300 puis 275 M€. “Total deposits grew, but household deposits fell by €25 million. Other depositors more than offset the decline.” La part seule n’aurait pas suffi pour connaître le montant.",
                 "expectedMinutes": 25
               }
+            }
+          ]
+        },
+        {
+          "id": "sujet-v2",
+          "title": "Sujet original · 30 min",
+          "kind": "open",
+          "durationMin": 30,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "CP27-B03-SUJ-v2",
+                "notions": [],
+                "difficulty": 3,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "“Loans fell by 20% to €640m. The share of variable-rate loans rose from 25% to 30%. Borrowing costs may ease next year.” Retrouve les encours variables et rédige trois phrases en anglais sur le paradoxe apparent et la prévision.",
+                "guidance": "Sujet de travail fictif (B03), chronométré : 30 min. Le corrigé pédagogique reste caché jusqu’à ta réponse.",
+                "modelAnswer": "Total initial 640 / 0,8 = 800 M€. La part variable représente 200 puis 192 M€. “The share rose by five percentage points. Yet the amount fell by €8 million because the loan book shrank. A decline in borrowing costs remains uncertain.”\n\n**Relance :** Quelle valeur finale de la part aurait maintenu le montant variable à 200 M€ ?",
+                "expectedMinutes": 30
+              }
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "title": "Sources et prolongements (internet requis)",
+              "text": "BM · Méthodologie officielle • Étude de dossier\nB · Banque de France • Concours cadre 2027\nENG · ETS • Ressources de préparation en anglais"
             }
           ]
         },
@@ -2473,8 +3073,8 @@
       "order": 1,
       "subject": "methodologie",
       "title": "I04 · Du diagnostic au service rendu",
-      "summary": "INET · Note de synthèse et de propositions. Journée guidée de 240 min (cahier S02–S05).",
-      "durationMin": 240,
+      "summary": "INET · Note de synthèse et de propositions. Journée guidée de 240 min (cahier S02–S05). Écrits 2027 : « Une proposition que le service peut exécuter ».",
+      "durationMin": 286,
       "optional": false,
       "track": "prepa-s02-s05",
       "goal": "inet",
@@ -2640,6 +3240,51 @@
           ]
         },
         {
+          "id": "detail-v2",
+          "title": "Approfondissement · Une proposition que le service peut exécuter",
+          "kind": "lesson",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Trouver le point de rupture"
+            },
+            {
+              "type": "paragraph",
+              "text": "Un dossier public suit souvent une chaîne. L’usager doit connaître le dispositif, entrer en contact, déposer les pièces puis recevoir une réponse. Une perte entre deux étapes localise une difficulté. Elle n’en révèle pas la cause. Les personnes peuvent avoir renoncé, résolu leur problème ailleurs ou simplement attendre."
+            },
+            {
+              "type": "paragraph",
+              "text": "Pour construire une proposition, choisis un pilote ayant la main sur ce passage. Définis la modification précise et sa durée. Ajoute un indicateur principal lié au résultat et un indicateur de vigilance. Une hausse du nombre de dossiers complets serait un progrès ambigu si elle exigeait des délais d’accueil deux fois plus longs."
+            }
+          ]
+        },
+        {
+          "id": "methode-v2",
+          "title": "Exercice de méthode",
+          "kind": "exercises",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "CP27-I04-METH-v2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "En 10 min, remplace « il faut renforcer l’accompagnement » par une instruction exécutable. Précise qui agit, sur quoi, quand et comment contrôler.",
+                "guidance": "Fais l’exercice sans regarder la solution, puis compare avec le geste attendu.",
+                "modelAnswer": "Le responsable d’accueil teste pendant six semaines une confirmation facultative à la réservation. Chaque vendredi, l’équipe compare présence et délai moyen au niveau initial. Le délai mesure un éventuel déplacement du problème.",
+                "expectedMinutes": 6
+              }
+            }
+          ]
+        },
+        {
           "id": "production",
           "title": "Production rédigée",
           "kind": "open",
@@ -2660,6 +3305,36 @@
                 "modelAnswer": "Proposition de plan. I. Le maillon le plus fragile est le passage de l’orientation au rendez-vous, mais le motif reste inconnu. II. Tester sur un secteur une prise de rendez-vous assistée et volontaire. Le responsable de l’accueil établit un protocole avec les partenaires. Suivre sur huit semaines les rendez-vous tenus, le taux de résolution et le délai d’accueil. Vérifier la charge de travail et maintenir une modalité sans téléphone.",
                 "expectedMinutes": 25
               }
+            }
+          ]
+        },
+        {
+          "id": "sujet-v2",
+          "title": "Sujet original · 30 min",
+          "kind": "open",
+          "durationMin": 30,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "CP27-I04-SUJ-v2",
+                "notions": [],
+                "difficulty": 3,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "Sur 600 appels, 420 rendez-vous sont fixés, 210 honorés et 189 demandes traitées. Une équipe peut tester une seule action sans recrutement. Rédige une note de 250 mots au directeur avec une hypothèse, un protocole et un garde-fou.",
+                "guidance": "Sujet de travail fictif (I04), chronométré : 30 min. Le corrigé pédagogique reste caché jusqu’à ta réponse.",
+                "modelAnswer": "Les conversions sont 70 %, 50 % et 90 %. Le passage au rendez-vous concentre la plus forte perte. Tester pendant six semaines une confirmation choisie par l’usager et une possibilité simple de reporter. Le chef d’accueil compare les taux de présence et de traitement à des semaines similaires. Conserver une voie sans smartphone et suivre la charge des agents.\n\n**Relance :** Pourquoi 90 % de demandes traitées peut-il cacher un problème d’accès majeur ?",
+                "expectedMinutes": 30
+              }
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "title": "Sources et prolongements (internet requis)",
+              "text": "J · Bilan du jury territorial 2025\nIX · CNFPT • Administrateur territorial externe"
             }
           ]
         },
@@ -2789,8 +3464,8 @@
       "order": 1,
       "subject": "culture-financiere",
       "title": "B04 · Les trois vies d’une monnaie internationale",
-      "summary": "Banque de France · Culture financière. Journée guidée de 240 min (cahier S02–S05).",
-      "durationMin": 240,
+      "summary": "Banque de France · Culture financière. Journée guidée de 240 min (cahier S02–S05). Écrits 2027 : « Le rôle international d’une monnaie ».",
+      "durationMin": 286,
       "optional": false,
       "track": "prepa-s02-s05",
       "goal": "bdf-eco",
@@ -2939,6 +3614,51 @@
           ]
         },
         {
+          "id": "detail-v2",
+          "title": "Approfondissement · Le rôle international d’une monnaie",
+          "kind": "lesson",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Trois marchés à ne pas confondre"
+            },
+            {
+              "type": "paragraph",
+              "text": "Un contrat peut fixer son prix en euros, être réglé après conversion en dollars et conduire le vendeur à placer la recette dans un titre en yens. Le mot « utilisation » désigne donc des décisions différentes. Une statistique de facturation ne permet pas de reconstituer les réserves d’une banque centrale."
+            },
+            {
+              "type": "paragraph",
+              "text": "Une devise déjà courante rend souvent la recherche d’une contrepartie plus simple. Ce mécanisme de réseau peut entretenir son usage. Pour conserver de la valeur, un investisseur examine aussi la liquidité des actifs, autrement dit la possibilité de les revendre vite sans forte baisse de prix. Ces deux mécanismes peuvent évoluer à des vitesses différentes."
+            }
+          ]
+        },
+        {
+          "id": "methode-v2",
+          "title": "Exercice de méthode",
+          "kind": "exercises",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "CP27-B04-METH-v2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "En 6 min, attribue à chaque indicateur une population et une fonction de la monnaie. Indique ensuite la case vide.",
+                "guidance": "Fais l’exercice sans regarder la solution, puis compare avec le geste attendu.",
+                "modelAnswer": "Les contrats renseignent l’unité de compte. Les réserves renseignent la conservation de valeur des avoirs observés. La monnaie du règlement n’est pas donnée. Une case vide ne vaut pas zéro.",
+                "expectedMinutes": 6
+              }
+            }
+          ]
+        },
+        {
           "id": "production",
           "title": "Production rédigée",
           "kind": "open",
@@ -2959,6 +3679,36 @@
                 "modelAnswer": "La recette vaut 12 000 unités puis 10 500. Après les charges, le solde passe de +1 000 à −500. Fixer un prix en euros protège le montant nominal en euros mais laisse un risque sur la monnaie des coûts. Cet exemple ne préjuge pas du résultat global de l’entreprise.",
                 "expectedMinutes": 25
               }
+            }
+          ]
+        },
+        {
+          "id": "sujet-v2",
+          "title": "Sujet original · 30 min",
+          "kind": "open",
+          "durationMin": 30,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "CP27-B04-SUJ-v2",
+                "notions": [],
+                "difficulty": 3,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "La facturation en euros passe de 30 à 36 % sur un échantillon de contrats. Les avoirs en euros passent de 200 sur 1 000 à 220 sur 1 250 dans un ensemble de réserves. Discute en 160 mots le titre « L’euro progresse partout ».",
+                "guidance": "Sujet de travail fictif (B04), chronométré : 30 min. Le corrigé pédagogique reste caché jusqu’à ta réponse.",
+                "modelAnswer": "La facturation progresse de 6 points. Les avoirs augmentent de 10 % en valeur mais leur part recule de 20 à 17,6 %. Les périmètres et les fonctions diffèrent. On ignore les règlements et les effets de valorisation. Un titre prudent distinguerait les contrats observés et la composition des réserves.\n\n**Relance :** Pourquoi une hausse de la valeur d’un portefeuille ne prouve-t-elle pas de nouveaux achats ?",
+                "expectedMinutes": 30
+              }
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "title": "Sources et prolongements (internet requis)",
+              "text": "B24 · Sujet cadre 2024 • Rôle international de l’euro\nBM · Méthodologie officielle • Étude de dossier"
             }
           ]
         },
@@ -3088,8 +3838,8 @@
       "order": 1,
       "subject": "culture-generale",
       "title": "I05 · Le vieillissement change-t-il les solidarités ?",
-      "summary": "INET · Questions contemporaines. Journée guidée de 240 min (cahier S02–S05).",
-      "durationMin": 240,
+      "summary": "INET · Questions contemporaines. Journée guidée de 240 min (cahier S02–S05). Écrits 2027 : « Vieillir au même rythme ? ».",
+      "durationMin": 286,
       "optional": false,
       "track": "prepa-s02-s05",
       "goal": "inet",
@@ -3239,6 +3989,51 @@
           ]
         },
         {
+          "id": "detail-v2",
+          "title": "Approfondissement · Vieillir au même rythme ?",
+          "kind": "lesson",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Distinguer structure et besoins"
+            },
+            {
+              "type": "paragraph",
+              "text": "Deux villes peuvent avoir la même proportion de personnes âgées et des demandes très différentes. Habiter seul, disposer d’un véhicule, avoir un proche disponible ou vivre dans un logement avec ascenseur modifie le besoin de soutien. La tranche d’âge donne un ordre de grandeur pour la planification. Elle ne constitue pas un diagnostic individuel."
+            },
+            {
+              "type": "paragraph",
+              "text": "En dissertation, déplace le regard vers les solidarités réciproques. Une personne peut avoir besoin de transport et garder ses petits-enfants. Une mesure qui sécurise son déplacement peut aussi profiter à ses proches. Il faut cependant éviter de supposer que toutes les familles disposent du temps ou des ressources pour suppléer un service public."
+            }
+          ]
+        },
+        {
+          "id": "methode-v2",
+          "title": "Exercice de méthode",
+          "kind": "exercises",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "CP27-I05-METH-v2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "En 8 min, rédige une problématique où apparaissent deux objectifs légitimes en tension. Évite « quels sont les enjeux ? ».",
+                "guidance": "Fais l’exercice sans regarder la solution, puis compare avec le geste attendu.",
+                "modelAnswer": "Comment cibler les personnes isolées sans réduire l’autonomie à l’âge ni exclure les personnes mal repérées ? La tension oppose précision du ciblage et couverture des besoins.",
+                "expectedMinutes": 6
+              }
+            }
+          ]
+        },
+        {
           "id": "production",
           "title": "Production rédigée",
           "kind": "open",
@@ -3259,6 +4054,36 @@
                 "modelAnswer": "Point de départ possible : une même part de personnes âgées peut cacher des besoins très différents. Question : comment répartir l’effort d’accompagnement sans assigner une génération entière au rôle de bénéficiaire ? I. Les solidarités sont mises à l’épreuve par les besoins et les inégalités de ressources. II. Les politiques d’habitat et les solidarités réciproques peuvent renouveler leur organisation. Illustrer la limite d’une telle compensation familiale.",
                 "expectedMinutes": 25
               }
+            }
+          ]
+        },
+        {
+          "id": "sujet-v2",
+          "title": "Sujet original · 30 min",
+          "kind": "open",
+          "durationMin": 30,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "CP27-I05-SUJ-v2",
+                "notions": [],
+                "difficulty": 3,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "Deux communes comptent chacune 1 000 habitants âgés. Dans A, 300 vivent seuls dont 120 sans voiture. Dans B, 200 vivent seuls dont 150 sans voiture. Rédige une introduction et propose deux critères pour orienter une navette.",
+                "guidance": "Sujet de travail fictif (I05), chronométré : 30 min. Le corrigé pédagogique reste caché jusqu’à ta réponse.",
+                "modelAnswer": "A compte davantage de personnes vivant seules. Parmi elles, la part sans voiture vaut 40 % dans A et 75 % dans B. B en compte aussi davantage en nombre. Le cumul repère une vulnérabilité possible. Examiner la distance aux services et le besoin exprimé, y compris chez les personnes ne vivant pas seules.\n\n**Relance :** Quel biais introduirait une enquête menée uniquement auprès des usagers actuels du bus ?",
+                "expectedMinutes": 30
+              }
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "title": "Sources et prolongements (internet requis)",
+              "text": "J · Bilan du jury territorial 2025\nDEMO · Insee • Données démographiques"
             }
           ]
         },
@@ -3388,8 +4213,8 @@
       "order": 1,
       "subject": "expression-francaise",
       "title": "M02 · Lire vite sans perdre une condition",
-      "summary": "IAE · Score IAE-Message. Journée guidée de 240 min (cahier S02–S05).",
-      "durationMin": 240,
+      "summary": "IAE · Score IAE-Message. Journée guidée de 240 min (cahier S02–S05). Écrits 2027 : « Raisonner sur un échantillon ».",
+      "durationMin": 286,
       "optional": false,
       "track": "prepa-s02-s05",
       "goal": "autres-voies",
@@ -3543,6 +4368,51 @@
           ]
         },
         {
+          "id": "detail-v2",
+          "title": "Approfondissement · Raisonner sur un échantillon",
+          "kind": "lesson",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Revenir aux effectifs plutôt que comparer des pourcentages"
+            },
+            {
+              "type": "paragraph",
+              "text": "Un taux global fait intervenir la taille des groupes. Si le petit groupe obtient de très bons résultats, sa réussite contribue peu au total. Pour retrouver le taux global, calcule les effectifs de réussite et additionne-les avant de diviser par le total des candidats."
+            },
+            {
+              "type": "paragraph",
+              "text": "La composition d’une promotion peut changer. Un taux global en baisse est même compatible avec des progrès dans chaque groupe si la promotion se déplace vers le groupe dont le taux reste le plus faible. Pour tester cet effet, applique les nouveaux taux aux anciens effectifs. Tu maintiens ainsi la composition constante."
+            }
+          ]
+        },
+        {
+          "id": "methode-v2",
+          "title": "Exercice de méthode",
+          "kind": "exercises",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "CP27-M02-METH-v2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "En 7 min, trace deux colonnes et deux lignes. Écris les effectifs avant les pourcentages, puis vérifie la somme des groupes.",
+                "guidance": "Fais l’exercice sans regarder la solution, puis compare avec le geste attendu.",
+                "modelAnswer": "N contient 80 et 8 réussites. N+1 contient 18 et 50 réussites. Les dénominateurs valent 120 dans les deux colonnes. La comparaison à poids fixes exige une troisième colonne distincte.",
+                "expectedMinutes": 6
+              }
+            }
+          ]
+        },
+        {
           "id": "production",
           "title": "Production rédigée",
           "kind": "open",
@@ -3563,6 +4433,36 @@
                 "modelAnswer": "Il y a 100 dossiers complets non examinés. Les deux pourcentages utilisent le même numérateur et des bases différentes. “Ninety applicants were admitted. They represented 18% of all applications and 30% of the applications reviewed.” ",
                 "expectedMinutes": 25
               }
+            }
+          ]
+        },
+        {
+          "id": "sujet-v2",
+          "title": "Sujet original · 30 min",
+          "kind": "open",
+          "durationMin": 30,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "CP27-M02-SUJ-v2",
+                "notions": [],
+                "difficulty": 3,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "En N, A réussit à 80 % sur 100 candidats et B à 40 % sur 20. En N+1, A atteint 90 % sur 20 et B 50 % sur 100. Calcule les résultats globaux et le nouveau taux à composition initiale. Explique en anglais le rôle des effectifs.",
+                "guidance": "Sujet de travail fictif (M02), chronométré : 30 min. Le corrigé pédagogique reste caché jusqu’à ta réponse.",
+                "modelAnswer": "N donne 88 sur 120, soit 73,33 %. N+1 donne 68 sur 120, soit 56,67 %. À effectifs initiaux, 90 + 10 = 100 sur 120, soit 83,33 %. “Both groups improved, but more applicants belonged to the group with the lower success rate.” La baisse ne prouve aucune dégradation dans les groupes.\n\n**Relance :** Dans quel cas la moyenne simple des deux taux retrouve-t-elle ici le taux global ?",
+                "expectedMinutes": 30
+              }
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "title": "Sources et prolongements (internet requis)",
+              "text": "SCORE · IAE France • Score IAE-Message"
             }
           ]
         },
@@ -3997,8 +4897,8 @@
       "order": 1,
       "subject": "culture-generale",
       "title": "S02 · Défendre une idée sans raconter son CV",
-      "summary": "Sciences Po Lille · Essai de majeure. Journée guidée de 240 min (cahier S02–S05).",
-      "durationMin": 240,
+      "summary": "Sciences Po Lille · Essai de majeure. Journée guidée de 240 min (cahier S02–S05). Écrits 2027 : « Écrire un essai qui résiste à une objection ».",
+      "durationMin": 286,
       "optional": false,
       "track": "prepa-s02-s05",
       "goal": "iep",
@@ -4147,6 +5047,51 @@
           ]
         },
         {
+          "id": "detail-v2",
+          "title": "Approfondissement · Écrire un essai qui résiste à une objection",
+          "kind": "lesson",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Faire travailler le contre-exemple"
+            },
+            {
+              "type": "paragraph",
+              "text": "Une thèse gagne en précision si tu peux dire quand tu y renoncerais. « Il faut maintenir les bibliothèques » appelle une adhésion vague. « Conserver une présence physique là où les solutions de remplacement imposent un déplacement excessif » conduit à examiner les trajets, les horaires et les usages."
+            },
+            {
+              "type": "paragraph",
+              "text": "Rédige ensuite l’objection comme le ferait quelqu’un de bien informé. Une antenne coûteuse et peu fréquentée peut empêcher le financement d’une desserte plus large. La réponse la plus solide peut être une concession. Identifie la condition qui te ferait accepter la solution concurrente. Pour un essai réel, distingue le cas construit de la preuve documentée."
+            }
+          ]
+        },
+        {
+          "id": "methode-v2",
+          "title": "Exercice de méthode",
+          "kind": "exercises",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "CP27-S02-METH-v2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "En 10 min, écris la meilleure objection à ta propre position, puis accorde-lui une conséquence pratique dans ta conclusion.",
+                "guidance": "Fais l’exercice sans regarder la solution, puis compare avec le geste attendu.",
+                "modelAnswer": "Accorder qu’un guichet coûteux peut immobiliser des ressources utiles ailleurs. En déduire une expérimentation réversible avec un seuil de délai au-delà duquel la fermeture est suspendue.",
+                "expectedMinutes": 6
+              }
+            }
+          ]
+        },
+        {
           "id": "production",
           "title": "Production rédigée",
           "kind": "open",
@@ -4167,6 +5112,36 @@
                 "modelAnswer": "Exemple de noyau argumentatif : la visite évitée par l’administration peut devenir un déplacement plus long pour le citoyen. Une permanence reste justifiée lorsque le coût social des renoncements dépasse les économies réalisables. Cependant, une équipe mobile peut mieux desservir une population dispersée. Comparer délais, démarches réellement achevées et coût complet par usager avant de décider.",
                 "expectedMinutes": 25
               }
+            }
+          ]
+        },
+        {
+          "id": "sujet-v2",
+          "title": "Sujet original · 30 min",
+          "kind": "open",
+          "durationMin": 30,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "CP27-S02-SUJ-v2",
+                "notions": [],
+                "difficulty": 3,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "En 300 mots, discute « Une mairie devrait-elle fermer un guichet peu fréquenté ? » Le guichet reçoit quinze visites par semaine. Une permanence mobile en prévoit trente mais ne dessert le village qu’un lundi par mois. Défends une thèse et la meilleure objection possible.",
+                "guidance": "Sujet de travail fictif (S02), chronométré : 30 min. Le corrigé pédagogique reste caché jusqu’à ta réponse.",
+                "modelAnswer": "Le nombre de visites mesure un usage existant. Les trente visites sont une prévision, à périmètre incertain. Une commune peut expérimenter la mobilité si les délais pour les urgences restent acceptables. L’objection porte sur le coût d’un guichet peu utilisé. Y répondre en comparant coût complet, temps de déplacement, fréquence et dossiers résolus.\n\n**Relance :** Quelle preuve te ferait changer d’avis après trois mois ?",
+                "expectedMinutes": 30
+              }
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "title": "Sources et prolongements (internet requis)",
+              "text": "LI · Sciences Po Lille • Admission en cycle master"
             }
           ]
         },
@@ -4296,8 +5271,8 @@
       "order": 1,
       "subject": "culture-financiere",
       "title": "B05 · Ce que change l’euro numérique",
-      "summary": "Banque de France · Monnaie et paiements. Journée guidée de 240 min (cahier S02–S05).",
-      "durationMin": 240,
+      "summary": "Banque de France · Monnaie et paiements. Journée guidée de 240 min (cahier S02–S05). Écrits 2027 : « Le paiement en volume et en valeur ».",
+      "durationMin": 286,
       "optional": false,
       "track": "prepa-s02-s05",
       "goal": "bdf-eco",
@@ -4446,6 +5421,51 @@
           ]
         },
         {
+          "id": "detail-v2",
+          "title": "Approfondissement · Le paiement en volume et en valeur",
+          "kind": "lesson",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Pourquoi la carte peut dominer un graphique et disparaître dans l’autre"
+            },
+            {
+              "type": "paragraph",
+              "text": "La monnaie scripturale correspond aux sommes inscrites sur les comptes. Carte et virement sont des instruments qui permettent d’en transférer. Le téléphone peut servir d’interface à la carte. Compter une transaction une fois comme paiement mobile et une seconde comme carte crée un doublon si les classes sont censées former un total."
+            },
+            {
+              "type": "paragraph",
+              "text": "La part en nombre répond à la question de la fréquence. La part en montant mesure le poids financier. Leur différence s’explique par le montant moyen des opérations. Dans notre exemple, 900 cartes de 20 € représentent 18 000 €, contre 72 000 € pour 100 virements de 720 €. Une entreprise qui règle ses fournisseurs par virement peut ainsi déplacer l’essentiel des montants en peu d’ordres."
+            }
+          ]
+        },
+        {
+          "id": "methode-v2",
+          "title": "Exercice de méthode",
+          "kind": "exercises",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "CP27-B05-METH-v2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "En 7 min, bâtis un tableau avec instrument, nombre, montant moyen, montant total et deux parts. Prévois deux contrôles.",
+                "guidance": "Fais l’exercice sans regarder la solution, puis compare avec le geste attendu.",
+                "modelAnswer": "Contrôle 1, sommer les produits nombre × moyenne et retrouver les montants globaux. Contrôle 2, sommer séparément chaque colonne de parts pour retrouver 100 %, aux arrondis près.",
+                "expectedMinutes": 6
+              }
+            }
+          ]
+        },
+        {
           "id": "production",
           "title": "Production rédigée",
           "kind": "open",
@@ -4466,6 +5486,36 @@
                 "modelAnswer": "La compatibilité des appareils concerne les particuliers. L’intention d’acceptation concerne les commerçants. Les chiffres suggèrent deux contraintes, sans indiquer combien de transactions seraient réalisables. Multiplier 70 % par 50 % supposerait notamment un modèle de rencontre entre clients et commerces que le dossier ne fournit pas.",
                 "expectedMinutes": 25
               }
+            }
+          ]
+        },
+        {
+          "id": "sujet-v2",
+          "title": "Sujet original · 30 min",
+          "kind": "open",
+          "durationMin": 30,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "CP27-B05-SUJ-v2",
+                "notions": [],
+                "difficulty": 3,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "Un réseau enregistre 800 cartes à 30 €, 150 prélèvements à 80 € et 50 virements à 1 680 €. Calcule les six parts, rapproche les classements et indique si l’on peut en déduire la disparition des espèces.",
+                "guidance": "Sujet de travail fictif (B05), chronométré : 30 min. Le corrigé pédagogique reste caché jusqu’à ta réponse.",
+                "modelAnswer": "Sur 1 000 opérations, les parts en nombre sont 80 %, 15 % et 5 %. Les montants sont de 24 000 €, 12 000 € et 84 000 €, soit 20 %, 10 % et 70 % du total de 120 000 €. Les virements dominent en valeur. L’échantillon ne mesure aucune opération en espèces et ne donne aucune évolution.\n\n**Relance :** À fréquence constante, quel changement pourrait faire augmenter la part de la carte en valeur ?",
+                "expectedMinutes": 30
+              }
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "title": "Sources et prolongements (internet requis)",
+              "text": "B26 · Sujet cadre 2026 • Moyens de paiement\nPAY · Banque de France • Moyens de paiement\nEUR · BCE • Questions sur l’euro numérique"
             }
           ]
         },
@@ -4595,8 +5645,8 @@
       "order": 1,
       "subject": "finances-publiques",
       "title": "I06 · Une dotation doit-elle traiter les communes à égalité ?",
-      "summary": "INET · Finances publiques. Journée guidée de 240 min (cahier S02–S05).",
-      "durationMin": 240,
+      "summary": "INET · Finances publiques. Journée guidée de 240 min (cahier S02–S05). Écrits 2027 : « Dotations et péréquation ».",
+      "durationMin": 268,
       "optional": false,
       "track": "prepa-s02-s05",
       "goal": "inet",
@@ -4745,6 +5795,51 @@
           ]
         },
         {
+          "id": "detail-v2",
+          "title": "Approfondissement · Dotations et péréquation",
+          "kind": "lesson",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Partir de la situation avant transfert"
+            },
+            {
+              "type": "paragraph",
+              "text": "Une somme identique par habitant et une politique de réduction des écarts poursuivent deux objectifs différents. La première conserve un écart absolu initial. La seconde peut chercher à compenser une faiblesse de ressources ou un niveau de charges. Encore faut-il définir un indicateur. Une commune touristique peut par exemple servir bien plus d’usagers que sa seule population résidente."
+            },
+            {
+              "type": "paragraph",
+              "text": "La DGF est une dotation de l’État. Pour les communes, on distingue notamment une part forfaitaire et des composantes de péréquation. Le calcul fictif ci-dessous isole un arbitrage, sans prétendre reproduire les règles légales. Dans une QRC, sépare toujours objectif, instrument, effet mesuré et limite de l’indicateur."
+            }
+          ]
+        },
+        {
+          "id": "methode-v2",
+          "title": "Exercice de méthode",
+          "kind": "exercises",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "CP27-I06-METH-v2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "En 8 min, démontre qu’une comparaison à enveloppe variable brouille le jugement. Corrige « donner 100 € à tous constitue une alternative équivalente ».",
+                "guidance": "Fais l’exercice sans regarder la solution, puis compare avec le geste attendu.",
+                "modelAnswer": "À 6 000 habitants, cette proposition coûte 600 000 €, soit deux fois le budget. Comparer à 50 € par habitant permet d’isoler l’effet du ciblage.",
+                "expectedMinutes": 6
+              }
+            }
+          ]
+        },
+        {
           "id": "production",
           "title": "Production rédigée",
           "kind": "open",
@@ -4765,6 +5860,36 @@
                 "modelAnswer": "A reçoit 600 000 € et B également 600 000 €, soit 1,2 M€. Une même enveloppe globale par commune prend ici des valeurs par habitant très différentes. Expliquer les critères, publier des simulations, prévoir une transition et mesurer les écarts après transfert. La lisibilité ne doit pas faire disparaître les charges particulières.",
                 "expectedMinutes": 25
               }
+            }
+          ]
+        },
+        {
+          "id": "sujet-v2",
+          "title": "Sujet original · 12 min",
+          "kind": "open",
+          "durationMin": 12,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "CP27-I06-SUJ-v2",
+                "notions": [],
+                "difficulty": 3,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "A dispose de 600 € par habitant pour 2 000 habitants, B de 900 € pour 4 000. Avec 300 000 €, compare une répartition uniforme par habitant et un transfert intégral à A. Propose un troisième critère en douze minutes.",
+                "guidance": "Sujet de travail fictif (I06), chronométré : 12 min. Le corrigé pédagogique reste caché jusqu’à ta réponse.",
+                "modelAnswer": "Uniformément, 50 € chacun conduisent à 650 et 950 €, soit 300 € d’écart. Le ciblage donne 750 et 900 €, écart 150 €. Une prise en compte des charges de centralité ou de voirie peut modifier la priorité. Il faudrait vérifier la pertinence et la stabilité des critères avant de les généraliser.\n\n**Relance :** Une aide identique réduit-elle aussi l’écart relatif mesuré par rapport à A ?",
+                "expectedMinutes": 12
+              }
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "title": "Sources et prolongements (internet requis)",
+              "text": "DOT · Collectivités locales • DGF des communes\nJ · Bilan du jury territorial 2025"
             }
           ]
         },
@@ -4894,8 +6019,8 @@
       "order": 1,
       "subject": "culture-financiere",
       "title": "B06 · Quand la hausse des taux atteint-elle les ménages ?",
-      "summary": "Banque de France · Politique monétaire. Journée guidée de 240 min (cahier S02–S05).",
-      "durationMin": 240,
+      "summary": "Banque de France · Politique monétaire. Journée guidée de 240 min (cahier S02–S05). Écrits 2027 : « Le crédit et la hausse des taux ».",
+      "durationMin": 286,
       "optional": false,
       "track": "prepa-s02-s05",
       "goal": "bdf-eco",
@@ -5050,6 +6175,51 @@
           ]
         },
         {
+          "id": "detail-v2",
+          "title": "Approfondissement · Le crédit et la hausse des taux",
+          "kind": "lesson",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Du coût de l’argent au prix d’un bien"
+            },
+            {
+              "type": "paragraph",
+              "text": "Quand le financement devient plus cher, un projet jusque-là rentable peut être reporté. Si de nombreuses entreprises et familles reportent des achats, la demande ralentit. Les vendeurs ont alors moins de marge pour relever leurs prix. Cette suite de décisions explique pourquoi les effets sur l’inflation prennent du temps."
+            },
+            {
+              "type": "paragraph",
+              "text": "Les taux de marché et les taux proposés aux clients ne suivent pas mécaniquement chaque décision monétaire. Les contrats à taux fixe protègent temporairement les emprunteurs existants. Un choc d’offre, comme un renchérissement de l’énergie, peut aussi entretenir la hausse des prix alors même que la demande ralentit. Il faut distinguer mécanisme attendu et observation réelle."
+            }
+          ]
+        },
+        {
+          "id": "methode-v2",
+          "title": "Exercice de méthode",
+          "kind": "exercises",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "CP27-B06-METH-v2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "En 8 min, trace quatre flèches entre taux directeurs et prix. Note au-dessus de chaque flèche une condition de transmission.",
+                "guidance": "Fais l’exercice sans regarder la solution, puis compare avec le geste attendu.",
+                "modelAnswer": "Taux directeurs → taux des crédits → projets financés → demande → évolution des prix. Contrôler successivement la tarification bancaire, la part refinancée, les possibilités d’autofinancement et la capacité des entreprises à modifier leurs prix.",
+                "expectedMinutes": 6
+              }
+            }
+          ]
+        },
+        {
           "id": "production",
           "title": "Production rédigée",
           "kind": "open",
@@ -5070,6 +6240,36 @@
                 "modelAnswer": "L’indice atteint 106 puis 108,12. La phrase concerne le taux d’inflation. Il passe de 6 à 2 %, mais les prix se situent 8,12 % au-dessus du niveau initial. On multiplie les coefficients car chaque hausse porte sur l’indice de la période précédente.",
                 "expectedMinutes": 25
               }
+            }
+          ]
+        },
+        {
+          "id": "sujet-v2",
+          "title": "Sujet original · 30 min",
+          "kind": "open",
+          "durationMin": 30,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "CP27-B06-SUJ-v2",
+                "notions": [],
+                "difficulty": 3,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "Sur 10 M€ de prêts à 2 %, 30 % sont renouvelés à 5 % pour un an, le reste demeure à 2 %. Suppose un capital constant. Calcule les intérêts avant et après. Explique pourquoi le taux moyen n’augmente pas de trois points et ce que cela implique pour la demande.",
+                "guidance": "Sujet de travail fictif (B06), chronométré : 30 min. Le corrigé pédagogique reste caché jusqu’à ta réponse.",
+                "modelAnswer": "Avant, 200 000 €. Après, 7 M€ à 2 % donnent 140 000 € et 3 M€ à 5 % donnent 150 000 €. Total 290 000 €, soit un taux moyen de 2,9 %. Les 90 000 € supplémentaires peuvent réduire les dépenses disponibles, mais les revenus et l’épargne des emprunteurs comptent aussi.\n\n**Relance :** Que se passerait-il si les trois dixièmes étaient renouvelés à mi-année ?",
+                "expectedMinutes": 30
+              }
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "title": "Sources et prolongements (internet requis)",
+              "text": "ECB · BCE • Politique monétaire\nPRIX · Insee • Indice des prix"
             }
           ]
         },
@@ -5199,8 +6399,8 @@
       "order": 1,
       "subject": "finances-publiques",
       "title": "I07 · Que garantit la certification des comptes ?",
-      "summary": "INET · Finances publiques. Journée guidée de 240 min (cahier S02–S05).",
-      "durationMin": 240,
+      "summary": "INET · Finances publiques. Journée guidée de 240 min (cahier S02–S05). Écrits 2027 : « Certification et décision publique ».",
+      "durationMin": 268,
       "optional": false,
       "track": "prepa-s02-s05",
       "goal": "inet",
@@ -5355,6 +6555,51 @@
           ]
         },
         {
+          "id": "detail-v2",
+          "title": "Approfondissement · Certification et décision publique",
+          "kind": "lesson",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Du justificatif au jugement d’audit"
+            },
+            {
+              "type": "paragraph",
+              "text": "Un inventaire physique permet de rapprocher deux représentations du patrimoine. Partir de la liste comptable et chercher le bien teste son existence. Partir des biens présents et chercher leur inscription teste l’exhaustivité, après vérification de leur propriété et de leur traitement comptable. Le sens du contrôle change la question posée."
+            },
+            {
+              "type": "paragraph",
+              "text": "Une anomalie identifiée doit être appréciée selon son montant, sa nature et son contexte. Une erreur corrigée avant l’arrêté des comptes peut révéler une faiblesse persistante du processus. L’auditeur s’intéresse alors au dispositif qui devrait éviter sa répétition. Un diagnostic de gestion demande en plus si les moyens engagés produisent le service attendu."
+            }
+          ]
+        },
+        {
+          "id": "methode-v2",
+          "title": "Exercice de méthode",
+          "kind": "exercises",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "CP27-I07-METH-v2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "En 6 min, rédige deux instructions opposées pour contrôler un inventaire et précise la preuve attendue.",
+                "guidance": "Fais l’exercice sans regarder la solution, puis compare avec le geste attendu.",
+                "modelAnswer": "De la liste vers la salle, retrouver l’appareil par son numéro de série. De la salle vers la liste, rapprocher le matériel du registre et de la facture ou du contrat de location.",
+                "expectedMinutes": 6
+              }
+            }
+          ]
+        },
+        {
           "id": "production",
           "title": "Production rédigée",
           "kind": "open",
@@ -5375,6 +6620,36 @@
                 "modelAnswer": "La certification renforce la confiance dans une information financière utilisée pour contrôler l’exécution et décider. L’examen des véhicules peut conduire à retirer des actifs inexistants et à améliorer le circuit de sortie. Des travaux coûteux et des incertitudes peuvent subsister. Un audit ne décide pas du nombre optimal de véhicules. Il faut donc compléter la démarche par une analyse de gestion.",
                 "expectedMinutes": 25
               }
+            }
+          ]
+        },
+        {
+          "id": "sujet-v2",
+          "title": "Sujet original · 12 min",
+          "kind": "open",
+          "durationMin": 12,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "CP27-I07-SUJ-v2",
+                "notions": [],
+                "difficulty": 3,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "Sur 50 ordinateurs inscrits, 46 sont retrouvés, 4 ont été cédés. Trois autres appareils sont présents sans référence comptable. Rédige une QRC sur les contrôles à effectuer et leurs limites. Peut-on conclure à une mauvaise politique d’équipement ?",
+                "guidance": "Sujet de travail fictif (I07), chronométré : 12 min. Le corrigé pédagogique reste caché jusqu’à ta réponse.",
+                "modelAnswer": "Vérifier justificatifs et dates de cession des quatre appareils, puis leur sortie des comptes. Rechercher la propriété et le mode de financement des trois autres, qui peuvent être loués. Les deux écarts n’ont pas à être compensés. Examiner le circuit d’inventaire. La qualité de l’équipement requiert des données d’usage et de disponibilité.\n\n**Relance :** Pourquoi compter 49 appareils au lieu de 50 ne résume-t-il pas le problème ?",
+                "expectedMinutes": 12
+              }
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "title": "Sources et prolongements (internet requis)",
+              "text": "J · Bilan du jury territorial 2025\nCER · Cour des comptes • Certification de l’État 2025"
             }
           ]
         },
@@ -6126,8 +7401,8 @@
       "order": 1,
       "subject": "oraux",
       "title": "S03 · Faire de l’alternance une preuve",
-      "summary": "Sciences Po Aix · Dossier et audition. Journée guidée de 240 min (cahier S02–S05).",
-      "durationMin": 240,
+      "summary": "Sciences Po Aix · Dossier et audition. Journée guidée de 240 min (cahier S02–S05). Écrits 2027 : « Du parcours à une question de master ».",
+      "durationMin": 286,
       "optional": false,
       "track": "prepa-s02-s05",
       "goal": "iep",
@@ -6293,6 +7568,51 @@
           ]
         },
         {
+          "id": "detail-v2",
+          "title": "Approfondissement · Du parcours à une question de master",
+          "kind": "lesson",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Construire un dossier que l’on peut défendre"
+            },
+            {
+              "type": "paragraph",
+              "text": "Ton DUT GEA peut apporter une première approche des organisations, ta licence un cadre institutionnel et le M1 une question à approfondir. N’énumère pas ces diplômes si la commission les lit déjà sur ton CV. Choisis une question qui a changé entre deux étapes. Par exemple, comment passer du suivi d’un délai à l’étude des obstacles que rencontrent les personnes ?"
+            },
+            {
+              "type": "paragraph",
+              "text": "Appuie ce fil directeur sur une tâche réelle que tu peux décrire sans dévoiler d’informations fiscales. Écris ton rôle exact puis la limite de ce que tu pouvais vérifier. Recherche dans la maquette de la formation une méthode susceptible de lever cette limite. Une référence à un cours vérifié est plus convaincante qu’une formule sur la réputation de l’école."
+            }
+          ]
+        },
+        {
+          "id": "methode-v2",
+          "title": "Exercice de méthode",
+          "kind": "exercises",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "CP27-S03-METH-v2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "En 10 min, remplace « mon parcours est riche et varié » par trois lignes. Utilise une tâche, un apprentissage et une question encore ouverte.",
+                "guidance": "Fais l’exercice sans regarder la solution, puis compare avec le geste attendu.",
+                "modelAnswer": "Gabarit à personnaliser. « En réalisant [tâche réelle], j’ai distingué [deux notions]. Je souhaite maintenant comprendre [problème précis]. » Vérifie que le rôle décrit était bien le tien.",
+                "expectedMinutes": 6
+              }
+            }
+          ]
+        },
+        {
           "id": "production",
           "title": "Production rédigée",
           "kind": "open",
@@ -6313,6 +7633,36 @@
                 "modelAnswer": "Expliquer l’apport du M1 avant de décrire un besoin encore non couvert. Donner un exemple personnel authentique, nommer une méthode recherchée puis une activité visée. Écarter les comparaisons de prestige. Évaluer sur quatre critères : preuve, précision, cohérence, réponse à l’objection.",
                 "expectedMinutes": 25
               }
+            }
+          ]
+        },
+        {
+          "id": "sujet-v2",
+          "title": "Sujet original · 30 min",
+          "kind": "open",
+          "durationMin": 30,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "CP27-S03-SUJ-v2",
+                "notions": [],
+                "difficulty": 3,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "Rédige 180 mots reliant une expérience anonymisée, une question d’action publique et un besoin de formation. Reprends le texte en supprimant toute phrase qui pourrait être envoyée telle quelle à cinq écoles. Atelier de dossier sans oral.",
+                "guidance": "Sujet de travail fictif (S03), chronométré : 30 min. Le corrigé pédagogique reste caché jusqu’à ta réponse.",
+                "modelAnswer": "Un exemple fictif de départ serait « Le suivi des délais m’a conduit à distinguer le temps de traitement du temps nécessaire pour compléter une demande. » Il reste à préciser ta tâche réelle, l’outil que tu souhaites maîtriser et son usage futur. Contrôle le nom du parcours et remplace chaque affirmation invérifiable. Ne reprends cet exemple que s’il correspond à ton expérience.\n\n**Relance :** Comment établir que cette formation complète ton M1 sans dévaloriser ce que tu y apprends ?",
+                "expectedMinutes": 30
+              }
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "title": "Sources et prolongements (internet requis)",
+              "text": "A · Sciences Po Aix • Entrée en quatrième année"
             }
           ]
         },
@@ -6442,8 +7792,8 @@
       "order": 1,
       "subject": "etude-dossier",
       "title": "B07 · Deux sources se contredisent-elles vraiment ?",
-      "summary": "Banque de France · Étude de dossier bilingue. Journée guidée de 240 min (cahier S02–S05).",
-      "durationMin": 240,
+      "summary": "Banque de France · Étude de dossier bilingue. Journée guidée de 240 min (cahier S02–S05). Écrits 2027 : « Une série statistique change de définition ».",
+      "durationMin": 286,
       "optional": false,
       "track": "prepa-s02-s05",
       "goal": "bdf-dossier",
@@ -6587,6 +7937,51 @@
           ]
         },
         {
+          "id": "detail-v2",
+          "title": "Approfondissement · Une série statistique change de définition",
+          "kind": "lesson",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Comparer à seuil constant"
+            },
+            {
+              "type": "paragraph",
+              "text": "Un seuil de déclaration agit comme un filtre. Si le seuil monte, de petits incidents sortent du décompte. Même sans aggravation du phénomène, la moyenne des pertes déclarées peut monter. Le champ couvert fait partie de la définition de l’indicateur au même titre que son unité."
+            },
+            {
+              "type": "paragraph",
+              "text": "Pour rétablir la comparaison, applique la nouvelle règle aux observations anciennes si elles sont encore accessibles. Cette opération reconstitue un périmètre commun. Elle ne fait pas réapparaître les petits incidents récents qui n’ont plus été collectés. Présente donc la conclusion comme portant sur les événements au-dessus du seuil."
+            }
+          ]
+        },
+        {
+          "id": "methode-v2",
+          "title": "Exercice de méthode",
+          "kind": "exercises",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "CP27-B07-METH-v2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "En 6 min, écris une note de bas de tableau qui évite au lecteur une fausse comparaison.",
+                "guidance": "Fais l’exercice sans regarder la solution, puis compare avec le geste attendu.",
+                "modelAnswer": "« Le seuil de 100 € s’applique en N+1. La colonne comparable de N a été recalculée avec le même seuil. Les événements inférieurs au seuil en N+1 sont inconnus. » Donner le seuil et sa date est plus utile qu’une réserve vague.",
+                "expectedMinutes": 6
+              }
+            }
+          ]
+        },
+        {
           "id": "production",
           "title": "Production rédigée",
           "kind": "open",
@@ -6607,6 +8002,36 @@
                 "modelAnswer": "Les signalements deviennent moins fréquents parmi les opérations et la perte totale signalée augmente. La perte par incident passe de 100 à 150 €. Mais le seuil de déclaration a changé. Des incidents mineurs peuvent ne plus entrer dans le champ. Il faut recalculer la série à seuil constant avant de conclure à une évolution du phénomène réel.",
                 "expectedMinutes": 25
               }
+            }
+          ]
+        },
+        {
+          "id": "sujet-v2",
+          "title": "Sujet original · 30 min",
+          "kind": "open",
+          "durationMin": 30,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "CP27-B07-SUJ-v2",
+                "notions": [],
+                "difficulty": 3,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "En N, on compte 150 incidents dont 90 à 100 € ou plus sur 12 000 opérations. En N+1, seuls les incidents de 100 € ou plus sont comptés, soit 96 sur 16 000 opérations. Compare les taux bruts puis comparables. Discute “The number of serious incidents fell.”",
+                "guidance": "Sujet de travail fictif (B07), chronométré : 30 min. Le corrigé pédagogique reste caché jusqu’à ta réponse.",
+                "modelAnswer": "Les taux publiés passent de 1,25 % à 0,60 %. À seuil identique, la fréquence recule de 0,75 % à 0,60 %, soit 0,15 point ou 20 %. Le nombre correspondant augmente de 90 à 96. La citation confond nombre et fréquence et suppose une définition de la gravité qu’il faudrait expliciter.\n\n**Relance :** Peut-on retrouver le nombre total de petits incidents en N+1 grâce au taux de N ?",
+                "expectedMinutes": 30
+              }
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "title": "Sources et prolongements (internet requis)",
+              "text": "B26 · Sujet cadre 2026 • Moyens de paiement\nBM · Méthodologie officielle • Étude de dossier"
             }
           ]
         },
@@ -7955,8 +9380,8 @@
       "order": 1,
       "subject": "methodologie",
       "title": "M03 · Montrer une compétence transférable",
-      "summary": "Masters Montpellier et Toulouse · Entrée externe en M2. Journée guidée de 240 min (cahier S02–S05).",
-      "durationMin": 240,
+      "summary": "Masters Montpellier et Toulouse · Entrée externe en M2. Journée guidée de 240 min (cahier S02–S05). Écrits 2027 : « Le seuil de rentabilité dans une candidature ».",
+      "durationMin": 286,
       "optional": false,
       "track": "prepa-s02-s05",
       "goal": "autres-voies",
@@ -8111,6 +9536,51 @@
           ]
         },
         {
+          "id": "detail-v2",
+          "title": "Approfondissement · Le seuil de rentabilité dans une candidature",
+          "kind": "lesson",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Du calcul à la décision"
+            },
+            {
+              "type": "paragraph",
+              "text": "Le coût fixe est supporté même si une place reste vide. Le coût variable augmente ici avec le nombre de participants. Chaque inscription supplémentaire apporte donc le prix diminué du coût variable unitaire. C’est cette marge qui couvre progressivement le coût fixe. Si le quotient donne une fraction de place, arrondis au participant supérieur pour atteindre l’équilibre."
+            },
+            {
+              "type": "paragraph",
+              "text": "Dans un service public, un déficit prévisionnel peut correspondre à un choix d’accès assumé. Il reste à calculer son coût et à préciser qui le finance. Pour un master de gestion, tu peux discuter l’incertitude sur le remplissage. Pour un master territorial, tu peux mettre le même calcul au service d’une question d’équité. Vérifie séparément les conditions d’entrée du parcours."
+            }
+          ]
+        },
+        {
+          "id": "methode-v2",
+          "title": "Exercice de méthode",
+          "kind": "exercises",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "CP27-M03-METH-v2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "En 8 min, complète la formule de seuil avec des unités et teste les deux entiers encadrants.",
+                "guidance": "Fais l’exercice sans regarder la solution, puis compare avec le geste attendu.",
+                "modelAnswer": "2 500 € divisés par 70 € par payant donnent un nombre de payants. À 35, résultat −50 €. À 36, +20 €. Ces deux essais confirment l’arrondi en l’absence de gratuité.",
+                "expectedMinutes": 6
+              }
+            }
+          ]
+        },
+        {
           "id": "production",
           "title": "Production rédigée",
           "kind": "open",
@@ -8131,6 +9601,36 @@
                 "modelAnswer": "Montpellier : partir du parcours d’un usager et expliquer comment mesurer l’effet d’une organisation locale. Toulouse : identifier une décision pour laquelle il manque un outil de gestion, puis montrer l’apport supplémentaire par rapport au DUT. Ne pas inventer d’enseignement. Vérifier sur la maquette le nom du cours à citer.",
                 "expectedMinutes": 25
               }
+            }
+          ]
+        },
+        {
+          "id": "sujet-v2",
+          "title": "Sujet original · 30 min",
+          "kind": "open",
+          "durationMin": 30,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "CP27-M03-SUJ-v2",
+                "notions": [],
+                "difficulty": 3,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "Un atelier dispose de 40 places. Frais fixes 2 500 €, prix 95 €, coût variable 25 €. Calcule le seuil puis l’effet de cinq gratuités sur une séance pleine. Propose deux formulations adaptées aux deux familles de masters.",
+                "guidance": "Sujet de travail fictif (M03), chronométré : 30 min. Le corrigé pédagogique reste caché jusqu’à ta réponse.",
+                "modelAnswer": "Chaque payant dégage 70 €. Le seuil est 2 500 / 70 = 35,71, soit 36 places payantes sans gratuité. À capacité pleine, 35 × 95 − 40 × 25 − 2 500 = −175 €. En gestion, étudier la sensibilité au remplissage. En management public, préciser combien coûte l’ouverture de cinq places et comment en mesurer l’effet.\n\n**Relance :** Pourquoi le manque à gagner par rapport à quarante payants est-il de 475 € et non de 175 € ?",
+                "expectedMinutes": 30
+              }
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "title": "Sources et prolongements (internet requis)",
+              "text": "MOM · Montpellier Management • Management public territorial\nTSM · Toulouse School of Management • M2 MAE, formation initiale"
             }
           ]
         },
@@ -8260,8 +9760,8 @@
       "order": 1,
       "subject": "anglais",
       "title": "M04 · Présenter un arbitrage en anglais",
-      "summary": "Écoles et masters · Anglais, entretien et décision. Journée guidée de 240 min (cahier S02–S05).",
-      "durationMin": 240,
+      "summary": "Écoles et masters · Anglais, entretien et décision. Journée guidée de 240 min (cahier S02–S05). Écrits 2027 : « Ventes, coûts et marge en anglais ».",
+      "durationMin": 286,
       "optional": false,
       "track": "prepa-s02-s05",
       "goal": "autres-voies",
@@ -8411,6 +9911,51 @@
           ]
         },
         {
+          "id": "detail-v2",
+          "title": "Approfondissement · Ventes, coûts et marge en anglais",
+          "kind": "lesson",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Trois sens du mot performance"
+            },
+            {
+              "type": "paragraph",
+              "text": "Revenue désigne le chiffre d’affaires dans l’exercice. Operating costs désigne les charges d’exploitation prises en compte. Leur différence donne le résultat d’exploitation dans ce modèle simplifié. Pour connaître la marge en pourcentage, divise ce résultat par les ventes. Une hausse du résultat en euros peut accompagner une baisse du taux de marge."
+            },
+            {
+              "type": "paragraph",
+              "text": "Prépare trois phrases. Commence par les montants, situe ensuite la variation du ratio, termine par une limite. Ne donne pas de cause sans ventilation des charges. En anglais, « because » affirme un lien explicatif tandis que « while » peut simplement rapprocher deux observations. Cette nuance sert aussi en étude de dossier."
+            }
+          ]
+        },
+        {
+          "id": "methode-v2",
+          "title": "Exercice de méthode",
+          "kind": "exercises",
+          "durationMin": 8,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "CP27-M04-METH-v2",
+                "notions": [],
+                "difficulty": 2,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "En 6 min, remplace “Profit went up because employees worked harder” par une phrase vérifiable et une demande de preuve.",
+                "guidance": "Fais l’exercice sans regarder la solution, puis compare avec le geste attendu.",
+                "modelAnswer": "“Operating profit rose by €15,000. We would need output and hours worked to assess labour productivity.” Même une productivité en hausse ne suffirait pas à établir seule la cause du résultat.",
+                "expectedMinutes": 6
+              }
+            }
+          ]
+        },
+        {
           "id": "production",
           "title": "Production rédigée",
           "kind": "open",
@@ -8431,6 +9976,36 @@
                 "modelAnswer": "“Sales increased by €100,000, while operating costs rose by €135,000. The operating margin fell from 10% to 5%. Before recommending staff cuts, I would examine the breakdown of costs and the impact on service quality.” N’attribue pas la hausse à un poste dont tu ignores le montant.",
                 "expectedMinutes": 25
               }
+            }
+          ]
+        },
+        {
+          "id": "sujet-v2",
+          "title": "Sujet original · 30 min",
+          "kind": "open",
+          "durationMin": 30,
+          "timedExam": false,
+          "blocks": [
+            {
+              "type": "exercise",
+              "exercise": {
+                "id": "CP27-M04-SUJ-v2",
+                "notions": [],
+                "difficulty": 3,
+                "points": 1,
+                "type": "open",
+                "kind": "question",
+                "prompt": "“Revenue rose from €500,000 to €750,000. Operating costs increased from €440,000 to €675,000.” Écris une réponse de 100 mots en anglais à une direction qui affirme que la rentabilité commerciale s’est améliorée. Demande une donnée supplémentaire.",
+                "guidance": "Sujet de travail fictif (M04), chronométré : 30 min. Le corrigé pédagogique reste caché jusqu’à ta réponse.",
+                "modelAnswer": "“Operating profit rose from €60,000 to €75,000. However, the operating margin fell from 12% to 10%. The company earned more overall but less per euro of sales. I would request a breakdown of costs by activity before drawing conclusions.” Le résultat augmente de 25 % contre 50 % pour les ventes. Développer en distinguant prix et volumes.\n\n**Relance :** Comment des ventes de 750 000 € pourraient-elles conserver une marge de 12 % ?",
+                "expectedMinutes": 30
+              }
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "title": "Sources et prolongements (internet requis)",
+              "text": "ENG · ETS • Ressources de préparation en anglais\nECR · ECRICOME • Tremplin Bac+3"
             }
           ]
         },

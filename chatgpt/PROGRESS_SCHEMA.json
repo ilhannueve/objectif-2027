@@ -1234,6 +1234,38 @@
                     }
                   ],
                   "default": null
+                },
+                "engine": {
+                  "type": "string",
+                  "enum": [
+                    "calendrier",
+                    "sequence"
+                  ],
+                  "default": "calendrier",
+                  "description": "calendrier = planning daté 2027 ; sequence = 28 journées S02–S05 à la suite"
+                },
+                "calStart": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ],
+                  "default": null,
+                  "description": "Premier jour du calendrier réellement utilisé : aucun retard compté avant"
+                },
+                "langue": {
+                  "type": "string",
+                  "default": "anglais",
+                  "description": "Langue des exercices (anglais par défaut)"
+                },
+                "majeure": {
+                  "type": "string",
+                  "default": "",
+                  "description": "Majeure choisie (vide = non choisie)"
                 }
               },
               "additionalProperties": false,
@@ -1383,7 +1415,8 @@
                     "type": "string",
                     "enum": [
                       "cas",
-                      "document-manquant"
+                      "document-manquant",
+                      "oral"
                     ]
                   },
                   "at": {
@@ -1402,6 +1435,262 @@
                   "dayId",
                   "reason",
                   "at"
+                ],
+                "additionalProperties": false
+              },
+              "default": []
+            },
+            "cal": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "object",
+                "properties": {
+                  "startedOn": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "plan": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "minutes": {
+                          "type": "integer",
+                          "minimum": 0
+                        },
+                        "key": {
+                          "type": "string"
+                        },
+                        "kind": {
+                          "type": "string",
+                          "enum": [
+                            "rappel",
+                            "module",
+                            "blanc",
+                            "web",
+                            "reserve",
+                            "lecture",
+                            "simulation"
+                          ]
+                        },
+                        "text": {
+                          "type": "string"
+                        },
+                        "formalite": {
+                          "anyOf": [
+                            {
+                              "type": "object",
+                              "properties": {
+                                "codes": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string"
+                                  }
+                                },
+                                "text": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "codes",
+                                "text"
+                              ],
+                              "additionalProperties": false
+                            },
+                            {
+                              "type": "null"
+                            }
+                          ],
+                          "default": null
+                        },
+                        "origin": {
+                          "anyOf": [
+                            {
+                              "type": "object",
+                              "properties": {
+                                "date": {
+                                  "type": "string",
+                                  "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                                },
+                                "index": {
+                                  "type": "integer"
+                                }
+                              },
+                              "required": [
+                                "date",
+                                "index"
+                              ],
+                              "additionalProperties": false
+                            },
+                            {
+                              "type": "null"
+                            }
+                          ],
+                          "default": null,
+                          "description": "Bloc rattrapé (date et rang d’origine)"
+                        },
+                        "note": {
+                          "type": "string",
+                          "default": "",
+                          "description": "Arbitrage affiché"
+                        }
+                      },
+                      "required": [
+                        "minutes",
+                        "key",
+                        "kind",
+                        "text"
+                      ],
+                      "additionalProperties": false
+                    }
+                  },
+                  "done": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "default": []
+                  },
+                  "skipped": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "default": []
+                  }
+                },
+                "required": [
+                  "startedOn",
+                  "plan"
+                ],
+                "additionalProperties": false
+              },
+              "default": {},
+              "description": "Journées du calendrier 2027 (clé = date) : composition figée au démarrage"
+            },
+            "parcours": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "string",
+                "enum": [
+                  "oui",
+                  "non"
+                ]
+              },
+              "default": {},
+              "description": "Confirmation par parcours (ECR, TSM, A, B, LI, INET, L) : jamais déduite"
+            },
+            "convocations": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string"
+                  },
+                  "date": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "label": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "id",
+                  "date",
+                  "label"
+                ],
+                "additionalProperties": false
+              },
+              "default": []
+            },
+            "dateOverrides": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "object",
+                "properties": {
+                  "debut": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "fin": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "at": {
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "debut",
+                  "fin",
+                  "at"
+                ],
+                "additionalProperties": false
+              },
+              "default": {},
+              "description": "Mises à jour manuelles des dates officielles (clé = libellé)"
+            },
+            "lyon": {
+              "type": "object",
+              "properties": {
+                "date": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ],
+                  "default": null
+                },
+                "livre": {
+                  "type": "string",
+                  "default": ""
+                }
+              },
+              "additionalProperties": false,
+              "default": {}
+            },
+            "annalesUsed": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "epreuve": {
+                    "type": "string"
+                  },
+                  "ref": {
+                    "type": "string"
+                  },
+                  "date": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  }
+                },
+                "required": [
+                  "epreuve",
+                  "ref",
+                  "date"
                 ],
                 "additionalProperties": false
               },
@@ -1426,7 +1715,7 @@
                   "stage": {
                     "type": "integer",
                     "minimum": 0,
-                    "maximum": 4,
+                    "maximum": 5,
                     "default": 0
                   },
                   "due": {

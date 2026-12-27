@@ -2,7 +2,7 @@
  * Moteur des journées guidées (programme S02–S05).
  * - une journée = cinq blocs (90 + 60 + 45 + 30 + 15 min par défaut, total plafonné à 240 min, pauses hors temps) ;
  * - ordre relatif du cahier conservé ; une journée nouvelle par jour de travail ; reprise du bloc en cours ;
- * - rappels espacés J+1, J+3, J+7 puis J+14 (retour à J+1 après une erreur) ;
+ * - rappels espacés J+1, J+3, J+7, J+14 puis J+30, jamais un dimanche (retour à J+1 après une erreur) ;
  * - une fois par semaine, le bloc de 60 min peut être remplacé par le cas de la semaine (atelier mis en réserve) ;
  * - lire un cours ne vaut jamais réussite ; une autoévaluation n'est jamais une note de concours.
  */
@@ -10,12 +10,15 @@ import type { Attempt, GuidedState, Progress, Session } from './schema';
 import { GuidedStateSchema } from './schema';
 import { addDays, dayKey, parseDayKey, weekdayIndex } from './dates';
 import type { ProgBlock, ProgCase, ProgDay, Programme } from './prepa';
+import { ORAL_RE, WITHDRAWN_RE } from './ecrits';
 
 export const MAX_DAY_MIN = 240;
 export const DEFAULT_MINUTES = [90, 60, 45, 30, 15];
-/** Écart (jours) avant le rappel suivant : J+1, puis +2 (J+3), +4 (J+7), +7 (J+14). */
-export const REVIEW_STEPS = [1, 2, 4, 7];
-export const REVIEW_LABELS = ['J+1', 'J+3', 'J+7', 'J+14'];
+/** Écart (jours civils) avant le rappel suivant : J+1, puis +2 (J+3), +4 (J+7), +7 (J+14), +16 (J+30). */
+export const REVIEW_STEPS = [1, 2, 4, 7, 16];
+export const REVIEW_LABELS = ['J+1', 'J+3', 'J+7', 'J+14', 'J+30'];
+/** Un rappel qui tomberait un dimanche passe au lundi (dimanche entièrement libre). */
+export const notSunday = (key: string) => (weekdayIndex(parseDayKey(key)) === 6 ? addDay(key, 1) : key);
 /** Temps moyen d'un rappel (minutes) pour remplir le bloc de 15 min sans le dépasser. */
 export const MIN_PER_RECALL = 1.5;
 
@@ -48,6 +51,7 @@ export function setMinutes(g: GuidedState, minutes: number[]): GuidedState {
 export interface EffectiveBlock extends ProgBlock {
   index: number;
   caseId?: string;
+  filtered?: 'oral' | 'retire';
 }
 
 /** Blocs d'une journée avec les durées choisies et l'éventuel remplacement par le cas de la semaine. */
@@ -56,6 +60,12 @@ export function blocksOf(day: ProgDay, g: GuidedState, prog: Programme): Effecti
   const swap = g.swaps[String(day.week)];
   return day.blocks.map((b, index) => {
     const eb: EffectiveBlock = { ...b, index, minutes: mins[index] };
+    const head = b.label.split('•')[0].trim();
+    // Voies retirées du planning (IRA, DGFiP, INSP, magistratures, INSEE) et oraux en réserve : filtrés aussi au niveau atelier.
+    if ((index === 1 || index === 2) && (WITHDRAWN_RE.test(head) || ORAL_RE.test(head))) {
+      const oral = ORAL_RE.test(head);
+      return { ...eb, label: `Écrits prioritaires · réécris ta production sans modèle (${oral ? 'oral mis en réserve' : 'voie retirée du planning'} : ${head})`, pageIds: ['production'], filtered: oral ? 'oral' : 'retire' };
+    }
     if (index === 1 && swap?.dayId === day.id) {
       const c = prog.cases.find((x) => x.id === swap.caseId);
       if (c) return { ...eb, kind: 'atelier1', label: `Cas de la semaine · ${c.title}`, pageIds: [c.id], exerciseIds: [c.id], goal: c.goal, caseId: c.id, needsExternal: false };
@@ -152,16 +162,16 @@ export function lastAttempt(attempts: Attempt[], exerciseId: string, context: At
 export const gridTotal = (grid: number[] | undefined) => (grid || []).reduce((a, b) => a + b, 0);
 export const GRID_THRESHOLD = 6;
 
-function enroll(g: GuidedState, id: string, dayId: string, kind: 'carte' | 'erreur' | 'reecriture', today: string): GuidedState {
+export function enroll(g: GuidedState, id: string, dayId: string, kind: 'carte' | 'erreur' | 'reecriture', today: string): GuidedState {
   const cur = g.reviews[id];
   if (cur && !cur.graduated && kind === cur.kind) return g;
-  return { ...g, reviews: { ...g.reviews, [id]: { dayId, kind, stage: 0, due: addDay(today, 1), lapses: cur?.lapses ?? 0, graduated: false, history: cur?.history ?? [] } } };
+  return { ...g, reviews: { ...g.reviews, [id]: { dayId, kind, stage: 0, due: notSunday(addDay(today, 1)), lapses: cur?.lapses ?? 0, graduated: false, history: cur?.history ?? [] } } };
 }
 
 /**
  * Termine (ou reporte) un bloc. À la fin du bloc de cours, les QCM et trous ratés ou non tentés
  * deviennent des rappels à J+1, et une production sous 6/8 donne une réécriture à J+1.
- * À la fin du rappel actif, les trois cartes du jour entrent dans le cycle J+1, J+3, J+7, J+14.
+ * À la fin du rappel actif, les trois cartes du jour entrent dans le cycle J+1, J+3, J+7, J+14, J+30.
  */
 export function completeBlock(g: GuidedState, day: ProgDay, index: number, today: string, attempts: Attempt[], opts: { skipped?: boolean } = {}): GuidedState {
   let next = startDay(g, day.id, today);
@@ -239,24 +249,25 @@ export function recallQueue(prog: Programme, g: GuidedState, today: string, day:
     .sort((a, b) => {
       const ka = a.kind === 'carte' ? 1 : 0, kb = b.kind === 'carte' ? 1 : 0;
       if (ka !== kb) return ka - kb;
+      // Erreurs d'abord, puis les rappels les plus anciens ; le parcours ne départage qu'à date égale.
       const pa = prio.get(parcoursKey(dayById.get(a.dayId)?.parcours || '')) ?? 9, pb = prio.get(parcoursKey(dayById.get(b.dayId)?.parcours || '')) ?? 9;
-      return pa - pb || a.due.localeCompare(b.due) || a.id.localeCompare(b.id);
+      return a.due.localeCompare(b.due) || pa - pb || a.id.localeCompare(b.id);
     });
   const fresh: DueItem[] = day ? day.cardIds.filter((id) => !g.reviews[id]).map((id) => ({ id, kind: 'carte' as const, dayId: day.id, stage: 0, due: today, isNew: true })) : [];
   const room = Math.max(0, cap - fresh.length);
   return { items: [...due.slice(0, room), ...fresh], overflow: Math.max(0, due.length - room) };
 }
 
-/** Résultat d'un rappel : réussite → étape suivante (diplômé après J+14) ; erreur → retour à J+1. */
+/** Résultat d'un rappel : réussite → étape suivante (diplômé après J+30) ; erreur → retour à J+1. */
 export function answerReview(g: GuidedState, id: string, ok: boolean, today: string, dayId?: string, kind: 'carte' | 'erreur' | 'reecriture' = 'carte'): GuidedState {
   const cur = g.reviews[id] ?? { dayId: dayId || '', kind, stage: 0, due: today, lapses: 0, graduated: false, history: [] };
   const history = [...cur.history, { day: today, ok }];
-  if (!ok) return { ...g, reviews: { ...g.reviews, [id]: { ...cur, stage: 0, due: addDay(today, 1), lapses: cur.lapses + 1, graduated: false, history } } };
+  if (!ok) return { ...g, reviews: { ...g.reviews, [id]: { ...cur, stage: 0, due: notSunday(addDay(today, 1)), lapses: cur.lapses + 1, graduated: false, history } } };
   // Une carte vue pour la première fois aujourd'hui revient à J+1 (la première présentation n'est pas un rappel).
-  if (!g.reviews[id]) return { ...g, reviews: { ...g.reviews, [id]: { ...cur, stage: 0, due: addDay(today, 1), history } } };
+  if (!g.reviews[id]) return { ...g, reviews: { ...g.reviews, [id]: { ...cur, stage: 0, due: notSunday(addDay(today, 1)), history } } };
   const stage = cur.stage + 1;
   if (stage >= REVIEW_STEPS.length) return { ...g, reviews: { ...g.reviews, [id]: { ...cur, stage: REVIEW_STEPS.length, graduated: true, history } } };
-  return { ...g, reviews: { ...g.reviews, [id]: { ...cur, stage, due: addDay(today, REVIEW_STEPS[stage]), history } } };
+  return { ...g, reviews: { ...g.reviews, [id]: { ...cur, stage, due: notSunday(addDay(today, REVIEW_STEPS[stage])), history } } };
 }
 
 /* ---------------- Cas de la semaine et réserve ---------------- */

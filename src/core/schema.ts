@@ -605,6 +605,10 @@ export const GuidedStateSchema = z.object({
       minutes: z.array(z.number().int().min(5).max(180)).length(5).default([90, 60, 45, 30, 15]).describe('Durée des cinq blocs (total plafonné à 240 min)'),
       restDays: z.array(z.number().int().min(0).max(6)).default([]).describe('Jours sans journée guidée (0 = lundi)'),
       startOverride: dayKeyStr.nullable().default(null),
+      engine: z.enum(['calendrier', 'sequence']).default('calendrier').describe('calendrier = planning daté 2027 ; sequence = 28 journées S02–S05 à la suite'),
+      calStart: dayKeyStr.nullable().default(null).describe('Premier jour du calendrier réellement utilisé : aucun retard compté avant'),
+      langue: z.string().default('anglais').describe('Langue des exercices (anglais par défaut)'),
+      majeure: z.string().default('').describe('Majeure choisie (vide = non choisie)'),
     })
     .default({}),
   days: z
@@ -624,14 +628,40 @@ export const GuidedStateSchema = z.object({
     .record(z.object({ startedAt: z.number(), submittedAt: z.number().nullable().default(null), answer: z.string().default(''), grid: z.array(z.number().int().min(0).max(2)).default([]) }))
     .default({}),
   reserve: z
-    .array(z.object({ exerciseId: z.string(), dayId: z.string(), reason: z.enum(['cas', 'document-manquant']), at: z.number(), doneAt: z.number().nullable().default(null) }))
+    .array(z.object({ exerciseId: z.string(), dayId: z.string(), reason: z.enum(['cas', 'document-manquant', 'oral']), at: z.number(), doneAt: z.number().nullable().default(null) }))
     .default([]),
+  cal: z
+    .record(
+      z.object({
+        startedOn: dayKeyStr,
+        plan: z.array(
+          z.object({
+            minutes: z.number().int().min(0),
+            key: z.string(),
+            kind: z.enum(['rappel', 'module', 'blanc', 'web', 'reserve', 'lecture', 'simulation']),
+            text: z.string(),
+            formalite: z.object({ codes: z.array(z.string()), text: z.string() }).nullable().default(null),
+            origin: z.object({ date: dayKeyStr, index: z.number().int() }).nullable().default(null).describe('Bloc rattrapé (date et rang d’origine)'),
+            note: z.string().default('').describe('Arbitrage affiché'),
+          }),
+        ),
+        done: z.array(z.number().int().min(0)).default([]),
+        skipped: z.array(z.number().int().min(0)).default([]),
+      }),
+    )
+    .default({})
+    .describe('Journées du calendrier 2027 (clé = date) : composition figée au démarrage'),
+  parcours: z.record(z.enum(['oui', 'non'])).default({}).describe('Confirmation par parcours (ECR, TSM, A, B, LI, INET, L) : jamais déduite'),
+  convocations: z.array(z.object({ id: z.string(), date: dayKeyStr, label: z.string() })).default([]),
+  dateOverrides: z.record(z.object({ debut: dayKeyStr.nullable(), fin: dayKeyStr.nullable(), at: z.number() })).default({}).describe('Mises à jour manuelles des dates officielles (clé = libellé)'),
+  lyon: z.object({ date: dayKeyStr.nullable().default(null), livre: z.string().default('') }).default({}),
+  annalesUsed: z.array(z.object({ epreuve: z.string(), ref: z.string(), date: dayKeyStr })).default([]),
   reviews: z
     .record(
       z.object({
         dayId: z.string(),
         kind: z.enum(['carte', 'erreur', 'reecriture']),
-        stage: z.number().int().min(0).max(4).default(0),
+        stage: z.number().int().min(0).max(5).default(0),
         due: dayKeyStr,
         lapses: z.number().int().min(0).default(0),
         graduated: z.boolean().default(false),

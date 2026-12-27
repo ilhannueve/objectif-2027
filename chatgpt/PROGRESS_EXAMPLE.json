@@ -744,13 +744,26 @@
         15
       ],
       "restDays": [],
-      "startOverride": null
+      "startOverride": null,
+      "engine": "calendrier",
+      "calStart": null,
+      "langue": "anglais",
+      "majeure": ""
     },
     "days": {},
     "selfEval": {},
     "swaps": {},
     "cases": {},
     "reserve": [],
+    "cal": {},
+    "parcours": {},
+    "convocations": [],
+    "dateOverrides": {},
+    "lyon": {
+      "date": null,
+      "livre": ""
+    },
+    "annalesUsed": [],
     "reviews": {}
   }
 }
