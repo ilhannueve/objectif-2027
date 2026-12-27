@@ -1,0 +1,44 @@
+[
+  {
+    "evenement": "Sciences Po Aix • candidature 4e année",
+    "debut": "2027-01-07",
+    "fin": "2027-03-10",
+    "source": "https://www.sciencespo-aix.fr/admissions/diplome-entree-en-4e-annee/",
+    "verification": "2026-12-23"
+  },
+  {
+    "evenement": "Cadre • inscription",
+    "debut": "2027-01-11",
+    "fin": "2027-02-15",
+    "source": "https://www.recrutement.banque-france.fr/fr/nos-concours/le-concours-cadre-de-la-banque-de-france",
+    "verification": "2026-12-23"
+  },
+  {
+    "evenement": "Cadre • écrits",
+    "debut": "2027-03-20",
+    "fin": "2027-03-20",
+    "source": "https://www.recrutement.banque-france.fr/fr/nos-concours/le-concours-cadre-de-la-banque-de-france",
+    "verification": "2026-12-23"
+  },
+  {
+    "evenement": "Sciences Po Lille • procédure cycle master",
+    "debut": "2027-02-15",
+    "fin": "2027-03-28",
+    "source": "https://sciencespo-lille.eu/admissions/cycle-master/admission-en-cycle-master/",
+    "verification": "2026-12-23"
+  },
+  {
+    "evenement": "Administrateur territorial • clôture",
+    "debut": "2027-03-19",
+    "fin": "2027-03-19",
+    "source": "https://www.cnfpt.fr/sites/default/files/standalone/1796305422/2026120303arreteouvpostescadm2027.pdf",
+    "verification": "2026-12-23"
+  },
+  {
+    "evenement": "Administrateur territorial • écrits",
+    "debut": "2027-06-21",
+    "fin": "2027-06-25",
+    "source": "https://www.cnfpt.fr/sites/default/files/standalone/1796305422/2026120303arreteouvpostescadm2027.pdf",
+    "verification": "2026-12-23"
+  }
+]

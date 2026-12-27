@@ -16,6 +16,8 @@ import { libraryBase } from '../content-src/library';
 import { LibraryPackSchema } from '../src/core/schema';
 import { CatalogueSchema, PersoSchema } from '../src/core/masters';
 import { BUILTIN_MASTERS } from '../src/content/masters';
+import { readFileSync } from 'node:fs';
+import { adaptPack, simulateImport, EXPECTED, ProgrammeSchema } from '../src/core/prepa';
 
 const OUT = new URL('../chatgpt/', import.meta.url);
 mkdirSync(OUT, { recursive: true });
@@ -37,14 +39,27 @@ if (issues.length) {
   console.error('✗ WEEK_01 incohérent :\n' + issues.join('\n'));
   process.exit(1);
 }
+// Semaines 2 à 5 (pack ChatGPT) : adaptation, contrôle des comptes et simulation d'import
+const prepaRaw = JSON.parse(readFileSync(new URL('../content-src/s02s05/pack.json', import.meta.url), 'utf8'));
+const reperesRaw = JSON.parse(readFileSync(new URL('../content-src/s02s05/reperes-officiels.json', import.meta.url), 'utf8'));
+const adapted = adaptPack(prepaRaw, reperesRaw);
+for (const [k, v] of Object.entries(EXPECTED)) {
+  if ((adapted.counts as any)[k] !== v) { console.error(`✗ S02–S05 : ${k} = ${(adapted.counts as any)[k]} (attendu ${v})`); process.exit(1); }
+}
+const prepa = check('PREPA_S02_S05', ContentPackSchema, adapted.pack);
+const programme = check('PREPA_PROGRAMME', ProgrammeSchema, adapted.programme);
+const prepaIssues = checkPackIntegrity(prepa as any);
+if (prepaIssues.length) { console.error('✗ PREPA_S02_S05 incohérent :\n' + prepaIssues.join('\n')); process.exit(1); }
+const sim = simulateImport([...(week as any).sessions, ...(socle as any).sessions], prepa as any);
+if (sim.collisions.length) { console.error('✗ S02–S05 : collisions d’identifiants\n' + sim.collisions.map((c) => `${c.id} (${c.where})`).join('\n')); process.exit(1); }
 const cur = check('CURRICULUM', CurriculumSchema, curriculum);
 const known = new Set((cur as any).subjects.flatMap((s: any) => s.chapters.flatMap((c: any) => c.notions.map((n: any) => n.id))));
 const subjects = new Set((cur as any).subjects.map((s: any) => s.id));
 const unknown: string[] = [];
-const allIds = [...(week as any).sessions, ...(socle as any).sessions].flatMap((s: any) => s.pages.flatMap((p: any) => p.blocks.filter((b: any) => b.type === 'exercise').map((b: any) => b.exercise.id)));
+const allIds = [...(week as any).sessions, ...(socle as any).sessions, ...(prepa as any).sessions].flatMap((s: any) => s.pages.flatMap((p: any) => p.blocks.filter((b: any) => b.type === 'exercise').map((b: any) => b.exercise.id)));
 const dup = allIds.filter((x: string, i: number) => allIds.indexOf(x) !== i);
 if (dup.length) { console.error('✗ Identifiants d’exercices en double : ' + dup.join(', ')); process.exit(1); }
-for (const s of [...(week as any).sessions, ...(socle as any).sessions]) {
+for (const s of [...(week as any).sessions, ...(socle as any).sessions, ...(prepa as any).sessions]) {
   if (!subjects.has(s.subject)) unknown.push(`matière inconnue ${s.subject} (${s.id})`);
   for (const n of s.notions) if (!known.has(n)) unknown.push(`notion inconnue ${n} (${s.id})`);
   for (const p of s.pages) for (const b of p.blocks) if (b.type === 'exercise') for (const n of b.exercise.notions) if (!known.has(n)) unknown.push(`notion inconnue ${n} (${b.exercise.id})`);
@@ -60,6 +75,9 @@ const lib = check('LIBRARY_BASE', LibraryPackSchema, libraryBase);
 
 write('WEEK_01.json', week);
 write('SOCLE_2027.json', socle);
+write('PREPA_S02_S05.json', prepa);
+write('PREPA_S02_S05_PROGRAMME.json', programme);
+write('PREPA_S02_S05_SIMULATION.json', { date: '2026-12-27', ...adapted.counts, ajoutees: sim.added.length, inchangees: sim.unchanged.length, collisions: sim.collisions, ressemblances: sim.similar });
 write('CURRICULUM.json', cur);
 write('CALENDAR.json', calendar);
 write('CONTENT_EXAMPLE.json', example);
@@ -77,5 +95,6 @@ const pages = s.reduce((a: number, x: any) => a + x.pages.length, 0);
 const exos = s.reduce((a: number, x: any) => a + x.pages.reduce((b: number, p: any) => b + p.blocks.filter((bl: any) => bl.type === 'exercise').length, 0), 0);
 console.log(`✓ WEEK_01 : ${s.length} séances, ${pages} pages, ${exos} exercices, ${s.reduce((a: number, x: any) => a + x.durationMin, 0)} min`);
 console.log(`✓ SOCLE_2027 : ${(socle as any).sessions.length} séances`);
+console.log(`✓ PREPA_S02_S05 : ${JSON.stringify(adapted.counts)} · ${sim.similar.length} ressemblance(s) avec l’existant, 0 collision`);
 console.log(`✓ MASTERS : ${BUILTIN_MASTERS.formations.length} fiches intégrées`);
 console.log(`✓ CURRICULUM : ${known.size} notions · CALENDAR : ${calendar.events.length} entrées · schémas générés`);

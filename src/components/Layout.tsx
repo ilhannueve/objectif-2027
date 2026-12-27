@@ -7,11 +7,12 @@ import { useRegisterSW } from 'virtual:pwa-register/react';
 
 const NAV: { to: string; label: string; icon: string; main?: boolean; section?: string }[] = [
   { to: '/', label: 'Accueil', icon: '🏠', main: true, section: 'Pilotage' },
+  { to: '/journee', label: 'Ma journée', icon: '☀️', main: true },
   { to: '/partiels', label: 'Partiels', icon: '🎓' },
   { to: '/planning', label: 'Planning', icon: '🗓️', main: true },
   { to: '/prepa/inet', label: 'INET', icon: '🏛️', section: 'Préparations' },
   { to: '/prepa/bdf', label: 'Banque de France', icon: '🏦' },
-  { to: '/matieres', label: 'Matières', icon: '📖', main: true },
+  { to: '/matieres', label: 'Matières', icon: '📖' },
   { to: '/masters', label: 'Masters et IAE', icon: '🎯', section: 'Candidatures' },
   { to: '/entrainement', label: 'Entraînement', icon: '✅', main: true, section: 'S’entraîner' },
   { to: '/aptitude', label: 'Tests d’aptitude', icon: '🧠' },

@@ -17,8 +17,10 @@ import { DaysList } from './Planning';
 import type { Goal } from '../core/schema';
 import { FreeTimerButton } from '../components/TimerPill';
 import { MastersDeadlinesBlock } from './Masters';
+import { JourneeDashboardBlock } from './Journee';
 
 const SECTIONS = [
+  ['journee', 'Ma journée guidée'],
   ['partiels', 'Partiels'],
   ['masters', 'Prochaines échéances (masters)'],
   ['aujourdhui', 'Planning du jour'],
@@ -112,9 +114,10 @@ export function Dashboard() {
     );
   };
 
-  const order = partielsActive ? ['partiels', 'masters', 'aujourdhui', 'concours'] : ['masters', 'concours', 'aujourdhui', 'partiels'];
+  const order = partielsActive ? ['partiels', 'journee', 'masters', 'aujourdhui', 'concours'] : ['journee', 'masters', 'concours', 'aujourdhui', 'partiels'];
 
   const blocks: Record<string, JSX.Element | null> = {
+    journee: <JourneeDashboardBlock key="journee" />,
     masters: <MastersDeadlinesBlock key="masters" />,
     partiels: partielsActive && nextExam ? (
       <Card accent="#DB2777" key="partiels">

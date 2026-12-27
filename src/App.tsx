@@ -1,4 +1,5 @@
 import { HashRouter, Route, Routes } from 'react-router-dom';
+import { Journee } from './pages/Journee';
 import { StoreProvider, useStore } from './state/store';
 import { Layout } from './components/Layout';
 import { Dashboard } from './pages/Dashboard';
@@ -51,6 +52,7 @@ function Routed() {
         <Route path="/dossiers/:id" element={<DossierDetail />} />
         <Route path="/ressources" element={<Ressources />} />
         <Route path="/prepa/:track" element={<Prepa />} />
+        <Route path="/journee" element={<Journee />} />
         <Route path="/masters" element={<Masters />} />
         <Route path="/masters/fiche/:id" element={<MasterFiche />} />
         <Route path="*" element={<Dashboard />} />

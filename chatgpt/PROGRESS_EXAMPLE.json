@@ -733,5 +733,24 @@
       },
       "mistakes": []
     }
-  ]
+  ],
+  "guided": {
+    "settings": {
+      "minutes": [
+        90,
+        60,
+        45,
+        30,
+        15
+      ],
+      "restDays": [],
+      "startOverride": null
+    },
+    "days": {},
+    "selfEval": {},
+    "swaps": {},
+    "cases": {},
+    "reserve": [],
+    "reviews": {}
+  }
 }

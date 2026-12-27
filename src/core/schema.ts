@@ -596,6 +596,52 @@ export const CorrectionPackSchema = z.object({
   correction: CorrectionSchema,
 });
 
+/* ---------------- Journées guidées (programme S02–S05) ---------------- */
+
+const dayKeyStr = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
+export const GuidedStateSchema = z.object({
+  settings: z
+    .object({
+      minutes: z.array(z.number().int().min(5).max(180)).length(5).default([90, 60, 45, 30, 15]).describe('Durée des cinq blocs (total plafonné à 240 min)'),
+      restDays: z.array(z.number().int().min(0).max(6)).default([]).describe('Jours sans journée guidée (0 = lundi)'),
+      startOverride: dayKeyStr.nullable().default(null),
+    })
+    .default({}),
+  days: z
+    .record(
+      z.object({
+        startedOn: dayKeyStr,
+        current: z.number().int().min(0).max(5).default(0),
+        done: z.array(z.number().int().min(0).max(4)).default([]),
+        skipped: z.array(z.number().int().min(0).max(4)).default([]),
+        completedOn: dayKeyStr.nullable().default(null),
+      }),
+    )
+    .default({}),
+  selfEval: z.record(z.array(z.number().int().min(0).max(2)).length(4)).default({}).describe('Grille de copie (0, 1 ou 2 par critère) : autoévaluation, jamais une note de concours'),
+  swaps: z.record(z.object({ dayId: z.string(), caseId: z.string(), at: z.number() })).default({}).describe('Clé = numéro de semaine'),
+  cases: z
+    .record(z.object({ startedAt: z.number(), submittedAt: z.number().nullable().default(null), answer: z.string().default(''), grid: z.array(z.number().int().min(0).max(2)).default([]) }))
+    .default({}),
+  reserve: z
+    .array(z.object({ exerciseId: z.string(), dayId: z.string(), reason: z.enum(['cas', 'document-manquant']), at: z.number(), doneAt: z.number().nullable().default(null) }))
+    .default([]),
+  reviews: z
+    .record(
+      z.object({
+        dayId: z.string(),
+        kind: z.enum(['carte', 'erreur', 'reecriture']),
+        stage: z.number().int().min(0).max(4).default(0),
+        due: dayKeyStr,
+        lapses: z.number().int().min(0).default(0),
+        graduated: z.boolean().default(false),
+        history: z.array(z.object({ day: dayKeyStr, ok: z.boolean() })).default([]),
+      }),
+    )
+    .default({}),
+});
+export type GuidedState = z.infer<typeof GuidedStateSchema>;
+
 export const ProgressSchema = z.object({
   type: z.literal('progress'),
   schemaVersion: z.string(),
@@ -618,6 +664,7 @@ export const ProgressSchema = z.object({
   cardStates: z.record(z.lazy(() => CardStateSchema)).default({}),
   writings: z.array(z.lazy(() => WritingSchema)).default([]),
   aptitudeRuns: z.array(z.lazy(() => AptitudeRunSchema)).default([]),
+  guided: z.lazy(() => GuidedStateSchema).default({}),
 });
 
 export const BackupSchema = z.object({

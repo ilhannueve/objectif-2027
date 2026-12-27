@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-27",
+  "cours": 28,
+  "qcm": 56,
+  "trous": 28,
+  "productions": 28,
+  "ateliers": 56,
+  "variantes": 28,
+  "cartes": 84,
+  "cas": 4,
+  "references": 45,
+  "ajoutees": 28,
+  "inchangees": 0,
+  "collisions": [],
+  "ressemblances": [
+    {
+      "id": "CP27-I01-F1",
+      "other": "eco-q011",
+      "score": 0.67
+    },
+    {
+      "id": "CP27-B02-E3",
+      "other": "rv-fc5",
+      "score": 0.75
+    },
+    {
+      "id": "CP27-B02-F3",
+      "other": "rv-fc5",
+      "score": 0.75
+    },
+    {
+      "id": "CP27-I07-F1",
+      "other": "fpm1-c14",
+      "score": 0.67
+    },
+    {
+      "id": "CP27-I07-F1",
+      "other": "fpm-r4",
+      "score": 0.67
+    }
+  ]
+}
